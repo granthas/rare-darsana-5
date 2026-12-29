@@ -1,0 +1,1293 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg220-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>उपोद्धात - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1936 -Ashtadash Puran Darpan (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराण दर्पण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराणदर्पणकी विषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराणदर्पण
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ब्रह्मपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. वायुपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. नारदीयपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. पद्मपुराण २
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. विष्णुपुराण ३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. शैव वा वायुपुराण ४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भागवतपुराण ५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. देवीभागवतपुराण ६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. नारदपुराण ६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. मार्कण्डेयपुराण ७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. आग्नेयपुराण ८
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भविष्यपुराण ९
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ब्रह्मवैवर्त्तपुराण १०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. शिवपुराण ११
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. वराहपुराण १२
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. स्कन्दपुराण १३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. वामनपुराण १४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. कूर्मपुराण १५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. मत्स्यपुराण १६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. गरुडपुराण १७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ब्रह्माण्डपुराण १८
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">उपोद्धात<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">उपोद्धात<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>अर्थात् गीछे काष्ठसे उत्पन्न अग्निसे जिसप्रकार पृथक्२धुआं निकलता हे ऐसेही इस महाभूतके निश्वाससे ऋग्वेद,यजुर्वेद, सामवेद, अथर्वाङ्किरस इतिहास,पुराण,विद्या,उपनिषदादि प्रगट हुए हैं यह सबही निश्वासभूत हैं।बृहदारण्यकभाष्यमें शंकराचार्य लिखते हैं कि ‘निश्वासमकामतःनिश्वासवत्’ यह कि श्वास विनायत्न ही पुरुषसे जैसे प्रगट होता है वैसे विना यत्न वेदादि उससे प्रगट हुए हैं छान्दोग्यमेंभी.</p>
+<p>सुहोवाच ऋग्वेदं भगवोध्येमि यज्जेंदं सामवेदमाथर्वणं चतुर्थ-</p>
+<p>मितिहासपुराणं पंचमं वेदानां वेदमिति॰छा॰ प्र॰७ खं॰ १।</p>
+<p>अर्थात इतिहास और पुराण वेदोंका पंचम वेद हैं फिर शतपथबाझणमें इतिहास पुराणका स्वाध्याय छिखा है-</p>
+<p>एवं विद्वान् वाकोवाक्यमितिहासपुराणमित्यहरहः स्वा-</p>
+<p>ध्यायमधीते त एनन्तृप्तास्तर्पयन्ति सर्वैः कामैः सर्वैभौगैः</p>
+<p>शत॰ ११।६।७।९।</p>
+<p>जो विद्वान् वाकोवाक्य इतिहास पुराणका प्रतिदिन पाठ करते हैं, वे देवता तृप्त होकर इन पाठ करनेवालोंकी सब कामना पूरी करते हैं.</p>
+<p>इन वैदिक प्रमाणोंके देखनेसे यह बात स्पष्ट जानी जाती है कि पुराणभी सनातन और नित्य तथा अपौरुषेय माने जासकते हैं और इस समय पुराणोंकी रचना तथा उनके छेखसे पुराणोंकी रचना व्यासादि मह- र्षियोंकी विदित होती है तब क्या जिनका उद्येख वेदादि अंथोंमें है, वे पुराण इन पुराणोंसे कोई भिन्न थे, वेद जिनको पुराण कहता है पुरातन- कालमें वेदहीके समान उनका आदर था इसीसे पुराण पचमवेद, स्वरू. पमें गिना गया है । बृहदारण्यक और शंकरभाष्यकी आलोचना करनेसे कि, भगवान्के अयत्नसे जिस प्रकार चार देद पगट हुए हैं उसी प्रकार पुराणभी प्रगट हुए हैं “ निश्वसितमिव निश्वसितम् यथा अपयत्नेनेव पुरुषनिश्वासो भवत्येवं वा॰ पुराणम् असद्वा इदमय आसीदित्यादि शंकरभा०” फिर ब्रह्मसूत्रभाष्यमें मीमांसाके मुख पूर्वपक्षमें शंकराचार्य लिखते हैं कि-</p>
+<p>“इतिहासपुगणमपि पौरुषेयत्वात्प्रमाणान्तरमूलतामाकांक्षते”आशय यह है कि,इतिहास पुराण पौरुषेय मानकर प्रमाणान्तरमूलता अर्थात वेदकं पीछे गौण प्रमाण कहकर स्वीकार करने पडेंग सायनाचा- र्यने ऐतरेय बाह्मणके उपऋममें छिखाहै कि-</p>
+<p>“देवासुराः संयत्ता आसन्नित्यादय इतिहासाः इदं वा अग्रे</p>
+<p>नैव किञ्चिदामीदित्यादिकं जगतः प्रागवस्थानुपकम्य सग-</p>
+<p>प्रतिपादकं वाक्यजातं पुराणम्”अर्थात् वेदक अन्तर्गत देवासुरके युद्धवर्णनका नाम इतिहास है और पहले यह असत् था और कुछ नहीं था इत्यादि जगत्की प्रथम अवस्था आरंभ वरके सृष्टिप्रक्रिया विवरणका नाम पुराण है।</p>
+<p>श्रीशंकराचार्य बृहदारण्यकके भाष्यमें लिखते हैं ‘‘ इतिहास इत्युच्मशी- अुद्धरवसोः सम्वादादिरुर्व्वशीहाप्सरा इत्यादि बाह्मणमेव पुराणमसद्वा इदमग्र आसीदित्यादि ” अर्थात् उर्वशी अप्सराके कथोपकथनादिस्वरूप बाह्मण वाक्य इतिहास और सबसे प्रथम एकमात्र असत् था इत्यादि सृष्टि- त्राकिया घटित विवरणका नाम पुराण है.</p>
+<p>इससे यह विदित होता है कि, सृष्टिपक्रियासंयुक्त विवरणमूछक षुराण वैदिकयुगमें प्रचलित था, महाभाष्यभी ‘वाकोवाक्य मितिहासः पुराणम् ’ ऐसा कहकर पुराणमें पृथक् शब्द प्रयोग ग्रहण किया है । न्याय- दर्शनकं ‘ समारोपणादात्मन्यप्रतिषेधः ’ अ० ४ आ० १ स० ६२ में वात्स्यायनऋषिने भाष्यमें कहा है ‘‘ य एव मंत्रबाह्मणस्य इष्टारः भवकारश्व ते खल्वितिहासपुराणस्य धर्मशास्त्रस्य चेति विषयव्यवस्था- पनाच यथाविषयं प्रामाण्यम् । यज्ञों मंत्रबाझणस्य, लोकवृत्तमिति- हासपुराणस्य लोकव्यवहारव्यवस्थापनं धर्मशास्त्रस्य विषयः ” अर्थात् भयाणभूत बदादि इतिहास पुराणके प्रमाणकी आज्ञा देते हैं जो ऋषि मंत्र बाह्यगके देखने और बोछनेवाछे हैं वेही धर्मशास इतिहास पुराणक कथनादि करनेवाले हैं, भिन्न २ विषयोंके स्थापन करनेते यथाविषय इनका प्रमाण है। यज्ञ मंत्र बाह्मणका लोकवृत्तांत इतिहासपुराणका लोकव्यवहार स्थापन धर्मशास्त्रका विषय है ।</p>
+<p>इन समस्त वाक्योंसे निश्चित हुआ कि सृष्टि आदि कथन पुराणोंका रुक्षण है। विष्णु,ब्रह्माण्ड आदि पुराणोंमें ठिखा है कि, जिसमें पुराणोंके छक्षण पाये जाते हैं-</p>
+<p>“सर्गश्च प्रतिसर्गश्च वंशो मन्वन्तराणि च॥</p>
+<p>वंशानुचरितं चैव पुराणं पञ्चलक्षणम् ॥ ”</p>
+<p>सर्ग-वा सृष्टितत्त्व, प्रतिसर्ग-पुनः सृष्टि और लय, देवता और पित- रोंकी वंशावली-सब मन्वन्तर-अर्थात् किस २ मनुका कितने समयतक अधिकार और वंशानुचारेत-सूर्यचंद्रवंशी राजाओंक वंशका वर्णन पुराणके यह पांच लक्षण हैं । उपनिषद्राष्यमें श्रीशंकराचार्यने एक स्टितन्त्व मुख्य निरूपण किथा था इससे वह नहीं समझना कि चार लक्षण विद्यमान न थे, अवश्य थे पुराणमें सुष्टितत्त्वको छोड़कर अन्य विषयमी बर्णित था। यह महाभारत, रामायण तथा अन्य पुराणेंसि भी जाना जाता है । वाल्मीकिके बालकाण्डमें सुमन्त राजा दशरथसे कहते हैं कि-</p>
+<p>“एतच्छुत्वा रहः सूतो राजानमिदमब्रवीत् ।</p>
+<p>श्रूयतां यत्पुरावृत्तं पुराणेषु मया श्रुतम् ॥ ”</p>
+<p>हे महाराज ! जो आपके विषयमें पुराणोंमें पहलते सुन रखा है सो आप सुनिये इत्यादि किस प्रकारसे तुम्हारे पुत्र होंगे, वह सब कथा पुराणमें प्रथम वर्णन की हुई सुनाई । महाभारतके आदिपर्वमें छिखा है शौनक कहते हैं-</p>
+<p>"पुराणे हि कथा दिव्या आदिवंशाश्च धीमताम् ॥ कथ्यन्ते</p>
+<p>ये पुरास्माभिः श्रुतपूर्वाः पितुस्तव॥”भारत आदि०अ०५।२।</p>
+<p>पुराणोंमें दिव्य कथा तथा बुद्धिमान पुरुषोके आदि वंशका वर्णन हें पहले तुम्हारे पिताजीसे सब कथा सुनी थी डग्रश्रवा कहते हैं-</p>
+<p>“इमं वंशमहं पूर्व्वं भार्गवं ते महामुने । निगदामि यथा</p>
+<p>युक्तं पुराणाश्रयसंयुतम् ॥ ” अ० ५ । श्रो० ६-७।</p>
+<p>हे महामुनि ! यह उत्तम भार्गववंश है, टुम्हारे निमित्त प्रथम इस भार्गववंशकी पुराणाश्रय संयुक्त कथा कहता हूँ, यही आदिपर्वमें और भी स्पष्टतासे लिखा है-</p>
+<p>पुरुः कुरुर्यदुः शूरो विश्वगश्वो महाद्यतिः ॥</p>
+<p>अणुहो युवनाश्वश्च ककुत्स्थो विकमी रघुः ॥ २३० ॥</p>
+<p>विजयो वीतिहोत्रोऽङ्गो भवः श्वेतो बृहद्भरुः ॥</p>
+<p>उशीनरः शतरथः कङ्को दुलिदुहो दुमः ॥ ३१ ॥</p>
+<p>दम्भोद्भवः परो वेनः सगरः संकृतिर्निमिः ॥</p>
+<p>अजेयः परशुः पुण्डुः शम्भुर्दैवावृघोनघः ॥ ३२ ॥</p>
+<p>देवाह्वयः सुप्रतिमः सुप्रतीको बृहद्रथः ॥</p>
+<p>महोत्साहो विनीतात्मा सुऋतुर्नेषधो नलः ॥ ३३ ॥</p>
+<p>सत्यव्रतः शान्तमयः सुमित्रः सुबलः प्रभुः ॥</p>
+<p>जानुजंघोऽनरण्योर्कः प्रियभृत्यः शुचित्रतः ॥ ३४ ॥</p>
+<p>बलबन्धुर्निरामर्दः केतुशुङ्गो बृहद्वलः ॥</p>
+<p>धृष्टकेतुर्बृहत्केतुर्दींप्तकेतुर्निरामयः ॥ ३५ ॥</p>
+<p>अविक्षिचपलो धूर्तः कृतबन्धुईढेषुधिः ॥</p>
+<p>महापुराणसंभाव्यः प्रत्यङ्गः परहा अतिः ॥ ३६ ॥</p>
+<p>एते चान्ये च राजानः शतशोथ सहस्रशः ॥</p>
+<p>श्रूयन्ते शतशश्चान्येसंख्याताश्चेव पद्मशः ॥ ३७ ॥</p>
+<p>हित्वा सुविपुलान् भोगान् बुद्धिमन्तो महाबलाः ॥</p>
+<p>राजानो निधनं प्राप्तास्तव पुत्रा इव प्रभो॥ ३८॥</p>
+<p>येषां दिव्यानि कर्माणि विकमस्त्याग एव च॥</p>
+<p>माहात्म्यमपि चास्तिक्यं सत्यं शौचं दयार्जवम् ॥ ३९ ॥</p>
+<p>विद्वद्भिः कथ्यते लोके पुराणे कविसत्तमैः ॥ २४० ॥</p>
+<p>आदिपर्व अ॰ १.</p>
+<p>अर्थात् पुरु, कुरु, यदु, शूर, विश्वगश्व, अणुह, युवनाश्व, ककुत्स्थ, रघु, विजय, वीतिहोत्र, अङ्ग, भव, श्वेत,बृहदगुरु, उशीनर, शतरथ,कंक, दुलिद्रुह, दुम, दम्भोद्रव,पर, वेन,सगर, सङ्कृति,निभि,अजेय,परशु,पुण्डू. शम्भु, देवावृध, देवनाम, सुप्रतिम, सुप्रतीक, बृहद्रथ, सुकतु, निषधाधि- पति, नल, सत्यवत, शान्तमय, सामित्र, सुबल, जानुजंघ, अनरण्य, अर्क, प्रियमृत्य, शुचिवत, बल्बंधु, निरामर्द, केतुश्रङ्ग, बृहद्दल,धृष्टकेतु,बृहत्केतु, दीप्तकेतु, अविक्षित, चपल,धूर्त,छतबन्धु,दृढेषुषि,महापुराणसंभाव्य,प्रत्यङ्ग, परहा, श्रुति हे महाराज ! इतने यह सब और अन्यभी सैकडों तथा सहस्रों सुननमें आते हैं तथा असंख्य पद्मों संख्यावाले हैं, यचपि यह सब महाबल- वान् और बुद्धिमान् थे, तथापि सब प्रकारसे सुन्दर और भोगोंको छोड तुम्हारे पुत्रोंकी समान नाशको प्राप्त होगये। हे महाराज ! जिन लोगोके दिव्य कर्म और पराऋम, दातृशक्ति, महत्त्व, आस्तिक्यबुद्धि, सत्य, निर्वेरत्व, शुद्धता, शौच विधिका जानना और दयाभाव इत्यादि गुणोंकी प्रशंसा इस लोकमें बुद्धिमान् और पुराणोमें उत्तम कवि करते हैं।</p>
+<p>इन वचनोंसे स्पष्ट जानाजाता है कि, महाभारत निर्माण होनेसे पहलेभी भिन्न लक्षणसम्पन्न,भिन्न कविरचित पुराण विद्यमान थे सो आगे दिखावेंगे, इस समय जो पुराण प्रचलित हैं वे उन प्राचीनतम पुराणोंके आशयको छेकर निर्मित हुए हैं, मनुस्मृतिमें छिखा है-</p>
+<p>"स्वाध्यायं श्रावयेतिपत्रे धर्मशास्त्राणि चैवहि ॥ आख्यानानी-</p>
+<p>तिहासांश्च पुराणान्य खिलानि च ”॥ मनु॰ अ॰ ३।२३२।</p>
+<p>अाद्धमें वेद, धर्मशास्त्र, आख्यान, इतिहास, पुराण सुनाने चाहिये। आश्वलायन गृह्य सत्रमें भी यही बात लिखी है-</p>
+<p>“ आयुष्मतां कथाः कीर्तयन्तो माङ्गल्यानीतिहास-</p>
+<p>पुराणानीत्याख्यापयमानाः ” आश्वला० ४। ६।</p>
+<p>अर्थात् इतिहास पुराणोंमें मंगल करनी महात्माओंकी कथा लिखी है अब यदि यह विच.र किया जाय कि,पुराण प्राचीनतम होनेसभी किसके निर्माण किये हुए हैं तब बृहदारण्यक शतपथ आदि तथा मंत्रभागका अनुसरण करनेस तो स्पष्ट यह जाना जाता है कि, जिस प्रकार बझाको आदि लेकर महार्रींके हृदयमें वेदोंका आविर्माव हुआ है इस प्रकार पुराणोंकाभी उन्हीं महर्षियोंके हृदयमें ईश्वरके अनुग्रहमें आविभीव हुआ है और महाभारत, मनु, महाभाष्य, वाल्मीकि,आश्वलायनक देखनेसे विदित होता है कि, पुराण कितने ही हैं.</p>
+<p>“पुराणमैकमेवासीदस्मिन्कल्पान्तरे नृप।</p>
+<p>त्रिवर्गसाधनं पुण्यं शतकोटिप्रविस्तरम् ॥</p>
+<p>स्मृत्वा जगाद च मुनीन्प्रति देवश्चतुर्मुग्वः।</p>
+<p>प्रवृत्तिः सर्वशास्त्राणां पुराणस्याभवत्ततः ॥</p>
+<p>कालेनायहणं दृष्ट्वा पुराणस्य ततो नृप ।</p>
+<p>व्यासरूपं विभुं कृत्वा संहरेत्स युगेयुगे ॥</p>
+<p>चतुर्लक्षप्रमाणेन द्वापरे द्वापरे</p>
+<p>सदा ।</p>
+<p>तदृष्टादशधा कृत्वा भूलोंकेऽस्मिन्प्रभाषते ॥</p>
+<p>अद्यापि देवलोके तच्छतकांटिप्रविस्तरम् ।</p>
+<p>तदर्थोत्र चतुर्लक्षः संक्षेपेण निवंशिनः॥</p>
+<p>पुगणानि दशाष्टौ च साम्प्रतं तदिहोच्यते।</p>
+<p>१। [ रेवामाहत्म्य १।२३।३०]</p>
+<p>हे राजन् ! कल्पान्तरमें पहले एकही पुराण था और अर्थ, धर्म कामका सावक वह सौ कोटि श्लोकाम विस्तारवाला था, उसको स्मरण करके</p>
+<p>बह्नाजीने मुनियोंके प्रति कथन किया,तब सब शास्त्रों और पुराणोंकी भवृत्ति हुई; जब समयपर पुराणोंका अग्रहण देखकर कि, इतना बड़ा मंथ सब कैसे महण करसकेंगे तब ब्यासरूप धारण कर प्रभु, प्रति द्वापर- युगमें उसको संक्षेप करते हैं, प्रतिद्वापरयुगमें वह चार लाख प्रमाणके पुराण करके उनके अठारह भेद करते हैं । देवलोकमें अब भी सौ कोटि श्टोकोंमें इनका विस्तार है सो इसी निमित्त चार एक्ष श्टोकवाले १८ पुराण इस समय कहे जाते हैं तथा च रेवाखण्डते स्पष्ट है कि-</p>
+<p>“अष्टादशपुराणानां वक्ता सत्यवतीसुतः ॥”</p>
+<p>कि सत्यवतीनन्दन ब्यासजी अठारह पुरागोके वक्ता हैं, पद्मपुराणके सृष्टिखंडमें भी यही बात समार्थित हुई है कि-</p>
+<p>“प्रवृत्तिः सर्वशास्त्राणां पुराणस्याभवत्तदा।</p>
+<p>कलिना ग्रहणं दृष्ट्वा पुराणस्य तदा विभुः ॥</p>
+<p>व्यासरूपी तदा ब्रह्मा संग्रहार्थ युगेयुगे।</p>
+<p>चतुर्रुक्षप्रमाणेन द्वापरे द्वापरे प्रभुः ॥</p>
+<p>तदृष्टादशधा कृत्वा भूलोंकेऽस्मिन्प्रकाश्यते ॥”</p>
+<p>सृष्टिखण्ड अ०॥ १॥</p>
+<p>अर्थात् पहलं पुराणोसे सब शास्त्रोंकी प्रवृत्ति हुई है और समयानुसार समस्त पुराणके ग्रहणमें असमर्थ देखकर वह व्यासरूपी भगवान् मला गुगगुगमें संग्रहके निमित्त चार लक्ष श्लोकके पुराण प्रत्येक द्वापरगुगमें करते हैं वह अठारह प्रकारके करके इस भूटोकमें प्रकाशित होते हैं।</p>
+<p>इन प्रमाणोंसे बोध होता है कि, व्यासजीही अठारह पुराणोंके कर्त्ता वक्ता हैं परन्तु बहुतसे आधुनिक पाश्चात्यविद्यासम्पन्न विद्वान् कहते है कि, पुराणोंकी रचना परस्पर इतनी भिन्न है कि, एक कार्वक बनाये किसी प्रकार भी नहीं कहे जासकते । विष्णु, भागवत, ब्रह्मवैवर्त, इनकी रचना परस्पर इतनी भिन्न है कि,यह एक छेखनीके निर्गत नहीं होसके इस कथनपर हम यह दिखलाते हैं कि, व्यासजी इस प्रकार अठारह षुराणोंके वक्ता हैं । मत्स्यपुराणके ५३ अध्यायमें लिखा है कि-</p>
+<p>"पुराणमेकमेवासीत्तदा कल्पान्तरेऽनघ॥</p>
+<p>त्रिवर्गसाधनं पुण्यं शतकोटिप्रविस्तरम् ॥ ४ ॥</p>
+<p>निर्दग्धेषु च लोकेषु वाजिरूपेण वै मया॥</p>
+<p>अङ्गानि चतुरो वेदाः पुराणं न्यायविस्तरम् ॥ ५ ॥</p>
+<p>मीमांसा धर्मशास्त्रं च परिगृह्य मया कृतम् ॥</p>
+<p>मत्स्यरूपेण च पुनः कल्पादाबुद्कार्णवे॥ ६॥</p>
+<p>अशेषमेतत्कथितमुद्कान्तर्गतेन च ॥</p>
+<p>श्चत्वा जगाद च मुनीन्प्रति देवान् चतुर्मुखः ॥ ७ ॥इसके आगे पीछे लिखे पद्मपुराणके श्लोकभी इस पुराणमें मिलते हैं अर्थात् हे पापरहित ! पहले एकही पुराण था जो त्रिवर्गसाधन और पुण्यस्वरूप शतकोटि श्लोकोंके विस्तारसहित था, जब सब लोक दम्ध होगये तब मैंने वाजिरूपसे अंगोंसहित चारों वेद, पुराण, न्याय विस्तर मीमांसा धर्मशास्त्रका ग्रहण किया और कल्पकी आदिमें मत्स्यरूपसे जलके अन्तर्गत यह सब वर्णन किया और इस पुराणको सुनकर ब्रह्माजीने दूसरे मुनियोंके प्रति वर्णन किया । इसी अध्यायमें और भी छिखा है कि-</p>
+<p>“ब्रह्मणाभिहितं पूर्वे यावन्मात्रं मरीचये॥</p>
+<p>ब्राह्मं त्रिदशसाहस्रं पुराणं पार्रकीर्त्यते ॥ १३॥</p>
+<p>वाराहकल्पवृत्तान्तमधिकृत्य पराशरः ॥</p>
+<p>यत्प्राह धर्मनिखिलान् तद्युक्तं वैष्णवं विदुः ॥ १६ ॥श्वेतकल्पप्रसंगेन धर्मान् वायुरिहाब्रवीत् ॥</p>
+<p>यत्र तद्वायवीयं स्यादुद्रमाहात्म्यसंयुतम् ॥ १८ ॥</p>
+<p>यत्राह नारदो धर्मान् बृहत्कल्पाश्रयाणि च ॥</p>
+<p>पंचविंशत्सहस्राणि नारदीयं तदुच्यते ॥ २३ ॥</p>
+<p>मार्कण्डेयेन कथितं तत्सवें विस्तरेण तु॥</p>
+<p>पुगणं नवसाहस्रं मार्कण्डेयमिहोच्यते ॥ २६ ॥</p>
+<p>वशिष्ठायामिना प्रोक्तमामेयं तत्प्रचक्षते ॥ २८ ॥</p>
+<p>अर्थात् जो ब्रह्माने मरीचिसे कहा है वह १ ३००० बाह्मपुराण है॥ १ ३॥ पराशरने वाराहकल्पका वृत्तान्त संग्रह कर जो धर्मवर्णन किये हैं वह विष्णुप- राण है ॥ १६॥ श्वेतकल्पके प्रसंगमें जो वायुने रुद्रका माहात्म्य वर्णन किया है वह वायुपुराण है॥१८॥ जिसमें नारदजीने अनेक धर्म वर्णन किये हैं। बृहत्कल्पका आश्रय करके वह २५००० श्लोकका नारद्पुराण है॥२३॥ मार्कण्डेय कथित मार्कण्डेय पुराण ९००० श्लोकमें है ॥ २६ ॥ वशिष्ठके प्रति अग्निका कहा हुआ अग्निपुराण है इसी प्रकार इस पुराणमें अचोर कल्पका ब्रह्माका आदित्यके प्रति कहा हुआ भविष्य, रथन्तरकल्पका सावर्णिकथित ब्रह्मवैवर्त महेश्वरकथित छिंग आदि पुराणोंका वर्णन किया गया है जो विस्तारसे ५३ अध्यायमें लिखा है इसी अध्यायके ३ श्लोक तथा ब्रह्माण्डपुराणमें भी इस प्रकार छिखा है कि-</p>
+<p>पुराणं सर्वशास्त्राणां प्रथमं ब्रह्मणा स्मृतम् ॥</p>
+<p>अनन्तरं च वक्रेभ्यो वेदास्तस्य विनिर्गताः ॥”</p>
+<p>बह्नाजीने सब शास्त्रोंसे प्रथम पुराण प्रगट किये; पीछे उनके मुखसे वेद प्रगट हुए,</p>
+<p>अब यह भलीभांति विदित होगया कि, पुराण अनादि कालके हैं और ब्रह्माजीने सबसे प्रथम इनको प्रगट किया है। उनसे मुनियोंने सुना और प्रत्येक कल्पमें उन उन देवता ऋषिमुनियोंने पृथक् २ उनकी संहिता निर्माण की हैं जब कि भिन्न २ ऋषिमुनियोंने भिन्न कल्पोंमें पुराण संहिता निर्माण की हैं और व्यासजीन उन्ही ऋषिमुनियोंके वाक्योंका संक्षेप करके ऋषिमुनियोंका मत जैसेका तैसा रहने दिया है तथा कहीं प्रसंग मिलानेको अपनी रचनाभी की है तब यह पुराण एक लेखनीके निर्गत किस प्रकार कहे जासकते हैं और भिन्न २ कल्पोंके धर्म तथा कथानक होनेसे वे पुगणोंकी कथाएं एक दूसरेसे मेल नहीं खातीं और भेरवालीसी दीखती हैं, व्यासजीने जिस ऋषिते जैसा जो कहा वह वैसाही रहने दिया है जिससे यहभी विदित होता है कि यह अमुक ऋषिका कथन किया है यह सब पुगण व्यासजीसे पहलेकेही हैं । प्रत्येक द्वापरयुगमें यह संक्षिप्त होते हैं और इभीसे अठारह पुराणोंमें अठारह पुराणोंके नाम पाये जातेहैं और जिन कल्पोंमें जो १८ पुराण थे यदि कहीं पुराणनाम या संख्यामें भेद पड़ता है तो वह पुराण दूसरे कल्पका जानना चाहिय मत्त्यपुराणमें इसका सब खुलासा लिखा है.</p>
+<p>“इहलंकितिार्थाय संक्षितं परमर्षिणा ”</p>
+<p>मत्स्य ॰ अ॰ ५३ श्लो॰ ५८।</p>
+<p>इस लोकके हित करनेके निमित्त व्यासजीने इनको संक्षिम किया है अब यह ता स्पष्ट होचुका कि व्यासजी किस प्रकार अठारह पुराणें के कर्ता वा वक्ता हैं और क्यों इनकी शैछीमें भेद है, और भी एक बात है कि, सब पुराण जो इस समय पाये जाते हैं यह सब इसी द्वापरयुगके हों ऐसा नहीं कहसकते प्रतिद्वापरमें भिन्न २व्यास होते हैं उनकी रचना भी व्यासर्जी- ने जब गरण की है तब २८वार व्यास इस कल्पके होचुके हैं सबने ही यह कार्य किया है द्वैपायन व्यासजीनेभी वह सब रचना रहन दी है तब रचनामें भेद होना कोई आश्चर्य नहीं है और न यह शंका ठहर सकती है विष्णु पुराणमें लिखा है-</p>
+<p>आख्यानैश्वाप्युपाख्यानैर्गाथाभिः कल्पशुद्धिभिः ।</p>
+<p>पुराणसंहितां चके पुराणार्थविशारदः॥</p>
+<p>प्रख्यातो व्यासशिष्योऽभूतसूतो वै रोमहर्षणः ।</p>
+<p>पुराणसंहिनां तस्मै दुदौ व्यासो महामुनिः ॥</p>
+<p>सुमतिश्चाग्निवर्चश्च मित्रायुः शांशपायनः ।</p>
+<p>अकृतव्रणोथ सावर्णिः षट्शिष्यास्तस्य चाभवन् ॥</p>
+<p>काश्यपः संहिताकर्ता सावाणिः शांशपायनः ।</p>
+<p>रोमहर्षणिकाश्चान्यास्तिसॄणां मूलसंहिताः ॥</p>
+<p>मुने ।</p>
+<p>चतुष्टयंनाप्येतेन संचितानामिः</p>
+<p>आद्यं सर्वपुराणानां पुराणं ब्राह्ममुच्यते ॥</p>
+<p>अष्टादशपुराणानि पुराणज्ञाः प्रचक्षत ॥ ”विष्णु० पर्व० ३ । ६ । अ० १६-३१ ।</p>
+<p>अर्थात् इमके पाछे पुराणार्थं विशारद भगवान् वेदञ्यासने आख्यान उपाख्यान गाथा और कल्पशुद्धिके सहित पुराण सहिताकी रचना की । डनका सतजातीय लोमहर्षणनामक एक शिष्य था, महामुनि व्यामजीने उसको वह पुराण संहिता अर्पण की, लोमहर्षणके सुमाते, अग्निवर्चा, मित्राय, शांशपायन, अकृतवण और सावार्णि यह छः शिष्य हुए इनमें कश्यपवंशीय अऊतव ग,सावार्ण और शांशपायन इन तीन जनोंने रोम- हर्षणसे पहीहुई मुल्संहिताके अवलम्बनसे प्रत्येकने अपनी एक २ संहिता की उक्त चार संहिताका सार संग्रह करके यह पुराण संहिता रचीगई है, अ बाह्यपुराणही सब पुराणों आदि कहा गया है इन विण्गुराणके श्लोकोंसे कं ई यह शंका करते हैं कि, पहले यही चार संहिता थीं पीछ इनको सिष्य प्रसिष्योंके भेदसे १८ पुराण निर्मित हुए हैं। विष्णु और ब्रह्म.ण्ड पुराणकी रचना अति प्राचीन बोध होती है इनमें अठारह</p>
+<p>अ विवाय के साम संदिताका मूल है पर अष्टादश पुराणका प्रसग नहीं है<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">1</a></sup> पुराणका ब्यासजीने प्रचार किया ऐसा बोध नहीं होता बरन व्यासजी- के शिष्योंद्वारा पुराण विभाग पाया जाता है, इसमें सन्देह नहीं कि, जो सम्पूर्ण वेदोंका विभाग करते हैं उनकी पुराण और इतिहासकी संकलनमेंइच्छा होसकती है जानपडता है कि, सूत जो सब पुराण कहते व्यास- जी उसकोही संकलित और श्रंखलाबद्ध करके इनके पठन पाठनमें उत्साह प्रदान करते थे.</p>
+<p>इस शंकाके उत्तरमें हम इतनाही कहना बहुत समझते हैं कि जहां यह लिखा है कि पहले एक मात्र ऋक् था। व्यासजीने उसके चार विभाग किये कुछ नये नहीं किये किन्तु उसके मिश्रित भागको पृथक् २ कर दिया । साम पृथक् किये, यजु पृथक् किये इत्यादि इसी प्रकार पुराणसंहि- तामें १८ अठारहों भाग वियमान थे जैसा छिखा है कि-प्रत्येक द्वापर युगमें च्यासजी पुराणविभाग करते हैं यदि ऐसा न होता तौ विष्णुपुराणमें अठारह पुराणोंका नाम नहीं पाया जाता। विष्णुपुराणके कमानुसार अठा- रहपुराणोंके नाम यह हैं-बास १, पद्म २,विष्णु ३,शैव, ४,भागरत ५, नारदीय ६, मार्कण्डेय ७, अग्नि ८, भविष्य ९, ब्रह्मवैवर्त १०, लिङ्ग ११, वाराह १२, स्कन्द १३, वामन १४, कूर्म १५, मत्स्य १६,गरुड१७, ब्रह्माण्ड १८, इन सब पुराणोंमेंही सर्ग मतिसर्ग वंश मन्वन्तर और वंशा- नुचारेत कहे गये हैं।हे मैत्रेय तुमसे जिस पुराणका वर्णन करता हूं यह विष्णु- पुराण है इत्यादि ज्यासजीकी अठारह पुराण समन्वितही उपसंहिताके पुराणसंहिता कहना विष्णुपुराणका उद्देश्य है, अथवा वह पुराणसंहिताकेवल विष्णुतत्त्वसमन्वित बृहत् विष्णुपुराण रूपसे थी जिससे यह विष्णु- पुराण प्रचालित हुआ है। यह अधिरका मत पुष्ट होता है,जो कुछ भी हो पर विष्णुपुराणमें ही जब १८ पुराणोका नाम पाया जाता है तब व्यासजीने एकही संहिता की थी यह बात ठीक नहीं पडती,हां जिस समय ब्रह्मासे पुराण संहिता निर्गत हुई थी वह एकही थी और व्यासजीने संक्षेपसे अठारह भाग समान्वत की और पीछे सूत और उनके शिष्योंद्वारा उन- के विभाग और कई प्रकारसे संस्कार हुएहैं, ब्रह्माकी कथन की हुई और व्यासद्वारा संक्षेप की हुई उस आदि पुराणसंहित से जो सब पुराण संकलित हुएहें प्रत्येक पुराण मन लगाकर पढनेसे उसका स्पष्ट प्रमाण पायाजाता है, विष्णु, मत्स्य, ब्रह्माण्ड,पद्म,इत्यादि पुराणोंकी सृष्टि प्रक्रिया पढनेसे जाना जाता है कि, सब पुराणोंमें बहुतसी एकही कथा एकही विषय बरन् श्टोक श्टोकोंमें मिळे हुए हैं किसी पुराणमें दो चार श्टोक अधिक और किसोमें दो चार श्लोक कम, केवल इतनाही भेद है सब पुराणोंकाही आदर्श एक है इसका कारण यह है एकही संहिताके विभागसे श्लोक सादृश्य दीखता है यदि यह पुराण कोई प्रथमहीके भिन्न होते तो ऐसा श्लोक- सादृश्य नहीं होता । आदिसंहितासेही एक २ के पीछे भिन्न २ उपासकोंके निमित्त अष्टादशभेदसे पुराणोंका प्रादुर्भाव हुआ है जैसा विष्णुपुराणकापुराणानुकममें कथन है सब पुराणोंमें ऐसाही क्रम नहीं है किन्तु भिन्न है जिससे यह जानना कठिन पड़ जाता है कि किस पुराणके पीछे किस पुराणकी रचना हुई, किन्तु विष्णुपुराणके सहित बहुतसे पुराणोंका मेळहै [ जिनमें ऋम आगे पीछे है उसका उत्तर यही होसका है कि इसपुराणमें पहले द्वापरयुगके विभागका कम है इस द्वापरका विष्णुआदिका कम है] परन्तु पुराणोंका कम देखनेसे यह भेद औरही प्रकारसे खुलता है। श्रीमद्रागवत और मार्कण्डेय दोनोंमें यही लिखा है कि यह सब पुराणोंके पीछे निर्मित हुए पर कममें पांचवें और सातवें हैं और केवल नामोंकाही उन्नेख नहीं है। एक पुराणमें दूसरे पुराणका विषय उद्धृत देखा जाता है जैसा वामनपुराणमें लिखा है-</p>
+<p>“शृणुष्वावहितो भूत्वा कथामेतां पुरातनीम् ।</p>
+<p>प्रोक्तामादिपुराणे च ब्रह्मणाव्यक्तरूपिणा ॥ ” अ॰ ३ ।आप इस कथाको मन लगाकर सुनो जो भव्यक्त ब्रह्माने आदि षुराणमें कही है वहां वामनपुरा गमें आदिपुराणका संग्रह है वाराहपुराणमें इसी प्रकार है.</p>
+<p>“रविं पत्रच्छ धर्मात्मा पुराणं सूर्यभाषितम् ।</p>
+<p>भविष्यपुराणमिति ख्यातं कृत्वा पुर्ननवम् ॥ ” १७७।५९॥</p>
+<p>धर्मात्माने सर्य भाषित पुराणकी कथा सर्यसे पूछी थी जा भविष्यपुरा- णके नामसे विख्यात है मत्स्यमें ५३ अध्यायमें अठारहें। पुराणोंका विषय सहित वर्णन है इससे विदित है कि छोमहर्षणके समयमें तथा उनके पाठमें ' अठारहों पुराणोंका विगय आजानेसे अठारह पुराण पहले ही अपने विष- योंसहित विद्यमान थे ऐसा बोध होता है और व्यासजीने अपनी पुराण- संहितामें वह सब विषय यथायोग्य निरूपण किये पीछे शिष्योंने जहां २ सनाये और उनमें कुछ प्रश्नोत्तर बढे और वह भी उन्होंने अपनी संहितामें एकत्रित करटिये, परन्तु व्यासजीने नौमिषारण्यवासी महर्षि और सतका सम्बाद अपने प्रबन्धमें हा बांधा है कारण कि वह इस बातका जानते थे कि, रतके द्वारा पुराणोंका प्रचार होगा। इस समय यहां पाश्चात्य विद्वा- नोंकाभी थोडा मत दिखाना उचित है कि वह लोग पुराणादिके विषयमें क्या बोध रखते हैं और कितने दिनोंके बताते हैं अध्यापक तथा विष्णु- पुराणके टीकाकार विलसनसाहबने अठारह पुराणोंक विषयमें जो लिखा है और उनकी टीकाको देख जो उनके अनुयायी दत्त आदिभी वैसाही ठीक समझते हैं, उनके लेखको लिखकर फिर हम इस लेखका खण्डन करेंग जिससे ऐसे सब आधुनिक मतोंके प्रतिपादक दयानंदियोंका छेखरामादि- कभी खण्डन होजायगा.</p>
+<p>9 बह्नपुराण-उत्कलका जगन्नाथमाहात्म्य कर्तिन करना उद्देश्य है पांच लक्षण इसमें नहीं, उत्कलक मन्दिरादिका विवरण होनेसे सन् १३०० या १४०० के पहले नहीं लिखा गयाहै।<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">2</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">3</a></sup> 2 विष्णुपुराण-बीख जन प्रसंग होनेसे और भावेष्यराज्यवंश कलिके</p>
+<p>४२४६ वर्षतक कहनेसे १०४५ सन्का निर्माणकाल विदित होता है. 8 वायुपुराण-सब पुराणोंमें यही पाचीन और मूल पुराणोंके सब</p>
+<p>लक्षणयुक्त है. ५ श्रीमद्भागवत-इसे बोपदेवकत कोई २ कहते हैं यह १२ शताब्दीकी</p>
+<p>रचनाका बोध होता है. ६ नारदीयपुराण-इसमें पुराणके लक्षण नहीं यह आधुनिक भक्ति-</p>
+<p>ग्रंथ है, इसमें लिखा है कि गोषातक देवनिन्दकके निकट कोई यह</p>
+<p>पुराण न कहै इससे यह १६ या १७ शताब्दीका संगृहीत है. बृह-</p>
+<p>न्नारदीयपुराण भी इसी प्रकार विष्णुकी स्तुति और वैष्णवोंके कर्तव्यसे</p>
+<p>पूर्ण है और आधुनिक है. ७ मार्कण्डेयपुराण-बह्न पद्म नारदीयकी अपेक्षा अति प्राचीन है; यह</p>
+<p>९ या दशमी शताब्दीका संग्रह है पूरा भी नहीं है. ८ अग्निपुराण-इतिहास छन्द व्याकरण तांत्रिक पूजा होनेके पीछे</p>
+<p>यह बना है आधुनिक होनेसे भी यह मंथ मूल्यवान् है. ९ भविष्यपुराण-इस समय जो भविष्यपुराण पाया जाता है वह भविष्य</p>
+<p>नहा कहा जाता इसमें प्रथम अंशमें संक्षेपसे सृष्टितत्त्व कथन कर</p>
+<p>शेष समस्तमें वत पूजा कही है. १० ब्रह्मवैवर्त-मत्स्यपुराणके कहे लक्षण इसमें न होनेसे यह पुराण नहीं</p>
+<p>समझाजाता. 33 लिङ्गपुराण-यहभी एक कर्म ग्रंथ समझना चाहिये पौराणिकताकी</p>
+<p>रक्षांके लिये इसमें पुराणकथा जोडी है पुरातन शैवारूपान होनेपर</p>
+<p>भी इसका बहुत अंश आधुनिक है. १२ वाराहुपुराण-इसको भी कर्मग्रंथ कहसकते हैं. १२ शताब्दीके</p>
+<p>प्रसिद्ध वैष्णव रामानुजका इसमें आभास है. १३ स्कन्दपुराण-इसके बहुत खण्ड हैं जगन्नाथमाहात्म्य वर्णित</p>
+<p>होनेसे ब्रह्मपुराणके समान समय विदित होता है. 98 वामनपुराण-यहभी पुराण कहने योग्य नहीं.तीन चार सौ वर्षका है. १५ कर्मपुराण-इसमें भैरव वाम यामछ तन्त्रशास्त्रका उन्नेख होनेसे यह</p>
+<p>षुराण तान्त्रिकोंसे पीछेका बहुत आधुनिक है. १६ मत्स्यपुराण-इसमें पुराणोंके पांच लक्षण हैं उपपुराणोंका वर्णन</p>
+<p>करनसे इसकी रचना अधिक पुरातन नहीं है. १७ गरुडपुराण-मत्स्यपुराणके कहे लक्षण इसमें न होनेसे तथा गरुड</p>
+<p>का विषय कुछ न होनेसे नाममात्रका गरुडपुराण है. १८ ब्रह्माण्डमहापुराण-इस पुराणकी श्लोकश्रेणी अतिमाचीन और यह साक्षात् व्यासप्रोक्त माना जाता है उसमें बहुतसे महात्म्यभी ह. इसका मिछनभी इस समय कठिन होरहा है इसके नामसे वायुपुराणकी पुस्तक मिलती है कारण कि, उसका शेष खण्ड ब्रह्माण्डखण्ड कहाता है, सम्भव है कि, अज्ञात सम्पूर्ण वायुपुराण ब्रह्माण्ड समझ लियाहो, पर। ब्ह्लाण्डपुराण दाक्षिणात्योंमें पाया जाता है.</p>
+<p>इस प्रकार विऌसन साहबके अनुसरणमें इधरके कई एक देशीभी चेळे है।</p>
+<p>अब यहां इस बातका विचार किया जाता है कि, क्या इन लोगोंका कथन सत्य है, वास्तवमें क्या पुराण आधुनिक हैं वैदिकग्रंथ और प्राचीन स्मार्त प्रंथोंमें जो पुराणप्रसंग है वह सब पुराण क्या छुनहीं होगये हैं इस समय जो पुराण पाये जाते हैं वह क्या सब ऐसेही आधुनिक हैं. बाह्मण, आरण्यक, गृह्य और धर्मशास्त्रके पुराण प्रचलित थे आद्वादि धर्मकार्यमें उनका आयोजन होता था शतपथमें लेख है दशवें दिन किंचित पुराण श्रवण करे, और वेदव्यासजी पुराणोंके विभागकर्ता सब पुराणोंमें इति- हासोंमें प्रसिद्ध हैं, तब अध्यापक विऌसन, दक्ष तथा समाजी आदिकोंका इनको आधुनिक समझना भूछकी बात है, यदि किसी पुराणमें आधुनिक अंश प्रक्षिप्त हो तो क्या पूर्वकाल्से भारतमें अठारह पुराण प्रचलित नहीं थे ऐसा कहा जांसकता है। कभी नहीं। इसमें दो एक उदाहरण देने- सेही सन्देह दूर होजायगा । आपस्तम्बधर्मसत्रमें इस प्रकार पुराणोंके वचन उद्धत हुए हैं.</p>
+<p>अथ पुराणे श्लोकावुदाहरान्ति-</p>
+<p>"अष्टाशीतिसहस्राणि ये प्रजाभीषिर्षयः ।</p>
+<p>दक्षिणेनार्थम्णः पन्थानं ये श्मशानानि भेजिरे॥</p>
+<p>अष्टाशीतिसहस्राणि ये प्रजेनोषिरर्षयः</p>
+<p>उत्तरेणार्थमणः पन्थानंतेऽमृतत्वं हि कल्प्यते ॥ ”</p>
+<p>आपस्तम्बधर्मसूत्र २ २६ ३५</p>
+<p>पुराणेंसि उन्होंने इनही दो श्टोकोंका उदाहरण दिया है कि ८८००० अहासी हजार ऋषि जो प्रजाकी कामना करते थे अर्यमाके दक्षिणपथमें जाकर श्मशानको प्राप्त हुए, और जिन अदासी सहस्र ऋषि- योंने प्रजाकी कामना नहीं की उन्होंने अर्यमाके उत्तरमें जाकर अमरतव लाभ किया.</p>
+<p>आपस्तम्बमें जो पुराणवचन उद्धृत हुए हैं पुराणोंमें भी वैसेही वचन प्राये जाते हैं जैसा कि, ब्रह्माण्डपुराणमें लेख है-</p>
+<p>‘‘अष्टाशीतिसहस्राणि मुनीनां गृहमेधिनाम्।</p>
+<p>सवितुर्दक्षिणं मार्गं श्रिता ह्याचन्द्रतारकम् ॥</p>
+<p>कियावतां प्रसंख्येषा ये श्मशानानि भेजिरे ।</p>
+<p>लोकसंव्यवहारेण भूतारम्भकृतेन च ॥</p>
+<p>इच्छाद्रेषरताचैव मेथुनोपगमाच वे।</p>
+<p>तथा कामकृतेनेह सेवनाद्रिषयस्य च॥</p>
+<p>इत्येतैः कारणैः सिद्धाः श्मशानानीह भेजिरे ।</p>
+<p>प्रजेपिणस्ते मुनयो द्वापरेष्विह जजिरे ॥</p>
+<p>नागवीथ्युत्तरे यच्च सप्तर्षिभ्यश्च दक्षिणम् ।</p>
+<p>उत्तरः सवितुः पन्था देवयानस्तु स स्मृतः ॥</p>
+<p>यत्र ते विशिनः सिद्धा विमला ब्रह्मचारिणः ।</p>
+<p>सन्ततिं ये जुगुप्सन्ते तस्मान्मृत्युजितस्तु तैः ॥</p>
+<p>अष्टाशीतिसहस्राणि तेषामप्यूर्ध्वरेतसाम् ।</p>
+<p>उदक्पन्थानमर्यम्णः श्रिता ह्याभूतसंप्लवात् ॥</p>
+<p>इत्येतैः कारणैः शुद्धेस्तेऽमृतत्वं हि भेजिरे ।</p>
+<p>आभूतसंप्रुवस्थानममृतत्वं विभाव्यते ॥ ”</p>
+<p>ब्रह्माण्डपुराण अनुषङ्गपाद अ० ५४ श्लो० १५९-१६६ ।</p>
+<p>अर्थात् जबतक चन्द्र तारा हैं तबतक अदासीहजार गृहमेधी मुनि- गण सूर्यके दक्षिणपथका आश्रय करते हैं इन्होंने कियावाज् होनेके कारण श्मशान लाभ किया है, लोकव्यवहार तथा भूत आरम्भक किया इच्छा देषमें प्रीति मैथुनोपयोग काम और विषयसेवा इन सब कारणोंसे उन्हों- ने सिद्ध होकर श्मशानलाभ किया है उन प्रजाभिलाषी मुनियोंने द्वापर- में जन्मग्रहण कियाथा, नागवीथीकी उत्तर दिशामें और सप्तर्षिमण्डलकौ दक्षिण दिश्वाओं में जो पथ है वहीं देवयान नामक सूर्यका उत्तरपथ कहा गया है वहां जितेन्द्रिय निर्मेळ स्वभाव सिद्ध ब्रह्मचारीगण वास करते हैं उन्होंने सन्तानकी कामना न करकेभी मृत्युको जीत लिया है वह अहासी सहस्र ऊर्ध्वरेता मुनिगण प्रलयकालपर्यन्त अर्यमाके उत्तरपथमें रहते हैं उन्होंने ऊर्ध्वरेत होनेसे पावेत्र होकर अमरत्व लाभ किया है.</p>
+<p>विष्णुपुराण अ० ३ । ८ और मत्स्यपुराण अध्याय १२४ श्लोक १०२ से ११० तक ठीक इसी प्रकारके श्लोक हैं.</p>
+<p>अब आपस्तम्बधर्मसूत्रके द्वारा वह विदित होगया कि इस सूत्ररचना- से प्रथमभी पुराण प्रचलित थे ब्रह्माण्डपुराणके अन्यत्र स्थलमेंभी इसी भकारके श्लोक पाये जाते हैं यथा-</p>
+<p>अष्टाशीतिसहस्राणि प्रोक्तानि गृहमेधिनाम् ।</p>
+<p>अर्यमणो दक्षिणा ये तु पितृयानं समाश्रिताः ॥</p>
+<p>गृहमेधिनां तु संख्येयाः श्मशानान्याश्रयन्ति य।</p>
+<p>अष्टाशीतिसहस्राणि निहिता ह्यत्तरायणे ॥</p>
+<p>ये श्रयन्ते दिवं प्राप्ता ऋषयश्चोर्ध्वरेतसः॥६५११०३-१०४</p>
+<p>इन श्लोकोंका धर्मसूत्रके साथमें पूरा मेल पाया जाता है । पद्मपुरा- णके सृष्टिखण्डमें भी इसी प्रकारका श्ठोक है-</p>
+<p>“अष्टाशीतिसहस्राणां यतीनामूर्ध्वरेतसाम् ।</p>
+<p>स्मृतं येषां तु तत्स्थानं तदेव गुरुवासिनाम्॥”</p>
+<p>यदि कोई कहे पहले एकही पुराण संहिता प्रचलित थी संभव है उसीसे धर्मसूत्रकारने यह श्लोक छिये हों तब अठारह पुराणोंका उड़ेख तो सिद नहीं हो सकता एकाधपुराण प्रचलित होगा यह बातभी नहीं सूत्रकारने सूत्रमें स्पष्ट भविष्यपुराणसे प्रमाण लिया है.</p>
+<p>“आभूतसंघ्रुवास्ते स्वर्गजितः पुनः सर्गे बीजार्था भवन्तीति”</p>
+<p>भविष्यत् पुराणे आपस्तम्बंधर्मसूत्र २ । २४ । ५ । ६ ।</p>
+<p>अर्थात् उनं पितृगणोंने प्रलयपर्यन्त स्वर्गेजय किया है अर्थात् स्वर्गमं बास करतेहैं और मृष्टिकालमें बीजार्थ होते हैं भविष्यतपुराणमें यह कथा है । ब्रह्माण्डपुराणमें इसका विस्तृत प्रसंग देखाजाता है यथाहि-</p>
+<p>कल्पस्यादौ कृतयुगे प्रथमे सोऽसृजत्प्रजाः ।</p>
+<p>प्रागुक्ता या मया तुभ्यं पूर्वकालं प्रजास्तु ताः ॥</p>
+<p>तस्मिन् संवर्तमाने तु कल्पे जग्धास्तदाग्निना ।</p>
+<p>अप्राप्तायास्तपोलोकं जनलोकं समाश्रिताः ॥</p>
+<p>प्रवर्तन्ते पुनः सर्वे बीजार्थं ता भवन्ति हि ।</p>
+<p>बीजार्थेन स्थितास्तत्र पुनः सर्गस्य कारणात् ।</p>
+<p>ततस्ताः सृचमानास्तु सन्तानार्थं भवन्ति हि ॥</p>
+<p>अर्थात् कल्पके आदि सत्ययुगमें प्रजापतिने प्रथम प्रजा रचनेंकी इष्छा की तब पूर्वमें जिस प्रजाकी कथा कही है वही सत्य युगकी प्रजा प्रजा- पतिने रची है इस युगके समय कल्पके वर्तमानमें जो तपोलोकमें गमन न करनेसे जनलोकमें वास करते थे वही सम्वर्तक अग्निमें दग्ध होकर बीजके लिये फिर उत्पन्न होते हैं और संतानादिके द्वारा साष्टि बढाते हैं। इस आपस्तम्बधर्मसूत्रके अब यह बात भर्छीभांति प्रमाणित होगई कि आपस्तम्बधर्मसूत्रके समय नाम निर्दिष्ट अनेक पुराण विद्यमान थे विष्णुपुरा- णमें भविष्यपुराण नौमा पुराण प्रमाण कोटिमें धरा है तो आगेकेभी प्रमाण और प्रचलित होंगे इसमें सन्देह क्या ? जब कि, इनमें अठारह पुराणोंके नाम विद्यमान हैं भविष्यमें भो हैं तब अष्टादश पुराण धर्मसूत्रकारके समय वियमान थे इसमें कुछ संशय नहीं है.</p>
+<p>आपस्तम्ब धर्मसत्रको डाक्टर बुलर DR. BULAR साहबने कहा है कि, यह धर्मसूत्र ईसवी सन तीनसे इधर नहीं रचा गया है यही क्या पाणिनीयसे भी पहलेका रचित जान पडता है और इसमें बौद्ध जैनका वर्णन होनेसे इसको ५ । ६ शताब्दीके पूर्वमें प्रचलित होना मानसकतेहैं जब कि एक अंगरेज विद्वान्ने ही ऐसा निर्णय किया है तब अध्या- पक विल्सन महोदय और उनके अनुयायियोंकी वह समस्त बात कट जाती हैं जब कि आपस्तम्बसेभी बहुत पहले यही पुराण विद्यमान थे और आपस्तम्बसे यह बातभी जानीजातीहै कि, सर्ग और प्रातिसर्ग वर्णन करना पुराणका मुख्य उद्देश्य है यह पुराण लौकिक और वैदिक भाषामिश्रित रचेगये हैं शंकराचार्यने भी छान्दांग्य उपनिषद्के भाष्यमें ३ । ९ पुराण वचन उद्धृत कियेहैं.</p>
+<p>“ये प्रजामीषिरे धीरास्ते श्मशानानि भजिरे।</p>
+<p>ये प्रजां नेषिरे धीरास्तेऽमृतत्वं हि भेजिरे ॥ ”</p>
+<p>इससेही जानाजाता है कि सब पुराणोंमें आर्ष प्रयोगोंकी छेडाछेडी है भविष्य पुराणसे इतना कोई सन्तुष्ट न हो कि यही क्या एकही पुराण है तब हम ऊपर विष्णु और मत्स्यपुराणकेभी प्रमाण देचुके हैं और यहभी विदित होता है कि, सब पुराणोंसे अधिकतर प्राचीन शैलीसम्पन्न वा आदिसंहिताका सारभूत ब्रह्माण्डपुराण है.</p>
+<p>पाश्चात्य विद्यासम्पन्न पुरुषोंका मत है कि पंचम ईसवीमें जब भारतीय हिन्दुगणोंने यवद्वीपमें पदार्पण किया तब वह ब्रह्माण्डपुराण महाभारत रामायण इत्यादि संस्कृतग्रंथ अपने साथमें लाये थे यह द्वीपस वालि- द्वीपमें यह सब यन्थ प्रचलित हुए हैं । इस ब्रह्माण्डपुराणका वालिद्वीपके शैव बाह्मणोंमें वेदके समान आदर है और यवद्वीपकी कितनीही भाषाओंसे इसका अनुवादभी होचुका है । डाक्टर फ्रेडरिक साहबने ओलन्दाज भाषामें सबसे पहले इस ब्रह्माण्डपुराणका विस्तृत विवरण प्रकाशित किया है और कितनेही श्ठोकभी इसके प्रकाशित किये हैं यथा-</p>
+<p>“अग्रे ससर्ज भगवान्मानसानात्मनः समान् ॥”</p>
+<p>यह श्लोक ब्रह्माण्डपुराणमें ६ । ६७ तथा दूसरे स्थानमें</p>
+<p>“ततो देवासुरपितून् मनुष्याख्योऽसृजत्प्रभुः॥”</p>
+<p>यह श्लोक ब्रह्माण्डपुराणके ९ । २ में है.</p>
+<p>फेडारेकसाहबने ब्रह्माण्डपुराणके सृष्टि वर्णन प्रसंग जगत्की उत्पत्ति बह्नाकी तपस्यासे सनक सनन्दनादि मानसप्रजाकी सृष्टि,मोहेश्वर प्रादुर्भाव, कल्पवर्णन, देवता असुरोंकी उत्यत्ति, मन्वन्तर युगादि निर्णय, सप्तद्वीपका विवरण इत्यादि जो कथा लिखी हैं वह सबही इस समय ब्रह्माण्डपुराणमें भिल्ती हैं इससे इस समयके ब्रह्माण्डपुराणकी उस समयके ब्रह्माण्डपुराणसे अभिन्नता है. अध्यापक विलसन आदिने जो इस प्रथको जिस प्रकार आधुनिक कहा था वह बात ऐतिहासिक निरीक्षणसेभी ठीक नहीं ठहरती। दो हजार वर्षसे कुछ अधिक चलता हुआ यह यंथ यवद्वीपमें गया था तब इससेभी पहले यह पुराण विद्यमान था इसमें सन्देह नहीं, और विष्णु-</p>
+<p>जावरा राज्य (मालवा) पुराणादिके मतसे ब्रह्माण्डपुराण अठारहवां है तो जब अठारहवां ही कई सहस्रवर्षका विदेशीय मतसेभी विदित होता है तब शेष सत्रहकी आधु- निकता कैसे होसकती है.</p>
+<p>विलसन और वेवर आदि पण्डितगण स्कन्दपुराणको खण्डात्मक और बहुत आधुनिक कहतेहैं पर यह बातभा ठीक नहीं है।महामहोपाध्याय श्रीहर- प्रसाद शास्त्रीज़ीको नेपाल्से सन् सातवीं ईसवीकी लिखी स्कन्दपुराणीय नन्दिकेश्वरमाहात्म्यकी पोथी मिछी है विश्वकोषकार्याछयमें शाके नौसे तेंतीस ९३३ की लिखी स्कन्दपुराणीय काशीखण्डकी पोथी विद्यमान है तब उनका १३। १४ सौंके मध्यमें कथन सर्वथाही असंभव और भगकारक है.</p>
+<p>इसके अतिरिक्त स्वामी शंकराचार्यने मार्कण्यपुराणसे और सन् सातवीं शताब्दीमें बाणने मार्कण्डेय पुराणके देवीमाहात्म्यसे विषय संग्रह किया है तथा पवनप्रोक पुराणका उद्धेख किया है, तथा बाणके सामयिक मयूरभट्ट- द्वारा सौरपुराणसे सूर्यशतकका विषय संग्रह, तथा ब्रह्मगुम्रद्वारा विष्णुधर्मो- त्तरपुराणके अवलम्बसे ब्रह्मसिद्धान्त रचना और रव्रष्टीय एकादश शताब्दी- में आलवेसणी द्वारा आदित्य वायु मत्स्य और विष्णु तथा विष्णुधर्मोत्तर पुराणसे प्रमाण उद्धार रव्रष्टीय १२ शताब्दीमें गौडाधिप बछालसेनद्वारा उनके दान सारमें ब्रह्म,मत्स्य, मार्कण्डेय, अग्नि, भविष्य,वाराह, कूर्म और विष्णुधर्में त्तरपुराण और आय कालिका नन्दी नारसिंह और साम्ब, उप- पुराणोंसे अनेक वचन उड़ूत किये हैं तथा हेमाइिमें समस्त पुराणोंके वचन संग्रहीत हुए हैं इन प्रमाणोंसे अवश्यही स्वीकार करना पड़ेगा कि,विलसन अक्षयकुमार और नवीन पंथाई दयानन्दी छोगोंका मत माह्य नहीं है जब कि, अष्टादशपुराण शंकराचार्यके समयमें विद्यमान थे जिनको २२०० बाईस सौसे अधिक वर्ष होते हैं तथा बाणभद्दसभी पहलेके हैं कारण कि, इन्होंने प्रमाण दिया है तथा विष्णुपुराणोंमें अठारह पुराणेंाका नाम विग्रमान है, और धर्मसूत्रमें विग्रमान है तब पुराणोंको आधुनिक सम- झना सर्वथा भमकी बात है. जगन्नाथमाहात्म्य होनेसे क्या थोडे दिनोंका पुराण गिना जायगा कभी नहीं, यह मन्दिर चोहे अर्वाचीन हो यह दूसरी बात है परन्तु क्या वहां भगवत्यूजन आधुनिक है ? नहीं, ऋक् परिशिष्टमें जगन्नाथजीका वर्णन आताहै"यत्र देवो जगन्नाथः परं पारं मनेद्रियेः । बलभदः सुभदा च तत्र माममृतं रुधि॥ ” और ‘ आर्यावाचो म्लेच्छवाचः मनुः ' और अण्ड्र कंक यवन आदिका वर्णन होनेसे यह यंथ आधु- निक नहीं कह सकते, किन्तु इनमें कछिछक्षण निरूपणमें भविष्यरूपसे और किसीमें प्रत्यक्षरूपसे वर्णन किया गया है। रहा तंत्र शाम्रका उद्धेख सो मारण मोहनादिका मूल अथर्ववेदमें विद्यमान है। जैन बौद्धादिका निरूपण जहां कहीं किसी पुराणमें आया है,वहां इस प्रकारसे नहीं छिखा है कि, इसके उपरान्त इस प्रकार जैनधर्म चला किन्तु लक्षणपरक जैनधम बौद्धधर्म कलिमें प्रवृत्त होगा इस प्रकारका उन्नेख है.</p>
+<p>अब यह विचार किया जाता है कि, जिस प्रकारसे इस समय पुराण भिछते हैं यह सब आयोपान्त देखनेसे किसी किसी भविष्य मत्स्यादि- पुराणमें गुप्तवंशका वर्णन है जो छठी शताब्दीके समकालमें हुए थे और यह बात मिलनेसे आधुनिकता होसकती है,यह बातभी ठीक नहीं है कारण कि जब होनहार भविष्य वर्णन है तौ इससे उसके पीछे पुराण कहे जायँ तौ पुराणोंमें आगे होनेवाले सात मन्बन्तरोंका उनके ऋषि देवता सहित वर्णन होनेसे इस हिसाबसे पुराण इस कल्पके पीछेही कहीं होने चाहिये और कलिका वर्णन करनेसे कलिके पीछे होने चाहिये, इस हिसाबसे तो लाखों वर्ष तक अभी पुराणोंका नामभी न आना चाहिये, भविष्य प्रसंग होनेपर आगे होनेवाला लिखाजाता है, और एक २पुराण कई बार सुनाया गया है। कहीं सूतने उस समयका राजवंश अपनी उक्तिसे कहा है यथा ब्रह्माण्डपुराणे-</p>
+<p>तस्य पुत्रः शतानीको बुलवान् सत्य्विकमः ।</p>
+<p>ततः सुतं शतानीकं विप्रास्तमभ्यषेच्यन् ॥</p>
+<p>पुत्रोऽश्वमेधदत्तोऽभूत शतानीकस्य वीर्यवान् ।अधिसीमकृष्णो धर्मात्मा साम्प्रतोऽयं महायशाः ॥</p>
+<p>यस्मिन्प्रशासति महीं युष्माभिरिदमाहृतम् ।</p>
+<p>दुरापं दीर्घसत्रं वे त्रीणि वर्षाणि पुष्करम् ॥</p>
+<p>वर्षद्वयं कुरुक्षेत्रे दृषद्वत्यां द्विजोत्तमाः ॥</p>
+<p>[ ब्रह्मा०उपसंहारपाद ]</p>
+<p>जन्मेजयका पुत्र सत्यविक्रमी शतानीक हुआ बाह्मणोंने इसके पुत्रको राज्यमें अभिषेक कियाथा,इसके अश्वमेधदत्त नाम वीर्यवान् पुत्रने जन्म ग्रहण कियाथा इनके पुत्र परपुरंजय नामक धर्मात्मा अधिसीमकृष्ण हैं, यही महायशस्वी इस समय पृथिवीका पालन करते हैं, आपने इनकेही शासनकालमें त्रिवर्षेव्यापी पुष्करमें और रषद्वतीके तटपर कुरुक्षेत्रमें दीर्घ यज्ञका अनुष्ठान किया है,यह अधिसीम जन्मेजयके प्रयोत्र हैं जिनको इस समय ४८०६ के लगभग वर्ष होते हैं जब कि यह पुराण इतने समयका निरूपण कररहा है फिर आधुनिक कैसे होसकते हैं ? उस पुराण सुनानेक समय यह सूतका कथन है तो इससेभी पहछे पुराणकी विद्यमानतामें क्या. सन्देह है.</p>
+<p>संस्छत आछोचक मुइरसाहब कहते हैं इतिहास पुराणको प्राचीनतम संस्कृत पुस्तकमें गणना नहीं कर सकते, इनसे पहलेभी अनेक गाथा वियमान थीं, इतिहासपुराणमें प्रकृत प्राचीन प्रवादमाला और ऐतिहासिक तत्त्व निहित होनेपरभी आधुनिक लेखकोंकी इच्छासे अनेक कथा काल्पित मिश्रित हुएहें किन्तु वेदमें ऐसा नहीं हुआ है, अतिप्राचीन काल्सेभी वेदमें अबतक कुछ पारेवर्तन नहीं हुआ है.</p>
+<p>तो क्या विदेशियोंकी बातसे हम जानलें कि, पुराण प्रमाण- कोटिमें नहीं गिने जासकते, यथार्थमें क्या पुराण उपदेशकमूल ग्रंथ नहीं हैं प्राचीनतम पुराण क्या धर्मग्रन्थोंमें पारेगाणित नहीं हैं बृहदारण्यक छान्दो- ग्य इत्यादि उपनिषदोंमें पुराण पंचमवेद गिने गये हैं. मनुमें स्पष्ट लिखा है आद्धमें बाह्मणोंको पुराण सुनावे, यदि पुराण धर्म वा उपदेशमूलक यंथोंमें नहीं गिने जाते तो ऐसा प्रसंग क्यों होता. पुराण सतके मुखसे निर्गत होनेपरभी प्रामाणिक और अठारह विद्याके अन्तर्गत हैं. भट्टकुमारि- छने पुराणोंकी प्रामाणिकता स्वीकार की है, भगवान् शंकराचार्यने इस सम्बन्धमें इस प्रकार आलोचना की है ।</p>
+<p>“इतिहासपुराणमपि व्याख्यातेन मार्गेण सम्भवन्मंत्रार्थवादमूलत्वात् प्रभवति देवतावित्रहादि साधायितुम् प्रत्यक्षामूल्यमपि सम्भवति भवति हि अस्माकमप्रत्यक्षमपि चिरन्तनानां प्रत्यक्षम् तथा च व्यासादयो देवताभिः प्रत्यक्षं व्यवहरन्तीति स्मर्यते । यस्तु ब्रूयादिदानीन्तनानामिव पूर्वेषामपि नास्ति देवादिभिव्यवहर्तुं सामर्थ्यमिति सजगद्वैचित्र्यं प्रतिषेधेत् । इदानीमिव च नान्यद्पि सार्व्वभौमक्षत्रियोऽस्तीति ब्रूयात् ततश्व राजस्यादिचोदनाः उपरुन्ध्यात् इदानीमिव च कालान्तरेऽप्यव्यस्थितप्रायान् वर्णाभमधर्मान् प्रतिजानीत । ततश्व व्यवस्थाविधायिशास्त्रमनर्थकं स्यात् तस्माद्धमों- त्कर्षवशात् चिरन्तनादेवादिभिः प्रत्यक्षं व्यवजहुरिति शिखण्यते, अपि च स्मरन्ति स्वाध्यायादिष्टदेवतासंप्रयोग इत्यादि । यांगोप्याणि- माधैश्वर्यप्राप्तिफलकः स्मर्थ्यमाणो न शक्यते साहसमात्रेण प्रत्याख्यातुम् श्रुतिश्च योगमाहात्म्यं प्रत्याख्यापयाति पृथिव्यप्तेजोऽनिलखे समुत्थिते पञ्चात्मके योगगुणे प्रवृत्ते न तस्य रोगों न जरान मृत्युः प्राप्तस्य योगाग्नि- मयं शरीरमिति ऋषीणामपि मंत्रबाह्मणदर्शिनां सामर्थ्यं नास्मदीयेन सामर्थ्येनोपमातुं युक्तं तस्मात समूलमितिहासपुराणमिति” शाररिकभाष्यम् ९१३।३३ अर्थात् इतिहासपुराणभी जैसे भावसे व्याख्यात हुए हैं मंत्रभा अर्थवादमूलक होनेसे वैसेही देवतावियहादिके प्रपंचनिर्णयमें समर्थ हैं इसकाभी प्रत्यक्ष होना संभवपर है, हमारे पक्षमें अप्रत्यक्ष होनेपरभी प्राचीन पुरुषोंको भत्यक्ष हुआ था इसी कारण स्मृतिमें कहा है व्यास इत्यादिने देवताओंके सहित प्रत्यक्षरूपसे व्यवहार किया था, जो कहते हैं कि यहांके लोगोंके समान प्राचीनपुरुष भी देवताओंके संग व्यवहारमें समर्थ नहीं थे,वह जगत्के वैचित्र्यका प्रतिषेध करते और कहते हैं कि,इस समय जिस प्रकार कोई क्षत्रिय सार्वभौम नहीं है इसी प्रकार अन्य समयमेंभी कोई सार्वभौम राजा नहीं था, ऐसा होनेसे राजसूय यज्ञादिका शास्त्र कि चक्रवर्ती राजसूय करसकता है, स्वीकार न होगा, और इस समय जैसे वर्णाश्रमकी अव्यवस्था है पहलेभी इसी प्रकार अव्यवस्था थी, ऐसा समझकर वह व्यवस्थाविधायि शास्त्रकोभी अनर्थक जान सकते हैं यथार्थमें तौ धर्मकी उत्छष्टताके कारण पूर्वपुरुष देवताओंके संग प्रत्यक्ष व्यवहार करते थे और इसी कारण स्मृतियोंमें कहा गया है कि, स्वाध्या- यादि द्वारा ही देवताओंके संग सम्प्रयोग होता है, इत्यादि इसी प्रकार योग भी जब अणिमादिक ऐश्वय्य फल्प्राप्तिवाला कहा गया है तब यह उक्ति साहस मात्रसे प्रतिषेधके योग्य नहीं है, कारण कि अुतिभी जीव योगका महात्म्यानिर्देश करती है-पृथिवी, जल, तेज, वायु, आकाशसे प्रादुर्भूत पंचात्मकयोग गुणप्रवृत्त हैं और योग प्राप्त पुरुषका शरीर योगाधियुक्त होनेसे रोग जरा और मृत्युवाला नहीं होता, इसी प्रकार अपनी सामर्थ्यस देखकर मंत्र बाह्मण द्रष्टा ऋषियोंकी सामर्थ्यको अपनी सामर्थ्यसे उपमा करना युक्तिसंगत नहीं है इसीसे ग्रंथ इतिहास पुराण समूलक अर्थात् प्रामाणिक हैं.</p>
+<p>अब ऋमप्राप्त संक्षेपसे यह बातभी यहां छिखनी उचित है कि भाष्य- कारका समय क्या है शंकरस्वामीने भाष्यकी प्राप्तिमें अपनेको गौडपादा-</p>
+<p>पदानुयायी माना है, बौद्धमत ईसासे ७५० वर्ष पहले चार्यका आरंभ हुआ और २०० वर्ष पहले मुरियाखान्दानकी अवनतिके साथ इसकी अवनति होने लगी, यौं तो यह १२०० शताब्दीतक रहा परन्तु मसीहसे २०० वर्ष पहलेही इसकी अवनति होने लगी और फिर बाह्लणों तथा दूसरे लोगोंने अपने धर्मकी ओर झुकना आरंभ किया संक्षिप्त इतिहास हिन्द पृ० ३७ इससे अनुमान है कि, इसी समयके निकटवर्ति भाष्यकारका समय होगा यह बात प्रसिद्ध है कि, बौद्धमतके हानि पहुँचानेवाले सबसे पहले यही हुए हैं.</p>
+<p>दूसरे दशोपानिषत् शारीरक और गीताभाष्यमें कहीं यवनोंका किंचित् भी उद्येख नहीं है सम्वत् ६९३ अर्थात् ६३६ सन्से</p>
+<p>यवनोंका आकमण देशमें होनेलगा था उस समय इस प्रकारसे कोई हिन्दू धर्म- रक्षक स्वतंत्रतासे उपदेश नहीं देसकता था इससे शंकरस्वानीका समय सन् संवत् दोनोंसे पूर्वका है.</p>
+<p>पार्सियोंके धर्मपुस्तकोंमें सिकन्दर यूनानीके इत्तांतमें लिखा है कि जब सिकन्दर भारतवर्षेंमें आया तब शंकराचार्यनामी एक साधु धर्मोंप- देशमें कटिबन्ध थे इनका समय सबको माऌम है कि, ३३१ वर्ष पहले इससे यह भारतवर्षमें आये.</p>
+<p>शंकराचार्यके एक योग्य शिष्यने इस प्रकार लिखा है कि—</p>
+<p>“ऋषिवीरास्तथा भूमिर्मर्त्याक्षौ व्याममेलनात् ।</p>
+<p>एकत्वेन लभेदङ्कस्ताम्राक्षस्तर्हि वत्सरः ॥</p>
+<p>विश्वजिच पिता यस्य निर्यातश्च चिदुम्बरे।</p>
+<p>तस्य भार्याम्बिका देवी शंकरं लोकशंकरम् ॥</p>
+<p>प्रसुता सर्वलोस्य तारणाय जगद्भरुम् ॥</p>
+<p>अर्थात् २१५७ युधिष्ठिरी सम्वत्में विश्वजित् पिता और अम्बिका देवीं माताके घर संसारका कल्याण करनेवाळे शंकरस्वामी प्रगट हुए और पीछे जगद्गुरु कहलाये अब युधिष्ठिरी सम्वत् ४३३७ हैं राजत- रांगेणीके अनुसार और दूसरे यंथोंके अनुसार कलियुगके प्रारंभसे युधि- ष्ठिरका सम्वत् है.</p>
+<p>इस प्रमाणसे शंकरस्वामी २२०० सौ वर्षसे अधिकके पाये जाते हैं जब इतना समय शंकरस्वामीको बीता है और इन्होंनेभी पुराणोंका भमाण माना है तब पुराण इनसे बहुत पहलके सिद्ध होचुके दूसरे लोग अंग्रेज आदि जो इनका समय आठवीं शताब्दी आदिमें बताते हैं उनको भम हुआ है कारण कि, शंकरस्वामीकी गदीवालेभी शंकराचार्य कहाते हैं जैसा अभी द्वारकापीठके शंकराचार्यने भ्रमण किया था और अबभी चार वर्तमान हैं अन्तिम विख्यात शंकराचार्यने यवनोंके आनेसे १०० वर्ष पहले बौद्धमात्रको भारतवर्षसे निकाल दिया था, एक शंकराचार्य ईसासे ५७ वर्ष पहळे हुए जिनके शिष्य भर्तृहारे हैं तीसरे ४५७ सम्वत्में चौथे सं॰ ५२५ में ऐसेही अनेक होते रहे.</p>
+<p>प्रसिद्ध विद्वान् सेण्टसाहब छिखते हैं कि, स्वामी शंकराचार्य गौतम बुद्धकी मृत्युके ६० वर्षे पीछे उत्पन्न हुए. Shankrachary appears in India apout sixty years after Gotam Budh death.</p>
+<p>ए. बी. सेण्टसाहबकी ईश्र्टेडिक हेनरम् पृष्ठ १४९ अनुवाद ऊपर लिख चुके हैं गौतमबुद्ध इन्हींके हिसाबसे ईसासे ५०० वर्ष पहले हुए हैं तो ५५० मेंसे ६० निकाछकर ४९० बचे इसमें सन् १९०४ जोड- २३९४ वर्ष शंकराचार्यको हुए बीतते हैं, जब रांकरस्वामी पुराणोंका प्रमाण कहते हैं तब आधुनिक अंग्रेज तथा विद्वान् उनके अनुयायीदत्त महाशय दयानन्दी लेखरामादि जो पुराणेंको आधुनिक कहते हैं यह उनकी बडी भूल है.</p>
+<p>पुराणोंमें सम्प्रदायिकता ।</p>
+<p>आदिपुराणसंहिता सार्वजनिक यंथ होनेपरभी वर्तमान पुराण पाठ करनसे सर्वथा वैसा बोध नहीं होता । प्रत्येक पुराणही मानो किसी विशेष उद्देश्य साधनके लिये संकलन किया गया है। नहीं तो जब हम देखते हैं एक षुराणका मूल विषय सब पुराणोंमें पाया जाता है जब प्रत्येक मूलपुराणका ही उद्देश्य पंचप्रकार विषय वर्णन करना है तब इतने पुराण संकलित होनेका क्या कारण है.</p>
+<p>हम इसका उत्तर विश्वासके साथ यह देते हैं कि पंचलक्षण सब पुराणा- का मुख्य उद्देश्य होनेपरभी एक २ पुराणमें एक एक विषय विस्तारसहित वर्णन करनाही प्रथम सब पुराणेंका उद्देश्य है,इतनाही नहीं वरन् विभिन्न पुराणोंमें भिन्न उपास्य सम्प्रदायोंका प्रभावभी छक्षित होता है, किस २ संप्रदायका उद्देश्य साधन करनेके छिये कौन २ पुराण रचा गया है,बहुधा पुराणके नाम मात्रसेही इसका यथेष्ट प्रमाण मिलजाता है.</p>
+<p>यह पहलेही कहचुके हैं कि, धर्मसूत्रके पहले तथा वैदिक युगके अव- सानमें अष्टादशपुराण संकलित हुए थे बाह्म,शैव, भागवत,वैष्णव इत्यादि पुराणोंके नाम पढनेसे यह सब पुराण शिवादि उपासना प्रधान सम्प्रदाय के ग्रंथ समझे जाते हैं अब यह विचार है कि उस समय क्या यह अनेक सम्प्रदाय प्रधान थीं और क्या इनके मन्तव्यकी घोषणाके निमित्तही युराणोंकी सृष्टि हुई है.</p>
+<p>यचपि धर्मसूत्रकाभी ठीक समय ज्ञात नहीं है तथापि जैन बोद्धसे बहुत पहले यह ग्रंथ विद्यमान थे इसमें सन्देह नहीं है इसीस ७७० वर्ष पहले जैन धर्मके प्रचारक स्वामी पार्श्वनाथका निर्याण हुआ है [ अंग्रेजीमत ] इनकी जीवनीमें ब्रह्मा, शिव, विष्णु इत्यादि देवताओंकी उपासना करने- चालोंके नाम पाये जाते हैं । इसी प्रकार बौद्ध धर्मके प्रवर्तक शाक्यवुद्धकी जीवनीमें भी शिव, ब्रह्मा, नारायण इत्यादिके उपासकोंका प्रसंग है खुष्ट तीनसौ वर्ष पहलेके निर्मित ललित विस्तर और इसके बहुत पहलेके निर्भित पाछि बौद प्रंथोंमें भी शिव ब्रह्मादि देवताओंका नामोझेख है इसी प्रकार जैनियोंके भी प्राचीन प्रंथोमें पाया जाता है इन सब प्रमा- गोंके द्वारा कह सकतेहैं कि जैन और बुद्ध धर्मकी उत्पत्तिकेमी सैकडों वर्ष पहले शिव-ब्रह्मा आदि देवताओंकी उपासना विद्यमान थी यही क्या आनाम और कम्बोडियासे जो पाचीन हिन्दू शिलालिपि आविष्कृत हुई है उनके द्वाराभी स्पष्ट पाया जाता है कि खृष्टीवर्ष प्रथम शताब्दीके भी बहुत पहले इस देशमें शिव ब्रह्मादिकी उपासना विद्यमान थी और जब ईसवी सन्से आठ सौ नौ सौ वर्ष पूर्व यह उपासना विद्यमान थी तब प्रत्येक देवताकी उपासनाका पोषक एक २ पुराण संकलित हुआ है इसमें कहनाही क्या है और निश्वयही पुराण इन देवोपासनाकी पुष्टिका मुख्य उद्देश्य लेकर संकलित हुए हैं;</p>
+<p>पुराणोंमं अवतारवाद ।</p>
+<p>अवतार वाद पुराणोंका एक मुख्य अंग है प्रायः सब पुराणोंमेंही अव- तार प्रसंग है शैवमत परिपोषक पुराणोंमें शिवके अनेक अवतार कहे गये हैं; इसी प्रकार वैष्णव पुराणोंमें विष्णुके अनेक अवतार कीर्तित हुए हैं कोई कहते हैं कि, अवतार वाद अधिकतर पुरातन नहीं है जब बुद्ध भग वान् देव कहाये तबसे अवतार वाद प्रवर्तित हुआ है पर यह बात किसी प्रकारभी ठीक नहीं है कारण कि वैदिक मंथोंमें इसकी सूचना पाई जाती है.</p>
+<p>शतपथ ब्राह्मण मनवे हैव प्रातः+++मत्स्यः पाणी आपेदे</p>
+<p>सदास्मे वाचमुवाद बिभृहि मा पारयिष्यामि त्वेति कस्मान्मा</p>
+<p>पारयिष्यसीति औघ इमाः सर्वाः प्रजा निर्वोढास्ततस्त्वापारयि-</p>
+<p>तास्मीति कथन्ते मृतिरिति १+८ । १२ । १० इत्यादि ।</p>
+<p>अर्थात एक समय मनुजीने नदीके तटपर अपने जनके छिये जल हाथमें लिया तब एक मछलीका बच्चा हाथमें अकस्मात् आगया तब मनुजी शोचने लगे, उसी समय वह मत्स्य बोला हे मनु !तू मुझे पोषणकर तो मैं तुझे पालन करूंगा । तब मनुने आश्वर्यमें होकर कहा तुम काहेसे मेरी पाळना करोगे ? मत्स्यने कहा यह सम्पूर्ण श्रजा जो तुम्हारे देखनेमें आती है जलोंमें डूब जायगी, उस महाप्रलयके जलमें मैं तेरी पालना करूंगा । आगे मत्स्यका नदीमें बढ्ना और सागरतक पहुँचना, प्रछय. होनेकी कथा दशकण्डिकातक छिखी है यह मत्स्यावतार है।</p>
+<p>कूर्मावतार तैत्तिरीयारण्यक १। २३। ३ अन्तरतः कूर्मभूत-</p>
+<p>पर्यन्तं तमब्वीत् मम वै त्वङ्मांसात्समभूत्नेत्यब्रवीत् पूर्वमे-</p>
+<p>वाहमिहासमिति तत्पुरुषस्य पुरुषत्वम् स सहस्रशीर्षाः</p>
+<p>पुरुषः सहस्राक्षः सहस्रपात् भूत्वोद्तिष्ठत इत्यादि ॥</p>
+<p>अर्थात् प्रजापतिके शरीरसे रस कम्पायमान हुआ उससे जलोंके भीतर कूर्मरूप होकर इधर उधर विचरते हुए देखकर प्रजापतिने कहा हे कूर्म ! तुम मेरी त्वचा मांससे उत्पन्न हुए हो, कूर्मने कहा नहीं मैं तुमसे पहले यहां था इसीसे उस कूर्म रूपको ( पुरस्तिष्ठतीति पुरुषः) इस व्यु- त्पत्तिसे पुरुषत्वकथन किया है वह कूर्मरूपी परमात्मा ऐसा कहकर सहस- शोर्ष इत्यादि विराट् रूप होकर स्थित हुए । यहां सायनाचार्यने भी ( सर्वगतनित्यंचैतन्यस्वरूपत्वात् । सः कूर्मशरीरवर्ती परमात्मा ) इत्यादि अपने भाष्यमें प्रयोग दिये हैं;</p>
+<p>स यत्कूमों नाम एतद्रै रूपं कृत्वा प्रजापतिः प्रजा असृजत।</p>
+<p>शत॰ ७। ५। १। ९।</p>
+<p>जो कूर्म नामसे प्रसिद्ध है इसी रूपको करके प्रजापतिने प्रजा रची है इत्यादि ।</p>
+<p>वाराह अवतार का प्रसंग ।</p>
+<p>आपो वा इदमंत्रे संलिलमासीत् तस्मिन् प्रजापतिर्वायुर्भूत्वा-</p>
+<p>चरत्स इमामपश्यत् तं वराहो भूत्वाहरत् तैत्तिरीयसंहिता अ</p>
+<p>१।५।१। सवराहो रूपं कृत्वोपन्यमज्जत स पृथिवीमध आ-</p>
+<p>र्छत तैत्तिरीयब्राह्मण १ । १ । ६ इतीयतीहवा इयमंत्र पृथि-</p>
+<p>व्यामप्रादेशमात्रीतामेमूष इति वाराह उज्जघान सोऽस्याः</p>
+<p>पतिरिति श॰ १८ 19 1२ 199 1</p>
+<p>अर्थ-पहले जलही था, प्रजापति वायुरूप होकर उसमें विचरने लगे सो इस पृथिवीको देखा उसको वराह होकर पृथिवीको ऊपर छाये।रूष्ण यजुः १ । वह प्रजापति वराहरूप होकर नीचे जाकर देखा इत्यादि । २। प्रथम यह इतनी बढी पृथिवी प्रादेशमात्र थी, प्रजापतिने इसको वाराहरूपसे उद्धार किया ३ ऋग्वेद मं० ९ सू० ९८ में लिखा है कि “महिवतः शुचिबन्धुः पावकः पदावरोहा अभ्येतिरेभन्।” अर्थात् पृथ्वीके उद्धारके नियमवाला परम पवित्र सम्पूर्ण जगत्का बन्धु सम्पूर्ण पापोंका शोधक वाराह उच्चस्वरसे शब्द करते गमन करते हैं और "वजनखाय विद्यहे तीक्ष्णदंष्ट्राय धामहि। तन्नो नारसिंहः प्रचोदयात्” तैत्तिरीयारण्यक प्र० १० अनु० १ इसमें प्रत्यक्षही नृसिंहावतारका वर्णन है, आगे यजुः और ऋग्वेदमें वामनावतार देखो इदं विष्णुर्विचक्रमे त्रेधा निद्धे पदम् समूडमस्य पा ७९ सुरे। ऋ० १।२२।१७ वामनो ह विष्णुरासीत् श०१। २। ९। १। ७। अर्थात् वामनरूपधारी विष्णुने तीन चरणसे जगतमें आक्रमण कर पद धरे हैं और इनके पदम यह भूमि आदि छोक सब अन्तर्हित होगये थे क॰ । और विष्णुही वामनरूप हुए थे, शतपथके ऊपर लिखे पन्नेमें यह कथा पूर्ण रूपसे विद्यमान है; परशुरामावतार ऐत- रेय बाह्रणमें लिखा है,</p>
+<p>प्रोवाच रामो भार्गवेयो विश्वान्तराय ऐत॰ ७।५।३४।</p>
+<p>भृगुकुछमें प्रगट हुए परशुराम विश्वान्तरको कथन करते हुए । तथा छान्दोग्य उपनिषद्में ( रूष्णाय देवकीपुत्राय छान्दो० १ ।१७)देवकी- पुत्र रूष्ण और तैत्तिरीयारण्यक प्र॰ १०। अनु॰ १। ६।</p>
+<p>नारायणाय विद्महे वासुदेवाय धीमहि।तत्रो विष्णुः प्रचोदयात्॥</p>
+<p>इसमें वसुदेवपुत्ररूष्णको नारायण कहा है इत्यादि मंत्र बाह्मण आरण्यक ग्रन्थोंमें जब अवतारकथा विद्यमान है तब पुराणोंमें वही कथा विस्तारके साथ लिखी गई हैं । कहीं यही वैदिक यंथोंमें ब्रह्माके और कहीं विष्णुके अवतार हैं इसी प्रकार ब्रह्माण्डादि शैवपुराणोंमें शिवके भी अनेक अबतार कहे गये हैं अर्थात् मविष्यमें सूर्यके और मार्कण्डेयपुराणमें शक्तिके अनेक अवतार लिखे हैं अर्थात् प्रत्येक पुराणमें स्वस्व उपास्य देवताकी महिमा पोषण करनेके निमित्त उनके अवतारोंका चारत्र विस्तारसे वर्णन किया है, पुराणोंने वेदके संक्षिप्त अर्थको बडी सजावटके साथ लिखा है.</p>
+<p>कोई २ पाश्चात्य पंडित और इस देशमें उनके अनुयायी कहने हैं कि वैदिक ब्रह्मोपासना ही सबसे प्राचीन है, विष्णु शिवादिकी उपासना वैसी प्राचीन नहीं है इससे वेदोंमें यह उपासना वैसी वर्णित नहीं हुई । वेदमें बसाही नारायण नामसे कहे गये हैं पीछे बंथोंमें वही विष्णु कहाये हैं। हम इस शंकाके दूर करनेके निमित्त वेदोंसे उस प्रसंगको दिखात हैं इसमें सन्देह नहीं कि बसही आर्यजातिके उपास्य देव हैं परन्तु उसके सगुण रूपमें यह विष्णु आदिकी उपासना विद्यमान है.</p>
+<p>वदमें विष्णुका प्रसंग ।</p>
+<p>विष्णोर्नुकंवीर्याणि प्रवोचंयः पार्थिवानि विममे रजांसियो-</p>
+<p>अस्कभायदुत्तरमधस्थंविचक्रमाणस्त्रेधोरुगायः १। प्रतद्विष्णुः</p>
+<p>स्तवतेवीर्यंणमृगोनभीमःकुचरोगरिष्ठः २।</p>
+<p>अ॰ १ मं॰ सू॰ १५४ १५५। १५६ में इसी प्रकार विष्णुकी</p>
+<p>स्तुति है।</p>
+<p>इदं विष्णुर्विचक्रमे त्रेधा निद्धेपदम् ॥ समूढमस्यपांसुरे ।</p>
+<p>ऋ॰ १। ६। २२। १७विष्णोः कर्माणि पश्यतं यतो व्रतानि</p>
+<p>यस्पशे इन्द्रस्ययुज्यः सखा १९ त्रीणि पदाविचकमे विष्णुगों-</p>
+<p>जावरा राज्य (मालवा)</p>
+<p>पाअदाभ्यःअतो धर्माणिधारयन् १८नद्विष्णोः परमं पद्र्रिसदा</p>
+<p>पश्यन्ति सूरयः२० इत्यादि ॥</p>
+<p>इसी प्रकार मं० १ सूक्त ८५ ऋ०७। तथा ९ । ९० । ५ । तथा १ । १६४ । ३६ । और १ । १८६ । १० तथा २ । १ । ३ । तथा २। २२ १ तथा ३ ५४ १४ तथा ४ २ ४ और ४ । ३ । ७ । तथा ४ । १८ । ११ । इत्यादि सैकडों मंत्रोंमें विष्णुका प्रसंग है. सामवेद यजुर्वेद और अथर्ववेदमें भी विष्णुका माहातम्य प्रकाश करनेवाले मंत्रोंका अभाव नहीं है केवल चार संहितासे ही प्रमाण किया जाता है कि विष्णु चातुर्वण्यके उपास्य देवता सनातन हैं । वेदके आरण्य बाह्मण भाग आदिमें यह उपासना और भी विशेषतासे जागरूक है.</p>
+<p>भावार्थ-विष्णुभगवान्के किन २ कर्मोंको मैं कहूँ उनकी महिमा असीम है जिसने पृथ्वी अन्तरिक्ष बुलोकादिस्थान सम्पूर्ण पार्थिव पर- माणुतक निर्माण किये हैं । वा सब परमाणुतक गणित किये हैं अग्नि वांगु सर्य त्रिलोकमें स्थापित किया है तीन लोकमें जिसने तीन</p>
+<p>पदधारण किये हैं बहुत अर्थोंको वेददारा उपदेश करनेवाला उरुगमन करनेवाला महात्माओंस स्तुतिको प्राप्त जिसने द्वताओंके स्थानरूप युलेकका ऊपर स्तम्भित किया है उसकी प्रार्थना करते हैं, वह भीम चराचरको भीत करनेवाला मृग शुद्ध करनेवाला पृथिवीमें अनेक रूपोंसे विचरने- वाला गिरि वेदवाणी वा देहमे अन्तयभी रूपसे रहनेवाला सिंहके समान विष्णु अपने पराक्रमसे स्तुतिको प्राप्त होता है । २ इदं विष्णुका अर्थ टिख चुके हैं । विष्णोः कर्माणि विष्णुके सृष्टि पालनादि कर्मीको देखो जिससे तुम्हार छौकिक वैदिक कर्मोंको निर्माण किया है । यह वृत्रवधमें इन्द्रके अनुरूप सखा है । १९ जगत्के रक्षक अविनाशी विष्णुने तीन पदोंको विक्रमण किया इन्ही पदसे पुण्योंको धारण करते हुए यह अपने तेजसे त्रिलोकीको व्याप्त करके प्राणिगणको निज</p>
+<p>कार्यमें नियुक्त करते विचरते हैं ३९ वेदान्त पारगामी विद्वान् सर्व- व्यापी विष्णुके उस मोक्षस्वरूप परंपदको सदा देखते हैं जो आकाशमें चक्षुके समान व्याप्त है वा आकाशमें चक्षुरूप आदित्यमण्डल जिसने विस्तार किया है.</p>
+<p>वेदमें महादेवका प्रसंग ।</p>
+<p>ऋक् संहितामें महादेव रुद्रनामसे प्रसिद्ध हुए हैं चारों वेदोंमें रुद्रकी स्तुति पाई जाती है इनमें यजुर्वेदका १६ सोहल्वां अध्याय रुद्री विशेष प्रसिद्ध है, तैत्तिरीय रूष्णयजुःमें भी रुद्राध्याय है यदि कोई वैदिक रुद्रसे महादेवकी अभिन्नता स्वीकार करनेमें आनाकानी करे तो वाजसनेय- संहिताके रुद्राध्यायपर उनको दृष्टि करनी चाहिये उसमें शिव गिरिश पशुपति नीलग्रीव शितिकंठ भव शर्व महादेव इत्यादि पाठ दिखाई देते हैं फिर रुद्रमहादेवमें अभिन्नता है यह बात निश्वय है रुद्रीमें. “नमस्ते रुद्रमन्यव उतोत इषवेनमः बाहुभ्यामुततेनमः”इत्यादि६६</p>
+<p>मंत्रअथर्ववेदे ११ काण्ड २ प्रपाठकमें रुद्रस्तुति है.</p>
+<p>भवाशवौँ मृडतं माभियातं भूतपती नमो पशुपती वाम् ।</p>
+<p>प्रणिहितामायसाविस्राष्टं मानोहिंसिष्टं द्विपदोमाचतुष्पदः १।</p>
+<p>नमस्ते रुद्रं कृण्मः सहस्राक्षायामर्त्यं २।</p>
+<p>चतुर्नमो अष्टकृत्वो भवाय दशकृत्वापशुपते नमस्ते ९इत्यादि ३१ मंत्र शिवस्तुतिके एक ही प्रपाठकमें विद्यमान हैं तथा अथर्व ९ । ७ । ७ में महादेवका नाम आता है इत्यादि अनेक मंत्र हैं । इनके संक्षेपसे यह अर्थ हैं हे रुद्र ! आपके मन्यु बाण और मुजाओंको नमस्कार है १ भव शर्व मृड (सुखकारी) भवपति पशुपति आपको प्रणाम है आप हमारे द्विपद चतुष्पदको न मारें १ हे सहस्रलोचन ! हे अमर्त्य ! ( अविनाशी ) आपको प्रणाम है, ३ चारों ओरसे आठों दिशाओंमें भवको और दशों अंगुली जोडकर पशुपतिको प्रणाम करते हैं फिर<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">4</a></sup></p>
+<p>नमो हिरण्यबाहवे हिरण्यवर्णाय हिरण्यरूपाय हिरण्यपतये</p>
+<p>ऽम्बिकापतयउमापतये पशुपतये नमो नमः ॥ १८ ॥इसमें अम्बिकापति उमापति प्रसिद्धही है.</p>
+<p>वेदोंमें सूर्यप्रसंग ।</p>
+<p>विष्णु और रुद्रकी उपासना जिस प्रकार सनातनी है. सये वा आदि- त्यकी उपासनाभी उसी प्रकार प्राचीन है.चारों संहिताओंमें स्थान स्थानपर आदित्यकी स्तुति दिखाई देती है इससे इसके संबन्धमें विशेष आलोच- नाकी आवश्यकता नहीं । यजुर्वेद अ॰ ४० मं॰ ।</p>
+<p>योऽसावादित्येपुरुषः सोऽसावहम् । यजु ४० । १७ और हिरण्ययेनस- विता रथेन देवो याति भुवनानि पश्यन् । यजु०३३। १७ जो यह आदि- त्यमें पुरुष है सो में हूं और सविता देवता सुवर्णमय रथपर स्थित हुए गमन करते हैं इत्यादि अनेक मंत्र हैं। चित्रं देवानाम् ०उदुत्यं जातवेदस- मित्यादि मंत्र हैं जो संध्यामें सूर्य उपस्थानमें आते हैं। यजु०७। ४१।४२।</p>
+<p>वेदमें शक्तिका प्रसंग।</p>
+<p>जो शिवा दुर्गा नाम अवण करते ही आधुनिक देवता समझे जाते हैं. उनको जानना चाहिये कि यह दुर्गा वा शक्तिकी उपासनाभी वैदिक है वाजसनेयिसंहिता ‘ अम्बिका ’ तलवकार उपनिषद्में उ० ११-१२। ४-१-२बल्लविया स्वरूपिणी उमा हैमवती आदि पद आये हैं तैत्तिरीया- रण्यक प्रपाठक १० कात्यायनाय विद्महे कन्यकुमारि धीमहि ॥ तन्नोदुर्गिः प्रचोदयात् । यह दुर्गा गायत्री विद्यमान है । अथर्ववेदमें का० ४ अ० ७ अनु• प्र• ३० ।</p>
+<p>अहं रुद्रेभिर्वसुभिश्वराम्यहमादित्येरुतविश्वदेवेः।</p>
+<p>अहं मित्रावरुणोभाविभर्म्यहमिन्द्राग्नी अहमश्विनोभा १</p>
+<p>अहं रुद्राय धनुरातनोमि ब्रह्मद्विपेशरवे इन्तवाउ । अहंजनाय-</p>
+<p>समदं कुणोम्यहं द्यावापृथिवी आविवेश २ यं कामयेतन्तमुमं</p>
+<p>कणोमि तं ब्रह्माणं तं ऋषिं सुमेधम् ॥</p>
+<p>इत्यादि आठ मंत्र हैं अर्थ यह कि आचा शक्ति कहती है मैंही रुद्र वसु आदित्य मरुत् विश्वेदेवा मित्रावरुण इन्द्र आग्ने दोनों अश्विनी- कुमारोंको पोषण करती हूं १। मैं रुद्रके निमित्त धनुका विस्तार करती हूं बस्नद्वेषी पर बाणप्रहार करती हूं, मैंही जनोंको समद करती और मैं ही यावापृथिवीमें प्रविष्ट हूं २ । जो कामना करता है मैं उसको उय करती हूं उसको बहा बुद्धिमान् ऋषि करती हूं.</p>
+<p>इसी प्रकार ऋग्वेदमें लक्ष्मीसूक्त विद्यमान है.</p>
+<p>वेदमें गणेशप्रसंग।</p>
+<p>यजुर्वेदमें गणानां त्वा गणपति ठिन्हवामहे २३।३९ कग्वेद २ । ६ ।२९ में गणानां त्वा गणपतिम् । और तैत्तिरीयारण्यक अनु० १० में तत्पुरुषाय विद्यहे वकतुण्डाय धीमहि । तन्नो दन्तिः प्रचोदयात् । यह गणेश गायत्री विधमान है इस प्रकार वेदोंमें पंचदेव उपासना पाई जाती है पुराणोंमें उपा- सनाके भेदोंका विस्तार इसही देवताओंको देखकर किया है और इन्हीं देवताओंके विग्रह भेदसे एक पुराण इनकी भक्ति प्रगट करनेमें अति- शय यत्नवान् है।</p>
+<p>वेद और पुराणमें देवत्व ।</p>
+<p>वैदिक ग्रंथोमें जिस बातकी सचना मात्र है पुराणोंमें उसका हिस्तार और परिणति दिखाई देती है उपाख्यानोंकी इस प्रकार विस्तृति और परि. णति देखकर अनेक जन पुराणोंको आधुनिक कहते हैं वह ऐसा विश्वास करते हैं कि वैदिक ग्रंथोंमें देवत्वका जिस प्रकार आभास है पुराणोंमें उसीने भूली भाँति विस्तृत होकर बहुत स्थान लाभ किया है यहाँ तक कि पूर्वतन देवताविशेषोंके अनेकानेक उपाख्यान पीछे रूपान्तारेत और परिवर्द्धित करके पौराणिक विष्णुकी महिमा प्रकाशके उद्देश्यसे नियोजित हुए हैं यह हिन्दूशास्त्र अनेक यथों में प्रत्यक्ष पाया जाता है भक्त जनोंने दूसरे शोभायमान अलंकार अपहरण करके अपने २ इष्टदेवके निमित्त अभीष्ट शय्या बनाई है इस प्रकारसे पुराणोंमें उन गाथाओंने नवीन रूप धारण किया है और विस्तार पाया है।</p>
+<p>हम उनके इस कथनका सर्वथा अनुमोदन नहीं करते कारण कि हम वैदिक ग्रंथोंमें इस परिवर्द्धन और परिवर्तनके अनेक प्रमाण पाते श्वे उनमें एकही प्रमाणसे ठीक होजायगा ।</p>
+<p>इदं विष्णुर्विचक्रमे त्रेधा निद्धेपदम् । समूढमस्यपाश्रिसुरे</p>
+<p>ऋ॰ १।२२। १७। त्रीणिपदा विचक्रमे विष्णुर्गोपा अदा-</p>
+<p>भ्यः । अतो धर्माणि धारयन् १ । २२ । १८ ।</p>
+<p>अर्थात् विष्णुने इस जगत्में तीन पद निक्षेप किये संपूर्ण जगत् उनके धूरियुक्त परदारा व्याप्त होरहा है । दुर्धर्ष और समस्तजगतके रक्षाकारी विष्णुने धर्मकी रक्षाके लिय पृथिवी आदिस्थानोंमें तीन पद निक्षेप किये हैं निरुक्तकारके इन दोनों ऋचाओंकी सर्यकीर्तिरूपककी व्याख्या करने पर भी शतपथमें इस प्रकार इसका स्पष्ट उपाख्यान वर्णित है।</p>
+<p>देवाश्च वा असुराश्च। उभये प्राजापत्याः परुपृधिरे ततो</p>
+<p>देवा अनुव्यामिवासुरथहासुरा मेनिरे अस्माकमेवेदं खलु</p>
+<p>भुवनमिति १।</p>
+<p>तेहोचुः इन्तेमां पृथिवीं विभजामहै तां विभज्योपजीवा-</p>
+<p>मेति तामौक्णेश्चर्मभिः पश्चात्प्राञ्चो विभजमाना अभीयुः २।</p>
+<p>तद्वे देवाः शुश्रवुः विभजन्ते हवाऽइमामसुराः पृथिवीं प्रेत-</p>
+<p>नदेष्यामो यत्रेमामसुरा विभजन्ते के ततः श्याम यदस्यैन-</p>
+<p>भजमहीति ते यज्ञमेव विष्णुं पुरस्कृत्येयुः ३।</p>
+<p>ते होचुः अनु नोऽस्यां पृथिव्यामाभजतास्त्वेव नोऽप्यस्यां</p>
+<p>भाग इति ते हासुरा असूयन्त इवोचुर्यावदेवेष विष्णु-</p>
+<p>रभिशंते तावद्वो दुद्म इति ४। 🕠</p>
+<p>वामनो ह विष्णुराम तदेमा न जिहीडिरे, महद्वे नोऽडुर्ये</p>
+<p>नो यज्ञसम्मितमदुरिति ५।</p>
+<p>ते प्राञ्च विष्णुं निपाद्य छन्दोभिरभितः पर्यगृह्णन् गायत्रेण</p>
+<p>त्वा छन्दसा परिग्रह्णामीति दक्षिणतस्त्रेष्ट्रभेनत्वा छंदसा परि-</p>
+<p>गृह्णामीति पश्चाजागतेनत्वा छन्द्सा परिगृह्णामीत्युत्तरतः ६</p>
+<p>तं छन्दोभिरभितः परिगृह्य अग्निं पुरस्तात् समाधाय तेना-</p>
+<p>र्चन्त अभ्यन्तश्चेरुस्तेनेमा सर्वी पृथिवी समविन्दन्त ॰</p>
+<p>21091214-91</p>
+<p>भाषार्थ-देवता और असुर दोनोंही प्रजापतिकी सन्तान हैं ये दोनों परस्पर विवाद करने लगे उनमें तीक्ष्ण स्वभाववाले असुरोस देवता परास्त होकर असुरोंके अधीन हुए, जब असुरोंने जाना कि सत्त्वगुणके अंशी- देवता हमसे डरते हैं तब निर्भय हो उन्होंने यह बात मानली कि यह सब जगत् हमारा है ॥ १ ॥ तब उन असुरोंने कहा कि हम इस पृथ्वीके हिस्से बांटकर उसके द्वारा आजीविका निर्वाह करें तब उन्होने वृषच- र्भकी बहुत बारीक तांत बनाय पश्चिमसे पूर्वतक पृथिवीको नाप और विभागकरके अपनी करने छगे ॥ ३ ॥ जब देवताओंने यह बात सुनी कि असुर इस पृथ्वीका विभाग करते हैं तब इंदादि देवता बोले जहां असुर विभाग कर रहे हैं वहां चले। यदि हमको उसका अंश नहीं मिलेगा तो हमारा क्या होगा ? तब देवता यज्ञरूप विष्णुको आगे करके वहां गये और बोले हमारे पीछे इस पृथ्वीका विभाग मत करो कारण कि हमारा भी इसमें भाग होना चाहिये। देवताओंके यह वचन सुनकर वे सम्पूर्ण असुर खुनसाकर बोले अभी शीघ्रता न करो, कि जबतक विष्णुजी सोवें तबतक हम सम्पूर्ण भूमि तुमको देदेंगे अर्थात् जितने स्थानमें विष्णु व्याप्तकर रहसकते हैं उतना पृथिवी तुमको देंगे ॥ ४ ॥ विष्णुजीही वामन थे देवता- ओने यह बात स्वीकार नहीं की परस्पर कहने छगे, असुरोंने हमको यज्ञपरिमित स्थान दिया है सो ठीकही दिया है ॥ ५ ॥ फिर उन्होंने विष्णुको पूर्वदिशामें स्थापन करके छन्दोंसे परिवृत किया और कहा तुम- को दक्षिण दिशामें गायत्रीछन्देस पश्चिमदिशामें त्रिष्टुप्छन्दसे उत्तरदिशा- में जगती छन्दोंसे परिवृत करते हैं ॥६॥ इस प्रकार उनको चारो दिशाओं- में छन्दसे पारेवेष्टित करके अग्निको पूर्वदिशामें प्रतिष्ठित किया और पूजा और काम करते चलने लगे फिर विष्णुके द्वारा समस्तभुवन लोभ किया। ७ श० १। २। ५--७।</p>
+<p>इस बातको प्रायः सब स्वीकार करते हैं कि पुराणोंमें अधिकांश उपाख्यान रूपक है ऊपर जो वैदिक प्रसंग उद्धृत हुआ है वामनथुराणमें यही उपाख्यान त्रिविक्रम नामक वामनावतारक प्रसंगमें विस्तृतभावसे वर्णित हुआ है वामनपुराणमें जाना जाता है कि भगवान् विष्णुने एकने अधिकवार वामनरूप धारण किया था । त्रिविकम नामक वामनावतारमें उन्होने धुन्धुनामक महाअसुरको वंचित कर तीन पादसे समस्त भुवनोंपर अधिकार किया था, विस्तारसहित किमी आख्यायिकाको वर्णन करनावेदका उद्देश्य नहीं है । वेदमें जो कथा अत्यन्त संक्षेपसे किसी विशेष उद्देश्यमें वार्णत हुई है पुराणमें वही विस्तृत आंख्याधिकारूपसे वार्णत हुई है। पौराणिक कविवरद्वारा साधारणमनुष्योंको कौतूहलके साथ हारे- भक्ति उत्पन्न करानेके निमित्त थोड़ा विषय बृहद्आख्यायिका में पारेणत होना विचित्र नहीं है और उसमें जो अनेक अवान्तर कथा आवेंगी यह भी कुछ असंभव नहीं है,वेदव्यासके द्वारा वेदविभाग और पुराणसंक- छित होनेसे पहलेभी अनेक उपाख्यान ऋषियोंमें मौखिक चले आते थे पुराणोंका भी मूल वेदमें दिखाई देता है, राजा पृथुका पृथिवी दुहन अथर्ववेदके कां० ८ सू॰ प्र॰ ३ । ४ । ५ में स्पष्टरूपसे विद्यमान हैं वेद उपाख्यान मूलक ग्रंथ नहीं है, हां उसके स्थलविशेषमें उदाहरणस्वरूप उपाख्यान वर्णित हुए हैं किन्तु पुराणोंमें यह सब उपाख्यान एकत्र समा- वेश हुए हैं इसीसे पुराणोंमें उपाख्यानकी बाहुल्यता और विस्तार दिखाई देता है वेदके संक्षिप्तप्रसंगने पुराणोंमें विपुछकाया धारण करके एक प्रकार स्वतंत्ररूप धारण किया है इतना वेद और पुराणमें वैलेक्षण्य देखा जाता है और इसी कारण पुराणोंका प्रमाण कभी त्यागा नहीं जाता, केवल इतनाही अंश पुराणोंमें नहीं है। उनमें कर्मउपासना और ज्ञानकाण्डभी वैदानुकूल बहुत स्पष्टताके साथ लिखा गया है जिसमें चातुर्वर्ण्यका उप- कार होता है और धर्मके सदुपदेश प्राप्त होते हैं.</p>
+<p>जो पाश्वात्यपांडित कहते हैं कि सौ कीर्ति और यशमहिमा प्रतिपादक वैदिक उपाख्यानसे वैकुण्ठवासी विष्णुका बलि छलना और वामनावतार विषयक अद्भुत उपाख्यानकी सृष्टि हुई है उनको यह जानना चाहिये कि यह आख्यान निरी कल्पना नहीं है ऐसा हुआ भी है निरे रूपक नहीं हैं। वेदके तीन प्रकारके कार्य नित्यासेन्द्र हैं; आधिदैविक आधिमौतिक आध्यात्मिक निरुक्तने अधिभौतिक और शतपथमें आधिदैविक उपाख्यान वर्णन किया है इससे कोई नवीनकल्पना नहीं कही जाती,विभिन्न उपासनाके विभिन्न पुराण जब कि यह बात सिद्ध होचुकी है कि सनातनसे जब अनेक उपासक भिन्न भिन्न देवताओंके भक्त हैं और वह एक ब्रह्मकेही रूपान्तर हैं प्रायः यह देखा जाता है कि हम जिससे प्राणके समान हित करते है उससे सबही इसी प्रकार हित करें यह किसकी इच्छा नहीं है जिस ऋषिने जिस देवताकी आराधनासे अभीष्ट लाभ किया है वह जो उसकी भक्ति करेगा पाणके समान उसका हित करेगा यह स्वभावसिन्द है, दूसरेभी उसके इष्टदेवकी श्रद्धाभक्ति करें, अपनी समान देखें यह भक्तमात्रकेही हृदयकी अभिलाषा है, इस प्रकार भक्ति वा प्रेमसे एक ऋषि वा उसके अनुवर्ती शिष्य सम्प्रदायसे एक २ देवताकी उपासनाका प्रचार दृढ किया गया है वह उस उस देवताकी उपासनाके फल्प्पतिपादक उपाख्यान एकही पुराणमें संकलित कर रखदिये हैं कर्म और ज्ञानके साथ सबका अभद रहता है, जैसे शिवमहिमाके शिवपुराणमें विष्णुकी महिमाके विष्णुपुराणमें देवीकी महिमाके देवीभागवतमें इत्यादि वेद सर्व साधारणकी सम्पत्ति नहीं है ऋत्विक् होता उद्गाता इत्यादि विभिन्न याज्ञिकगणोंकी उपजीव्य सम्पत्ति हैं, किन्तु इतिहास और पुराण साधारण नरनारियोंकी सम्पत्ति है प्राचीन आख्यान उपाख्यानादि वर्णनके बहानेसे नानाविधि उपदेश देने और परमेश्वरमें शीति उत्पन्न करनेके निमित्त पुराणोंकी सृष्टि है बलाण्डपुराण तथा मत्स्यादिमें लिखा है,</p>
+<p>यो विद्याचतुरो वेदान् साङ्गोपनिषदो द्विजः॥</p>
+<p>न चेत्पुराणं संविद्यांत्रैव स स्याद्विचक्षणः ॥ १ ॥</p>
+<p>इतिहासपुराणाभ्यां वेदं समुपबृंहयेत् ॥</p>
+<p>बिंगेत्यल्पश्चतादेदो मामयं प्रहरिष्यति॥ २ ॥</p>
+<p>यस्मात्पुरा ह्यनक्तीदं पुराणं तेन तत्स्मृतम् ॥</p>
+<p>निरुक्तमस्य यो वेद सर्वपापैः प्रमुच्यते ॥ ३ ॥</p>
+<p>बह्राण्डपुराण अकियापाद १ अध्याय ।</p>
+<p>जिस बाह्मणने अंग और उपनिषद् सहितभी चार वेद अध्ययन करके कभी पुराण अध्ययन नहीं किये वह पेंडित नहीं होसकता कारण कि, इतिहास और पुराणोंमेंही वेद उपर्वृहित हैं अर्थात् इतिहास और पुरा- णोंमें ही अर्थसहित वेदका विस्तार किया है अधिक क्या पुराणादि ज्ञानविहीन अल्पज्ञ पुरुषसेही वेद भय करता है कारण कि ऐसाही पुरुष वेदका अपमान करता है यह अत्यंत प्राचीन और वेदका निरुक्तस्वरूप होनेसे इसका नाम पुराण हुआ है जो इसको जानते हैं वह सब पापोंसे छूट जाते हैं,</p>
+<p>उपासकोने अपने २ इष्टदेवकी यूजा और माहात्म्य वृद्धिके उद्देश्यसे वेदसंबन्धी तथा दूसरे प्राचीन उपाख्यानोंको जो अपने इष्टदेवपर आरो- पकरके प्रचार किया है इसी कारण प्राचीन आख्यान सब पुराणोंमें एकसे नहीं पाये जाते ।</p>
+<p>जो ।जिस देवताके भक्त हैं बह अपने देवताके माहात्म्यप्रकाशक पुराणका विशेष आदर करते हैं, वलिद्वीपके बाह्मण विशेषकर शैव हैं वह शिवमाहात्म्यप्रकाशक ब्रह्माण्डपुराणको अति गुह्यशास्त्र जानकर उसकी रक्षा करते हैं । वह बाह्मणेतरोंको यह पुराण नहीं दिखाते, वह दूसरे पुराणकी बातही नहीं करते इसहीको मुख्य एक पुराण मानते हैं पूर्वकालमें कुछ ऐसा नियम था कि लोग अपनीही उपासना और संप्रदायके मंथ देखा करते थे इससे दूसरी उपासनासे उनका कुछ प्रयोजन न था और इसी कारण वे इसको सवौंत्छष्ट समझते थे, भिन्न भिन्न उपासकोके सम्प्रदायकी जो वस्तु हैं भविष्यपुराणमें उसका कुछ आभास पाया जाताहै. यथा-</p>
+<p>जयोपजीवो यो वित्रः स महागुरुरुच्यते ।</p>
+<p>विष्णुधर्मादित्यधर्माः शिवधर्माश्च भारत॥</p>
+<p>काष्ण्यं वेदं पञ्चमं तु यन्महाभारतं स्मृतम् ।</p>
+<p>सौराश्च धर्मा राजेन्द्र नारदोका महीपते ॥</p>
+<p>जयेति नाम एतेषां प्रवदुन्ति मनीषिणः ॥ भविष्य अ०-२।</p>
+<p>जय जिसकी उपजीविका है वह बाह्मण महागुरु कहाजाता है हे भारत ! अष्टादश पुराण रामचारेत विष्णुधर्म आदित्यधर्म शिव- धर्म वा पंचमवेद स्वरूप महाभारत और नारद कथित और गणोंका धर्म यह भविष्यपुराणमें कीर्तित हुआ है, बुद्धिमान इतने यंथोंका जयनामसे निर्देश करते हैं.</p>
+<p>इस प्रसंगसे यह भलीभांति विदित होता है उपासकोंके भेदसे पुराणभी<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">5</a></sup></p>
+<p>अठारहपुराणोंमें दशमें शिव ४ चारमें भगवान ब्रह्मा दोमें देवी और दोमें हरिके गुण कथन किये गये हैं.</p>
+<p>इस सम्बन्धमें स्कन्दपुराणके शिवरहस्य खण्डान्तर्गत सम्भवकाण्डमें लेख है.</p>
+<p>तत्र शैवानि शैवं च भविष्यं च द्विजोत्तमाः ।</p>
+<p>मार्कण्डेयं तथा लैङ्गं वाराहं स्कान्दमेवच ॥</p>
+<p>मात्स्यमन्यत्तथा कौंर्म वामनं च मुनीश्वराः ।</p>
+<p>ब्रह्माण्डं च दुशमानि त्रीणि लक्षानि संख्यया ॥</p>
+<p>ग्रन्थानां महिमा सर्वैः शिवस्यैव प्रकाश्यते ।</p>
+<p>असाधारणया मृत्यां नाम्ना साधारणो न च ॥</p>
+<p>वदन्ति शिवमेतानि शिवस्तेषु प्रकाश्यते ।</p>
+<p>विष्णोईि वैष्णवं तच तथा भागवतं तथा॥</p>
+<p>नारदीयं पुराणं च गारुडं वैष्णवं विदुः ।</p>
+<p>बाह्रं पाद्मं ब्रह्मणो दे अमेरामेयमेककम् ॥</p>
+<p>सवितुर्ब्रह्मवैवर्तमेवमष्टादश स्मृतम् ।</p>
+<p>चत्वारि वैष्णवानीश विष्णोः साम्यपराणि वे॥</p>
+<p>ब्रह्मादिभ्योऽधिकं विष्णुं प्रवद्न्ति जगत्पतिम् ।</p>
+<p>ब्रह्मविष्णुमहेशानां साम्यं ब्राह्म पुराणके ॥</p>
+<p>अन्येषामधिकं देवं ब्रह्माणं जगतां पतिम् ।</p>
+<p>प्रवदन्ति दिनाधीशं ब्रह्मविष्णुशिवात्मकम् ॥</p>
+<p>सम्भवकाण्ड २। ३०-३८।</p>
+<p>शिव, भविष्य, मार्कण्डेय, छिंग, वाराह, स्कन्द, मत्स्य, कूर्म, वामन और ब्रह्माण्ड यह दशपुराण शैव हैं इन दशोंकी श्लोकसंख्या तीन लाख है इन सभी यंथोंमें शिवकी महिमा प्रकाशित हुई है. विष्णुपुराण, भागवत, नारदपुराण, गरुडपुराण यह चार पुराण वैष्णव हैं इस कारण यह विष्णुकी महिमा कहते हैं बाह्य और पाद्य यह दा पराण ब्रह्माकी महिमा कहते हैं केवल एक आग्निपुराण अग्निकी और ब्रह्मवैव- र्तपुराण सविताकी महिमाका प्रकाश करनेवाला है इस प्रकार यह अठा- रह पुराण हैं चार वैष्णवपुराणोंमें महादेव और विष्णुकी साम्यता कही है, इससे विदित है कि ब्रह्मादिकी अपेक्षा जगत्पति विष्णुभगवान्को अधिक माना है ब्रह्मपुराणमें ब्रह्मा विष्णु और शिव इन तीनोंका एक साथ वर्णन होनेसे सबकी अपेक्षा ब्रह्माजीको श्रेष्ठ कहा है और सूर्य भग- वानको ब्रह्म।विष्णुशिवात्मक कहा है.</p>
+<p>भिन्न २ पुराणोंमें भिन्न २ संप्रदायोंकी सामग्री होनेपरभी वैष्णव, शैव शाक पुराणोंमें अठारह पुराणोंके पाठश्रवण करनेका फल वर्णन हुआ है यथा.</p>
+<p>अष्टादशपुराणानां नामधेयानि यः पठेत् ।</p>
+<p>त्रिसंध्यं जपते नित्यं सोऽश्वमेधफलं लभेत् ॥ १ ॥ मार्कण्डे ०।</p>
+<p>ये त्वेतानि समस्तानि पुराणानि च जानते॥ भारतं च महाबाहो ते सर्वज्ञा मता नृणाम् ॥२॥ भविष्य०पु०अ०२।</p>
+<p>अठारह पुराणोंके जो नाम पढते हैं और तीनों संध्याओंमें जो नित्य जप करते हैं वह अश्वमेधके फलको पाते हैं। १1 हे महाबाहो ! जो इन सम्पूर्ण पुराण और महाभारतको जानते हैं वह सर्वज्ञ हैं । २ ।</p>
+<p>जो कुछभी हो एक पुराणमें दूसरेकी प्रशंसा होनेपरभी प्रत्येक पुराणमें जिस किसी उद्देश्यकी रचना हुई है उसमें किसी विशेष सांप्रदायिकभाव- का वर्णन हुआ है इसमें कुछ सन्देह नहीं इसी कारण शिवपुराणमें शिव- जीको ब्रह्मा और विष्णुका स्रष्टा, विष्णुपुराणमें विष्णुको ब्रह्मा और शिव- का निर्माता देवीभागवतमें भगवतीको ब्रह्मा दिष्णु और शिवकी प्रस- वकारिणी, और सर्यपुराणमें सर्यकोही सबका सविता कहा है। यथा लिंगपुराण १७ अ० श्लो॰ १-३ ।</p>
+<p>अथोवाच महादेवः प्रीतोऽहं सुरसत्तमों।</p>
+<p>पश्यतं मां महादेवं भयं सर्वं विमुञ्चतम् ॥</p>
+<p>युवां प्रसुतौ गात्राभ्यां मम पूर्वं महाबल्रौ ।</p>
+<p>अयं मे दाक्षिणे पार्श्वं ब्रह्मा लोकपितामहः ॥</p>
+<p>वामे पार्श्वे च मे विष्णुर्विश्वात्मा हृदयोद्रवः ॥</p>
+<p>तब महादेवजी बोले हे दोनों देवताओ ! मैं तुमसे प्रसन्न हुआ, मैं महादेव हूं तुम निर्भय होकर मेरा दर्शन करो तुम महाबलवान् दोनों मेरे शरीरसे उत्पन्न हुए हो यह पितामह ब्रह्माजी मेरे दक्षिण पार्श्वसे और जगत् के आत्मा स्वरूप हृदयोद्धव विष्णु मेरे वामपार्श्वसे प्रगट हुए हैं और भी-</p>
+<p>वत्स वत्स हरे विष्णो पालयेस्तचराचरम्। लिंगपु० १७।११।</p>
+<p>हे वत्स विष्णु ! तुम इस चर अचरकी पाछना करो । अब विष्णुकी अधिकाईमें भागवतमें लिखा है.</p>
+<p>सजामि तन्नियुक्तोऽहं हरो हरति तद्रशः ॥ २ । ६ । ३० ।</p>
+<p>में बसाही विष्णुद्वारा नियुक्त होकर सृष्टि करता हूं और महादेव उनके वशीभूत होकर संहार करते हैं अब आगे देवीमाहात्म्यमें मार्कण्डेय पुराणमें लिखा है,</p>
+<p>विष्णुः शरीरग्रहणमहमीशान एव च ॥</p>
+<p>कारितास्ते यतोऽतस्त्वां कः स्तोतुं शक्तिमान्भवेत्॥दुर्गा अ०।</p>
+<p>हे देवि ! तुम मुझ ब्रह्मा विष्णु और ईशके शरीर प्रगट करनेवाली हो इस कारण तुम्हारी स्तुति करनेमें कौन समर्थ है। भविष्यपुराणमें लिखां है-</p>
+<p>भूतग्रामस्य सर्वस्य सर्वहेतुर्दिवाकरः ।</p>
+<p>अस्येच्छया जगत्सर्वमुत्पन्नं सचराचरम् ॥ भवि॰ अ॰ ४७।</p>
+<p>इस सम्पूर्ण भूतका कारण सर्थ है, इन्हीकी इच्छासे चराचर जगत् उत्पन्न हुआ है । इत्यादि वचनोंका आशय यह है कि नाममात्रमें भेद है केवल भक्तोंकी उपासना दढ करनेके निमित्तही अपने इष्टदेवको सवोंत्तम मतिपादन किया है त्रिगुणोंके परस्पर संपर्कसे १८ भेद होते हैं उनकी वैसीही प्रछति मनुष्योंके अन्तःकरणमें प्रभाव डालती है तो वह वैसेही देवताके आश्रयकी इच्छा करते हैं इस लिये अठारह पुराण निर्माण किये गये हैं.</p>
+<p>यदि कहीं पुराणोंमें स्वामी शंकराचार्यके परवर्तीकालकी कथा पाई या आधुनिक प्रसंग पाये जांय, जो पुराण कर्ताके समयमें न हों यदि वह भविष्य रूपसे न हों तो उसके प्रक्षिप्त होनेमें सन्देह नहीं है कारण कि इस समय एक तो पुराण पूर्णस्थितिमें नहीं मिलते, दूसरे किसी २ स्थलमें सम्प्रदायके पक्षपातियोंने अनुचित मेल कर निष्पक्षपात महात्मा- ओंकी बुद्धियोंमें पुराणोंके गौरवमें बडा विघ्न उपस्थित करदिया. अस्तु। उन प्रक्षिप्त चर्चाओंको छोडकर इतिवृत्त निर्णयमें अब भी पुराण बडे आदरकी सामग्री है,</p>
+<p>अष्टादश पुराणोंका मुख्य उद्देश्य ।</p>
+<p>बसा विष्णु शिव इस त्रिमूर्तिकी उपासनाका प्रचार विशेषतः शिव विष्णु और उनकी शक्तियोंकी महिमाका संकीर्त्तन और उनकी पूजाका प्रचार यह वर्तमान पुराणसमूहका प्रधान उद्देश्य है। पुराणोंके छक्षण मत्स्य और नारदीय पुराणमें वर्णन किये हैं जो प्रत्येक पुराणकी आलोचनाके प्रसंगमें उस उस पुराणका विशेषत्व, ऐतिहासिकता और सम्प्रदायिकता निर्णीत होगी कथाके मिससे वेद वेदा- न्तके कमें ज्ञान और उपासनाकाण्डको मनुष्योंके हृद्यंगम करके चारों<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">6</a></sup> सर्वभूतेषु गूढः ' [ श्वेताश्वतर ] तथा इन्द्रं मित्रं वरुणमाग्रीमाहुरथो दिग स सुपर्णों गरुत्मान् । एकं सद्विपा बहुधा वदन्त्यभि यमं मातारिश्वानमाहुः ऋग्वेद मं० । १ । २२ सं० २६४ मं ४६ ' उस एककेही अनेव नाम हैं शब्दभेदमात्र है, वस्तु भेद नहीं और-</p>
+<p>कचित्कचित्पुराणेषु विरोधो यदि लभ्यते।</p>
+<p>कल्पभेदादिभिस्तत्र व्यवस्था सद्भिरिष्यते ॥</p>
+<p>जहां कहीं कथाका भेद पडे वहां कल्पभेदसे व्यवस्था लगाई जातं है निन्दा, निन्दा करनेको प्रवृत्त नहीं हुई है किन्तु स्तुतियोग्यकी स्तुति का नेको प्रवृत्त हुई है। उपासकमेदसे वही ईश्वर शिव ब्रह्मा विष्णु नामवाल वैसेही शक्ति और वैसेही लोकवाला निरूपण कियागया है कारण हि बहुत ईश्वर नहीं होसकते और न यह बात वेदशास्त्रसम्मत है जो भे मानते हैं वे विचारवान् नहीं हैं.</p>
+<p>ब्रह्माणं केशवं रुद्रं भेदुभावेन मोहिताः ।</p>
+<p>पश्यन्त्येकं न जानन्ति पाखण्डोपहता जनाः॥</p>
+<p>भेदभावसे मोहित और पाखण्डसे उपहत हुए मनुष्य ब्रह्मा, विष्णु महादेवको पृथक् २ जानते हैं एक नहीं जानते वास्तवमें एकही है सबई पुराणोंका प्रमाण होगा । एकका हो एकका नहीं सो नहीं, कारण वि इनके संकलन कर्ता भगवान् बेदव्यास कहे जाते हैं इस लिये पुराणोंमें पंच देव तथा सभी सम्प्रदायोंकी उत्क्रष्टता दिखाई देती है यह बात नहीं कि एक ही अपनेको उत्छष्ट और दूसरेको निछष्ट कहा हो ।</p>
+<p>अस्तु । अब हमु ऋमसे अठारहों पुराणोंका बिवरण अध्याय कथा और प्रत्येक अध्यायके विषयका वर्णन करते हैं जिससे पाठकोंको भली भकार विदित होजायगा कि मत्येक पुराणमें कितने खण्ड और अध्याय हैं और प्रत्येक अध्यायमें क्या २ कथा है. भिन्न २ पुगणोंके मतसे १८ पुराणोंका कम और श्रोक संख्या.</p>
+<p>मार्कडे ब्रह्मवे-</p>
+<p>लिग वाराह कौर्म-</p>
+<p>देवी</p>
+<p>श्रीम-</p>
+<p>मात्स्य- पावा- विष्ण शिवप</p>
+<p>तारदीय</p>
+<p>मते</p>
+<p>मते</p>
+<p>मते</p>
+<p>यमते वर्तमते</p>
+<p>पुराण</p>
+<p>मते</p>
+<p>मते</p>
+<p>भागवत द्धागव-</p>
+<p>रेवा- पराण</p>
+<p>मते</p>
+<p>मते</p>
+<p>तमते ਸਰੇ</p>
+<p>माहा०<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">7</a></sup><sup id="fnref:p63-2"><a class="footnote-ref" href="#fn:p63-2">8</a></sup><sup id="fnref:p63-3"><a class="footnote-ref" href="#fn:p63-3">9</a></sup><sup id="fnref:p63-4"><a class="footnote-ref" href="#fn:p63-4">10</a></sup><sup id="fnref:p63-5"><a class="footnote-ref" href="#fn:p63-5">11</a></sup><sup id="fnref:p63-6"><a class="footnote-ref" href="#fn:p63-6">12</a></sup><sup id="fnref:p63-7"><a class="footnote-ref" href="#fn:p63-7">13</a></sup><sup id="fnref:p63-8"><a class="footnote-ref" href="#fn:p63-8">14</a></sup><sup id="fnref:p63-9"><a class="footnote-ref" href="#fn:p63-9">15</a></sup><sup id="fnref:p63-10"><a class="footnote-ref" href="#fn:p63-10">16</a></sup></p>
+<p>ब्रह्मपुराण १।</p>
+<p>🗯 १मंगलाचरण, नैमिषारण्य वर्णन, लोमहर्षणका पुराण, कथनोपक्रम मूष्टि कथनारंभ, २ स्वायंभुवमनुके साथ शतरूपाका व्याह, प्रियवत उत्तान- पादकी उत्पत्ति, कामाख्यकन्यामें जन्म, उत्तानपादका वंश, पृथुजन्म, प्रचेत गणकी उत्पत्ति, दक्षका जन्म और दक्षकी सृष्टि, ३ देवादिकी उत्पत्ति,हर्यश्व शबलाश्वजन्म, दक्षद्वारा साठ कन्याओंकी मृष्टि, उनकी सन्तान और मरुत् गणोंकी उत्पत्ति, ४ ब्रह्मा द्वारा देवगणका निजदेशमें अभिषेक और पृथ चरित्र, ५मन्वन्तर कथारंभ, महाप्रलय, अल्पप्रलय, कथन, ६ सर्यवंशकथन छाया और संज्ञाका चारेत्र, यमुनादि सूर्यकन्या गणोंका वर्णन, ७ वैवस्वतमनु वंश, कुवलयाश्वचारेत्र, धुन्धुमार और उसके वंशके राजोंका वर्णन, सत्यवर और गालक्चरित्र वर्णन, ८ सत्यवतका त्रिशंकुनाम होनका कारण, हारश्वन्द्र सगर और भगीरथका विवरण,गंगाका भागीरथी नामकरण, ९सोम और बुः चरित्र, १० पुरूरवाका चारेत्र और वंश, गाधि चारेत्र,जमदग्नि, परशुराग और विश्वामित्रोत्पत्ति कथन, ३ १ आयुके पांचपुत्रोंकी उत्पत्ति, राजेश्व चारेत्र, अनेनाका वंश, धन्वन्तारे जन्म, आयुर्वेद विभाग, १२ ययाति वंश, १३ पुरुवंश कार्तवीयार्जुनका विवरण और उसके आपवमुनिका शाप, १४ वसुदेव जन्म और उनकी स्नियोंके नाम, १४ ज्यामघचारत्र, बभ्र और देवावृधकी महिमा, देवकको सप्तकुमारी लाभ, कंसजन्म कथन, १६ सत्राजित चारत्र, स्यमन्तकोपाख्यान, रूष्णका जाम्बवती और सत्यभामासे विवाह, १७ शतधन्वाका सत्राजितको मारना और अक्रूरके निकट स्यमन्तक मणि रखना, १९ भूगोल और सप्तद्वीप वर्णन, १९ भारतवर्ष वर्णन, २० प्रक्ष, शाल्माले, कुंश, कौंच, शाक पुष्करद्वीप तथा लोकालोक वर्णन, २१ पातालादि सप्तलोकवर्णन, 🛞 सुभीतेंके निमित्त प्रत्येक विषयके पूर्वमें अध्याय न लिखकर केवल अध्याय संख्याके अंक लिख दिये हैं।</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0063.jpg" alt="Page 63 of the scan: a picture, a plate or a page with little text." loading="lazy" width="662" height="1052">
+<figcaption><strong>Scan page 63.</strong> Page 63 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 15–64 of the <a href="https://archive.org/details/wg220">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p25-1">
+<p>विष्णपुराणके टांकाकार श्रीधरस्वामी कहते है''एतेषा संहितानां चतुष्टयन सारोद्धाररूपमिदं, विष्णुपुराणं+केचित्तु सहिताना चतुष्टयेन इदमाद्यं ब्राह्ममुच्यते इति वदन्ति” अर्थात् इन चार संहिताओंका सारोद्धाररूप यह विष्णु उराण है और कोई कहते है इन चार संहिताओंकी सहा- यतासे आदि ब्रह्मपुराण हुआ है । आगे लिखते हैं स्वयं दृष्टार्थकथनं प्राहुराख्यान कं बुधाः ॥ श्रुतस्यार्थस्य वथनमुपाख्यानं प्रचक्षते ॥ गाथास्तु पितृपृथिर्वाव्रमति</p>
+<p>गीतयः। कल्पशुद्धिः श्राद्धकल्गादिनिर्णयः” अर्थात् स्वयं देखकर जो विषय कहागया हो उसका नाम आख्यान है परस्पर सुनी हुई कथाका नाम उपाख्यान है पितृत्रिषयक और परलेक विष- यक गीत तथा कुलकर्म अन्यान्य किसी २ गीतिका नाम गाथा है आर आदकथादि निर्ण- यका नाम कल्पशादिक स्थानमें पाठ है ॥&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>पद्मपुराण-इसमें वौद्ध जैनियोंका वर्णन वैष्ण गोंके चिह्नादिधार- णकी कथा होनेस १२ शताब्दीका बोध होता है । शेष ५छछ खण्ड&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>या १६ शताब्द्कि रचित हैं।&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>यजुवैदमें ’ ज्यम्बकं यजामहे, यह मृत्युंजय महादेवका मंत्र प्रसिद्ध ही है वैत्तिरीयारण्यकमें अनु० १८ ।&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>भिन्न २ देवताओं की भक्तिके पोषक हैं । स्कन्दुपुराणके केदारखण्डमें स्पष्ट लिखा है क.</p>
+<p>अष्टादशपुराणेषु दशभिर्गीयते शिवः ।चतुर्भिर्भगवान् ब्रह्मा द्वाभ्यां देवी तथा हरिः अ० १ ।&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>वर्णोंको सुमार्गपर चलाकर मोक्षका भागी बनाना पुराणोंका मुख्य लक्ष्य है.</p>
+<p>पुराणोंमें विरोध ।</p>
+<p>यह कहाजाता है कि पुराणोंमें विरोध है पर वास्तवमें वह विरोध नहीं एकही जगदीश्वरकें बहुतं विग्रह हैं "नमोस्त्वनंताय सहस्रमूर्वये " और "सह- साणि सहस्रशों ये रुवा अधिभूम्याम्" इत्यादि अति स्मृति प्रसिद्ध एकही परमात्माके अनेक रूपसे चरित्र वार्णत हैं वह वास्तवमें एकही हैं ‘एको देवः&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>मते</p>
+<p>न हा</p>
+<p>ब्राह्य</p>
+<p>त्राह्य</p>
+<p>ब्राह्य</p>
+<p>त्राह्य</p>
+<p>ब्राह्य</p>
+<p>त्रह्मन</p>
+<p>त्राह्य</p>
+<p>मात्स्य</p>
+<p>त्रह्म</p>
+<p>बाह्य</p>
+<p>त्राह्य</p>
+<p>93000</p>
+<p>90000 90000</p>
+<p>96000</p>
+<p>90000</p>
+<p>90000</p>
+<p>पादा</p>
+<p>पाद्म</p>
+<p>पाद्म</p>
+<p>पाद्य</p>
+<p>पाद्म</p>
+<p>मार्क.</p>
+<p>पाद्य</p>
+<p>पाद्य</p>
+<p>पाद्म</p>
+<p>पाद्म</p>
+<p>पाद्म</p>
+<p>पाद्म</p>
+<p>&#36;2000</p>
+<p>0003</p>
+<p>22000 22000</p>
+<p>28000</p>
+<p>2200</p>
+<p>वैष्णव</p>
+<p>वैष्णव</p>
+<p>ইচ্যাৰ</p>
+<p>बेष्णव</p>
+<p>वेष्णव</p>
+<p>बेग्गव</p>
+<p>भविष्य</p>
+<p>वृष्णव</p>
+<p>वष्णव</p>
+<p>विष्ण</p>
+<p>विष्ण</p>
+<p>वेष्णव</p>
+<p>23000</p>
+<p>2300</p>
+<p>95800</p>
+<p>23000 23000</p>
+<p>22000</p>
+<p>शैव</p>
+<p>शेव</p>
+<p>হাৰ</p>
+<p>शेव</p>
+<p>वायवीय</p>
+<p>शैव</p>
+<p>शेववाय</p>
+<p>भाग</p>
+<p>शेव</p>
+<p>হাৰ</p>
+<p>वाय</p>
+<p>28000</p>
+<p>28000,28000</p>
+<p>2800 96000</p>
+<p>28000</p>
+<p>भागवत भागवत</p>
+<p>भारावत भारावत</p>
+<p>भागवत</p>
+<p>भविष्य</p>
+<p>ब्रह्म</p>
+<p>भागवत</p>
+<p>भागवत</p>
+<p>भागवन</p>
+<p>भागवत</p>
+<p>भागवत</p>
+<p>95000</p>
+<p>95400 90000</p>
+<p>95000</p>
+<p>96000</p>
+<p>96000</p>
+<p>भवि</p>
+<p>नारदीय</p>
+<p>भवि.</p>
+<p>नार</p>
+<p>नार</p>
+<p>नारजी</p>
+<p>नारदी</p>
+<p>नारदी</p>
+<p>सार्कण्डेच ब्रह्मा</p>
+<p>नारदी</p>
+<p>नारदी</p>
+<p>24000</p>
+<p>2000</p>
+<p>92900</p>
+<p>94000 22000</p>
+<p>24000</p>
+<p>मार्क</p>
+<p>मार्फ&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-2">
+<p>मार्क</p>
+<p>मार्क</p>
+<p>नार.</p>
+<p>नार.</p>
+<p>मार्कडे</p>
+<p>सार्फ</p>
+<p>अग्नि</p>
+<p>सार्क</p>
+<p>ब्रह्मव</p>
+<p>मार्क</p>
+<p>100003</p>
+<p>9500 95000</p>
+<p>0003</p>
+<p>5000</p>
+<p>0003</p>
+<p>मार्क</p>
+<p>आनेय</p>
+<p>मार्क</p>
+<p>आम्ने</p>
+<p>आन्ने</p>
+<p>अग्निप</p>
+<p>अग्नि</p>
+<p>अग्नि</p>
+<p>आसेय</p>
+<p>नारदी</p>
+<p>वासन</p>
+<p>आते</p>
+<p>950001</p>
+<p>2200 90000</p>
+<p>92800 92000</p>
+<p>44800</p>
+<p>भविष्य । भवि</p>
+<p>आमे</p>
+<p>भवि</p>
+<p>न्नह्य</p>
+<p>ब्रह्मेव</p>
+<p>भविष्य</p>
+<p>मवि</p>
+<p>भविष्य</p>
+<p>भागवत</p>
+<p>मविष्य</p>
+<p>वाय</p>
+<p>95200</p>
+<p>90500 96000</p>
+<p>98000</p>
+<p>98400</p>
+<p>9500</p>
+<p>छिंग</p>
+<p>ब्रह्मव</p>
+<p>न्नहावे</p>
+<p>ब्रह्मवे</p>
+<p>त्रह्म</p>
+<p>जहा.&#160;<a class="footnote-backref" href="#fnref:p63-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-3">
+<p>झहावे</p>
+<p>न्नह्यवे</p>
+<p>वेष्णव</p>
+<p>भविष्य.</p>
+<p>त्रह्यवे</p>
+<p>ब्रह्मवे</p>
+<p>96000</p>
+<p>9500 23000 95400</p>
+<p>90400</p>
+<p>45000</p>
+<p>हैंग</p>
+<p>लैग</p>
+<p>हैंग</p>
+<p>ਲੈਂਗ</p>
+<p>नृसिंह</p>
+<p>वाराह</p>
+<p>लिग</p>
+<p>लिग</p>
+<p>लेग</p>
+<p>लिग&#160;<a class="footnote-backref" href="#fnref:p63-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-4">
+<p>हिन</p>
+<p>वाराह</p>
+<p>99000</p>
+<p>1900 28000 99000 99000</p>
+<p>99000</p>
+<p>वाराह</p>
+<p>वाराइ</p>
+<p>वाराह</p>
+<p>वाराह</p>
+<p>स्कान्द</p>
+<p>वाराह&#160;<a class="footnote-backref" href="#fnref:p63-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-5">
+<p>वाराह</p>
+<p>वाराह</p>
+<p>अग्रि</p>
+<p>वाराह</p>
+<p>वाराह</p>
+<p>वाराह</p>
+<p>28000</p>
+<p>28000</p>
+<p>28000 28000</p>
+<p>210-</p>
+<p>98000</p>
+<p>स्कान्द</p>
+<p>वामन</p>
+<p>स्का</p>
+<p>वामन</p>
+<p>स्का.&#160;<a class="footnote-backref" href="#fnref:p63-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-6">
+<p>रे स्कर</p>
+<p>रकान्द</p>
+<p>स्कान्द</p>
+<p>स्कान्द</p>
+<p>स्कन्द</p>
+<p>स्कान्द</p>
+<p>नारदी</p>
+<p>59900</p>
+<p>2800</p>
+<p>69900 59000</p>
+<p>59000</p>
+<p>240:0</p>
+<p>कौर्म</p>
+<p>कौर्म</p>
+<p>वासन</p>
+<p>वामन</p>
+<p>वासन&#160;<a class="footnote-backref" href="#fnref:p63-6" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-7">
+<p>ऽ वामन</p>
+<p>जामन</p>
+<p>वासन</p>
+<p>वासन</p>
+<p>वामन</p>
+<p>वामन</p>
+<p>90000</p>
+<p>90000</p>
+<p>90000</p>
+<p>99000</p>
+<p>90000</p>
+<p>&#36;7000</p>
+<p>कुर्म</p>
+<p>कोर्म</p>
+<p>कौर्म</p>
+<p>कौर्म</p>
+<p>कौर्म</p>
+<p>कौम&#160;<a class="footnote-backref" href="#fnref:p63-7" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-8">
+<p>कोर्म</p>
+<p>कोर्न</p>
+<p>कुर्म</p>
+<p>लिग</p>
+<p>95000</p>
+<p>9000</p>
+<p>90000</p>
+<p>90000</p>
+<p>90000</p>
+<p>99000</p>
+<p>गाहड</p>
+<p>गरुड</p>
+<p>मात्स्य&#160;<a class="footnote-backref" href="#fnref:p63-8" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-9">
+<p>मात्स्य</p>
+<p>मातम्य</p>
+<p>मल्स्य</p>
+<p>मात्स्य</p>
+<p>मात्स्य</p>
+<p>मात्स्य</p>
+<p>गाहर</p>
+<p>98000</p>
+<p>9200</p>
+<p>95000</p>
+<p>98000</p>
+<p>92000</p>
+<p>100039</p>
+<p>[Skt.]</p>
+<p>गुरुड</p>
+<p>गारुड</p>
+<p>स्का</p>
+<p>वाय.&#160;<a class="footnote-backref" href="#fnref:p63-9" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-10">
+<p>गावड</p>
+<p>गारुड</p>
+<p>गाहड</p>
+<p>गारुड</p>
+<p>गारुड</p>
+<p>गारुड</p>
+<p>कुर्म</p>
+<p>92000</p>
+<p>99000</p>
+<p>9800098000</p>
+<p>98000</p>
+<p>90000</p>
+<p>न्रह्माण्ड</p>
+<p>वसा</p>
+<p>ब्रह्मा.</p>
+<p>न्नह्मा</p>
+<p>त्रह्या</p>
+<p>ब्रह्माण्ड</p>
+<p>त्रह्माण्ड</p>
+<p>ेम ब्रह्माण्ड</p>
+<p>ब्रह्माण्ड</p>
+<p>जनाण्ड ब्रह्माण्ड</p>
+<p>स्कान्द</p>
+<p>12200</p>
+<p>92000 92000</p>
+<p>92000</p>
+<p>29000&#160;<a class="footnote-backref" href="#fnref:p63-10" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: अष्टादशपुराणदर्पण">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+अष्टादशपुराणदर्पण
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. ब्रह्मपुराण १">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. ब्रह्मपुराण १
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,692 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg484-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. अधि० २ सू० २ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. अधि० २ सू० २
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1934 -Brahmasutra - Shankarbhashya Ratnaprabha Vol 1 Of 2 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+महर्षिश्रीवेद्व्यासप्रणीतं
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्राङ्करभाष्यरत्नमभाभाषानुवादसहित
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीपरमात्मने नमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अ० १ पा० १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अधि० १ सू० १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ब्रह्मस्रत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. अधि० २ सू० २
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. अधि० २ सू० २
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 अधि० २ सू० २
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. अधि० ३ सू० ३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अधि० ४ सू० ४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अधि० ५ सू० ५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अधि० ५ सू० ७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अधि०५ सू० ९
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. अधि० ६ सू० १२
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अधि० ६ सू० १३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. अधि० ६ सू० १५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. अधि०६ सू०१६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अधि०६ सू०१७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. अधि० ६ सू० १८
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अधि० ६ सू०१९
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 अधि० २ सू० २
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: अधि० २ सू० २<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 अधि० २ सू० २<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>जन्माद्यस्य यतः ॥२॥</p>
+<p>पदच्छेद-जन्मादि, अस्य, यतः [ तदृ ब्रह्म ]</p>
+<p>पढार्थोक्ति-अस्य-जगतः, जन्मादि-जन्मस्थितिभङ्गम्,</p>
+<p>यतः-यस्मात्, तद् ब्रह्म ।</p>
+<p>भाषार्थ-इस जगत्की उत्पत्ति, स्थिति और लय जिससे होते हैं, वह ब्रह्म है।</p>
+<p>[ २ जन्माद्यधिकरण ] लक्षणं ब्रह्मणो नास्ति किं वास्ति, नहि विद्यते । जन्मादेरन्यनिष्ठत्वात्सत्यादेश्राप्रसिद्धितः॥ ब्रह्मानिष्ठं कारणत्वं स्यालक्ष्म स्रग्भुजंगवत्। लौकिकान्येव सत्यादीन्यखण्डं लक्षयन्ति हि॥</p>
+<p>[ अधिकरणसार ]</p>
+<p>पूर्वपक्ष--जन्म आदि जगत्के धर्म हैं, ब्रह्मसे उनका क्या सम्वन्ध है और लोक-प्रसिद्ध सत्य आदि भिन्न-भिन्न अर्थोंके वाचक हैं, उनसे भी अखण्ड व्रह्म कैसे सिद्ध हो ? इसलिए ब्रह्मके तटर्स्थ और स्वरूप दोनों लक्ष्ण नहीं वन सकते ।</p>
+<p>(१) यह वाक्य-रेशष है।</p>
+<p>(२) त्वत्तोऽस्य जन्मस्थितिसंयमान् विभो ! वदन्त्यनीहादगुणादविक्रियात् ।</p>
+<p>(भा० १० । ३ । १९)</p>
+<p>( हे सर्वव्यापिन् ! आपको जाननेवाले कहते हैं कि निरीह, निर्गुण तथा निविकार- आपसे ही इस जगत्की उत्पत्ति, पालन और संहार होते हैं।)</p>
+<p>(३) इस अधिकरणका विषय---- 'यतो वा इमांनि भूतानि जायन्ते' इत्यादि वाक्य हैं। पूर्व अधिकरणसे इसकी आक्षेपिकी संगति है।</p>
+<p>(४) ( क ) 'तद्भिन्नत्वे सति तद्वोधकत्वम्' ( उसके स्वरूपसे पृथक् होता हुआ, उसका वोधक )</p>
+<p>(ख) 'यावछक्ष्यकालमनवस्थितत्वे सति व्यावर्तकत्वम्' (जव तक लक्ष्य रहे, तवतक</p>
+<p>न रहता हुआ भी अन्य पदार्थींसे लक्ष्यका भेद करनेवाला।)</p>
+<p>(५) स्वरूपं सद् व्यावर्त्तकम्, यथा पृथिव्याः पृथिवीत्वम् ।</p>
+<p>( स्वरूप होता हुआ अन्य पदार्थों से भेद करनेवाला, जैसे पृथिवीका पृथिवीत्व है । )</p>
+<p>(६) 'सजातीयावेजातीयेभ्यो हि व्यावर्त्तकं लक्षणम्' सजातीयों और विजातीयोंसे लक्ष्यका भेद करनेवाला लक्षण कहलाता है। जैसे ‘गन्थवती पृथिवी’। यहाँ पृथिवीका गन्धवत्त्वलक्षण भूतत्वेन सजातीय जल आदि चारों भूतोंसे पृथ्वीका भेद करता है और विजातीय आत्मा आदिसे भी पृथ्वीका भेद करता है।</p>
+<p>सिद्धान्त-यद्यपि जन्म आदि जगतुके धर्म हैं, तथापि उनका कारण ब्रह्म है। जो सर्प है, वही माला है---इस वाध-समीनाधिकरणसे ब्रह्मका तटस्थ-लक्षण सिद्ध होता है। तथा सत्य, ज्ञान आदि यद्यपि मिन्नार्थक हैं, तो भी उनका पर्यवसान ब्रह्ममें है। इससे स्वरूप-लक्षण सिद्ध है। अर्थात् प्रत्येक्ष आदि प्रमाणोंसे प्रतीयमान इस जगत्का अभिन्न-निमित्तोपादान-कारणे ब्रह्म है ।</p>
+<p>(१) समान-एक है अधिकरण--अर्थरूप आश्रय जिनका ऐसे जो दो शब्द, वे समाना- धिकरण कहलाते हैं। उक्त समानाधिकरण दो प्रकारका होता है.--सुख्यसमानाधिकरण और वाधसमानाधिकरण । एक सत्ता और स्वरूपवाले वास्तवभेदरहित दो अर्थोंके वोधक वाक्यगत दो पदोंका मुख्य समानाधिकरण होता है। जैसे घटाकाश और महाकाशका, कूटस्थ और व्रह्मका। भिन्न सत्तावाले दो पदार्थोंकी एक विभक्तिके वलसे एकताके वोधक वाक्यगत दो पदोंका वाध समानाधिकरण है। जैसे स्थाणु और पुरुषका (स्थाणुरयं नायं पुरुष:), सर्प और मालाका (यो भुजङ्गः सा सक्) तथा वद्ध और जगत्का (यद् जगत्कारणं तद् वह्य)।</p>
+<p>(२) जिस प्रकार एक ही देवदत्तको पुत्र, पौत्र, पितामह, भाई, जामाता, श्वज्ञुर, पति आदि भिन्नार्थक शब्दोंसे पुक्धरनेमें कोई विरोध नहीं है, इसी प्रकार लोकप्रसिद्ध भिन्नार्थक सत्य आदि शब्दोंका अखण्ड-ब्रह्ममें कोई विरोध नहीं है।</p>
+<p>(३) स्मृतिसे भिन्न अवाधित अर्थको विषय करनेवाले ज्ञानको प्रमा कहते हैं।</p>
+<p>प्रमाज्ञानका जो करण है, वह प्रमाण कहलाता है । असाधारण कारणको करण कहते हैं । प्रत्यक्ष प्रमाके असा- धारण कारण नेत्र आदि इन्द्रियाँ हैं। इस रातिसे नेत्र आदि इन्द्रियोंको प्रत्यक्षप्रमाण कहते हैं। प्रमाण पूर्वमामांसा तथा वेदान्तज्ञास्त्रमें छः प्रकारके माने गये हैं। (I) प्रत्यक्ष, (II) अनुसान, (III) उपमान, (VI) शब्द, (V) अर्थापत्ति और (VI) अनुपलव्धि ।</p>
+<p>(४) कारण दो प्रकारके होते हैं---(I)उपादान और (II) निमित्त । जिसका कार्यके स्वरूपमें प्रवेश हो, जिसके विना कार्यको स्थितिका सम्भव ही न हो, ऐसा जो कार्यकी उत्पत्तिमें हेतु, उसे उपादान-कारण कहते हैं। जैसे मृत्तिका घटका, सुवर्ण गहनोंका ज्पादान-कारण है। जिसका कार्यके स्वरूपमें प्रवेश नहीं होता, जो पृथक् स्थित रइकर कार्यकी उत्पत्ति करता है, उसे निमित्त-कारण कहते हैं। जैसे घटके कुलाल, दण्ड, चक्र आदि, गहनोंके सुनार, हथौडी, भट्ठी आदि । जिस कार्यके अभिन्न--- एक ही उपादान और निमित्त-कारण हो, उसे अभिन्न- निमित्तोपादान कहते हैं। जैसे मकड़ी जालेकी, साक्षी चेतन खप्तप्रपञ्चका, जीवात्मा ज्ञान आदि गुणोंका; इसी प्रकार व्रह्म जगत्का अभिन्न-निमित्तोपादान-कारण है । इसमें प्रमाण हैं----</p>
+<p>‘सोऽकामयत वहु स्यां प्रजायेति’ (तै०२।६)</p>
+<p>( उसने इच्छा की, मैं बहुत होऊँ, प्रजारूपमें उत्पन्न होऊँ। )</p>
+<p>'स तपोऽतप्यत, स तपस्तप्त्वा इदं सर्वमसुजत यदिदं किन्ना' (तै० २ । ६ )</p>
+<p>( उसने तप-विचार किया, तप करके जो कुछ यहाँ विद्यमान है, इस सवकी सृष्टि की । )</p>
+<p>‘तदैक्षत वहु स्यां प्रजायेय’ (छा० ६ । २ । ३ )</p>
+<p>( उसने ईक्षण किया कि मैं बहुत होऊँ, प्रजारूपमें उत्पन्न होऊँ। )</p>
+<p>जहा जिज्ञासितव्यभित्युक्तम् । किँछक्षणकं पुनस्तद् ब्रह्म इत्यत आह भगवान् सत्रकारः---'जन्माचस्य यतः' इति ।</p>
+<p>भाष्यका अनुवाद</p>
+<p>प्रथम अधिकरण में कहा है कि व्रह्मकी जिज्ञासा करनी चाहिये। प्रश्न होता हैं कि ब्रह्मका क्या लक्षण है ? इसपर भगवान् सूत्रकार कहते हैं--- ‘जन्माद्यस्य०’</p>
+<p>रत्नप्रभा</p>
+<p>प्रथमसूत्रेण शास्तारम्भमुपपाद्य शास्त्रमारभमाणः पूर्वोत्तराधिकरणयोः सङ्गतिं वक्तुं वृत्तं कीर्तयति——ब्रह्मेति। मुमुक्षुणा ब्रह्मज्ञानाय वैदान्तविचारः कर्तव्य इत्युक्तम्। ब्रह्मणो विचार्यत्वोक्त्या अर्थात् प्रमाणादिविचाराणां प्रतिज्ञातत्वेऽपि ब्रह्मप्रमाणं ब्रह्मयुक्ति- रित्यादिविशिष्टविचाराणां विशेषब्रह्मज्ञानं विना कर्तुमशक्यत्वात् तत्स्वरूपज्ञानाय</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>प्रथम सूत्रसे शास्त्रके आरम्भकी उपपात्ति दिखलाकर शास्त्रका आरम्भ करते हुए भाष्यकार पूर्व और पर अधिकरणकी संगतिको सूचित करनेके लिए पूर्व उक्तका पुनः प्रतिपादन करते हैं---- ‘ब्रह्म’ इत्यादिसे । पहले कहा है—सुमुक्षुओंको ब्रह्मज्ञानके लिए वेदान्त-विचार करना चाहिये । वह्य विचारके योग्य है—इस कथनसे प्रमाण, लक्षण, युक्ति आदि विचारोंकी प्रतिज्ञा यद्यपि हो जाती है, तो भी ब्रह्मप्रमाण, ब्रह्मयुक्ति आदि विशिष्ट विचार, विशेष ब्रह्मज्ञानके विना नहीं हो</p>
+<p>जव ब्रह्माजीने वछडे और ग्वाल-वाल सब चुरा लिये, तव भगवान् श्रीकृष्णने----</p>
+<p>‘ततः कृष्णो मुदं कर्तुं तन्मातृणां च कस्य च । उभयायितमात्मानं चक्रे विश्वक्वदीश्वरः ॥’</p>
+<p>तदनन्तर जगत्के रचयिता कृष्ण भगवान् वछडों और ग्वाल-वालोंकी माताओं और ब्रह्माके सन्तोषके लिए उतने वछडों और ग्वाल-वालोंके रूपमें आप ही हो गये।</p>
+<p>‘यावद्वत्सपवत्सकाल्पकवपुर्यावत्कराङ्घ्रयादिकं यावद्यष्टिविषाणवेणुदलज्ञिग्यावद्विभूषाम्वरम् ।</p>
+<p>यावच्छीलगुणाभिधाकृतिवये। यावदिहारादिकं सर्वं विष्णुमयं गिरोऽङ्गवदजः सर्वस्वरूपो बभौ ॥'</p>
+<p>'वछडे और ग्वाल-वालोंका जैसा छोटा-सा शरीर था, जैसे हाथ-पाँव थे, जैसे उनके लाठी, सींग, वॉसुरी आदि थे, जैसे उनके भूषण-वसन थे, जैसे उनके शील, गुण, नाम, आकृति, अवस्था आदि थे, जैसा उनका आहार-विहार आदि था, ‘यह सारा संसार विष्णुरूप है’ इस वाणोके अनुसार सर्वस्वरूप अज ठीक उसी रूपमें हो गये।'</p>
+<p>स्वयमात्मात्मगोवत्सान् प्रतिवार्यात्मवत्सपैः । क्रींडन्नात्मविहारैश्च सर्वात्मा प्राविश्चद् नजम् ॥</p>
+<p>'सर्वात्मा श्रीकृष्ण आप ही वत्सपालरूपसे वत्सरूप अपनेको घेरकर आप अपने ही साथ विहार करते हुए वजमें प्रविष्ट हुए ।'</p>
+<p>१---सांधक-वाधक ग्रमाणोंके सहकारी तर्क । २--- न्रह्म विचारणीय है, इससे ब्रह्मका सामान्य ज्ञान होता है और ब्रह्म क्या हैं----ऐसा ज्ञान प्राप्त करनेसे ब्रह्मका विरेष ज्ञान होता है।</p>
+<p>रत्नप्रभा आदो लक्षणं वक्तव्यं, तन्न सम्भवति इत्याक्षिप्य सूत्रकृतं पूजयन्नेव लक्षणसूत्रमवता- रयति-किंछिक्षणकभिति। किमाक्षेपे। नाऽस्त्येव लक्षणमित्यर्थः । आक्षेपेणास्योत्था- नात् आक्षेपसङ्गतिः । लक्षणद्योतिवेदान्तानां स्पष्टब्रह्मलिङ्गानां लक्ष्ये ब्रह्मणि समन्व- योक्तेः श्रुतिशास्त्राध्यायपादसङ्गतयः । तथा हि----'यतो वा इमानि भूतानि जायन्ते' इत्यादि वाक्यं विषयः । तत् किं ब्रह्मणो रुक्षणं वक्ति न वेति सन्देहः ?</p>
+<p>तत्र पूर्वपक्षे ब्रह्मस्वरूपासिद्धचा मुक्त्यसिद्धिः फलम्, सिद्धान्ते तत्सिद्धिरितिः भेदः । यद्यपि आक्षेपसङ्गतौ पूर्वाधिकरणफलमेव फलमिति कृत्वा प्रथग् न वक्तव्यम्,</p>
+<p>'आक्षेपे चाऽपवादे च प्राप्त्यां रुक्षणकर्मणि ।</p>
+<p>प्रयोजनं न वक्तव्यं यच्च कृत्वा प्रवर्तते ॥'</p>
+<p>रत्नप्रभाका अनुवाद सकते हैं. इसलिए व्रह्म-खरूपके ज्ञानके लिए पहले व्रह्मका लक्षण कहना चाहिये। परन्तु वह सम्भव नहीं है--ऐसा आक्षेप करके सूत्रकारका आदर करते हुए लक्षणैसूत्रकी अवतरणिका देते हैं---- ‘‘किल्लंक्षणकम्’’ इत्यादिसे । ‘किम्’ पद आक्षेपका वाचक है । तात्पर्य यह कि ब्रह्मका लक्षण नहीं है--इस आक्षेपसे इस अधिकरणका उत्थान होता है, इसलिए पूर्व-अधिकरणसे इसकी आक्षेपसंगति है। स्फुटतया ब्रह्मके अभिज्ञानसे युक्त एवं ब्रह्मके लक्षणका द्योतन करने- वाली आतियोंका लक्ष्यरूप ब्रह्ममें समन्वय किया है, इसलिए सूत्रके साथ आतिसंगति, शास्त्रसंगति, अध्यायसंगति और पादसंगति हैं। यह अधिकरण इस प्रकार है--- 'यतो वा इमानि' इत्यादि वाक्य इस अधिकरणका विषय है। उक्त वाक्य ब्रह्मके लक्षणको कहता है या नहीं, यह सन्देह है। पूर्वपक्षमें व्रह्मस्वरूपके सिद्ध न होनेसे सुक्तिकी असिद्धि फल है। सिद्धान्त- में व्रह्मस्वरूप सिद्ध होता है, अतः मुक्ति-सिद्धि फल है। पूर्वपक्ष और सिद्धान्तमें यह अन्तर है। यद्यपि जहाँ आक्षेप-संगति होती है, वहाँ पूर्व-अधिकरणका फल ही उत्तर-अधिकरणका फल माना जाता है, अतः पृथक् फल कहनेकी आवश्यकता नहीं है; क्योंकि आक्षेपाधिकेरणमें,</p>
+<p>१--जिस स्त्रमें ब्रह्मके रुक्षणका निदेश है अर्थात् दूसरा सूत्र ।</p>
+<p>(२) जहाँ पूर्व अधिकरणके सिद्धान्तपर उत्तर अधिकरणमें आक्षेप करके पूर्वाधिकरणके सिद्धान्तकी ही सिद्धि की जाती है, वहाँ प्रथक फल कहनेकी आवश्यकता नहीं रहती। जैसे कि पूर्व-मीमांसाके प्रथम अध्यायके प्रथम पादके पञ्चम अधिकरणमें सिद्धान्त किया गया है कि ज्ञाव्द और अर्थका सम्बन्ध नित्य है, उसका फल है---वेदमें स्वतःप्रामाण्यकी सिद्धि। वाद षष्ठ अधिकरणमें 'ज्ञव्द निस नहीं है, क्योंकि उसका नाश होना प्रसक्ष देखनेमें आता है' ऐसा आक्षेप करके राव्दकी नित्यता सिद्ध की गई है। यह बात पूर्वाधिकरणसे सिद्ध ही है, क्योंकि ज्ञब्द और अर्थका सम्वन्ध नित्य है ऐसा कहनेसे अर्थात सिद्ध हो गया कि शब्द नित्य है। यदि शब्द अनित्य होता, तो उसका अर्थके साथ सम्बन्ध मो अनित्य ही होता। अतः इस (षष्ठ) अधिकरणका फल भी शब्दनित्यत्वसिद्धि द्वारा वेदमें स्वतःप्रामाण्यसिद्धि करना हो है । इसलिए पृथक् फल कहनेकी आवश्यकता नहीं है।</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>लैक्षणकर्ममें एवं कृत्वाचिन्ताधिकरेंणमें,</p>
+<p>प्राप्तिस्त्रमें. अपवांदाधिकरणमें.</p>
+<p>प्रयोजन</p>
+<p>(१) जहाँ पूर्व अधिकरणके सिद्धान्तका अपवाद उत्तर अधिकरणमें होता है, वहाँ पूर्वाधिकरणके फलसे विपरांत फल अर्थतः सिद्ध होता है, अतः उसे प्रथक् कहनेकी आवश्यकता नहीं रहती । जैसे कि पूर्व-मीमांसाके प्रथम अध्यायके तृतीय पादके प्रथम आधिकरणमें सिद्धान्त किया गया है कि ·‘स्पृतियाँ वेदमूलक होनेके कारण प्रमाण हैं ।’ उसका प्रयोजन है――‘अष्टकाः कर्तव्याः’ इत्यादि स्यृत्युक्त कर्मोंसे भी स्वर्ग आदि फळ होता है ऐसा ज्ञान कराना । वाद द्वितीय अधिकरणमें श्रुतिविरुद्ध स्मृति प्रमाण नहीं है ऐसा स्मृतिप्रामाण्यका अपवाद किया गया है । तो इस (द्वितीय) अधिकरणका फल अर्थतः सिद्ध हो गया कि श्रातिविरुद्ध स्मृतिसे प्रतिपादित कर्मोंका अनुष्ठान करनेसे स्वर्ग आदि फल नहीं होता, अतः पृथक् फल कहनेकी आवश्यकता नहीं है।</p>
+<p>(२) जिस किसी विषयको समझानेके लिए ही जिस प्रकरणका आरम्भ होता है, उस प्रकरणके फलको पृथक् कहनेकी आवरयकता नहीं होती; क्योंकि वही विषय फल हो जाता है। जैसे कि पूर्व-मामांसामें पहले छः अध्यायोंसे उपदेशका विचार करके उत्तर छः अध्यायोंसे अतिदेशका विचार करते हैं । वहाँ सप्तम अध्यायके प्रथमाधिकरणमें विचार किया गया है कि दर्श्वपूर्णमास आदि प्रकरणमें कथित धर्म प्रयाज आदि, सव यागोंके लिए कहे गये हैं अथवा जिन यागोंके प्रकरणमें कथित हैं उन्हीं यागोंके लिए ? यदि सव यागोंके लिए हैं तो सौर्य आदि विक्वतियागोंमें भी उपदेशसे ही प्रयाज आदि अङ्गेंका लाभ होनेसे अतिदेश विचार आरम्भ करना व्यर्थ हो जायगा। यदि जिन यागोंके प्रकरणमें पठित हैं केवल उन्हीं यागोंके लिए हों तो सौर्य आदि विकृति यागोंमें अङ्ग न होनेसे अतिदेशसे प्रयाज आदि अङ्ग प्राप्त हो जायंगे, अतः अतिदेश-विचार आरम्भ करना ठीक है, तो सौर्य आदि यागोंमें अङ्गप्राप्तिके लिए ही अतिदेश विचारका आरम्भ है अतः उनमं अङ्गप्राप्ति ही फल है इसलिए पृथक् फल कहनेकी आवश्यकता नहीं है ।</p>
+<p>(३) प्रसङ्गात् किसी पदार्थका जहाँ लक्षण कहा जाय, वहाँ पृथक् फल कहनेकी आवदयकता नहीं होती । जैसे कि पूर्व-मीमांसाके द्वितीय अध्यायके प्रथम पादके पञ्चम अधिकरणमें मन्त्र विधायक हैं अथवा आभिधायक हैं ? इसका विचार किया गया है । वाद पष्ठाधिकरणमें मन्त्रप्रसङ्गत् मन्त्र लक्षण कहा गया है। इससे केवल लक्ष्यका स्वरूप-ज्ञान होता है, लक्ष्यका ज्ञान तो पहलेसे ही है। अत: पृथक फल कहनेकी आवश्यकता नहीं है।</p>
+<p>(४) किसी असिद्धान्त विषयको कुछ देरके लिए मानकर उसपर जहाँ विचार किया जाता है, उस स्थलमें उस विचारके फलको पृथक् कइनेकी आवश्यकता नहीं होती। जैसे कि पूर्वमीमांसाके ततीय अध्यायके द्वितीय पादके एकादशाधिकरणमें भक्षमन्त्रका विनियोग केवल इन्द्रदेवताक भक्षमें है ? तद्भिन्नदेवताक भक्ष अमन्त्रक होना चाहिए अथवा ऊइ करना चाहिए ? अथवा सर्वत्र उसी मन्त्रको ( विनां ऊइके ) कहना चाहिए ? ऐसा सन्देह करके विचार किया है । इसका सिद्धान्त यद्यपि ‘सर्वत्र एक ही मन्त्र समान है, ऊह आदि नहीं है।’ ऐसा है, तथापि विचारके वीचमें कुछ देरके लिए ‘ऊह करना चाहिए’ इस पक्षको मानकर द्वादरा अधिकरणमें विचार किया है कि यदि ऊह हो तो किस प्रकार करना चाहिए इत्यादि । अतः इस अधिकरणके फलको पृथक् कइनेकी आवश्यकता नहीं है, क्योंकि पूर्वाधिकरणका फल ही इस अधिकरणका भी फल है।</p>
+<p>रत्नप्रभा इति, तथापि स्पष्टार्थमुक्तमिति मन्तव्यम् । यत्र पूर्वाधिकरणसिद्धान्तेन पूर्वपक्षः, तत्र आपवादिकी सङ्गतिः । पाप्तिस्तदर्था चिन्ता । तत्र न वक्तीति प्राप्तम् । जन्मादेर्जगद्धर्मत्वेन ब्रह्मरुक्षणत्वायोगात् । न च जगदुपादनत्वे सति कर्तृत्वं रूक्षणभिति वाच्यम्, कर्तुरुपादानत्वे दृष्टान्ताभावेनाऽनुमानाप्रवृत्तेः न च श्रौतस्य द्रह्मणः श्रुत्यैव ढक्षणसिद्धेः किमनुमानेनेति वाच्यम्, अनुमानस्य श्रुत्यनुम्राहकत्वेन तदभावे तद्विरोधे वा श्रुत्यर्थासिद्धेः । न च जगत्कर्तृत्वसुपा- दानत्वं वा प्रत्येकं रूक्षणमस्तु इति वाच्यम्, कर्तृत्वमात्रस्य उपादानाद् भिन्नस्य ब्रह्मत्वायोगात्</p>
+<p>वस्तुतः परिच्छेदादिति प्राप्ते पुरुषाभ्यूहमात्रस्य</p>
+<p>अनुमानस्य अप्रतिष्ठितस्य अतीन्द्रियार्थे स्वातन्त्र्यायोगात् । अपौरुषेयतया निर्दोषश्रुत्युक्तोभय- कारणत्वस्य सुखादिदृष्टान्तेन सम्भावयितुं ज्ञक्यत्वात् , तदेव लक्षणमिति सिद्धान्त- यति--- 'जन्माद्यस्य यतः' इतीति ।</p>
+<p>रत्नप्रभाका अनुवाद कहनेकी आवश्यकता नहीं है---ऐसा वृद्धेंने कहा है, तो भी यहाँ स्पष्टीकरणार्थ प्रयोजन कहा गया है । जहाँ पूर्व-अधिकरणके सिद्धान्तपर उत्तर-अधिकरणमें पूर्वपक्ष होता है, वहाँ अपवादसंगति होती है। जहाँ उसका विचार होता है, उसे प्राप्ति कहते हैं। पूर्वेक्त सन्देह होने पर उक्त दाक्य ब्रह्मका लक्षण नहीं कहता है ऐसा पूर्वपक्ष प्राप्त होता है; क्योंकि जन्म आदि जगत्के धर्म होनेसे ब्रह्मके लक्षण नहीं हो सकते, कारण कि अनित्य वस्तु नित्य वस्तुका लक्षण नहीं हो सकती। व्रह्म जगत्का उपादान होता हुआ कर्ता है----यह लक्षण भी नहीं हो सकता, कारण कि कर्ता उपादान हो ऐसा कोई दष्टान्त नहीं है, अतः अनुसानकी प्रवृत्ति ही नहीं होगी। श्रुतिसे ही श्रुतिप्रतिपादित ब्रह्मके लक्षणकी सिद्धि हो जायगी, अनुमानका क्या प्रयोजन ? ऐसा भी नहीं कहना चाहिये. क्योंकि अनुमान श्रुतिका सहायक है, इसलिए अनुमानके अभावमें अथवा विरोधमें श्रतिके अर्थकी सिद्धि नहीं होगी। 'जगतका कर्ता ब्रह्म है' या 'जगतका उपादान ब्रह्म है' ऐसा ब्रह्मका प्रत्येक लक्षण है, यह भी नहीं कहा जा सकता; क्योंकि उपादानसे भिज कर्तामात्र ब्रह्म नहीं हो सकता । इत्यादि पूर्वण्क्ष होनेपर सिद्धान्ती कहता है---पुरुषके तर्कमात्रपर निर्भर अत एव अप्रतिष्ठित अनुसान अतीन्द्रिय पदार्थकी सिद्धि करनेमें स्वतन्त्र नहीं हो सकता, इसलिए अपौरुषेय होनेके कारण निर्दुष्ट श्रुति द्वारा उक्त जगत्के प्रति ब्रह्मकी उपादान-कारणता तथा निभित्त-कारणता सुखादिके दृष्टान्तसे मान लेना ठीक है। अर्थात् जैसे तार्किक आत्माको सुखका उपादान और निमित्त दोनों कारण मानते हैं, उसी प्रकार ब्रह्म भी जगत्का उपादान और निमित्त-कारण दोनों हो सकता है। वही ब्रह्मका लक्षण है “जन्मायस्य” से ऐसा सिद्धान्त करते हैं।</p>
+<p>भाष्य</p>
+<p>जन्मउत्पत्तिः आदिरस्येति तद्गुसंविज्ञानो बहुव्रीहिः। जन्मस्थितियङ्गं</p>
+<p>भाष्यका अनुवाद</p>
+<p>जन्म अर्थात उत्पत्ति है आदिमें जिनके, वे जन्म आदि, यह तदुगुण- संविज्ञाने बहुवीहि है। इस समासका अर्थ है-जन्म, स्थिति और नाश।</p>
+<p>रत्नप्रसा</p>
+<p>यद्यपि 'जगज्जन्मस्थितिलयकारणत्वम्' लक्षणं प्रतिपाद्यते, तथाप्यमे</p>
+<p>अत्र</p>
+<p>प्रतिज्ञादृष्टान्तानुरोधात्’ (ब्र० सू० १ । ४ । २३ ) इलाधिकरणे ‘प्रकृतिश्च तत्कारणत्वं न कर्तृत्वमात्रं किन्तु कर्तृत्वोपादनत्वोभयरूपमिति वक्ष्यमाणं सिद्ध- वत्कृत्य उभयकारणत्वं लक्षणमित्युच्यते इति न पैानरुक्त्यम् । ननु जिज्ञास्यनि- र्गुणब्रह्मणः कारणत्वं कथं लक्षणम् इति चेद्, उच्यते-यथा रजतं शुक्तेर्लक्षणं यद्रजतं सा शुक्तिरिति, तथा यद् जगत्कारणम् तद् ब्रह्मेति कल्पितं कारणत्वं तटस्थं सदेव ब्रह्मणो लक्षणमित्यनवद्यम् । सूत्रं व्याचष्टे--जन्झेत्यादिना । बहुत्रीहै।</p>
+<p>रलप्रभाका अनुवाद</p>
+<p>यहाँ यद्यपि जगत्के जन्म, स्थिति और लयका कारण ब्रह्म है, इस प्रकार ब्रह्मका लक्षण कहा गया है. तो भी आगे चलकर 'प्रकृतिश्व' इस अधिकरणमें व्रह्म जगतका केवल निमित्त- कारण ही नहीं है, किन्तु निमित्त और उपादान दोनों कारण है ऐसा कहा जायगा।</p>
+<p>इसको सिद्धवर्त् मानकर कहते हैं----उभयै-कारणत्व ब्रह्मका लक्षण है, इसलिए पुनरुक्ति-दोष नहीं है। यदि यहाँ कोई ऐसी रांका करे कि जिज्ञास्य, निर्गुण ब्रह्मका जगत्कारणत्व लक्षण कैसे हो सकता है, तो इस शंकाका निरास इस प्रकार किया जाता है-जो चाँदी है, वही सीप है, इस प्रकार जैसे चाँदी सीपका लक्षण है, इसी प्रकार जो जगत्का कारण है, वह वह्य है---ऐसा कल्पित जगत्कारणत्व तटस्थं होकर ही ब्रह्मका लक्षण होता है, इसलिए दोष नहीं है। भाष्यकार</p>
+<p>१---इसका अर्थ व्याख्यामें समझाया है----'लम्वकर्णमानय' (लम्वे कानवालेको लाओ) यहाँ पर 'लम्बकर्ण' में तद्गुणसंविज्ञान वहुनीहि है; क्योंकि लम्बकर्ण (गदहे) के साथ उसके कान भी आ जायँगे। 'दृष्टसागरमानय' (जिसने सागर देखा है, उसे लाओ) 'चित्रगुमानय' (चितकवरी गायवालेको लाओ) इसमें सागर या चित्रगायें मनुष्यके साथ नहीं आयेंगी। इसलिए यह अतद्गुणसंविज्ञान वहुवीहि है।</p>
+<p>(२) सिद्ध हुआ-जैसा, सिद्धकी तरह। (३) जगत्का उपादान और निमित्त-कारण। (४) जाननेकी इच्छाका विषय।</p>
+<p>(५) लक्षण दो प्रकारके होते हैं---(I) तटस्थ और (II) स्वरूप। जो धर्म कभी<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">1</a></sup></p>
+<p>भाष्य समासार्थः। जन्मनश्च आदित्वं श्रुतिनिर्देशापेक्षं वस्तुवृत्तापेक्षश्च। श्रुति-</p>
+<p>भाष्यका अनुवाद श्रुतिनिर्देश और वस्तुस्थिति की अपेक्षा जन्मका पहले उपादान किया है।</p>
+<p>रत्नप्रभा पदार्थाः सर्वे वाक्यार्थस्य अन्यपदार्थस्य विशेषणानि । यथा चित्रगोर्देवदत्तस्य चित्रा गावः, तद्वदत्राऽपि जन्मादीति नपुंसकैकवचनचोतितस्य समाहारस्य जन्मस्थितिभङ्गस्य जन्म विशेषणम् । तथा च जन्मनः समासार्थेकदेशस्य गुणत्वेन संविज्ञानं यस्मिन् बहुवीहौ स तद्गुणसंविज्ञान इत्यर्थः । तत्र यद् जन्मकारणम्, तद् ब्रह्म इति ब्रह्मत्वविधानमयुक्तम्, स्थितिलयकारणाद् भिन्नत्वेन ज्ञाते ब्रह्मत्वस्य ज्ञातुमशक्यत्वात् । अतो जन्मस्थितिभङ्गेर्निरूपितानि त्रीणि कारणत्वानि मिलि- तान्येव लक्षणमिति मत्वा सूत्रे समाहारो चोतित इति ध्येयम्। ननु आदित्वं जन्मनः कथं ज्ञातव्यं संसारस्याऽनादित्वात् इत्यत आह—जन्मनश्चेति । मूलश्रुत्या वस्तुगत्या च आदित्वं ज्ञात्वा तद्रपेक्ष्य सूत्रक्वता जन्मन आदित्वमुक्तमित्यर्थः ।</p>
+<p>रत्नप्रभाका अनुवाद सूत्र का व्याख्यान करते हैं----‘‘जन्म’’ इल्पादिसे । बहुत्रीहि-समासमें सब पदार्थ वाक्यार्थ- भूत अन्य पदार्थके विशेषण होते हैं। जैसे 'चित्रगुर्देवदत्तः' ( चितकवरी गायवाला देवदत्त ) इसमें चितकवरी गाय देवदत्तके विशेषण हैं, वैसे ‘जन्मादि’ में नपुंसक एकवचन- से चोतित जन्म-स्थिति-भङ्गरूप ससुदाय का जन्म विरोषण है। इस प्रकार वहुत्रीहि-समास- के अर्थके एक देश-भाग जन्मका वहुवाहिमें विशेषणरूपसे संविज्ञान होता है, अतः यह तद्गुण-संविज्ञान बहुत्रीहि है। जन्सादिसूत्रमें जो जन्मका कारण है, वह व्रह्म है--- ऐसा व्रह्मत्वका विधान करना उचित नहीं है, क्योंकि स्थिति-कारण तथा लयकारणसे जन्म कारणकी प्रथकृत्वेन प्रतीति होने पर अद्वितीय व्रह्मका ज्ञान नहीं हो सकेगा। इसलिए जन्म, स्थिति और लयसे निरूपित तीनों कारण मिलकर ही ब्रह्मके लक्षण हैं---ऐसा विचार कर सूत्रमें जन्मादि पदसे ‘जन्मस्थितिभङ्गम्’ समुदायको सूचित किया है। यदि कोई रांका करे कि संसार अनांदि है, अतः जन्मकी आदिताकी प्रतीति कैसे की जाय ? इसके उत्तरसें कहते हैं---‘‘जन्मनश्च’’ इत्यादि । तात्पर्य यह है कि मूल श्रुति एवं वस्तुस्थिति से जन्मकी आदिताको जानकर उसीके अनुरोधते सूत्रकारने जन्मका प्राथम्येन निर्देश किया है।</p>
+<p>१---वहुव्रीहि-समासमें समस्त पदार्थ अन्य पदार्थके विशेषण होते हैं और गौण होते हैं। जो अन्य पदार्थ विशेष्य होता है वही वाक्यार्थमें प्रधान रहता है। जैसे ‘पीताम्वरो हरि:।’ यहाँ 'पीताम्वरः' विश्रेषण है और 'हरिः' विशेष्य और वही प्रधान है, पीताम्वर गौण है।</p>
+<p>भाष्य निर्देशस्तावत्—‘यतो वा इसानि अतानि जायन्ते’ (तै०३।१) इत्यस्मिन् वाक्ये जन्मस्थितिप्रलयानां ऋमदर्भनात्। वस्तुवृत्तमपि, जन्मना लब्धसत्ताकस्य धर्मिणः स्थितिप्रलयसम्भवात् ।</p>
+<p>अस्येति प्रत्यक्षादिसनिधापितस्य धर्मिण इद्मा निर्देशः । षष्ठी जन्मादिधर्मसम्बन्धार्था । यत इति कारणनिर्देशः । अस्य जगतो नाम-</p>
+<p>भाष्यका अनुवाद श्रुतिनिर्देश है-‘यतो वा इमानि भूतानि जायन्ते’ इस वाक्यमें जन्म, स्थिति और लयका ऋमशः दर्शन होता है। वस्तु-स्थिति भी ऐसी ही है, क्योंकि जन्म- से सत्ताको प्राप्त हुए धर्मीकी स्थिति और लयका होना सम्भव है।</p>
+<p>'अस्य' इसमें प्रसक्ष, अनुमान आदिसे संवेदित धर्मी ( जगत्-वियत् आदि ) का 'इदम्' शब्दसे निर्देश है। षष्ठी विभक्ति जन्म आदि धर्मसे धर्मीके सम्बन्धका द्योतन करती है। 'यतः' से कारणका निर्देश है। नास-रूपसे</p>
+<p>रत्नप्रभा इद्मः प्रत्यक्षार्थमात्रवाचित्वमाशङ्कय उपस्थितसर्वकार्यवाचित्वमाह-अस्येतीति। वियदादिजगतो नित्यत्वात् न जन्मादिसम्बन्ध इत्यत आह-षष्ठीति । वियदादिभूतानां जन्मादिसम्बन्धो वक्ष्यते इति भावः । ननु जगतो जन्मादेर्वा ब्रह्मसम्बन्धाभावात् न लक्षणत्वमित्याराङ्कच तत्कारणत्वं लक्षणमिति पञ्चम्यर्थमाह---- यत इतीति । यच्छ- ब्देन सत्यं ज्ञानमनन्तमानन्दरूपं वस्तूच्यते । 'आनन्दाद्धेचव' (तै० आ० २।६।१) इति निर्णातत्वात्, तथा च स्वरूपलक्षणसिद्धिरिति मन्तव्यस् । पदार्थमुक्त्वा पूर्व-</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>‘इदम्’ पद केवल प्रसक्ष अर्थका ही वोधक है, ऐसी आशङ्घा कर ‘‘अस्य’’ आदिसे भाष्यकारने कहा है----उक्त पद केवल प्रत्यक्षका ही वाचक नहीं है। किन्तु उपस्थित सव कार्योंका वाचक है। आकाश आंदि जगत् निख है, अतः उसमें जन्म आदिका सम्वन्ध नहीं हो सकता, इस शङ्कापर भाष्यकार कहते हैं---‘‘षष्ठी’’ इलादि । अर्थात आकाश आदि महाभूतोंका जन्म आदि धर्मोंसे सम्बन्ध है, यह आगे चलकर कहेंगे। जगत् और जन्म आदिका ब्रह्मके साथ सम्बन्ध न होनेसे वह ब्रह्मका लक्षण नहीं हो सकता—ऐसी शङ्का होनेपर ब्रह्मका लक्षण जगजन्मादिकारणत्व है, यह दिखलानेके लिए ‘‘यतः’’ इत्यादिसे<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">2</a></sup></p>
+<p>साज्य रूपाभ्यां व्याकृतस्य अनेककर्तृभोक्तृ संयुक्तस्य प्रतिनियतदेशकालनिमित्त-</p>
+<p>भाष्यका अनुवाद प्रकट हुआ, अनेक कर्ता-भोक्तासे संयुक्त जिस क्रिया और फलके देश, काल</p>
+<p>रलप्रभा सूत्रस्यब्रह्मपदानुषङ्गेण तच्छब्दाध्याहारेण च सूत्रवाक्यार्थमाह----अस्येत्यादिना । कारणस्य सर्वज्ञत्वादिसम्भावनार्थानि जगतो विशेषणानि यथा कुम्भकारः प्रथमं कुम्भशब्दामेदेन विकल्पितं पृथुबुध्नोदराकारस्वरूपं बुद्धावालिख्य तदात्मना कुम्भं करोति इत्यनमीयते इति मत्वाऽऽह---नामरूपाभ्यामिति । इत्थम्भावे तृतीया । आद्यकार्यं चेतनजन्यम्, कार्यत्वात्, कुम्भवदिति प्रधानशून्ययोर्निरासः । हिरण्य- गर्भादजीवजन्यत्वं निरस्यति-अनेकेति ।</p>
+<p>आद्धवैश्वानरेष्ट्रचादौ पितापुत्रयोः कर्तृभोक्त्वोर्भेदात् पृथगुक्तिः ‘यो ब्रह्माणं विद्धाति पूर्वम्' ( इवे० ६।१८ ) 'सर्व एत आत्मनो व्युचरन्ति' इति श्रुत्या स्थूलसूक्ष्मदेहोपाधिद्वारा जीवानां कार्यत्वेन जगन्मध्यपातित्वात् जगत्कारणत्वम् इत्यर्थः । कारणस्य सर्वज्ञत्वं सम्भावयति - प्रतिनियतेति । प्रतिनियतानि ------------------------------------</p>
+<p>रत्नप्रभाका अनुवाद हैं। जगत्के विशेषण, हेतुभूत व्रह्ममें सर्वज्ञत्व आदि धर्म दिखलानेके लिए हैं। जैसे कुम्हार शब्द और अर्थका अमेद होनेसे विकल्पित गोल पेट आदि आकारवाले घटका वुद्धिमें विचार करके कल्पित घटके तादात्म्यसे घटको बाहर प्रकट करता है, उसी प्रकार परमकारण ब्रह्म भी अपनेमें प्रसक्ष किये हुए जगत्को नाम-रूपसे प्रकट करता है, यह अनुमान होता है---- ऐसा मनमें विचारकर कहते हैं---- "नामरूपाभ्याम्" इत्यादि । यहाँपर तृतीया इत्थम्भावैमें है । आदि कार्य चेतनजन्य है, कार्य होनेसे, घटके समान, इस अनुमानसे प्रधान, झून्य आदिमें जगतको कारणताका निरास हो गया। हिरण्यगर्भ आदि जीव जगतको उत्पन्न करते होंगे. इस शङ्काको दूर करनेके लिए कहते हैं--- "अनेक" इत्यादि ।</p>
+<p>श्राद्धमें पुत्र कर्ता है और पिता भोक्ता है। वैश्वानरेष्टिमें पिता कर्ता है और पुत्र भोक्ता है। इसलिए जो कर्ता है, वहीं भोक्ता है--ऐसा नियम नहीं है। इसी बातको स्पष्ट करनेके लिए कर्ता और भोक्ता दो पदोंका प्रथक्-प्रथक् उपादान किया है। ‘यो ब्रह्माणम्’ ‘सर्व एते’ इन श्रुतियोंसे स्थूल एवं सूक्ष्म देहरूप उपाधिद्वारा जीव कार्य हैं, इसलिए वे भी जगत् (कार्य) के अन्तर्गत ही हैं, जगत्के कारण नहीं हैं। कारणमें सर्वज्ञता दिखानेके लिए कहते हैं---- ‘‘प्रतिनियत’’ इलादि । कर्मसे प्राप्त होनेवाले सभी फलोंका देश, काल और निमित्त व्यवस्थित</p>
+<p>१---अमेदमें।</p>
+<p>साज्य कियाफलाश्रयस्य मनसा अपि अचिन्त्यरचनारूपस जन्मस्थितिभङ्गं यतः सर्वज्ञात सर्वशक्तेः कारणाद् भवति, तद् जह्य इति वाक्यशेषः । अन्ये-</p>
+<p>भाष्यका अनुवाद और निमित्त नियमित--व्यवस्थित हैं, उसका आश्रय-आधार, मनसे भी .जिसकी रचनाके खरूपका विचार नहीं हो सकता ऐसे जगत्की उत्पत्ति, स्थिति और नाज जिस सर्वज्ञ, सर्वज्ञक्तिमान् कारणसे होते हैं, 'वह ब्रह्म है'---</p>
+<p>रत्नप्रभा व्यवस्थितानि देशकालनिमित्तानि येषां क्रियाफलानां तदाश्रयस्येत्यर्थः । स्वर्गस्य कियाफलस्य मेरुप्रष्ठं देशः, देहपातादूर्धं कालः, उत्तरायणमरणादिनिमित्तं प्रति- नियतम् । एवं राजसेवाफल्ज्यामादेर्देशादिव्यवस्था ज्ञेया । तथा च----यथा सेवा- फलं देशाद्यभिज्ञदातृकम्, तथा कर्मफल्म्, फलत्वादिति सर्वज्ञत्वसिद्धिरिति भावः । सर्वशक्तित्वं सम्भावयति---सनसाऽपीति । ननु अन्येऽपि वृद्धिपरि- णामादयो भावविकाराः सन्तीति किमिति जन्मादीत्यादिपदेन न गृह्यन्ते । तत्राह- अन्येषामिति । वृद्धिपरिणामयोर्जन्मनि, अपक्षयस्य नारोऽन्तर्भाव इति भावः । ननु ‘देहो जायते-अस्ति-वर्द्धते-विपरिणमते-अपक्षीयते-नज्ञ्यति’ (नि०नि०१।१।१)</p>
+<p>रत्नप्रभाका अनुवाद हैं, यह जगत् उन्हीं कर्मफलेंका आधार है। जैसे स्वर्गरूप कियी-फलके लिए सेरुपृष्ठ--- देश, देहपातके अनन्तर---काल, उत्तरायण मरण आदि निमित्त प्रतिनियत हैं । इससे सिद्ध हुआ कि स्वर्गसुख नियत देश, नियत काल और नियत निमित्तसे ही मिलता है। इसी प्रकार राजाकी सेवाके फलस्वरूप ग्राम आदिकी व्यवस्था जाननी चाहिये। अर्थात राजसेवाके नियत हैं। आशय यह है कि जैसे सेवा-फल प्राम आदि देश, काल आदिको जाननेवालेसे प्राप्त होता है, वैसे ही कर्मफल भी उसको जाननेवाले चेतनसे प्राप्त होता है, क्योंकि फलत्व दोनोंमें समान है, इस अनुमानसे ब्रह्ममें सर्वज्ञत्वकी सिद्धि होती है। ‘‘मनसाऽपि’’ इत्यादि अन्थसे ब्रह्ममें सर्व-शक्तिमत्ताकी सम्भावना करते हैं ।</p>
+<p>यहाँपर राङ्का होती है कि वृद्धि, परिणाम, अपक्षयरूप अन्य विकार भी तो हैं, उनका ‘जन्मादि’ में विद्यमान ‘आदि’ पदसे ग्रहण क्यों नहीं किया गया ? इसपर कहते हैं--- ‘अन्येषाम्’ इत्यादि । [ वृद्धि--अवयवोंका बढ़ना है, अतः वह उत्पत्तिरूप ही है । परिणाम भी अवस्थान्तर होनेसे उत्पत्तिरूप ही है। अपक्षय है अवयवोंका घटना, इसलिये नाज्ञरूप है।] तात्पर्य यह है कि-वृद्धि और परिणामका जन्ममें और अपक्षयका नाज्ञमें अन्तर्भाव</p>
+<p>१----याग आदि।</p>
+<p>साब्य पामपि भावविकाराणां त्रिष्वेवाऽन्तर्भाव इति जन्मस्थितिनाञानासिह</p>
+<p>यास्कपरिपठितानां तु ‘जायते अस्ति’ इत्यादीनां ग्रहणमु । ग्रहणे तेषां जगतः स्थितिकाले सम्भाव्यमानत्वाद् मूलकाराणाद्</p>
+<p>गृहीताः स्युरित्याश्रङ्कचेत, उत्पत्तिस्थितिनाशा जगतो</p>
+<p>तन्मा</p>
+<p>भाष्यका अनुवाद यह वाक्य-रोप है। अन्य भाव-विकारोंका भी इन तीनोंमें ही अन्तर्भाव है, इसलिए जन्म, स्थिति और नाज़का यहाँ प्रहण किया है। यास्कमुनिसे पठित ‘जायते, अस्ति,’ इत्यादि छः भाव-विकारोंका यदि महण किया जाय, तो जगत्के स्थितिकालमें उनकी सम्भावना होनेसे सूल-कारणसे जगत्की उत्पत्ति, स्थिति और लयका ग्रहण नहीं होगा-ऐसी कोई राङ्का करेगा। यह राङ्का कोई न करे, इसलिए जिस नहासे इस जगत्की जो उत्पत्ति, उसीमें जो स्थिति और उसीमें जो लय अतिमें कहे गये, वे ही जन्म, स्थिति और लय यहाँ गृहीत होते हैं।</p>
+<p>रत्नप्रभा इति यास्कमुनिवाक्यमेतत्त्तूत्रमूलं किं न स्यात् ? अत आह-यास्केति । यास्कमुनिः किल महाभूतानामुत्पन्नानां स्थितिकाले भौतिकेषु प्रत्यक्षेण जन्मादिषट्क- मुपरुभ्य निरुक्तवाक्यं चकार, तन्मूलीकृत्य जन्मादिषट्ककारणत्वं लक्षणं सूत्रार्थ इति अहणे सूत्रक्वता ब्रह्मलक्षणं न संगृहीतम्, किन्तु महाभूतानां रूक्षणमुक्तमिति शङ्का स्यात्, सा मा भूदिति ये श्रुत्युक्ता जन्मादयस्त एव गृद्यन्ते इत्यर्थः । यदि निरुक्तस्याऽपि श्रुतिर्मूलमिति महाभूतजन्मादिकमर्थः, तर्हि सा श्रुतिरेव सूत्रस्य मूळमस्त, किमन्तर्गडुना निरुक्तेनेति भावः । यदि-जगतो ब्रह्मातिरिक्तं कारणं</p>
+<p>रत्नप्रभाका अनुवाद है। ‘शरीर पैदा होता है, विद्यमान है, बढ़ता है, अवस्थान्तरको प्राप्त होता है, क्षीण होता है, नष्ट होता है' यह यास्कमुनिका वाक्य ही इस सूत्रका मूल क्यों नहीं माना जाय ? इस शङ्काको दूर करनेके लिए कहते हैं---- "यास्क" इत्यादि । अर्थात् उत्पन्न हुए महाभूतोंके स्थिति- कालमें प्रत्यक्ष-प्रमाणसे भौतिक पदार्थोंमें जन्म आदि छः विकारोंके। देखकर यास्कमुनिने उपर्युक्त निरुक्तवाक्यकी रचना की है। इस वाक्यको जन्मादि सूत्रका मूल मानकर जन्मादि- षट्ककारणत्व ब्रह्मका लक्षण है---ऐसा सूत्रार्थ माननेपर सूत्रकारने ब्रह्मके लक्षणका संग्रह नहीं किया, किन्तु महाभूतोंके लक्षणका कथन किया, यह राङ्गा होगी, वह न हो, इसलिए कहा--जो श्रुतिमें उक्त जन्मादि हैं, उन्हींका यहाँ प्रहण किया गया है। यदि कहिये कि पूर्वेक निरुक्त-वाक्यका मूल भी श्रुति हो है, इसलिये सहाभूतोंके जन्म आदिका कारण ब्रह्म है--- ऐसा अर्थ है, तो वह श्रुति ही सूत्रका मूल क्यों न मानी जाय ? व्यर्थ निरुक्तको मूल</p>
+<p>साष्य श्रङ्गीति योत्पत्तिर्वेद्यणस्तत्रैव स्थितिः प्रलयश्र त एव</p>
+<p>गृह्यन्ते । न यथोक्तविशेषणस्य जगतो यथोक्तविशेषणमीश्वरं प्रकृत्वा अन्यतः प्रधानादचेतनादणुभ्योऽमावात् संसारिणो वा उत्पत्त्यादि सम्भावचितुं शक्यस्। न च स्वभावतः, विशिष्टदेशकालनिमित्तानासिहोपादानातः।</p>
+<p>भाष्यका अनुवाद पूर्वोक्त विशेषणोंसे युक्त जगतुकी उक्त विशेषण-विशिष्ट ईश्वरके सिवा अन्यसे---अचेतन प्रधानसे, अचेतन परमाणुओंसे, अभाव (शून्य) से, अथवा संसारी ( हिरण्यगर्भ ) से, उत्पत्ति आदिकी सम्भावना नहीं की जा सकती। इसी प्रकार स्वभावसे भी जगत्की उत्पत्ति नहीं हो सकती, क्योंकि यहाँ कार्यार्थी पुरुषों द्वारा विरोष देश, काल और निसित्तका प्रहण किया जाता है।</p>
+<p>रत्नप्रभा स्यात्, तदा ब्रह्मलक्षणस्य तत्राऽतिव्याप्त्यादिदोषः स्यात्, अतरतन्तिरासाय लक्षण. सूत्रेण ब्रह्म विना जगज्जन्मादिकं न सम्भवति, कारणान्तरासम्भवादिति युक्तिः सूत्रिता । सा तर्कपादे ( २।२ ) विस्तरेण वक्ष्यते । अधुना सङ्क्षेपेण तां दर्श- यति--- न यथोक्तेत्यादिना । नामरूपाभ्यां व्याकृतस्येत्यादीनां चतुर्णं जगद्वि- शेषणानां व्याख्यानावसरे प्रधानशून्ययोः संसारिणश्च निरासो दर्शितः । परमाणू- नामचेतनानां स्वतः प्रवृत्त्ययोगाद् जीवादन्यस्य ज्ञानशून्यत्वनियमेनाऽनुमानात् सर्वज्ञेश्वरासिद्धौ तेषां प्रेरकाभावाद् जगदारम्भकत्वासम्भव इति भावः । स्वभावा- देव विचित्रं जगदिति लोकायतः । तं प्रत्याह---न चेति । जगत उत्पत्त्यादि</p>
+<p>रत्नप्रभाका अनुवाद माननेका क्या प्रयोजन है ? यदि जगतका ब्रह्मसे अतिरिक्त कोई अन्य कारण होता तो ब्रह्मके लक्षणकी उसमें अतिव्याप्ति होती, अतः अतिव्याप्ति आदि दोष दूर करनेके लिए लक्षणसूत्रसे युक्ति दिखलायी है कि ब्रह्मके विना जगत्के जन्म आदि नहीं हो सकते; क्योंकि अन्य कारण सम्भव नहीं हैं। इस सूत्रमें संक्षेपसे कही गयी इस युक्तिका तर्कपादमें विस्तारसे स्पष्टीकरण किया जायगा । इस समय "न यथोक्त" इत्यादिसे संक्षेपमें उस युक्तिको दिखलाते हैं। 'नामरूपाभ्यां व्याकृतस्य' आदि जगत्के चार विशेषणोंका व्याख्यान करते समय प्रधान, शून्य और संसारी ( हिरण्यगर्भ आदि जीव ) जगत्की उत्पत्ति आदिके कारण नहीं हो सकते-यह दिखलाया है। परमाणु अचेतन हैं, अतः उनमें स्वतः प्रवृत्ति नहीं हो सकती । जीवसे अन्य सभी ज्ञानशून्य हैं, इस नियमसे अनुमानद्वारा सर्वज्ञ ईश्वरकी असिद्धि होनेपर परमाणुओंकी प्रेरणा करने- वालेके अभावसे परमाण जगतूके आरम्भक नहीं हो सकते । चार्वाक कहते हैं--स्वभावसे ही विचित्र जगत्की उत्पत्ति होती है। उनके प्रति कहते हैं-''न च'' इत्यादि अर्थात Older &amp;</p>
+<p>साब्य एतदेवाऽनुमानं संसारिव्यतिरिक्तेश्वरास्तित्वादिसाधनं मन्यन्ते ईश्वरकार-)</p>
+<p>भाष्यका अनुवाद ईश्वरको जगत्का कारण माननेवाले ( नैयायिक ) इसी अनुमानको संसारी ( जीव ) से पृथक् ईश्वरकी सत्ता है इसका साधन मानते हैं। तो इस जन्मादि-</p>
+<p>रत्नमभा</p>
+<p>किं स्वयमेव स्वस्य हैतुरिति स्वभावः, उत सम्भावयितुं न शक्यमित्यन्वयः । कारणानपेक्षत्वम् ? नाऽऽद्यः, आत्माश्रयात् । न द्वितीयः, इत्याह-विशिष्टेति । विशिष्टानि असाधारणानि देशकालनिभित्तानि तेषां कार्यार्थिभिरुपादीयमानत्वात् कार्यस्य कारणानपेक्षत्वं न युक्तमित्यर्थः । अनपेक्षत्वे धान्यार्थिनां भूविदेषि वर्षा- दिकाले बीजादिनिमित्ते च प्रवृत्तिर्न स्यादिति भावः । पूर्वेाक्तसर्वज्ञत्वादिविशेषणकम् ईश्वरं मुक्त्वा जगत उत्पत्त्यादिकं न सम्भवतीति भाष्येण कर्तारं विना कार्यं नास्तीति व्यतिरेक उक्तः । तेन यत् कार्थं, तत्सकर्तृकमिति व्याप्तिज्ञीयते । एवदेव व्याप्तिज्ञानं जगति पक्षे कतीरं साधयत् सर्वज्ञेश्वरं साधयति, किं श्रुत्येति तार्कि- काणां आन्तिमुपन्यस्यति-एतदेवेति । एतदेव-अनुमानमेव साधनं न श्रुतिः इति मन्यन्ते इति योजना । अथवा, एतद् व्याप्तिज्ञानसेव श्रुत्यनुमाहकयुक्तिमात्रत्वेन</p>
+<p>रत्नप्रभाका अनुवाद स्वभावसे जगत्की उत्पत्ति आदिकी सम्भावना नहीं की जा सकती है। स्वभावका क्या अर्थ है ? क्या जो आप ही अपना कारण हो वह स्वभाव है ? अथवा कारणकी अपेक्षाके अमावका नाम खभाव है ? इन दो पक्षोंमें प्रथम पक्ष नहीं वन सकता,</p>
+<p>क्योंकि अपनी उत्पत्तिमें अपनी अपेक्षा होनेके कारण आत्माश्रयदोष होगा। द्वितीय पक्ष भी नहीं बनता है---- यह दिखलानेके लिए कहते हैं---- ‘‘विशिष्ट’’ इलादि । अर्थात् कार्यार्था पुरुष अपने कार्यके लिए असाधारण देश, काल और निमित्तकी अपेक्षा करता है, इसलिए कार्यको कारणको अपेक्षा नहीं है--ऐसा नहीं कह सकते । यदि कार्यको कारणको अपेक्षा नहीं होती, तो धान्यार्थी पुरुष विशिष्ट ( उपजाऊ ) भूमि, विशिष्टकाल ( वर्षाकाल ), विशिष्ट निमित्त अर्थात् वीजके सम्पादनमें प्रवृत्त न होता । 🕻 पूर्वोक्त सर्वज्ञत्वादिविशिष्ट ईश्वरको छोड्कर जगत्के जन्म आदि नहीं हो सकते--इस भाष्येसे कर्ताके विना कार्य नहीं हो सकता, यह व्यतिरेक कहा गया है। इससे जो कार्य है उसका कोई-न-कोई कर्ता होता है, इस व्याप्तिकी प्रतीति होती है। यह व्याप्तिज्ञानात्मक अनुमान ही जगत्रूप पक्षमें कर्ताकी सिद्धि करता हुआ सर्वज्ञ ईश्वरकी सिद्धि करता है, श्रुतिका क्या प्रयोजन है ? ऐसी तार्किकोंकी झान्तिका उपन्यास "एतदेव" इत्यादिसे करते हैं। वे इसी अनुमानको साधन मानते हैं, श्रुतिको साधन नहीं मानते, ऐसी योजना करनी चाहिये । अथवा जिस व्याप्तिज्ञानको हम ( वेदान्ती ) श्रृत्यनुम्रा-</p>
+<p>रलप्रभा अस्मत्सम्मतं सद्नुमानं स्वतन्त्रमिति मन्यन्ते इत्यर्थः । सर्वज्ञत्वम् आदिशब्दार्थः। यद्वा, व्याप्तिज्ञानसहकृतमेतत् लक्षणमेवाऽनुमानं स्वतन्त्रं सन्यन्ते इत्यर्थः । तत्राऽयं विभागः---व्याप्तिज्ञानाद् जगतः कर्ताऽस्ति इति अस्तित्वसिद्धिः, पश्चात् स कर्ता सर्वज्ञो जगत्कारणत्वाद् व्यतिरेकेण कुलालादिवद् इति सर्वज्ञत्वसिद्धिः लक्षणादिति। .अत्र ‘मन्यन्ते’ इत्यनुमानस्य आभासत्वं सूचितम् । तथा हि—अङ्कुरादैा तावद् जीवः कर्ता न भवति, जीवाद् भिन्नस्य घटवदचेतनत्वनियमादन्यः कर्ता नाऽस्त्ये-</p>
+<p>व्यतिरेकनिश्चयात् , यत् कार्यम्, तत् सकर्तृकमिति व्याप्तिज्ञानासिद्धिः । वेति लक्षणलिङ्गकानुमाने तु बाधः, अशरीरस्य जन्यज्ञानायोगात्, यज्ज्ञानं तन्मनोजन्य- मिति व्याप्तिविरोधेन नित्यज्ञानासिद्धेर्ज्ञानाभावनिश्चयात् । तस्मादतीन्द्रियार्थे श्रुतिरेव शरणम् । श्रुत्यर्थसम्भावनार्थत्वेन अनुमानं युक्तिमात्रं न स्वतन्त्रमिति भावः । ननु इद- मयुक्तं अतेरनुमानान्तर्भावमभिषेत्य भवदीयसूत्रकृता अनुमानस्य एव उपन्यसतत्वादिति वैशेषिकः शङ्कते—नन्विति। अतो ‘मन्यन्ते’ इत्यनुमानस्य आभासोक्तिः अयुक्ता</p>
+<p>रलप्रभाका अनुवाद हक युक्तिमात्र मानते हैं, उसीको नैयायिक ईश्वरमें खतन्त्र प्रमाण मानते हैं यह अर्थ है। 'आदि' शब्दसे सर्वज्ञत्वका समावेश समझना चाहिये। अथवा व्याप्तिज्ञान सहकृत यह लक्षण ही अनुमान है, ऐसा मानते हैं, यह अर्थ है। यहाँ इस प्रकार विभाग करना चाहिये- व्याप्तिज्ञानसे जगत्का कर्ता है, इस प्रकार कर्ताका अस्तित्व सिद्ध होता है। वह कर्ता सर्वज्ञ है, जगत्का कारण होनेसे, कुलाल आदि व्यतिरेक्षे दृष्टान्तके समान, इस प्रकार लक्षणसे कर्तामें सर्वज्ञत्व सिद्ध होता है। यहाँ 'मन्यन्ते' ऐसा कहकर अनुमान आभास (असत्) हे---ऐसा जताया है। वह इस प्रकार है---अंकुर आदिका कर्ता जीव नहीं हो सकता है तथा जीवसे भिन्न वस्तुके घटकी भाँति नियमतः अचेतन होनेसे अन्य कर्ता नहीं है, ऐसा व्यतिरेक निश्चय होता है। ऐसा निश्चय होनेसे जो कार्य है, वह सकर्तृक है, इस व्याप्ति- ज्ञानकी असिंद्धि होती है। लक्षणसे वोधित जन्मादिकारण खरूप लिङ्गसे सर्वज्ञत्वका अनुमान करें, तो वह वाधित होता है, क्योंकि शरीररहित पदार्थ ( ब्रह्म ) में ज्ञान उत्पन्न नहीं होता है। ज्ञानमात्र मनोजन्य है—इस व्याप्तिके साथ विरोध होनेसे निऌज्ञान सिद्ध नहीं हो सकता, अतः ज्ञानाभावका निश्चय हो जाता है। इसलिए अर्तान्द्रिय वस्तुमें श्रुति ही शरण है। श्रुतिके अर्थका सम्भव है, इस बातको दिखानेके लिए अनुमान केवल युक्तिरूपसे उपयोगी हो सकता है, किन्तु खतन्त्र प्रमाण नहीं है 🖟 ‘‘ननु’’ इत्यादिसे वैशेषिक शङ्की करता</p>
+<p>(१) जो जगत्कारण नहीं है, वह सर्वज्ञ नहीं है, जैसे कुलाल ।</p>
+<p>(२) वैशेषिक सूत्रके रचयिता कणादमुनिके मतमें प्रत्यक्ष और अनुमान ये दो ही प्रमाण है। झुब्द अनुमानरूपसे अर्थका वोधक होता है । उन्हींके मतसे यह झझा है ।</p>
+<p>भाष्य णिनः । नन्विहापि तदेवोपन्यस्तं जन्मादिसत्रे )) न, वेदान्तवाक्यकुसुम- ग्रथनार्थत्वात् सत्राणाम् । वेदान्तवाक्यानि हिं सत्रैरुदाहत्य विचार्थन्ते । 068 वाक्यार्थविचारणाध्यवसाननिर्वृत्ता हि ब्रह्मावगतिर्नाऽनुमानादिप्रमा-</p>
+<p>भाष्यका अनुवाद सूत्रमें भी उसी अनुमानका उपन्यास किया है ? नहीं, वेदान्त-वाक्यरूपी फूलों- को गुँथना ही सूत्रोंका प्रयोजन है। सूत्रोंसे वेदान्त-वाक्योंका उदाहरण देकर विचार किया जाता है। वाक्यार्थ-विचारसे जो तात्पर्य निश्चय होता है, उससे ब्रह्मज्ञान निष्पन्न होता है, अनुमान आदि प्रमाणान्तरसे निश्चय नहीं होता।</p>
+<p>تہ ا</p>
+<p>रत्नप्रसा इति भावः । यदि श्रुतीनां स्वतन्त्रमानत्वं न स्यात् , तर्हि ‘तत्तु समन्वयात्’ (१।१।४) इत्यादिना तासां तात्पर्यं सूत्रकून विचारयेत् , तस्मात् उत्तरस्त्राणां श्रुतिविचा- रार्थत्वाद् जन्मादि्स्त्रेऽपि श्रुतिरेव स्वातन्त्र्येण विचार्यते नाऽनुमानमिति परि- हरति-नेति । किञ्च, मुमुक्षोर्ब्रह्मावगतिरभीष्टा, यदर्थमस्य शास्त्रस्याऽऽरम्भः, सा च नानुमानात्, 'तन्त्वौपनिषदम्' ( वृ० ३।९।२६ ) इति श्रुतेः, अतो ना ऽनुमानं विचार्यसित्याह—-वाङ्गयार्थेति । वाक्यस्य तदर्थस्य च विचाराद् यदध्यवसानं तात्पर्यनिश्चयः प्रमेयसम्भवनिश्चयश्च तेन जाता ब्रह्मावगतिर्मुक्तये भवति इत्यर्थः । अत्र सम्भवो बाधाभावः । ननु किमनुमानमुपेक्षितमेव, नेत्याह---- सत्सु त्विति । विमतमम् अभिन्ननिमित्तोपादानकम्, कार्यत्वात्, ऊर्णनाभ्यारव्ध-</p>
+<p>रत्नप्रसाका अनुवाद है, यह अयुक्त है, क्योंकि श्रुतिका अनुमानमें अन्तर्भाव मानकर सूत्रकारने अनुमानका ही उपन्यास किया है। इसलिए 'मन्यन्ते' इस शब्दसे अनुमानको आभास कहना योग्य नहीं है। इस शङ्काका समाधान करते हैं--- "न" इत्यादिसे। अतिवाक्य स्वतन्त्र प्रसाण न होते तो 'तत्तु समन्वयात्' इत्यादि सूत्रोंसे उनका तात्पर्य सूत्रकार न विचारते । इसलिए श्रुति- वाक्योंका विचार हो उत्तर-सूत्रोंका प्रयोजन होनेसे जन्मादि-सूत्रमें भी श्रुति ही स्वतन्त्र रातिसे विचारी गयी है, अनुमान नहीं। किञ्च, मुमुक्षुको ब्रह्मज्ञान इष्ट है, ब्रह्मज्ञानके लिए ही इस शास्त्रका आरम्भ है। व्रह्मज्ञान अनुमानसे प्राप्त नहीं होता, किन्तु वह उपनिषद्रम्य है, ऐसा श्रुति कहती है, इसलिए अनुमान विचारने योग्य नहीं है, ऐसा ‘‘वाक्यार्थ’’ इत्यादिसे कहते हैं। वाक्य और उसके अर्थके विचारसे जो तात्पर्य-निश्चय एवं ब्रह्मसम्भवका निश्चय होता है, उससे ब्रह्मज्ञान उत्पन्न होता है । ब्रह्मज्ञानसे मुक्ति होती है । ‘प्रमेयसम्भवनिश्चयश्च’ इस वाक्यमें ‘सम्भव’ पदका अर्थ वाधाभाव है । तव क्या अनुमान सर्वथा उपेक्षणीय ही है ? इस शङ्काको दूर करनके लिए कहते हैं---- 'सत्सु तु' इत्यादि । अर्थात् विमत कार्य, अभिन निमित्तौं पादानक है, कार्य होनेसे,</p>
+<p>भाष्य णान्तरनिर्वृत्तुमे। सित्सु तु वेदान्तवाक्येषु जगतो जन्मादिकारणवादिषु तदर्थग्रहणदाढ्यीयाऽनुमानमपि वेदान्तवाक्याविरोधि प्रमाणं भवच निवा- र्यते; श्रुत्यैव च सहायत्वेन तर्कस्याऽभ्युपेतत्वात् ) तथा हि-‘श्रोतव्यो</p>
+<p>साष्यका अनुवाद जगतुके जन्म आदिका निर्देश करनेवाले वेदान्त-वाक्योंके रहनेपर उनके अर्थकी दृढ़ताके लिए वेदान्त-वाक्योंसे अनुमत अनुमान भी प्रमाण होता हो, तो उसका निवारण नहीं किया जाता; क्योंकि अतिने ही सहायताके लिए Friends- तर्कको भी अङ्गीकार किया है। 🕅 जैसे कि-( ब्रह्म ) अवण करनेयोग्य है, 🗌</p>
+<p>रत्नप्रभा तन्त्वादिवत् ; विमतं चेतनमक्ततिकं कार्यत्वात् सुखादिवदित्यनुमानं श्रुत्यर्थदार्ह्याय अपेक्षितमित्यर्थः । दार्ह्वम्---संज्ञयविपर्यासनिवृत्तिः । ‘मन्तव्यः’ (वृ० २।४।५) इति श्रुतार्थस्तर्केण सम्भावनीय इत्यर्थः । यथा--कश्चिद् गन्धारदेशेभ्यः चौरेः अन्यत्र अरण्ये बद्धनेत्र एव त्यक्तः केनचिद् मुक्तबन्धस्तदुक्तमार्गप्रहण- समर्थः पण्डितः स्वयं तर्ककुशलो मेधावी स्वदेशानेव प्राप्नुयादृ, एवमेव इह अविद्याकामादिभिः स्वरूपानन्दात् प्रच्याव्य अस्मिन्नरण्ये संसारे क्षिप्तः केनचिद् दयापरवरोन आचार्येण ‘नाऽसि त्वं संसारी’ किन्तु ‘तत्त्वमसि’ (छा० ६।८।७) इत्युपदिष्टस्वरूपः स्वयं तर्ककुशरुश्चेत् स्वरूपं जानीयात् नाऽन्यथेति श्रुतिः</p>
+<p>रत्नप्रभाका अनुवाद मकडीसे आरब्ध तन्तुके समान और विमत कार्य, चैतन-प्रकृतिक है, कार्य होनेसे, सुखादिके समान--ये अनुमान श्रुत्यर्थकी दढ़ताके लिए अपैक्षित हैं। दढ़ता अर्थात् संशय और विपर्यास ( मूल ) की निवृत्ति । ‘मन्तव्यः’ अर्थात् तर्कसे श्रुतिके अर्थकी सम्भावना करनी चाहिये। जैसे किसी पुरुषको गन्धारदेशसे आँखोंमें पट्टी बाँधकर चोर ले जायँ और दूसरे स्थानपर अरण्यमें छोड़ दें, कोई दूसरा कृपाछ पुरुष उसकी पट्टी खोल दे और उसकी स्वदेश जानेका मार्ग वता दे तो पण्डित अर्थात् उस मार्गके ग्रहण करनेमें समर्थ और मेधावी अर्थात तर्क करनेमें कुशल वह पुरुष अपने देशमें ही पहुँच जाता है। दिसी प्रकार अविद्या, काम आदिने जिस पुरुषको आनन्दात्मक आत्मस्वरूपसे दूर ले जाकर इस संसाररूप अरण्यमें फेंक दिया है, उसको किसी दयाछ आचार्यसे 'तू संसारी नहीं, किन्तु वह ( वहा ) तू है' इस प्रकार आत्मस्वरूपके ज्ञानका उपदेश मिल जाता है। यदि वह तर्ककुशल होता है; तो स्वरूपको जान जाता है, नहीं तो नहीं यह श्रुति अपने प्रति पुरुषमतिरूप तर्ककी</p>
+<p>साष्य मन्तव्यः' ( बू० २।४।५ ) इति श्रुतिः, 'पण्डितो संधावी जन्धारानेवोप- सम्पचेतैवभेवेहाचार्यवान् पुरुषो देद्’ (छा० ६।१४।२) इति च पुरुष- वुद्धिसाहाय्यमात्मनो दधेंयति । दिन धर्यजिज्ञासायाभिव श्रुत्यादय एव प्रमाणम्, नत्नजिज्ञासायाम्; किन्तुं श्रुत्याद्योऽनुभवादयश्च यथासम्म-साष्यका अनुवाद मनन करनेयोग्य है-यह श्रुति है और जैसे पण्डित और मेधावी गन्धार देशको ही प्राप्त करता है, उसी प्रकार आचार्यवान् पुरुष ज्ञान प्राप्त करता है यह श्रुति भी अपने प्रति पुरुष-बुद्धिको सहायक</p>
+<p>दिखलाती है। धर्मजिज्ञासाकी तरह वद्यजिज्ञासामें श्रुति आदि ही प्रमाण नहीं हैं, किन्तु श्रुति आदि और अनुभव आदि यथा सन्भव यहाँ प्रमाण हैं; नयोंकि ब्रह्मज्ञान</p>
+<p>रतप्रसा (/ 1/1 स्वस्य पुरुषमतिरूपतर्कापेक्षां दर्शयति इत्याह—पण्डित इति । आत्मनः—श्रुतेः इत्यर्थः । ननु ब्रह्मणो मननाद्यपेक्षा न युक्ता, वेदार्थत्वाद्, धर्मवत् किन्तु श्रुतिलिङ्गवाक्यादय एव अपेक्षिता इत्यत आह—ने ति । जिज्ञास्ये धर्मे इव जिज्ञास्ये ब्रह्मणि इति व्याख्येयम् । अनुभवः ब्रह्मसाक्षात्काराख्यो विद्वदनुभवः । आदि-</p>
+<p>मनननिदिध्यासनयोर्श्रहः । तत्र हेतुमाह-अनुभवेति ।</p>
+<p>सुक्ल्यर्थ पदात् ब्रह्मज्ञानस्य शाब्दस्य साक्षात्कारावसानत्वापेक्षणात् प्रत्यग्गूतसिद्धब्रह्मगोचरत्वेन साक्षात्कारफलकत्वसम्भवात् । तदर्थं मननाद्यपेक्षा युक्ता । धर्मे तु नित्यपरोक्षे साध्ये साक्षात्कारस्याऽनपेक्षितत्वादसम्भवाच श्रुत्या निर्णयमात्रमनुष्ठानाय अपेक्षि-</p>
+<p>रत्नप्रभाका अनुवाद अपेक्षा करती है, ऐसा ‘‘पण्डितो’’ आदिसे कहते हैं। ‘आत्मनः’ अर्थात् श्रुतिका ) यहाँ शङ्का होती है कि जैसे धर्म वेदप्रतिपादित होनेसे सननादिकी अपेक्षा नहीं करता है, उसी प्रकार ब्रह्म भी वेदप्रतिपादित है, अतः उसे भी मनन आदिकी अपक्षा नहीं होनी चाहिये। धर्मके समान श्रुति, लिङ्ग, वाक्य, प्रकरण, स्थान और समाख्याकी ही उसे अपेक्षा है। शङ्कापर ‘‘न’’ इत्यादि कहते हैं। ‘धर्मजिज्ञासायामिव’ अर्थत् जिज्ञास्य धर्मकी तरह जिज्ञास्य ब्रह्ममें ऐसा व्याख्यान करना चाहिथे। अनुभव अर्थत् ब्रह्मसाक्षात्काररूप विद्वानोंका अनुभव। अनुभवादिमें आदिपदसे मनन और निदिध्यासनेका ग्रहण है। इसमें कारण कहते हैं--- ‘‘अनुभव’’ इत्यादि । मुक्तिके लिए शाब्द अर्थात् श्रुतिप्रतिपादित व्रह्मज्ञानके अन्तमें साक्षात्कारकी अपेक्षा है और प्रत्यग्मूत सिद्ध ब्रह्म ज्ञानका विषय है, इसलिए ब्रह्मासात्कार ज्ञानका फल है, ऐसा सम्भव होनेसे इसके लिए मनन आदिकी अपेक्षा उचित है। किन्तु धर्म तो नित्यपरोक्ष और साध्य है, उसको साक्षात्कारको अपेक्षा नहीं है और उसका साक्षात्कार असम्भव भी है, इसलिए</p>
+<p>(१) श्रुतिके अर्थका दीर्घकालतक निरन्तर अनुसन्थान करना ।</p>
+<p>साच्य वमिह प्रमाणम्, अनुभवावसानत्वाद् भूतवस्तुविषयत्वाच बह्वज्ञानस्य D कर्तव्ये हि विषये नाऽनुभवापेक्षाऽस्तीति श्रुत्णादीनामेव प्रासाण्यं स्यात</p>
+<p>भाष्यका अनुवाद सिद्धवस्तु ( त्रह्म ) विषयक हे और त्रह्मज्ञानकी चरम सीसा अनुभव ( त्रह्म- साक्षात्कार) है। धर्मके विषयमें अनुभवकी अपेक्षा नहीं है, किन्तु उसमें</p>
+<p>रत्नसमा तम् । लिङ्गादयस्तु श्रुत्यन्तर्भूता एव श्रुतिद्वारा निर्णयोपयोगित्वेन अपेक्ष्यन्ते, न मननादयः, अनुपयोगादित्यर्थः । निरपेक्षः ज्ञब्दः श्रुतिः । ज्ञब्दस्याऽर्थ- प्रकाशसामार्थ्य लिङ्गम् । पदं योग्येतरपदाकाङ्क्षं वाक्यम् । अङ्गवाक्यसा- पेक्षं प्रधानवाक्यं प्रकरणम् । क्रमपठितानामर्थानां क्रमपठितैर्यथाक्रमं सम्बन्धः स्थानम् । यथा ऐन्द्राग्न्यादय इष्टयो दश कमेण पठिताः, दश मन्त्राश्च ‘इन्द्राझी रोचना दिवः’ इत्याद्याः । तत्र प्रंथमेष्टे। प्रथममन्त्रस्य विनियोग इत्याचूहनीयम् । संज्ञासाम्यं समाख्या। यथाऽऽध्वर्यवसंज्ञकानां मन्त्राणा- माध्वर्यवसंज्ञके कर्मणि विनियोग इति विवेकः । एवं तावत्, ब्रह्म न मननाद्य- पेक्षम्, वेदार्थत्वाद्, धर्मवदित्यनुमाने साध्यत्वेन धर्मस्याऽनुमवायोग्यत्वम्, अन-</p>
+<p>रत्नप्रभाका अनुवाद श्रुतिसे केवल उसका निर्णय अनुष्ठानके लिए अपेक्षित है । लिङ्गांदि तो श्रुतिमें अन्तर्भूत हैं और श्रतिद्वारा निर्णयके लिए उपयोगी हैं। इसलिए उनकी अपेक्षा होती है, मनन आदिकी अपेक्षा नहीं होती, क्योंकि उनका यहाँ उपयोग नहीं है। श्रुति--निरपेक्षे शब्द। लिङ्ग---शब्दकी अर्थ-प्रकाशन-सामर्थ्य । वाक्य--अन्य योग्यपदकी आकाङ्घा करनेवाला पद । प्रकरण--- अङ्गै वाक्यकी अपेक्षा रखनेवाला प्रधान वाक्य । स्थान--कमपठित अर्थका कमपठित अर्थके साथ यथाकन सम्बन्ध । जैसे कि 'ऐन्द्राग्न्ये' आदि दस इंष्टियाँ कमसे पढ़ी गयी हैं और ‘इन्द्राप्ती रोचना दिवः’ इलादि दस मन्त्र भी कमसे पढ़े गये हैं। वहाँ प्रथम मन्त्रका प्रथम इष्टिमें विनियोग (उपयोग) है, ऐसी तर्कना करनी चाहिये । ‘समाख्या’ संज्ञाका सादृश्य । जैसे आध्वर्यवसंज्ञक मन्त्रोंका आध्वर्यवसंज्ञक कर्ममें विनियोग । इस प्रकार व्रह्म मनन आदिकी अपेक्षा नहीं करता है, वेदार्थ होनेसे, धर्मकी तरह, इस अनुमानमें धर्म साध्य होनेसे अनुभवके अयोग्य है और उसके लिए अनुभव अपेक्षित भी नहीं है, अनुभवायोग्यत्व और अनपेक्षिता-</p>
+<p>१-अनुमानकी अपेक्षा भले ही श्रुतिको न हो, किन्तु श्रुति, लिङ्ग, वाक्य आदिकी अपेक्षा तो है ही; अतः श्रुति परापेक्ष हैं इस आज्ञङ्कापर कहते हैं। २---जिसे किसी दूसरेकी अपेक्षा नहीं होता । ३---गौण वाक्य । ४--यज्ञ-भेद ( एक प्रकारका यज्ञ ) । ५--यज्ञ ।</p>
+<p>साब्य पुरुषाधीनात्मलाभत्वाच कर्त्तव्यस्यሻ कर्तुमकर्तुमन्यथा वा कर्तुं शक्यं लौकिकं वैदिकञ्च कर्म, यथाऽक्वेन ेंगच्छति, पद्भ्यामन्यथा वा, न वा गच्छति। तथा 'अतिरात्रे पोडशिनं गृहाति,' 'नातिरात्रे पोडशिनं गृह्णाति,' 'उदिते जुहोति,' 'अनुदिते जुहोति,' इति विधिमतिषेधा-</p>
+<p>भाष्यका अनुवाद श्रति आदि ही प्रमाण हैं। इसके अतिरिक्त कर्तव्यकी उत्पत्ति पुरुषाधीन है, इसलिए लौकिक और वैदिक कर्म करना, न करना और दूसरे प्रकारसे करना अन्य प्रकारसे जाता है अथवा नहीं जाता, इसी प्रकार 'अतिरांत्रमें षोडेंशीको ब्रहण करता है,' 'अतिरात्रमें पोडशीको ब्रहण नहीं करता,' 'सूर्य उदय होने पर होम करता है', 'सूर्योदयसे पूर्व होम करता है ।' इस प्रकार विधि और प्रतिषेध तथा बिकल्प, उत्सर्ग और अपवाद यहाँ (धर्ममें)</p>
+<p>रत्नप्रभा पेक्षितानुभवत्वं चोपाधिरित्युक्तम्, उपाधिव्यतिरेकाद् ब्रह्मणि मननाचपेक्षित्वं</p>
+<p>तत्र यदि वेदार्थत्वमात्रेण ब्रह्मणो धर्मेण साम्यं त्वयोच्येत, तर्हि चोक्तम् । क्वतिसाध्यत्वं विधिनिषेधविकल्पोत्सर्गापवादाश्च ब्रह्मणि धर्मवत् स्युरिति । विपक्षे बाधकमाह- पुरुषेत्यादिना । पुरुषकृत्यधीनः आत्मलाभः उत्पत्तिर्यस्य तद्भा- वाच धर्मे अत्यादीनामेव प्रमाण्यमित्यन्वयः । धर्मस्य साध्यत्वं लैकिककर्मदृष्टा- म्तेन स्फुटयति-कर्तुमिति । लैकिकवदित्यर्थः । दृष्टान्तं स्फुटयति---- यथेति । दार्षान्तिकमाह-तथेति । तद्वद् धर्मस्य कर्तुंमकर्तुं शक्यत्वमुक्त्वा</p>
+<p>रलप्रभाका अनुवाद नुभवत्व उपाधि है इससे उक्त अनुमान नहीं होगा । व्रह्ममें यह उपाधिद्वय नहीं है, अतः उसमें मनन आदिको अपेक्षा है यह अर्थात् कहा गया है। यदि श्रुतिप्रतिपादित होनेसे ब्रह्मका धर्मके साथ सादरय कहोगे, तो धर्मकी तरह ब्रह्ममें भी इतिसाध्यत्व, विधि, निषेध, विकल्प, उत्सर्ग और अपवाद होंगे । विपक्षमें वाधक कहते हैं--- ‘‘पुरुष’’ इलादिसे । धर्मकी उत्पत्ति पुरुषकृतिके अधीन है, अतः धर्ममें केवल श्रुतियाँ ही प्रमाण हैं ऐसी वाक्ययोजना है। धर्म साध्य है—–यह बात लौकिक कर्मके दृष्टान्तसे स्पष्ट करते हैं-- "कर्तुम्" इत्यादिसे । " "यथा" इत्यादिसे दृष्टान्त स्पष्ट करते हैं। “तथा” इत्यादिसे दार्धान्तिक कहते हैं। लौकिक कर्मके समान धर्म करने और न करनेके योग्य है, ऐसा कहकर दूसरी रीतिसे भी शक्यता कहते हैं---"उदितः" इत्यादिसे । (१) याग-मेद । (२) एक प्रकारका यज्ञ-पात्र । (३) जो पुरुषकारसे निष्पन्न किया जा सके । (४) जिसके लिये दृष्टान्त दिया हो ।</p>
+<p>साज्य आऽत्राऽर्थवन्तः स्युः, विकल्पोत्सर्गापवादाश्च । न तु वस्त्वेवं नैवमस्ति</p>
+<p>भाष्यका अनुवाद सावकाश होते हैं । परन्तु सिद्ध पदार्थ इस प्रकार है अथवा इस प्रकार</p>
+<p>रत्नप्रसा अन्यथा कर्तुं ज्ञक्यत्वमाह-उदित इति । धर्मस्य साध्यत्वमुपपाद्य तत्र विध्यादि- सावकाशा भवन्ति ते ब्रह्मण्यापे स्युरित्यर्थः । ‘यजेत’ ‘न सुरां पिवेद्’ इत्यादयो विधिनिषेधाः । ‘त्रीहिभिर्थवेवी यजेत’ इति सम्भानितो विकल्पः । प्रहणा- अहणयोरैच्छिकः । उदितानुदितहोमयोर्व्यवस्थितविकल्पः । ‘न हिंस्यात्’ इत्यु- त्सर्गः । ‘अम्रीषोमीयं पशुमालमेत’ इत्यपवादः । तथा ‘आहवनीये जुहोति’ इत्युत्सर्गः । ‘अश्वस्य पदे पदे जुहोति’ इत्यपनाद इति विवेकः । एते ब्रह्मणि स्युरित्यत्रेष्टापत्तिं वारयति—न त्वित्यादिना भूतवस्तुविपयत्वादित्यन्तेन । इदं वस्तु, एवम्, नैवम्, घटः पटो वेति प्रकारविकल्पः । अस्ति नास्ति वेति सत्तास्वरूपविकल्पः । ननु वस्तुन्यपि आत्मादौ वादिनामस्ति नाऽस्तीत्यादिविकल्पा हश्यन्ते तत्राह—विकल्पनास्तिवति । अस्तित्वादिकोटिस्मरणं पुरुषबुद्धिः,</p>
+<p>रत्नप्रभाका अनुवाद धर्मका साध्यत्व युक्तिसे दिखलाकर धर्ममें विधि आदिकी योग्यता दिखलाते हैं-‘‘विधि’’ इल्यादिसे । विधि, प्रतिषेध, विकल्प, उत्सेर्ग और अपवाद साध्य धर्ममें सावकाश हैं, वे ब्रह्ममें भी हो जायँगे ऐसा अर्थ है। ‘यजेत’ ( यज्ञ करे ), ‘न सुरां पिवेत्’ ( मद्य न पीवे ) इत्यादि कमसे विधि-निषेध्र हैं। 'वीहिभिर्यवैर्वा यजेत' ( धानोंसे या यवोंसे यज्ञ करे ) यह संभावित विकैल्प है। अतिरात्रमें षोडशीका ग्रहण करता है, ग्रहण नहीं करता है---यह ऐच्छिक विकल्प है। सूर्यके उदय होनेपर हवन करता है, उदयके पूर्व हवन करता है--यह व्यवस्थित विकल्प है र्रि ‘न हिंस्यात्’ (हिंसा न करे) यह उत्सर्ग है। ‘अमीषोमीयं पशुमालमेत’ (अग्नि और सोमके यज्ञमें पद्युका वध करे ) यह अपवाद है । एवं 'आहवनीये जुहोति' ( आहवनीय अग्निमें हवन करता है ) यह उत्सर्ग है 'अश्वस्य पदे पदे जुहोति' ( घोड़ेके प्रसेक पाँवमें होम करता है ) यह अपवाद है । ये विधि, प्रतिषेध आदि व्रह्ममें भी सावकाश हों, यहाँ इष्टापत्तिकों निवारण करते हें---- ‘‘न तु'' इत्यादिसे लेकर ‘‘भूत वस्तुविषयत्वात्'' पर्यन्त यन्थसे। यह वस्तु ऐसी है या नहीं, घट है या पट यह प्रकार-विकल्प है। यह वस्तु है या नहीं यह सत्तास्वरूप-विकल्प</p>
+<p>(१) जों किसी प्रयत्नसे सिद्ध किया जा सके । (२) सामान्य ज्ञास्त्र । (३) पक्षान्तरवोधक शब्द या वाक्य । (४) वादीकी वह युक्ति या वचन जो प्रतिपक्षीको मा इष्ट हो। आपत्ति-प्रसङ्ग, ऐसा प्रसङ्ग जो प्रतिवादीको भी इष्ट हो।</p>
+<p>साब्य नाऽस्तीति वा विकल्प्यते । विकल्पनास्तु पुरुषवुद्धचपेक्षाः । न वस्तु- याथात्म्यज्ञानं पुरुषबुद्धचपेक्षम् । किं तर्हि ? वस्तुतन्त्रमेव तत्रे नहि स्थाणावेकस्मिन् स्थाणुर्वा पुरुषोऽन्यो बेति तत्त्वज्ञानं भवति । तत्र</p>
+<p>भाष्यका अनुवाद नहीं है, है अथवा नहीं है, ऐसे विकल्पोंका विषय नहीं है। विकल्प तो पुरुष-जुद्धिकी अपेक्षा करते हैं। सिद्ध वस्तुका यथार्थ ज्ञान पुरुष-वुद्धिकी अपेक्षा नहीं करता; किन्तु वह तो सिद्ध पदार्थके ही अधीन है। एक स्राणु---ठूँठसें स्वाणु है, या पुरुष है, या अन्य है, ऐसा ज्ञान यथार्थ ज्ञान</p>
+<p>रत्नप्रभा तन्मूला मनःस्पन्दितमात्राः संशयविपर्ययविकल्पाः, न प्रमारूपा इत्यक्षरार्थः । अयं भावः—-धर्मो हि यथा यथा ज्ञायते, तथा तथा कर्तुं शक्यते इति यथाशास्त्रं पुरुषबुद्धग्रपेक्षाः विकल्पाः सर्वे प्रमारूपा एव भवन्ति । तत्साम्ये ब्रह्मण्यपि सर्वे विकल्पा यथार्थाः स्युरिति । तत्रापि ओमिति वदन्तं मत्याह----</p>
+<p>यदि सिद्धवस्तुज्ञानमपि साध्यज्ञानवत् पुरुषबुद्धिमपेक्ष्य जायेत, तदा नेति । सिद्धे विकल्पा यथार्थाः स्युः न सिद्धवस्तुज्ञानं पैारुषम् । किं तर्हि ? प्रमाण- वस्तुजन्यम्। तथा च वस्तुन एकरूपत्वादेकज्ञानभेव प्रमा, अन्ये विकल्पा अयथार्था एवेत्यर्थः । अत्र दृष्टान्तमाह---नहि स्थाणाविति । स्थाणुरेवे- त्यवधारणे सिद्धे सर्वे विकल्पा यथार्था न भवन्तीत्यर्थः । तत्र यद्वस्तुतन्त्रं ज्ञानं</p>
+<p>रत्नप्रभाका अनुवाद है। यदि कोई कहे कि आत्मा आदि वस्तुमें भी वादियोंके, है या नहीं, इत्यादि विकल्प देखनेमें आते हैं ? इस शङ्काको दूर करनेके लिए कहते हैं--- 'विकल्पनास्तु' इत्यादि । है, या नहीं, ऐसी कोटियोंका स्मरण पुरुष-वुद्धि है। उक्त विरुद्ध-कोटिक स्मरणसे उत्पन्न हुए मनके परिस्पन्दमात्र संशय, विपर्यय और विकल्प पुरुष-बुद्धिके अधीन हैं, प्रमारूप नहीं हैं। तात्पर्य यह है कि धर्म जैसे-जैसे जाननेमें आता है, वैसे-वैसे किया जा सकता है। इसलिए शास्त्रके अनुसार पुरुष-वुद्धिकी अपेक्षा करनेवाले सब विकल्प प्रमारूप ही होते हैं। वह्य धर्म- सदरा है, अतः ब्रह्ममें भी ये सब विकल्प यथार्थ हों, ऐसा माननेवाले पूर्वपक्षीसे कहते अपेक्षासे उत्पन्न हो, तो सिद्धवस्तुमें विकल्प यथार्थ हों, किन्तु सिद्धवस्तुका ज्ञान पुरुष-वुद्धिके अधीन नहीं है। वह प्रसाणसे अवाधित जो वस्तु उससे जन्य है। इसलिए प्रमाणवस्तु एकरूप है, अतः उसका एक ही ज्ञान प्रसा है। अन्य विकल्प अयथार्थ ही हैं। यहाँपर इसका दृष्टान्त देते हैं----- (नहि स्थाणो " इत्सादिसे । स्थाणु ही है----ऐसा निश्चय होने पर सब</p>
+<p>साव्य पुरुषोऽन्यो वेति मिथ्याज्ञानम् । स्थाणुरेवेति तत्त्वज्ञानम्, वस्तुतन्त्र- त्वात् । एवं भूतवस्तुविष्याणां घामाण्यं वस्तुतन्त्रम् । तत्रैवं सति विसज्ञानमपि वस्तुतन्त्रसेवः) भूतवस्तुविषयत्वात् । (निनु भूतवस्तुत्वे</p>
+<p>भाष्यका अनुवाद नहीं होता। उसमें पुरुष है या अन्य कुछ ह, यह सिध्या ज्ञान है। स्थाण ही है, यह तत्त्व-ज्ञान है, क्योंकि वह वस्तुके अधीन है; उसी प्रकार सिद्ध वस्तुका प्रामाण्य वस्तुके अधीन है। अतः सिद्ध हुआ कि ब्रह्मज्ञान भी वस्तुके अधीन ही है, क्योंकि उसका विषय सिद्ध वस्तु है। कोई शङ्घा करे कि ब्रह्म सिद्धवस्तु होनेसे अन्य</p>
+<p>रत्नप्रभा तद् यथार्थम्, यत् पुरुषतन्त्रं तन्मिथ्येति विभजते तत्रेति । स्थाणावित्यर्थः । स्थाणावुक्तन्यायं घटादिष्वतिदिशति---एवसिति । प्रकृतमाह-तत्रैवं सतीति । सिद्धे अर्थे ज्ञानप्रमात्वस्य वस्त्वधीनत्वे सति ब्रह्मज्ञानमपि वस्तुजन्यमेव यथार्थम्, न पुरुषतन्त्रम्, भूतार्थविषयत्वात्, स्थाणुज्ञानवदित्यर्थः । अतः साध्येऽर्थे सर्वे विकल्पाः पुंतन्त्राः, न सिद्धेऽर्थे, इति वैरुक्षण्यात् न धर्मसाम्यं ब्रह्मण इति सन- नाचपेक्षा सिद्धेति भावः । ननु तर्हि ब्रह्म प्रत्यक्षादिगोचरं, धर्मविलक्षणत्वाद्,</p>
+<p>तथा च जन्मादिसूत्रे जगत्कारणानुमानं विचार्थम् । घटादिवत् ।</p>
+<p>सिद्धार्थे तस्य मानत्वात् , न श्रुतिः, सिद्धार्थे तस्या अमानत्वेन तद्विचारस्य निष्फल्त्वादिति शङ्कते---नन्विति । प्रमाणान्तरविषयत्वमेव प्राप्तमिति कृत्वा प्रमाणान्तरस्यैव</p>
+<p>रत्नग्रभाका अनुवाद विकल्प ( ज्ञान ) यथार्थ नहीं होते हैं । उनमें जो वस्तुतन्त्रज्ञान है, वह यथार्थ है और जो पुरुषतन्त्रज्ञान है, वह मिथ्या है, इस प्रकार अम-प्रमाज्ञानका विभाग करते हैं---- "तत्र" इत्यादिसे । ‘तत्र’ अर्थात् स्थाणुमें । स्थाणुमें जों न्याय दिखलाया है उसका ‘‘एवम्’’ इत्यादिसे घटादिमें अतिदेश करते हैं । प्रस्तुत विषय कहते हैं--- "तत्रैवं सति" इत्यादिसे । सिद्धवस्तुके ज्ञानमें प्रासाण्य वस्तुके अधीन है, ऐसी स्थितिमें व्रह्मज्ञान भी वस्तुजन्य ही है, • अतः यथार्थ है, पुरुषतन्त्र नहीं है, क्योंकि स्थाणुज्ञानके समान ब्रह्मज्ञानका विषय सिद्धवस्तु है। इस प्रकार साध्यवस्तु ( धर्म ) में सब विकल्प पुरुषके अधीन हैं। सिद्धवस्तु ( व्रह्म ) में विकल्प पुरुषके अधोन नहीं हैं। इस प्रकार धर्म और व्रह्मका वैलक्षण्य—भेद होनेसे ब्रह्म धर्म-सदृश नहीं है, इसलिए मनन आदिकी अपेक्षा ब्रह्मके लिए सिद्ध है, यह तात्पर्य है। यहाँ कोई शङ्का करे कि ब्रह्म प्रत्यक्षादि प्रसाणोंका विषय है, धर्म-भिन्न होनेसे घटादिके समान । इसलिए जन्मादिसूत्रमें ब्रह्मकी जगत्-कारणताका अनुमान विचारनेयोग्य है ।</p>
+<p>भाष्य ब्रह्मणः प्रसाणान्तरविषयत्वमेवेति वेदान्तवाक्यविचारणाऽनर्थिकैव प्राप्ता, न; इन्द्रियाविषयत्वेन सम्बन्धाग्रहणात् 🗳 स्वभावतो विषयविषयाणी- न्द्रियाणि, न ब्रह्मविषयाणि । सति हि इन्द्रियविषयत्वे ब्रह्मणः, इदं</p>
+<p>भाष्यका अनुवाद प्रमाणका विषय है ही, इसलिए वेदान्त-वाक्योंके विचारकी अनर्थकता ही प्राप्त होती है, यह शङ्घा ठीक नहीं है; क्योंकि ब्रह्म इन्द्रियोंका विषय नहीं है, इस- लिए अन्य प्रमाणोंसे उसका जगतरूप कार्यके साथ सम्बन्धका महण नहीं होता । इन्दियाँ खुभावसे विषयोन्मुख हैं, ब्रह्मको विषय नहीं करतीं। ब्रह्म इन्द्रियोंका विषय हो, तो इस जगत्रूप कार्यका त्रहाके साथ सम्बन्ध है, ऐसा जाना जा सके।</p>
+<p>रत्नप्रभा विचारप्राप्ताविति रोषः । अत्र पूर्वपक्षी प्रष्टव्यः । किं यत्कार्यं, तद् ब्रह्मजमित्यनु- मानं ब्रह्मसाधकम्, किं वा यत्कार्यम्, तत्सकारणसिति ? न आद्यः, व्याप्त्यसिद्धे- रित्याह---नेति । ब्रह्मण इन्द्रियात्राह्यत्वात् प्रत्यक्षेण व्याप्ति अहायोगाद् न प्रमा- णान्तरविषयत्वमित्यर्थः । इन्द्रियात्राह्यत्वं कुत इत्यत आह—स्वभावत इति । 'पराच्चि खानि व्यतृणत् स्वयम्भू : (क० ४ । १) इति श्रुतेः, ब्रह्मणो रूपादिही- नत्वाच्चेत्यर्थः । इन्द्रियाग्रह्यत्वेऽपि व्याप्तिग्रहः किं न स्यादत आह-सति होति । तज्ञास्तीति शेषः । इदं कार्यस्, ब्रह्मजम्---इति व्याप्तिप्रत्यक्षं ब्रह्मणोऽतीन्द्रि-</p>
+<p>रत्नप्रभाका अनुवाद क्योंकि सिद्धवस्तुमें अनुगान प्रमाण है, श्रुति प्रमाण नहीं है। सिद्धवस्तुमें श्रुति अप्रमाण है, अतः उसका—श्वतिका विचार निष्फल है, ऐसी राङ्का ‘‘ननु’’ इत्यादिसे करते हैं। ‘ब्रह्म अन्य प्रमाणका विषय है ही'---मान लेनेपर प्रमाणान्तरका ही विचार प्राप्त होनेपर, इतना शेष समझ लेना चाहिये । यहाँ पूर्वपक्षांसे पूछना चाहिये कि 'जो कार्य है वह व्रह्मसे जाय- मान है'--यह अनुमान व्रह्मका साधक है अथवा 'जो कार्य है, वह सकारण है'--यह अनुमान व्रह्मका साधक है ? प्रथम अनुसान नहीं हो सकता, क्योंकि व्याप्ति असिद्ध है । इसे ‘‘न’’ इत्यादिसे कहते हैं। ब्रह्म इन्द्रियोंसे प्रहण करनेयोग्य नहीं है, इसलिए प्रत्यक्ष- प्रमाणसे व्याप्ति-ज्ञान नहीं हो सकता, इसलिए ब्रह्म दूसरे प्रमाणोंका विषय नहीं है । इन्द्रियोंसे व्रह्मका ग्रहण क्यों नहां होता ? इसका उत्तर देते हैं---- ‘‘स्वभावतः’’ इत्यादिसे ‘पराद्यि॰’ ( ईश्वरने इन्द्रियोंको बहिर्मुख उत्पन्न किया ) इस श्रुतिसे और ब्रह्ममै रूपादिके न होनेसे ब्रह्म दूसरे प्रमाणोंका विषय नहीं है। ब्रह्मका इन्द्रियोंसे ग्रहण भले ही न हो, पर व्याप्तिज्ञान क्यों नहीं होगा ? इसका उत्तर देते हैं---- "सति हि" इत्यादिसे । इस वाक्यसें 'ब्रह्म इन्द्रियका विषय नहीं होता' इतना रोष संसझना चाहिये । यह कार्थ ब्रह्म- त्रहणा सम्बद्धं कार्यसिति गृहोत । कार्यमात्रमेव तु गृह्यमाणं किंू ब्रह्मणा सम्बद्धं किमन्येन केनचिद्रा सम्बद्धमिति न शक्यं निश्चेतुष् । (तरमार् जन्मादिसत्रं नाऽनुमानोपन्यासार्थं किं तर्हि वेदान्तवाक्यप्रदर्शनार्थम् ।</p>
+<p>साष्यका अनुवाद पंरन्तु कार्यमात्र अर्थात् यह जगत् ही इन्द्रियोंसे गृहीत होता है। लेकिन उसका सम्बन्ध ब्रह्मके साथ है अथवा किसी अन्यके साथ है, यह निश्चय नहीं किया जा सकता। इसलिए 'जन्मादि सूत्र' अनुमानके उपन्यासके लिए नहीं है, किन्तु वेदान्त-वाक्योंके प्रदर्शनके छिए है। ये कौनसे वेदान्त-वाक्य हैं,</p>
+<p>रत्नप्रभा यत्वाद् न सम्भवतीत्यर्थः । द्वितीये कारणसिद्धावपि कारणस्य ब्रह्मत्वं श्रुतिं विना ज्ञातमशक्यमित्याह----कार्यमात्रसिति । सम्बद्धं कृतं यस्मात् श्रुतिमन्तरेण जगत्कारणं ब्रह्मति निश्चयालाभः, तस्मात् तल्लाभाय श्रुतिरेव भाधान्येन विचार- णीया । अनुमानं तूपादानत्वादिसामान्यद्वारा मृदादिवद् ब्रह्मणः स्वकार्थात्मक- त्वादिश्रे।तार्थसम्भावनार्थं गुणतया विचार्यमित्युपसंहरति----तरमादिति । एत- त्स्त्रस्य विषयवाक्यं प्रच्छति---किं पुनरिति । इह ब्रह्मणि लक्षणार्थत्वेन विचारयितुमिष्टं वाक्यं किमित्यर्थः । अत्र हि प्रथमसूत्रे विशिष्टाधिकारिणो ब्रह्म- विचारं प्रतिज्ञाय ब्रह्म ज्ञातुकामस्य द्वितीयसूत्रे लक्षणमुच्यते, तथैव श्रुतावपि मुमुक्षोर्बहा ज्ञातुकामस्य जगत्कारणत्वोपलक्षणानुवादेन ब्रह्म ज्ञाप्यते इति श्रीतार्थ-</p>
+<p>रत्नप्रभाका अनुवाद जन्य है, ऐसा व्याप्ति-प्रत्यक्ष सम्भव नहीं है, क्योंकि ब्रह्म अतीन्द्रिय है। दूसरे अनुमानमें ययपि कारण सिद्ध है, तो भी वह कारण ब्रह्म ही है, यह श्रुतिके विना नहीं जाना जा सकता, इसे ‘‘कार्यमात्रम्” इत्यादिसे कहते हैं। सम्वद्ध--उत्पादित । श्रुतिके बिना जगत्का कारण ब्रह्म है, ऐसे निश्चयका लाभ नहीं होता, अतः निश्चय प्राप्त करनेके लिए श्रुति ही प्रधानरूपसे विचारणीय है। अनुमान, उपादान कारण होनेसे मिट्टी आदिके समान ब्रह्म स्वकार्यात्मक है ऐसे, श्रुतिके अर्थकी सम्भावनाके लिए गौणरूपसे विचारणीय है, इस प्रकार उपसंहार करते हैं--- "तस्मात्" इत्यादिसे । इस सूत्रके विषयवाक्यको पूछते हैं--- "किं पुनः" इत्यादिसे । इह--व्रह्ममें, व्रह्मका लक्षणरूपसे विचार करनेके लिए इष्ट वाक्य कौन हैं ? ऐसा अर्थ है। यहाँ प्रथम सूत्रमें विशिष्ट अधिकारीके लिए ब्रह्मविचारकी प्रतिज्ञा करके दूसरे सूत्रमें ब्रह्मज्ञान प्राप्त करनेवालेके लिए ब्रह्मका लक्षण कहा गया है। इसी प्रकार श्रुतिमें भी ब्रह्मको जाननेकी इच्छा करनेवाले संसुक्षको जगत्कारणत्वरूप उपलक्षणके अनुवादपूर्वक ब्रह्मका ज्ञान कराया</p>
+<p>भाष्य किं पुनस्तदेदान्तवाक्यं यत्सत्रेणेह लिलक्षयिषितम् । ‘शृगुर्वेवारुणिः वरुणं पितरमुपससार । अधीहि भगवो ब्रह्मेति' इत्युपक्रस्याऽऽह--- 'यतो वा इमानि भूतानि जायन्ते येन जातानि जीवन्ति । यत्ययन्त्यसिसंवि- शन्ति ददिजिज्ञासस्य । तद् ब्रह्मेति' (तै० ३।१) तस्य च निर्णयवाक्यम्-</p>
+<p>भाष्यका अनुवाद जिनका सूत्रद्वारा त्रह्मके लक्षणरूपसे विचार करना अभीष्ट है ? 'शृगुवैं०' (सृगु वारुणि पिता वरुणके पास गया और कहा--- 'भगवन् ! ब्रह्मका उपदेश कीजिये') ऐसा उपक्रम—आरम्भ करके कहते हैं—‘यतो वा०’ ( जिससे ये भूत उत्पन्न होते हैं, उत्पन्न होकर जिससे जीते हैं, जिसके प्रति जाते हैं और जिससें प्रवेश करते हैं, उसको ठीक-ठीक जाननेकी इच्छा कर, वह वहा है ) उसका निर्णय-वाक्य यह</p>
+<p>रत्नप्रभा कमानुसारित्वं सूत्रत्य दर्शयितुं सोपक्रमं वाक्यं पठति---भृगुरिति ।</p>
+<p>अधीहि स्मारय उपदिशेत्यर्थः । अत्र 'येन' इति एकत्वं विवक्षितम् , नानात्वे ब्रह्मत्वविधाना- योगात् । यद् जगत्कारणं तदेकम् इति अवान्तरवाक्यम्, यदेकं कारणं तद्वस इति वा, यत् कारणं तदेकं ब्रह्म इति वा महावाक्यमिति मेदः । किं</p>
+<p>तर्हि स्वरूपरुक्षणम् इत्याशङ्कच वाक्यशेषात् निर्णातो यतश्शब्दार्थः सत्यज्ञानानन्द इत्याह---तस्य चेति। 'यः सर्वज्ञः' (मु० १। १ । १०) 'तस्मादेतद् ब्रह्म नामरूपमन्नं च जायते' (मु०१।१।१०) ‘विज्ञानमानन्दं ब्रह्म’ ( 🕫० ३ । ९ । २८ ) इत्यादिशाखान्तरीयवाक्यानि अपि अस्य विषय</p>
+<p>रत्नप्रभाका अनुवाद जाता है, इस प्रकार सूत्र श्रुसर्थके कमके अनुसार है---इसे दिखलानेके लिए सोपकम ( आरम्भसहित ) वाक्य पढ़ते हैं-‘‘मृगुवैं’’ इत्यादि । ‘अधीहि’ अर्थात् स्मरण कराओ, उपदेश करो। ‘येन’ यहाँपर एकत्व विवक्षित है, क्योंकि ब्रह्म नाना अर्थात् अनेक रूप नहीं है, इसलिए नानात्व–अनेकत्व–विषयक ब्रह्मविधान उचित नहीं है। जो जगत्का कारण है, वह एक है यह अवान्तरवाक्य है, 'जो एक कारण है' वह व्रह्म है' अथवा 'जो कारण है, वह एक ब्रह्म है' यह महावाक्य है। अवान्तरवाक्य और महावाक्यमें यह भेद है। तव ब्रह्मका स्वरूप-लक्षण क्या है ? ऐसी राङ्का करके वाक्यरेाषसे निर्णात ‘यतः’ शब्दका अर्थ जो सत्य ज्ञानानन्द है, वह स्वरूपलक्षण है, ऐसा कहते हैं-‘‘तस्य च’’ इत्यादिसे । ‘यः सर्वज्ञः’ ( जो सर्वज्ञ है ), 'तस्मादेतत् व्रह्म' 'विज्ञानमानन्दं व्रह्म' ( परव्रह्मसे हिरण्यगर्भ तथा नाम, रूप और अन्न उत्पन्न होते हैं। ब्रह्म विज्ञान-स्वरूप एवं आनन्दस्वरूप है) इत्यादि अन्य शाखाओंके 'आनन्दाद्वचेव खल्विमानि भूतानि जायन्ते। आनन्देन जातानि</p>
+<p>आनन्दं प्रयन्त्यभिसंविशन्ति’ इति। ( तै० ३। ६ )अन्यान्य- जीवन्ति । प्येवंजातीयकानि वाक्यानि नित्यशुद्धवुद्धमुक्तस्वभावसर्वज्ञस्वरूपकारण- विषयाण्युदाहर्तव्यानि ॥</p>
+<p>इति द्वितीयं जन्माद्यधिकरणम् ॥ २ ॥</p>
+<p>भाष्यका अनुवाद है--- 'आनन्दाद्व खेव ( आनन्द्से ही निःसन्देह भूत उत्पन्न होते हैं, जन्म लेकर आनन्द ( ब्रह्म ) से पालित होते हैं और आनन्दमें लीन होते हैं )। नित्य, शुद्ध, बुद्ध और मुक्त सर्वज्ञस्वरूप जो कारण ( व्रह्म ) है, उसके विषयमें इस प्रकारके स्वरूप तथा तटस्य लक्षणका निर्देश करनेवाले दूसरे वाक्य भी उद्धृत करने चाहिये ॥ २ ॥</p>
+<p>&amp; जन्माद्यधिकरण समाप्त &amp;</p>
+<p>रलप्रभा इत्याह----अन्यान्यपीति ।</p>
+<p>एवझातीयकत्वमेवाह---नित्येति ।</p>
+<p>तदेवं सर्वासु शाखासु लक्षणद्वयवाक्यानि जिज्ञास्ये ब्रह्मणि समन्वितानि तद्धिया मुक्तिरिति सिद्धम् ।</p>
+<p>इति द्वितीयसूत्रम् ॥ २ ॥</p>
+<p>रलप्रभाका अनुवाद वाक्य भी इस सूत्रके विषय हैं, ऐसा कहते हैं--- ‘‘अन्यान्यपि’’ इत्यादिसे । अन्य वाक्य भी इसी प्रकारके हैं इस वातको दिखलाते हैं------------------------------------ तटस्थ लक्षण और स्वरूप-लक्षणके वाक्य जिज्ञास्य ब्रह्ममें समन्वित हैं और ब्रह्मज्ञानसे सुक्ति है, ऐसां सिद्ध है।<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">3</a></sup></p>
+<p>शास्त्रयोनित्वात् ॥ ३॥</p>
+<p>पदार्थोक्ति--- शास्त्रं प्रति कारणत्वात् , शास्त्रगम्यत्वात् , सर्वज्ञं वद्य ।</p>
+<p>भावार्थ--- ऋग्वेद आदि शास्त्रका कारण होनेसे ब्रह्म सर्वज्ञ है। यह पहला वर्णके है। ब्रह्म केवल ऋग्वेद आदि शास्त्रगम्य होनेसे प्रमाणान्तरवेद्य नहीं है। यह दूसरा वर्णक है ।</p>
+<p>[ ३ ज्ञास्त्रयोनित्वाधिकरण ]</p>
+<p>( प्रथम वर्गके ) न कर्तृ ब्रह्म वेदस्य किं वा कर्तृ, न कर्तृ तत् । विरूप नित्यया वाचेत्येवं नित्यत्ववर्णनात्॥ कर्तृ निःइवसिताद्युक्तेर्नित्यत्वं पूर्वसाम्यतः । सर्वावभासिवेदस्य कर्तृत्वात्सर्वविङ्गवेत् ॥</p>
+<p>[ अधिकरणसार ] र्मंगय-वेदका कर्ता व्रह्म है अथवा नहीं है ?</p>
+<p>पर्वपक्ष--- 'विरूप नित्यया वाचा' इस श्रुतिमें वेदके नित्यत्वका वर्णन होनेसे ब्रह्म वेदका कर्ता नहीं है।</p>
+<p>सिद्धान्त-चेद ब्रह्मका निःरंवसित है ऐसा वर्णन होनेसे ब्रह्म वेदका कर्ता है। पूर्वकल्पके समान ही प्रकट होनेसे वेद नित्य कहा जाता है । सम्पूर्ण जगत्की व्यवस्थाको प्रकाशित करेनवाले वेदका कर्ता होनेसे व्रह्म सर्वज्ञ है ।</p>
+<p>(१) स्त्रगत ‘झास्त्र’ शब्दका अर्थ ।</p>
+<p>(२) व्याख्यान (पक्षान्तरव्याख्यानरूपे-वाचस्पत्यकोंश)</p>
+<p>( ३ ) इसका विषय--'अस्य महतो भूतस्य निःश्वसितमेतचट्टग्वेदो यजुवेंदः सामवेदोऽथर्वाङ्गिरसः' इत्यादि वाक्य हैं। पूर्व अधिकरणसे इसकी एकविषयत्व संगति है।</p>
+<p>(४) हे विरूप नित्यया वाचा स्तुतिं प्रेरय--हे विरूप ! (देवताका संबोधन ) नित्य वाणीसे स्तुति कर । नित्यवाणी वेद ही है----‘‘अनादिनिधना नित्या वागुत्सृष्टा स्वयम्भुवा ।</p>
+<p>आदौ वेदमयी दिव्या यतः सर्वाः प्रवृत्तयः ॥” ( स्मृति ) ब्रह्माने प्रथम अनादि और अनन्त नित्य वर्णित वेदरूप की सृष्टि की जिससे सारा व्यवहार प्रचलित हुआ। ( ५ ) ‘‘अस्य महतो भूतस्य निःश्वसितम्” ( बृ० २।४।१० )</p>
+<p>वेदाः’’ ( सायणाचार्य ) वेद जिसके निःश्वासरूप हैं ।</p>
+<p>‘‘यस्य</p>
+<p>निःश्वसितं</p>
+<p><em>Scan pages 119–146 of the <a href="https://archive.org/details/wg484">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p125-1">
+<p>धर्मीके साथ सम्बद्ध हो, वह तटस्थ-लक्षण है, जैसे छत्र, चामर आदि राजाके तटस्थ-लक्षण हैं। इसी प्रकार जगत-जन्मादिकारणत्व ब्रह्मका तटस्थ-रुक्षण है, 'सचिदानन्द' ब्रह्मका स्वरूप रुक्षण है।&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>पञ्चम्यर्थ कहते हैं। ‘यत्’ शव्दसे सत्य, ज्ञान, अनन्त, आनन्दरूप वस्तु कही जाती है; क्योंकि 'आनन्दाद्वचेव खल्विसानि' इत्सादि श्रुतिमें ऐसा ही निर्णय किया है। इसीसे व्रह्मका स्वरूप-लक्षण सिद्ध होता है। पदोंका अर्थ दिखलाकर पूर्व सूत्रमें कहे गये 'व्रह्म' पदकी अनुवृत्ति करके एवं ‘तत् राब्दका अध्याहार करके सूत्रका वाक्यार्थ ‘‘अस्य’’ इत्यादिसे कहते&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>जन्माद्यधिकरण समाप्त *&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. ब्रह्मस्रत्र">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. ब्रह्मस्रत्र
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. अधि० ३ सू० ३">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. अधि० ३ सू० ३
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

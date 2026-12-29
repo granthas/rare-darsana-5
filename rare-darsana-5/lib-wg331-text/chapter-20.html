@@ -1,0 +1,718 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg331-text/chapter-20.html">
+<link rel="prev" href="chapter-19.html">
+<link rel="next" href="chapter-21.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>17. भारोग्य की आवइयकता। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#171" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+17. भारोग्य की आवइयकता।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1922 -Kartvaya Kaumudi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्घात
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+हिन्दी कर्त्तव्य कौमुदी के प्रथम खराड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. कत्तव्य / ंत्रन्धारम्स
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. कर्त्तव्य-कोसदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. द्वितीय परिच्छेद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. कर्त्तव्य कौम्रदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. [ चतुर्ध परिच्छेद / कर्त्ताव्य-कौम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. कर्त्तव्य-कौछटी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. < प्रथम छएड कत्तेव्य कौछरी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. कर्त्तब्य कोमुदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. क्सिय-कोम्रदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. फत्तेच्य-कौम्रदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दिशम परिच्छेद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. कर्त्तब्य-कोमुदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. विय-कोस्त्री के हितीय खराड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. कर्तव्य-कोमुदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. गभे के संस्कार से शिला से प्रारंभ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. कर्त्तव्य-कोम्रदी। पंचम परिच्छेद
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+17. भारोग्य की आवइयकता।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-20.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+17. भारोग्य की आवइयकता।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 भारोग्य की आवइयकता।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. [सप्तम परिच्छेट / ७६ द्वितीय खरह ]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. निवम परिच्छेट
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. कर्त्तस्य-कोम्रही ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. । दशम परिच्छेर / .१०२ द्वितीय अगड ]... कत्तेव्य-कोंधदी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. [दयम परिष्ठेर / कत्तव्य-कौमुशी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. णकारग परिच्छेर / फर्त्तव्य-कौम्रदी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. कत्तव्य-कौमुदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. िट्टादरा परिच्छेर / कत्तंब्य-कीमुशी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. १३० द्वितीय खराड] / कर्त्तन्य-कोम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. [चनुद्रंश परिच्छेद। / कर्त्तब्य-कोम्रटी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. कर्त्तब्य-कोम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. पिंचदश परिच्छेद ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. कर्त्तब्य-कोमुद्दा ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. [ पोड़श परिच्छेद / कर्त्तव्य-कौस्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. पोडगं परिच्छेर / कर्त्तब्य-कौमुदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. १४२ हितीय खगह ] कर्नभ्य-क्रोम्री।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. [पोड़ग परिच्छेर। / कत्तव्य-कोम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+कर्तव्य-कौमुदी के तृतीय खंड की
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. कतंच्य-कोंमुदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. ्रिथम परिच्छेट / कर्त्तंय-कौछदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. कर्तव्य-कोमुद्री।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. [ तृतीय परिच्छेद / कर्त्तव्य-कीमुटी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. कुट्रम्याहिकों का विधवाओं के साथ कैंसा व्ययहार फरना चाहिये ? ४१
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. [ चतुर्थ परिच्छेंद / कत्तीव्य-कौमुदी।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 भारोग्य की आवइयकता।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-17">Chapter 17: भारोग्य की आवइयकता।<a class="headerlink" href="#chapter-17" title="Permanent link">&para;</a></h1>
+<h2 id="171">17.1 भारोग्य की आवइयकता।<a class="headerlink" href="#171" title="Permanent link">&para;</a></h2>
+<p>भारोग्य की आवइयकता।</p>
+<p>षण्ठ परिच्छेट</p>
+<p>आरोग्य और मिताहार</p>
+<p>[ अम छल्य एहिक सुख 'छारेाग्य' विषय पर विवेचन करते हैं ]</p>
+<p>आरोग्यम् । ८८ ॥ आरोग्यं मथमं सुखं निगदितं शारिरिकं सर्वथा। न स्याच्चेत्तदनर्थकं हि सकछं राज्यादिकं मन्यते ॥ तत्सच्चे पर्चे-भवो भवतु वा मा नो तथापि क्षती ॥ रक्ष्यं तत्सकछै विंशेप विधया विद्यार्थिभिस्तूत्कटम् ॥</p>
+<p>झारोग्य की आवश्यकता</p>
+<p>भावार्थ:-"पहिला सुख निरोगी काया" यह एक सामान्य कहावत सची है। दुनियादारी के समस्त सुखों में पहिली पदवी सच तरह से शारीरिक आरोग्य या स्वास्थ्य ही की है अर्थात् ग्रंतर का आरोग्य रहना ही प्रथम सुख है यह एक दुख जो मनुष्य के पास न हो तो दूसरी सम्पत्ति और सामध्य चाहे जैसे हो सब ध्यर्थ है, आरोग्य के विना किसी में भी मन नहीं लगता। उनके विचद्ध एक आरोग्य हो श्रीर घर, महल, धन, कुटुम्ब रत्यादि दूसरी सम्पत्ति हो या न हो तेा भी उनकी ग़ैरहाजरी मजुष्य को उतना दुःख नहीं दे सफी जितना कि टुख आगोग्य की ग़ैरहाजरी देती है। इसलिये सव मलुष्यों को आरोग्य की रक्ता करना चाहिये। उनमें से विद्यार्थियों को तो खासकर शरीर की रत्ना करनी ही चाहिये (==) ४८ द्वितीय खराड ] इसलिये शरीर की योग्य रीति से हिफांजत करना यह श्रात्मा का एक बड़ा भारी फर्ज है। यही कारण है कि पंडिनों ने आरोग्य को प्रथम ऐहिक छुख साना है धन सम्पत्ति, धर्म कार्य, परोपकार, श्रीर उपमोग के जितने कार्य हैं, वे सब ग्ररीर निरोग हो ता हो सकते हैं। इसलिय प्रत्येक मनुष्य को निरोगी रहने का प्रयत्न करना चाहिये। आगोग्यता सब अवस्थाओं में एकसी उपयोगी है परंतु विद्यार्थी अवस्था में विद्याधियों को चिशेष कर आरोग्य रहने का प्रयत करना चाहिये पेसां जो उपदेश इस श्ठोक में दिया वह अकारण नहीं है। विद्यार्थी अवस्था शरीर की अति कोमलावस्था है। इस अवस्था में शरीर की ओर का पूरा २ कर्तुन्य न अदा किया हो तो फिर युवावस्था और वृद्धावस्था में पश्चःत्ताप करने का ही समय आजाता है। कारण कि वाल्यावस्था जी छोटी २ भूलें शरीर में पोपण पाकर इतना वड़ी हो जाती है कि अंतिमा वस्थामें उनका उद्देग जनक असर हुए विना नहीं रहता। जो वाल्यावखा सं ही नीरोग रहने की आदत रखने वाले होते हैं भविष्य में इस टेव के कारण से ही उनके स्वास्थ्य पर खराव असर नहीं हो सका और इसलिये प्रथमावस्था में प्रत्येक विद्यार्थी को इस तरह वर्ताव रखना चाहिये कि जिससे पिछली अवस्थाओं में पश्चताप करने का समय प्राप्त न हो। रकोपनहेन्नर नामक एक विद्वान ने कहा है कि "ग्रागेग्यता इतना बड़ा श्राशिवदि है कि एक नीरोग सिचुक एक पीडित राजा से भी अधिक सुद्धी समसा जाता है”। कोल्टन नामक पक विद्वान कहता है कि “एक मनुष्य जब वीमार होता है तो उसे उसके धन से कुछ भी आनंद नहीं मिलता, कारण कि उसका सुवर्ण मुकुट उसकी मस्तक की चीमारी नहीं मिटा</p>
+<p>आरोग्यं के दे। मेंदु। संका। उसके मलमलके जुते उसके पग की बादी नहीं मिटा सक्ते श्रीर उसके सुन्दर नक्शोदार वस्त्रं उसका ज्यरं नहीं उतार सक्ते।" आरोग्य इतना अधिक मृत्यवान है और वह इसलियें मूल्यवान है कि इससे मनुष्यत्व की सफलता के लिये ओ कार्य करने योग्य हैं वे करने में सरलता प्राप्त होती है। चाहे जैसे छुम संयोग हो परंतु मनुष्य रोगी हो तो तो वह इप्ट सत्कायों को पूर्ण नहीं कर सक्ता जो का आपने निरोगी शरीर द्वारा वन सक्ते हैं, वे कार्य दूसरों के हाथ से चाहे जितने धन द्वारा भी नहीं हो सक्ते। और इसी लिये 'Halth is wealth' अर्थात् 'आरोग्यता हो घन है' ऐसा कहते</p>
+<p>आरौग्य प्रकारो । ८९ ॥ आरोग्यं दिविधं मतं सुखकरं स्वाभाविकं कृत्रिमं । रोगानुद्भवनोपचारजनितं तत्राद्यमस्त्युत्तमम् ॥ रोगोत्पत्तिरभूत्पुरा पुन रहो भैपज्यपा नाजनं । तस्पाज्जात मनामयं तद्परं न्तं मतं मध्यमम् ॥</p>
+<p>आरोग्य के दो सेंद ।</p>
+<p>भावार्थ:--प्रथम से ही इस तरह नियमित रीति के साथ चर्ताचं किया जाय कि शरीर में किसी भी जाति के रागों का उपद्रव न हो सके और आरोग्यता वरावर वनी रहे तो इस को स्वाभाविक आरोग्यता कहेंगे। दो प्रकार की नीरोगावस्था में से यह प्रथम अच्छी है। पहिले खान पान रत्यादि में गुफलत रखने से रोग का उपद्रव हो जाय और फिर द्वाइयां की जाय जिससे वह शांत हो जाय और शरीर निरोगी वन जाय इसं कुन्निम (वनावटी) आरोग्यता समझनी चाहिये। यह आरोग्यता दुसरे प्रकार की अर्थात् मध्यम जिनी जाती है। म्ह।</p>
+<p>विवेचमः-स्वासाविक आरोग्यता और क्रत्रिम आरोग्यता दो प्रकार की आरोग्यता चैद्यक शास्त्र में कही है। स्वामा- चिक आरोग्यता प्रथम पद् पर चिराजती है और छत्रिम आरोग्यता दूसरे पद् पर। वैद्य भाव मिश्र ने अपने भाव प्रकाश नामक ग्रंथ में प्रथम पदवी के आरोग्य की पहिचान इस तरह विखाई है</p>
+<p>समदेापः समाग्निञ्च समधातु मलक्रियः ।प्रसन्नात्मॅद्रिय मनाः स्वस्थ इत्यमिधीयते ॥</p>
+<p>अर्थात:-जिसके शरीर में वातादि दोप, जठराग्नि, रसादि धातु और मलमूत्र की किया समान हो अर्थात् कुद न हुए हों तथा आत्मा, इंद्रिय और मन प्रसन्न हो वह मनुष्य निरोगी समआ जाता है, जो ये सव असमान स्थिति में हो तो शरीर में रोग उत्पन्न होता है श्रीर इस रोग का शमन करने के लिये औषधियों का सेवन करना पड़ता है। औष- धियों के सेवन से जो आरोग्यता प्राप्त हांजाय उसको कृत्रिम आरोग्यता समझनी चाहिये। स्वभाविक आरोग्यता वनाये रखना जितना सरल है उतना ही कठिन रोग होने पर कृत्रिम श्रारोग्यता सम्पादन करना है। मनुष्य छत्रिम आरोग्यता के लिये धूंधां करते हैं परन्तु प्राकृतिक आरोग्यता स्थिर नहीं रखते यह वड़ा आश्चर्य है। स्वासाविक आरोग्यता बनाये रखने की रीति वैद्यक शास्त्र में इस प्रकार वर्णन की गई है:--</p>
+<p>दिनचर्या निशाचर्या ऋतुचर्या यथोदिताम् ।</p>
+<p>माचरन्युरुपः स्वस्थः खदा तिष्टति नान्यया ॥</p>
+<p>वारेग्य के दा सेट।</p>
+<p>अर्थात्:-वैद्यक शास्त्र के कंधनानुसार दिनचर्या, रात्र- चर्या और मतुचर्या को आदरने से मनुष्य हमेशा निरोगी रहता है दूसरी तरह नहीं, यह मार्ग तो इतना सरल है और कृत्रिम आरोग्यता प्राप्त करना कितैना कठिन यह देखो। दिनचर्या, रात्रिचर्या, और ऋतुचर्या में नियमित न रहने से अर्थात् खानपान में गफलत रखने से, निद्रा विहारादि में भान न रखने से और ऋतुओं के प्रतिकृत पदार्थ खाने से प्रधम रोग होतां है। इस रोग का शमन करने के लिये श्रीपधि सेवन करने की आवश्यकता होनेपर "यमराज के सहोदर" वैद्य के पास जाना पंड़ता है। ऊँट वैद्यों के द्वाध से स्वास्थ्य को जितनी हानि होनी है उखका विचार तो त्याग देना चाहिये परन्तु वैद्यक-शास्त्र इतना अपूर्ण है कि उसका लाभ लेने से 'अवश्य आरोग्यता प्राप्त होगी ही पेसी जमानत नहीं मिल सक्तो। एडि्रियन वादशाह जव मरने लगा तव कहता था कि मेरी मौत एक समय वैद्यों के पाप से ही होगी। प्लेटोने एक जगह वर्णन किंया है कि वैद्यों के मिथ्यायिमान और वचन कापट्या परं श्रपने स्वास्थ्य का आंधार हैं। इस कारण से या शरीए में उत्पन्न हुए एक प्रकार के विप का शमन करने के लिये खौपधि रूप दूसरे विप को दाखिल करना यह रीति भयद्भर होने से कई विद्वानों ने तो वैद्यक विद्या की सहायता से आरो- ग्यता लाभ करने की रीति को धिक्कार दी है। अनवरने सुहेली में कहा है कि एक रोंग उत्पन्न होने के पूर्व ही उसका निवा- रण कर देना यही श्रेष्ठ है और उत्पन्न होने के वाद निवारण करना दुःख जनक है। इस सवव से हमेशा स्वामाविक आरो- ग्यता बनी रहे, ऐसा प्रयंत शील होना चाहिये परंतु आरोग्य प्राप्त करने के कृत्रिम उपायों से तो दूर ही रहना चा हये । म्शा, . [इस स्वामाविक आरोग्यता का किस प्रकार खिर करना इसका छपाय खब दर्शाते हैं]</p>
+<p>त्रारोग्यं किं स्वायत्तम् ? ॥ ह०ं ॥ यद्याहार विहार सर्व दिधयो द्रव्येण कालेन वा। रक्ष्यन्ते किल सर्वदा ियमिता चेतेण भावेन ये' ॥ यचन्नेपजमश्यते न विषये ना सज्यते भूयसा । रोगाणां न हि सम्भवोस्ति दपुपि मायस्तदीये कचित् ॥</p>
+<p>आरोग्यता प्राप्त करना क्या ईपने हाथ में है ?</p>
+<p>आवार्थ:-जो मनुष्य द्रव्य, चेत्र, काल के गुण और अपने शरार की तासीर को समझ कर उसके अनुसार ही चलता है ग्रीर जान पान गमनागमन इत्यादि सब शारीरिक विधियों में हमेशा नियमित रोति से वर्तता है। उसी तरह द्वाई यां अनजानी कोई वस्तु भी मुंह में नहीं डालता, जीभ जो वश में रखता है, काम भोग में अत्यन्त आसक नहीं रहता है, नियम का उत्तंधन नहीं करता है, तो उत्तके शरीर में रोग के उत्पन्न होने की कम शंका रहती है अर्थात् खान पान इत्यादि के नियमित रहने का कार्य जो अपने हाथ में रक्खा जाय तो आरोग्यता प्रार्करना अपने ही हाथ में है (20)</p>
+<p>विवेचनः-स्वामाविक रीति से प्रथम पंक्ति का आरोग्य वनाये रखना अपने ही हाय में है परंतु अनारोग्य प्राप्त होने पर फिर आरोग्यता सम्पादन करना यह दूसरों के आधार पर ही निर्भर है। तात्पर्य यह है कि स्वास्थ्य बनाये रखने में स्वतंत्रता है श्रीर अस्वस होने पर आरोग्यता सम्पाइन करने में परतं- त्रता है। इसी कारण से एक अंग्रेजी में कहावत प्रचलित है</p>
+<p>. आरोग्यता प्राप्त करना क्या अपने हाथ में है ? fa An ounce of prevection is worth a pound of 'cure अर्थात् रोग को आते हुए करने में करने की कोशिश का १ त्रौंस (२॥ तोला) औषधियों द्वारा रोगी शरीर को. निरोग बनाने की कोशिश के एक सेर के बराबर है। जिस तरह १ सेर एक श्रींस से १६ गुना वज्ञनदार है उसी तरह स्वाभाविक आरोग्यता औषधी द्वारा प्राप्त की हुई आरोग्यता से १६ गुनी अच्छी हैं पेसा मानना अन्यथा नहीं हैं। तो अव यह विचार करना है कि- - अनारोग्य को उत्पन्न करने वाले कारण कहां पैदा होते हैं "माधव निदान प्रन्ध में कहा है किः---</p>
+<p>सर्वेपामेव रोगाद्यांःनिरानं कुपिता मलाः ।</p>
+<p>तत्वकोपस्य त श्रोक्तं विविधाहित सेवनम्॥</p>
+<p>अर्थात्:-अधिक तर सव रोगों का कारण कुपित मल है और उसके प्रकोप का कारण विविध प्रकार के अहित का सेवन कहा है। शरीर में मल का प्रकोप होने से अना- रोग्य ग्राता हे ग्रीर भिन्न २ प्रकार के अहित का सेवन करने से शरीर में का मल प्रकोप पाता है। जां ये विविध प्रकार के अहित का सेवन नं किंया जाय तो स्वास्थ्य को स्थिर रखने में कोई भी मनुष्य समर्द है। अपने आप ही अहित का सेवन न करना इसमें कुछ परतंत्रता नहीं घुसी है स्वतंत्रता ही है और ऐसा करने के लिये प्रत्येक मनुष्य स्वतंत्र होकर अपनी स्वाभाविक आरोग्यता कांयम रखने में भी स्वतंत्र ही हैं। आहार और विद्वार में जितेन्द्रिय रहना यह हितमार्ग है और स्वेच्छापूर्वक आहार विहार करना, यह अजितंद्रियता है। खाने पीने का नियम रखना, अपने को न पचे पेसे पदार्था को अहित कप मान कर उनका त्याग करना, अत्याहारी पना त्यागना, जिव्हालौलुपी न वनना, बिहार में चिपयासकि में नियमित और अल्प सेवी होना यह सव हितमार्ग हैं • सुश्रुत में कहा है कि-</p>
+<p>व्याधि मिन्द्रिय दौर्बल्यम मरणां चाधिगच्छति ।</p>
+<p>विरुद्ध रस वीर्याधीन भुजाने। नात्मवालरः । पदार्थी' को खाने वाला अजितेन्द्रिय मनुष्यव्याधि, इन्द्रियेां की दुर्वलता तथा मृत्यु प्राप्त करता है इस पर से हित का मार्ग समझना अति सरल हो गयाहै और उस हित मार्ग का अव- लम्वन करना भी सरल है ऐसा मालूम होता है। जो शारि- रिक स्वास्थ्य का मुख्य हित मार्ग सरल है तो फिर स्वास्थ्य वनाये रखना या विनाड़ना भी अपने हो हाथ में है इसमें परतंत्रता कुछ नहीं। परतन्त्रता तो अस्वस्थ होने पर आरो- ग्यता प्राप्त करने में ही भरी है कारण कि उस समय सव आधार वैद्य और उसकी द्वा पर ही निर्भर रहता है ॥ ८० ॥</p>
+<p>.[ मिताहार के सामें पर पाठकों का मन आकर्षित होने के लिए -मीचे का श्लोक दिया है ]</p>
+<p>मिताहारः ॥ ६१ ॥ कालो यो नियतोऽज्ञनस्य समये तस्मिन्मित भोजन । कार्य ना धिक मंशतोपि भवतु सांदिष्ठ मिष्टाशनम् ॥ शुक्तं यत्प्रथमं समस्त मशनं जीर्ण न यावच्चत । चावत्स्वल्पमपि द्वितीय मज्ञनं कार्य न विद्यार्थिना ॥</p>
+<p>मिताहार।</p>
+<p>भावार्थ:--मोजन करने कां जो समय नियमित है उसे लांध कर परिमाण से अधिक भोजन करना भी आरो- ग्यता को हानि पहुंचाता है इस लिये विद्यार्थियों के। (वैसे हो प्रत्येक मनुष्य के।) अपनी खुराक से कुछ कम खाना अच्छा हे परन्तु अधिकतेा एक अंश भी नखाना चाहिये । भोजन चाहे जितना स्वाद्ग्ठ और रुचिकारक क्यों न हो ते। भी अधिक श्राहार ते। कदापि नहीं करना चाहिये। उसी तरह एक बार भाजन कर लेने पर्यात् वह भोजन जहां तक पूर्ण रीति से न एच जाय और खूब भूख न लगे तब तक दूसरी बक्त थोड़ा भी भोजन न करना चाहिये। भोजन के समय विना कुछ भी खुराक मुंह में न डालनी चाहिये। हमेशा ामताहारी रहने से शरीर का आरोग्य बरावर कायम रह सक्ता है (=१)</p>
+<p>विवेचनः-'मित आहार' अर्थात् परिमित-माप का आहार का नाप एक रीति से नहीं हो सक़ा हम इतना ही भाजन फरेंगे इस से मिताहार के नियमें का पालन हो गया, पेंसा नहीं समझना चाहिये। नियमित समय पर श्रीर नियमित प्रमाण में जिह्वा के हित का आनन्द का विचार त्यागकर शरीर के हित का चिचार रख कर, श्राहार करना यही सचा मिता- हार कहलाता है। अनियमित समय पर अनियमित प्रमाण में . आहार करने से क्या फल प्राप्त होता है ? उसके वारे में सुश्रुत कहता है कि “भूख लगे विना भोजन करने वाला हढ़देहधारी मनुष्य भी श्रनेक व्याधि या सृत्यु को प्राप्त होता है, उसी तरह भूख मार कर जीमने वाला मनुष्य दूसरी वक्त भोजन करना नहीं चाहता क्येंकि वायु द्वारा नण्ट जठराग्नि में श्रसमय पर खाया हुआ अन्न कण्ट से पचता है।” इस तरह भूक विना अधिक खाने से व्याधि और सृत्यु का भय रहता है तथा श्रनियमित समय पर भूख का मारकर भोजन करने से "अपच" नामक दर्द का भय रहता है इस सवव से स्वास्थ्य कायम रखनेवालेंा केा "मिताहार का" योग्य भर्ध समझ कर मिताहारी वनना चाहिये फिर सुश्रुत में कहा है कि-</p>
+<p>दीनमात्रम संताेपं करे।ति च चल जयम्।</p>
+<p>ञ्चालस्य गौरवा टापसादांइच कुरुतेऽधिकम् ॥</p>
+<p>अर्थात:- रुचि होने पर थोड़ा सोजन तृति नहीं कर सक्ता और वल का चय करता है तथा अठचि में किया हुआ भोजन आलस्य, जड़ता, पेट में गड़वड़ाहट, तथा धकाघट पैदा करता है। इस पर से परिमित आहार करना न्यूनाधिक न लेना पेसा तात्पर्य निकलता है तथा आरोग्यता प्राप्त रखने के लिये यही सचा मार्ग हैं। परन्तु रुचि होने पर कम भोजन करने से शरीर का जो कुछ अहित होता हैं उसकी अपेना सैकड़ों गुना अधिक अहित रुचि उपरांत मोजन करने से होता है। दचि होते कम झानेवाला अल्पाहारी मनुष्य एक प्रकार की तपरचर्या करता है उसे "उणोदरी तप" कहते हैं। उससे उसका बल जय होता है पैसा कहने में कुछ अति- शयोक्ति है। शरीर में उत्पन्न हुए, मल-कचरे श्रौर रोग का नाश करने के जिये अमेरिका में कई वीमारों को वहां के डाकुर उगोदरी तप स्वीकार करने का आदेश देते हैं और फम खाने या उपवास करने के लिये कहते हैं। आदत हुए विना रोज २ कम आहार करने से शरीर को कम पोषण मिलने के फल से शारीरिक बल के च्य होने का शक होता है परन्तु एक दिन मी ठचि से अधिक ठूंस लेने से अनेक रोग और अंत में मृत्यु तक होने के दृश्य देखने में आये हैं। तात्पर्य यह है कि अल्पाहार से अत्याहार अधिक भयंकर है परन्तु कभी मिताहार के नियम भंग होने का प्रसंग आ जाय तो ग्रल्पाहार करना परन्तु अत्याहार तो कभो न करना चाहिये (८१)</p>
+<p>िकिस प्रकार के भाजन से गरीर का हित होता है यह अब फर- माते हैं।</p>
+<p>त्रारोग्य रत्तकं किं भोजनम् । १२। न स्याच्छीततरं न चाति विकृतं नोन्मादतन्द्राकरं। नात्यर्थं कफ वात पित्त जनकं नो जन्तुयोन्यात्मकम् ॥ शास्त्रे यन्न निषिद्धमेवममळं नो तामसं राजसं। तझोज्यं समयोचितं सुखकरं विद्यार्थिनां सर्वथा ॥</p>
+<p>कौनसा भोजन आरोग्य रत्नक है ?</p>
+<p>भावार्थः-जो भोजन अधिक ठंडा न हो, वर्ण, गंध, रस के चलित होने से विकारी न हुआ हो, शरीर में उन्माद करने वाला तथा श्रालस वढ़ाने वाला न हो, वायु, पित्त और कफ की चृद्धि करने वाला या उसमें हेर फेर करने वाला न हो, शास्त्र में जिसका निपंध नहीं हो तथा शरीर और मन की जड़ता वढाने वाला पर्वं, तमोगुणी न हो तथा चित्त को चंचल वनाने वाला, रजोगुणी भी न हो, ऐसा मोजन व्रव्य च्चेत्र और समय के अनुसार बना हुआ हो तो, यही भोजन श्रारोग्य रक्षक होने से विद्याधियां के हितकारक समस्ता गया है। इसके सिवाय और सब भोजनेां का विद्यार्थियों को इमेशा त्याग करना चाहिये।</p>
+<p>विवचनः---जो भोजन जिह्वा की अच्छा लगता है वह शरीर कों भा अच्छा लगता है, ऐसा कभी न समझना चाहिये। जिह्ना इन्द्रिय हमेशा लोलु री है। वह अपने क्रिक अग्नन्द के लिये मन को भिन्न २ परार्थी की ओर खींच ले जाती है। परमत शरीर का हित नहीं सोचती। एक अंग्रेज़ लेखक मी. ज्ञार. जेमूवसं ने ज्रोक्तरी की फर्याद में एक वोधात्मक लेख लिखा है। उसमें श्रोक्तरी कहती है कि “मेरे स्वामि श्रपनी जिह्वा के स्वाद का इमेशा विचार करते हें श्रीर जो कुछ मन को भाया वही खाते हैं परन्तु उनके लिये मुर्फे क्या २ सहन करना पड़ता है यह नहीं सोचते। इस कारण से दिन के चौबोसों घंटे मुर्फ़ आकुल व्याकुल रह कर निकालना पड़ते हैं" यह अर्ज़ सची है। जो ओमरी की इस अर्ज पर गौर कर मुँह के स्वाद का विचार न करते आरोग्य रज्ञक भोजन करने की श्रोर जन समाज की प्रवृत्ति सुके तो उसे अर्ज भी न करनी पड़े। श्रीर ओमरी रूपी दासी पर आधार रखकर तन्दुरुस्ती देवी को यिछौने पर पड़ने की आवश्यकता न रहे। तव भोजन केसा करना चाहिये ? भाव प्रकाश में कहा है किः-</p>
+<p>श्वरगुप्णान्नं वर्लं इन्ति शीतं शुप्कं च दुजेरम् ।</p>
+<p>छतिक्लिन्न' ग्लानिकर युक्ति युक्तं हि भोजनम् ॥</p>
+<p>अर्थात:-प्रति गरम श्रन्नं वल का नाश करता है। ठंडा और शुष्क अन्न जल्दी नहीं पचता और अतिकुत्त्र वाला श्रन्न सुस्ती लाता है इसलिये भोजन युक्ति युक्त होना चाहिये। शरीर में तीन प्रकार के तत्व हैं। वात, पित्त और कफ, वाग- भट्टने कहा है कि विक्तताऽविकृता देहंघनंति ते वर्तयन्ति च, अर्थात् तीनों तत्व जो विकारी वनते हैं तो देह का नाश करते हें और अचिकारी रहे तो देह को निभाते हैं इसलिये आहार पेसा करना चहिये कि जिससे ये तीनों तत्व समतोल में रहे। और उनके विकारी होने का फल शरीर को विकारी न वना सके, मांस, मत्स्य, कंद, मदिरा, भारी और नहीं पच सके ऐसे तथा शरीर को हितकारी न हो ऐसे पदार्थों का आहार</p>
+<p>राग निवाग्ग करने का प्राथमिक अपाय। नहीं करने का शास्त्रों में कथन किया है: इसलिये ऐसे पदार्थों को त्यागकर वाकी के पदार्थ जो सुस्ती उत्पन्न करते हैं अर्थात् समोगुण बढ़ाने वाले हैं और जो पदार्थ चित्त को विकारी चंचल वनाने वाले हैं अर्थात् रजोगुगा वधक हैं उन पदार्थों को त्याग कर सत्व गुए को घढ़ा सके ऐसे पदायों का हमेशा सेवन करना चाहिये और ऐसा हा आहार देह की भलाई करने वाला गिना जातो हैं । 22।</p>
+<p>[ कदाचित् भूल से ग्राथवा ग्राहार की विषमता से शरीर रागिष्ट हो जाय तो रोग का निवारण करने के लिये तारकालिक कौनसा टपाय करना चाहिये ? वह नीचे के श्लाको में दिवाते हैं ]</p>
+<p>त्रांरोग्य प्राथमिकोपाय: । ९६। यत्किञ्चित्स्खलनादिना यदि भवेत्कविचइगदोजाठरः । संशुद्धं लघ्नु भोजनं तदपि वा न्यूनं विधेयं रुचेः ॥ यद्वीत्स इ पुरः सरोप वसन कार्यं यया शक्तितो । यावच्चैतदुपायतो गदछयस्तावाद्धितं नौपधम् ॥</p>
+<p>ं रोग निवारण करने का प्राथमिक उपाय,</p>
+<p>भावार्थ:-खान-पान प्रभूति में सावचेत रहने पर भी कदाचित् किसी समय रसलोलुपता के कारण कुछ भूल होजाय और उसके फल से अजीर्गता इत्यादि रोग पैदा हो जायं तो उनको दूर करने के लिये पहिला, उपाय यह है कि तब से भागी खुराक न खानी चाहिये। हलका भोजन भी रुचि हो उससे कम खाना चाहिये परंतु अधिक न खाना चाहिये या अप्रमी, पत्तिका, इत्यादि जिस दिन मनमें उत्साह यहे उस दिन यथा शक्ति उपवास करना चाहिय और उपयास न वने</p>
+<p>ं [ पष्ट परिच्छेद</p>
+<p>ं कर्त्तव्य को मुदी ७० द्वितीय सगढ ] तो “एकाशना” करना चाहिये जय तक उपरोक्त उपायां से श्रजीर्णता इत्यादि जठर के ददों का निवारण होजाय तब तक किसी भी जात की दवा पेट में न डालना ही योग्य है। निय- मित भोजन करने वाले को उपराक्त उपायों से अधिक अंग में रोगों को निवारण करने में सफलता प्राप्त होती है । ६३।</p>
+<p>विवेचनः-कुछ भी शरीर में दर्द हुआ कि जल्द ही वैद्य के पास दौड़ जाने वालों को इस आक में वताई हुई युक्ति पर अवश्य ध्यान देना चाहिये। शरीर रोगी हो जाय तो उसे रोग से मुक्त करने का प्राकृतिक मार्ग श्रीषधि खाना नहीं है। डायोकलीज़ का ऐसा मत है कि "अपना शरीर जिन २ तत्वां का वना है उन तत्वों में रही हुई विषमता के और जो हवा अपन लेते हैं उस हवा के, गुणावगुण के कारण अपने में रोग प्रवेश करते हैं” यही मत आर्य वैद्यों का भी है। जो शरीर के मुख्य तत्वों का वैषम्य दूर किया जाय तो रोग सं मुक्त होजाना विल- कुल सरल ही है-मोन्तेन कहते हैं कि, अधिक द्वां सानेवाले जो २ लोंग मेरे परिचय के हैं उन सब के सम्बन्ध में मुझे यह झात हुआ हैं कि वे दया जाकर अच्छे होते हैं परंतु फिर वे एक दम बीमार हो जाते हैं और उनकी यह वीमारी अधिक समय तक वनी रहती है। मैं कभी २ वीमार पड़ा था श्रीर उस समय मैंने बहुत से उपचार किये थे तो भी कहता हूं कि किसी भी वैद्य की मदद लिये बिना या उनकी वदस्वाद वाली मात्रा साथे विना मैंने मेरी कई बोमारियां सुख से सहन कर लीं हैं। इतना ही नहीं परंतु उन सब को जल्दः ही पचा भी सका हूँ। जब तक स्वासाविक उपायों से रोग की शांति हो सक्ती है तबतक द्वा रूपी विष देह में न डालना चाहिये यही हितकारक है। शरीर में मल के प्रकोप से रोग हाता है इस लिये मल का नाश करने के लिये उंगोदरी तप आदरनां अर्थात</p>
+<p>राग निवारगा करने का प्राथमिक छपाय ? रुचि से कम खाना और जल्द ही पच सके ऐसा हलका भोजन करना यह अति उत्तम सलाह है, इससे सरलता से उत्पन्न हुए अनेक रोग जल्द नाश होजाते हैं, जो शक्ति हो तो मास में दो या चार उपवास करना अथवा एकासने करना चाहिये, यह भी शरीर में इकट्ठे हुए मल को साफ करने का अच्म इलाज है।</p>
+<p>इस सम्वन्ध में लुई कोरोनर नामक एक विद्वान का हुप्रांत अधिक उपयोगी है। अधिक मसाले दार और मीठे मीठे भोजन खाने से इनकी तंडु उस्ती विगड़ने लगी और वह यहां तक विगढ़ी कि उनके जीवन का आगा न रही उसके पश्चात् वे सिर्फ १ पोंड बिलकुल सादा भोजन करने लगे और वे रतने तंदुरुस्त हो गये कि ६० वर्ष की उम्र तक उन्हें तिलमात्र भी रोग न हुआ। फिर उन्होंने अपनी खुराक 4 रुपये भर और वढ़ाई इस लिये उनकी तन्दुरुस्ती बिगड़ गई, वार २ वे वीमार होने लगे तो उन्होंने वही भोजन उसी प्रमाणमें लेना प्रारंभ किया। पिद्यानचं वर्ष की उम्र में उन्होंने यह लिखा कि मेरा जीवन मुक्ते आनंद मय और शांति युक्त मालूम होता है। सी वर्ष की उम्र तक उन्होंने वैसी ही तंदु-. रस्ती भोगी। उस समय भी वे ७-म घंटे तो प्रतिदिन तिखते रे और इसके सिवाय वे नियमित रीति से व्यवहारिक कार्यों में भी भाग लेते थे। उनके सम्यन्ध में उनकी भतीजी लिखती है कि उनकी सौ वर्ष की उम्र में भी वे शरीर से निरोगी और बलवान थे, उनकी मनोवृत्ति शुद्ध यी, और स्मृति भी ताजी ही रहती थी। आसी पर चरमा लगाने की उन्हें ज़रूरत न थी। कर्णेंद्रिय भी युवाझों के समान चपल थी। उनका कंड इतना बत्तवान और मधुर या कि वे जब २० वर्ष के चे, तब ७२ द्वितीय खग्ह ] जिस उत्साह श्रीर वल से गाते थे, वैसे ही उत्साह श्रीर वल से वे सौ व की उम्र में भी गाते थे॥ 83 ॥</p>
+<p>श्चिंतमें श्रीपध विना श्रगर राग का नाग न होगा ऐसाही जचे ता उस समय क्या करना चाहिये ? उसका वर्णन करते हैं ]</p>
+<p>कीदृश मौषधं न ग्राह्यम् ॥ ९४ ॥ दुःसाधाहिभवन्ति भैषज शतै रोगास्तु वृद्धिङ्गता । स्तेषां स्याच कथं पुनः समुचितं शत्रो रिवो पेचणम् ॥ कार्यतत्यतिरोधनं परिचितोपायैक्च देश्यौपधे। र्धर्म भ्रंश करौषधं तु मनसा नेष्टव्य मिष्टार्थिभिः । प्राथमिक उपाय से रोग न मिटे तो फिर क्या करना गाहिये।</p>
+<p>भावार्थः-जिस तरह वलवान शत्रु को पहिले से यश न किया जाय तो फिर पीछे वह अधिक वलवान हो जाता है श्रीर उसका वंश करना कठिन हो जाता है। इसी तरह साधारण उपायों से रोग की निवृत्ति न हो और कदाचित् वह रोग बढ़ गया तो फिर कई दवाइयों से भी उस रोग को द्वाना मुश्किल हो जाता है इसलिये शत्रु की तरह पहिले से ही उन रोगों को द्वाने की उपेका करना उचित नहीं। ऐसा मानकर जो कदाचित औपधियों का उपचार किया जाय ते। भी इतना तो खास ध्यान में रखना चाहिये कि जय तक परि- चित और प्रसिद्ध अपने देश की औषधियों से काम निकले तव तक धर्म से अष्ट, करने वाली दाइ ( मदिरा ) मांस के मिश्रण वाली अपरिचित परदेशी औषधियों के उपयोग करने को इच्छा कभी नहीं रखना चाहिये और अपना श्रेय चाहने वाले विद्यार्थियों का भी यही परम कर्तब्य है। ६४।</p>
+<p>प्रायभिज षपाय से देगा न मिटे ते। फिर क्या करना चाहिये ? . . ७३</p>
+<p>विवेचनः--प्रध्यपालन में और आहार विहार में भूल होने से उत्पन्न हुए रोग श्रल्पाहार, उपवास, अधवा हलके सात्विक श्रनाद्दार से मिट सक्ते हैं. ऐसा प्रथम. कह चुके हैं। कदाचित इसरीति से रोगका नाश-न हो तो फिर जल्द ही वैद्य की सेवा में जाना चाहिये। घर की दवायें या ऊंट वैधों के नुसखों का अनुभव लिये पश्चात् हुशियार वैद्य के पास जाने से रोग अधिक वढ़ता जाता है। इसलिये जो औपधि जाने की आवश्य- कताही पड़े तो पहिले से ही विद्वान वैद्य के पास जाना और औपधोपचार प्रारंभ करना चाहिये। औषध साने के प्रथम इतना अवश्य ध्यान में रखना चाहिये कि कोई भी रोगी के रोग का नाश करने में स्वदेशी वैद्य जितना असर कारक होता है, उतना परदेशों वैद्य असर नहीं दिखा सका । इसलिये परिचित और धर्म से भृष्ट न कर सके ऐसी औषधियों का ही उपयोग करना चाहिये। कितने ही पाखंडा वैद्य अपनी औपधियों के उपचार का महत्व बढ़ाने के लिये चित्र विचित्र प्रकार की औषधियां बताते हैं। मोन्तेन कहते हैं कि ‘वे लोग जिन २ श्रीपधियों के। पसंद करते हैं उनमें भी कुछ गूढ़ता श्रौर पाखंड श्रवश्य अरा रहता है। कच्छप का वायां पाँव, मगर मच्छ का सूत्र, हाथी की लोद, छुछुँदरी का कलेजा, सफेद कबूतर के दाहिनी ओर के पंख नीचे से खींच कर निकाला हुआ खून और पत्थरी रोग से पीड़ित मनुष्यों के लिये तोमारमार कर इकट्ठे किये चूहों का उच्छिष्ठ और इसी तरह अनेक वन्दरों के कौतुक समान कैसी भी, बिना शास्त्रीयता की श्रीर केवल ज़ादू की वातों से मरी हुई श्रनेक दवाइयाँ श्रपने को वताते हैं। “देसे सयङ्कर पाखंडी और ऊंट वैद्यों के घात की श्रीर धर्म मृष्ट करने वाली श्रीपधियों के उपचार ७४ द्वितीय खराड ]</p>
+<p>कत्तव्य-कोमुदी</p>
+<p>पष्ट परिच्छेद से इमेशा सावचेत रहकर वर्ताव करना चाहिये यह सलाह प्रत्येक रोगी के लिये हितकर है ॥ ८४ ॥</p>
+<p>[आरोग्य का सामान्य ज्ञान समफ लिया जाय चौर उसके अन- सार ही व्यवहार किया जाय ता प्रत्येक मनुष्य खपना २ वैद्य हा सकता है इस आगुर का कथन अब करने में आता है।</p>
+<p>आरोग्य सामान्य ज्ञानम् ॥ ९५ ॥ सामान्येन शरीर रत्तण विधिव्याधोर्निदानं तथी । . पायास्ते बहुधाहुतं हितकरा रोगस्य विद्रावणे ॥ एतत्सर्वमनामयार्थ मुद्दितं वृद्धैरुच शास्त्रेस्तथा । ज्ञेयं तत्सकळेर्जनैः प्रथमतः स्वारोग्य रत्ता कृते ॥</p>
+<p>आरोग्य का साधारण ज्ञान।</p>
+<p>भावार्थ:-शरीर की रक्ता करने के सामान्य नियम कौन २ से हैं ? बड़े २ साधारण रोग कौन २ से और वे रोग क्यों पैदा होते हैं ? श्रीर उनके स्तलभ उपाय साधारण रीति से कौन २ से हैं ? इन सब प्रश्नों की साधारण सित और इकीकत आरोग्य की रत्ना के लिये वृद्ध अनुभवी पुरुषों ने जिन २ शास्त्रों में कही है वह हकीकत प्रत्येक विद्यार्थी या मंत्रुष्य को अपना आरोग्य कायम रखने के लिये पहिले से ही समभा लेना चाहिये। या तो अन्य शिता के साथ शरीर रत्ता की शिला को भी मिश्रित करना चाहिये कि जिससे प्रत्येक मनुष्य अपना २ वैद्य वन सके और शरीर रज्ञा के नियमों का पालन कर अपना स्वामाविक आरोग्य बनाये रहे ॥ ६५ ॥</p>
+<p>विवेचनः--- लोग आहार-विहार में नियमितता नहीं रखते। इस लिये वे रोग के भोगो हो जाते हैं। उसका कारएआरोग्य और उसके सम्वन्धी नियमों का अभाव ही है। जो इस सम्बन्ध का सचा और सुद्रद ज्ञान फैल जाय तो लोग अपने को न पचे पेसे और अहितकारी पदार्थ खाने से निवृत्त रहें। भूखे पेट में अधिक पानी पीना नहीं चाहिये। स्वामाविक हाजतों को द्वाना नहीं। चस्त्र श्रोढ़े विना सोनां नहीं। स्नाकर कुसरत करना या दौडना नहीं चाहिये इत्यादि आरोग्य के सामान्य नियम अपने सैकडों वृद्ध मनुष्य जानते हैं और जो इनके अनुसार वर्ताव करते हैं वे रोगी भी नहीं होते परन्त स्वास्थ्य सम्बन्धी साधारण और स्वामाविक झान नहीं रखनेवाले मनुष्य ही आहार विहार में अनियमित वनकर रोग के भोगी हा जाते हैं। इसलिये प्रत्येक मनुष्य को आरोग्य सिर रहने के सामान्य नियम समझना चाहिय और उनके अनुसार वर्ताव करना चाहिये। होमर और प्लेटो लिख गए हैं कि 'इजीप्ट के बहुत से रहवासी वैद्य ही थे'। इसका अर्थ यह है कि वे. आरोग्य सम्बन्धी ऐसा झान रखते थे कि उन्हें रोग ही न होता था। श्रीर जो होता तो उसका उपचार वे खुद्द ही कर लेते थे। इसी तरह प्रत्येक मनुष्य को अपना २ चैद्य बनने का प्रयत करना चाहिये ॥ ६५ ॥</p>
+<p><em>Scan pages 226–244 of the <a href="https://archive.org/details/wg331">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-19.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 16. कर्त्तव्य-कोम्रदी। पंचम परिच्छेद">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+16. कर्त्तव्य-कोम्रदी। पंचम परिच्छेद
+</div>
+</div>
+</a>
+<a href="chapter-21.html" class="md-footer__link md-footer__link--next" aria-label="Next: 18. [सप्तम परिच्छेट / ७६ द्वितीय खरह ]">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+18. [सप्तम परिच्छेट / ७६ द्वितीय खरह ]
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

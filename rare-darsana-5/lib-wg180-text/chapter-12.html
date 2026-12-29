@@ -1,0 +1,551 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg180-text/chapter-12.html">
+<link rel="prev" href="chapter-11.html">
+<link rel="next" href="chapter-13.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1902 -Bharat Bhraman (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण के तीसरे खंड का सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण, तीसरा खण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारत-भ्रमण, तीसरा खण्ड, पहला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारत-भ्रमण, तीसरा खण्ड, दूसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारत-भ्रमण, तीसरा खण्ड, तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारत-भ्रमण, तीसरा खण्ड, चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारत-भ्रमण, तीसरा खण्ड, नवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-12.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारत-भ्रमण, तीसरा खण्ड, ग्यारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारत-भ्रमण, तीसरा खण्ड, बारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत-भ्रमण, तीसरा खण्ड, चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारत-भ्रमण, तीसरा खण्ड, सत्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारत-भ्रमण, तीसरा खण्ड, अठारहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-">Chapter 10: भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय<a class="headerlink" href="#chapter-10-" title="Permanent link">&para;</a></h1>
+<h2 id="101-">10.1 भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय<a class="headerlink" href="#101-" title="Permanent link">&para;</a></h2>
+<p>भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय । 802</p>
+<p>यह खवर पाकर थंगरेजी सेना ने तीन ओर से मनीपुर पर चढ़ाई की; एक कोहिमा होकर, दूसरी तम्म स्थान होकर और तीसरी सिळवर होकर । लग भग ३० अपरेल को मनीपुरी सेना कुछ मुकाविला करने के पत्रवात् परा- स्त होकर भागी। अंगरेजी सेना ने राजधानी पर अपना अधिकार कर लिया। किन्टन साहव आदि कई एक मृत अंगरेजों के सिर राजभवन के आंगन में गई हुए मिछे, जो परने के ३८ दिन बाद दफन किए गए ।</p>
+<p>अंगरेजों ने महाराज के बेच मन्दिर और राजमहल का वड़ा भाग तोड़ दिया। युवराज फुलचन्द्रसिंह, सेनापति टिकेंद्रजितसिंह इत्यादि मधान लोग कम कप से प्रकड़ें गए। विचार करने के लिये मनीपुर में एक कमीशन वैठा। सेनापति 'टिकें द्रजितसिंह' नायव सेनापति, वूढ़ा तॉगल जेनरल और वहुतेरे अन्य राज कर्षचारी फांसी दिए गए और युवराज कुलचंद्रसिंह, उन के भाई अंगसिंह इत्यादि वहुतेरे लोग कालापानी भेजे गए। इन के लड़के वाले मनीपुर से निकाल दिए गए। राजवंश का एक छोटा लड़का मनीपुर का राजा वनाया गया। राज्य का प्रबंध अंगरेजी अफसर द्वारा होने लगा।</p>
+<p>द्सवा ग्रध्याय।</p>
+<p>(आसाम देश में ) तेजपुर, नवगांव,</p>
+<p>'शिवसागर, कोहिमा, डिब्रुगढ़,</p>
+<p>और परशुरामकुण्ड।</p>
+<p>तंजप्रर ।</p>
+<p>गौहाटी से कगभग ८० मील पूर्वोत्तर आसाम मदेश में ब्रह्मपुल नदी के दहिने अर्थात् उत्तर किनारे पर ( २६ अन्श, ३७ कला, १५ विकला, उत्तर अक्षांग और ९२ अन्श, ५३ कला, ५ विकला, पूर्व देशांतर में) दरंग जिले का मधान कसवा और सदर स्थान तेजपुर है। तेजपुर के निकट भैरवी नदी वूझ- पुत्र में मिली है। पहाड़ियों के दो सिलसिलों के बीच के मैदान में तेजपुर वसा</p>
+<p>सन् १८८१ को मनुष्य-गणना के समय इसमें २९१० मनुष्य थे।</p>
+<p>पहाड़ी पर यूरोपियन लोगों की कोठियां वनी हैं। देशी वस्ती में खपड़े और लोहे की चादर से छाए हुए वहुतेरे पको मकान हाल में बने हैं।</p>
+<p>वहां मामूली अनेक सिविल आफिस, जेलखाना, एक खैराती अस्पताल और एक अङ्गरेजी स्कूल है।</p>
+<p>कचहरी के आस पास बहुतेरे स्तंभ और नकाशीदार पत्थर पड़े हुए हैं; इससे अनुमान होता है कि पूर्व काल में तेजपुर प्रसिद्ध स्थान या। तेजपुर के पड़ोस के जंगल में बहुतेरे मंदिरों की निशानियां देख पड़ती हैं । उस देश में तेजपुर मसिद्ध तिजारती जगह है। वहां चायवाले यूरोपियन वहुत रहते हें। चाय उत्पन होने के लिये वह वहुत प्रसिद्ध स्थान है।</p>
+<p>दरंग जिला—इसके उत्तर भुटिया, आका और डफला पहाड़ियां; पूर्व एक नदी के वाद लक्तिमपुर जिला, दक्षिण वृह्यपुत नदी और पश्चिम कामकूप जिला है। जिले का क्षेत्रफल ३४१८ वर्ग मील और सदर स्थान तेजपुर है।</p>
+<p>जिछे पे कई एक नदियां वहती हैं। मनुष्य संख्या कम है। खेती कम होती है। नरकट और वेंत के सघन जंगल हैं। हाथी, भालू, गेंड़े, भेंसे, वाघ, इत्यादि विविध मकार के वनैछे जंतु रहते हें । हिंसक जंतुओं के मारने वालों को सरकार से इनाम मिलता है। सन् १८८२-१८८३ में हाथी वज्ञाने वालों से सरकार को २५६० रुपया महसूछ मिला था। कई एक नदियों में खास करके भीवानी में वाळू धोकर सोना निकाळा जाता है। कई एक नदियां मैदान में कुछ दूर जाकर वाळूदार भूमि में गुप्त हो जाती हैं और कई एक मीछ के पत्रचात् फिर मकट होकर बहती हैं। सन् १८८१ की मनुष्य-गणना के समय दरंग जिले में २७३३३३ मनुष्य थे; अर्थात् २५१८३८ हिन्दू, १४६७७ मुसलमान, ४८५२ पहाड़ियों के मत वाले, ७२३ वीद्ध, ३७१ क्रस्तान, २७ जैन और १८ वाहा। जातियों के लाने में ७२२०० कचारी, ४२०६१ कोच, २४४६० कळिता, १६६०९ जोगी ( रेशम विनने घाळा ) १५०९० राभा, १३९७० कॅवट, ९४१८ डोम, (मछुहा), ८९२९ घूाह्मण, ८७९८ गनक और शेष में दूसरी जातियां थीं; क्षत्नी केवल ७२४ थे। जिळे में सब से वड़ा कसवा तेजपुर, सवडिवीजन मंगलदाई और तिजारती वस्ती विश्वनाथ, हवाला मोइनपुर, नलवाड़ी और करुआगांव हैं। ses</p>
+<p>नवगांव ।</p>
+<p>तेजपुर के दक्षिण व्ह्यपुत के दूसरे पार अर्थान् उससे दक्षिण और करंगा नदी के पूर्व किनारे पर आसाम प्रदेश में जिले का सदर स्थान नवगांव एक छोटा कसवा है। सन् १८८१ की मनुष्य-गणना के समय उसमें ४२४८ मनु- ष्य थे। नवगांव में जिन्छे की सरकारी इमारतें और आफिस वने हुए हैं और छकड़ी, वांस तथा फूस से वनी हुई झोपड़ियों में वहां के लोग रहते हैं।</p>
+<p>नवगांव जिला-इसके उत्तर वृद्धपुत्र नदी वाद दरंग जिला; पूर्व शिवसागर जिला और नागा पहाड़ियां; दक्षिण खामिया और जयंती पहा- ड़ियां जिला और पश्चिम कामरूप जिला है। वह जिला ३४१७ वर्ग मील क्षेत्रफल में फैला है। जिले के पूर्वोचर के कोने में पिकिर पहाड़ी और पूर्व भाग में बूहापुत के दक्षिण किनारे से कर्टगा नदी के उत्तर किनारे तक का- माख्या पहाड़ी फैली है । उसके एक शिखर पर दुर्गादेवी का मन्दिर है। पहाड़ी के ढालुओं पर चाय की खेती होती है। कामाझा का मसिद्ध मन्दिर कामरूप जिले में है।</p>
+<p>जंगलों में लाही, मधुमक्खियों का मोम, गोंद इत्यादि वस्तु होती हैं। जंगली जंतु मति साल वहुतेरे लोंगों को मारदालते हैं । उनको मारने वाले मनुप्यों को गवर्नमेंट से नियमित इनाम मिलता है।</p>
+<p>सन् १८८१ की मनुष्य गणना के समय इस जिळे में ३१०५७९ मनुष्य थे, अर्थात् २४९७१० हिन्दू, ४८४७८ पहादी जंगली कोम, अर्थात मिकिर, गारो और कूकी, १२०७४ मुसलमान, २५४ कुस्तान, ३२ जैन और ३१ व्हों। जातियों के खाने में ४७४९७ मिकिर, ४२८७८ कोच, ४१६९५ ठाढुन, २५५५३ होम, २३१४४ कलिता, १७८९६ केवट, १६६०९ काटनी, १२५५५ कचारी और श्रेष में दूसरी जातियां थीं। इन में ७५०२ ब्राह्मण, २३१२ काय- स्थ और केवछ ७७ राजपूत थे। नवगांव जिछेके जल वायु अत्यंत रोग वर्द्धक है।</p>
+<p>शिवसागर ।</p>
+<p>मवगांव से १०० मीछ से अधिक पूत्रोंत्तर और डिच्रुगढ़ से तीस चालिस</p>
+<p>नवगांव, शिवसागर, १८९२।</p>
+<p>2019 मीछ दक्षिण-पश्चिम ब्रह्मपुत्र नदी के दक्षिण किनारे से ९ मीछ दूर एक छोटी नदी के किनारे पर (२६ अंश, ५९ कला, १० विकला, उत्तर अक्षांश और ९४ अन्श, ३८ कला, १० विकला, पूर्व वेशांतर में) आसाम प्रदेश के जिखे का सदर स्थान शिवसागर है।</p>
+<p>सन् १८८१ की मनुष्य-गणना के समय शिवसागर में ५८६८ मनुष्य धे; अर्थात ४४२५ हिन्दू, १३५१ मुसलमान और ९२ हस्तान ।</p>
+<p>शिवसागर अहम वंश के राजाओं की राजधानियों में से एक था। अव तक उस समय का एक उत्तम ताळाव ११४ एकड़ क्षेत्रफल में फैला हुआ है। उसके किनारे पर वहुतेरे पुराने मन्दिर विद्यमान हैं। नदी के दोनों किनारों के वाजारों में लोहे से छाए हुए वहुतरे मकान और कई एक अच्छी दुकानें वनी हैं। मति दिन हाट लगता है । मारवाड़ी सौदागर रहते हैं । चावल और खास करके चाय शिवसागर से अन्य स्थानों में मेने जाते हैं तालाव के वांध के आस पास सरकारी इमारतें और यूरोपियन लोगों की कोटियां वनी हैं।</p>
+<p>शिवसागर जिला-जिले का धेलफल २८५५ वर्ग मील है। इसके उत्तर और पूर्व लक्तिलपपुर जिला; दक्षिण नागा पहाड़ियां जिला और पश्चिम नवगांव जिला हैं। जिले में जंगल घास और, व्ह्रापुल की सहायक वहुत नदियां हैं। जिले के भीतर कोई पहाड़ी नहीं हैं। उत्तर की सीमा पर वूझपुल नदी वहती है। खेती योग्य अच्छी भूमि है। जंगलों में हाथी, गॅड़े, वाघ, भालू, भैंसे इत्यादि सब प्रकार के वन जंतु मिळते हैं'। सन् १८८२-१८८३ में जंगली हायियों को वझाने वाळे लोगों ने सरकार को ८००० रुपया दिया था।</p>
+<p>सन् १८८१ की मनुष्य-गणना के समय इस जिले में ३७०२७४ मनुष्य थे; अर्थात् २१९.९२४ आदि निवासी, जो अपने मत पर अब तक चछते हें और जो अब हिन्दू के मत पर चलते हैं, १३९०७५ हिन्दू,१५६६५ मुसलमान, ३८७ यूरोपियन और यूरेशियन, और ३ चीनी । इनमें मजहव के अनुसार ३३९६६२ हिन्दू, १५६६५ मुसलमान, १३८२९ आदिनिवासी जो अपने पूराने मत पर चलते हैं, ८०४ कृस्तान, २७६ वौद्ध, ३७ जैन और १ व्रह्मो थे। जातियों के खाने में ११७८७२ अहम,३३८१२ कलिता, २९९५२ चटिया,२४२४८ कोच</p>
+<p>भारत-भ्रमण, तीसना खण्ड, दसवी अध्याय। 998 २२८६७ डोम, १८४९२ भूमिज, १९७५३ कचारी, १७७३६ केवट, ११६०७ व्राह्मण, १०८३६ मीरी, ५४०४ कतानी और घेष में वूसरी जातियां थीं; जिनमें ३१०९ कायस्थ, और १४२८ राजपूत थे। इसजिले के जोरहाट और गोलाघाट में सौदागर लोग रहते हैं। नजीरा में आसाम के चाय कंपनी का सदर स्थान है। जिले में माड़वारी खास करके सौदागरी करते हैं।</p>
+<p>इतिहास-- शिवसागर जिले पर अङ्गरेजी अधिकार होने से पहिले अहम वंश के राजाओं ने ४०० वर्ष तक राज्य किया या । उनसे पहिले चटिया लोगों का अधिकार था। अहम लोगों की पहली राजधानी शिवसागर कसवे से थोड़ा दक्षिण-पूर्व .गढ़वाल में थी। वहां अव तक दूर तक खंदहर देखने में आते हैं। राजमइल लगभग २ मील लंबी ईटें की दीवार से घेरा हुआ था। वहां संपूर्ण स्थान मं जंगल लग गया है । अहम लोगों की दूसरी राजधानी शिवसागर कसवे के दक्षिण रंगपुर था, जिसको सन् १६९८ ईस्वी में राजा रुद्रगिंह ने नियत किया था। उसके महल का खंडहर और उसका वनवाया हुआ 'जयसागर' में एक मन्दिर घने जंगल में अव तक विद्यमान है। ऐसा प्रसिद्ध है कि राजा रुद्रसिंह के वड़े पुत्र शिवसिंह ने लगभग सन् १७२२ में १५४ एकड़ में शिवसागर के बड़े ताळाव को वनवाया। सन् १७८४ तक रंगपुर अहम लोगों की राजधानी था। उस वंश के राजा गौरीनाथ अपनी प्रजाओं के वागी होने पर डिसाई नदी के किनारे पर जोराहाट में भाग गया। वहां वह सन् १७९३ में मर गरम ।</p>
+<p>अङ्गरेजी सरकार ने इस देश के हुकूपत करने वाला पुरंदरसिंह को नियत खिराज पर शिवसागर देदिया था, कितु सन् १८३८ में उसको राज्यच्युत करके जिवसागर को अपने अधिकार में कर छिया।</p>
+<p>कोहिमा ।</p>
+<p>आसाम प्रदेश में नागा पहाड़ी जिले का प्रधान स्थान कोहिमा एक गांव और फौजी छावनी है । वहां जिले के सिविल आफिस वने हैं । कोहिमा से १८ मील दूर माओ है। अंगरेजी सरकार ने सन् १८८३ ई० में माओ से मनीपुर तक घोड़े चलने के योग्य सडक वनवा दी ।</p>
+<p>कोहिमा, १८९२।</p>
+<p>009</p>
+<p>सन् १८८१ की मनुष्य-गणना के समय कोहिमा और फौजी छावनी में १३८० मनुष्य थे, अर्थात् १३५१ पुरुप और २९ सियां। इनमें १२५९ हिन्दू, ९४ मुसलमान, २५ कृस्तान और २ दूसरे थे।</p>
+<p>नागा पहाड़ी जिला-यह जिला नौगोव जिला और मनीपुर के राज्य के मध्य में है । इसके उत्तर शिवसागर जिला; पश्चिम नवगांव जिला और दक्षिण मनीपुर का राज्य हैं । इसका क्षेत्न फळ लगभग ६४०० वर्ग मील है। जिले का सदर स्थान कोहिमा स्टेशन है। जिले में सर्वत जंगल, पर्वत और नदियां हैं। सर्वत मनुष्य नहीं जासकते। घाटियां और पहाडियां सघन वनों से हपी हुई हैं। स्थान स्थान पर छोटी गहड़ी झील और दलदल हैं। मधुग्क्ली का मोम, अनेक भांति की दारचीनी और रंग जंगळी पैदावार है। कोयळा, पत्यरभाठ और स्लेट खानों से निकाले जाते हैं । वहुतेरे स्थानों में गरम झरने हैं। वनों में हाथी, गेंडे, वाघ, तें दुए इत्यादि वहुत होते हैं। ढाँग, धनेक्वरी और यमुना नामक नदी इस जिले में मधान नदियां हैं। इनमें वरसात में छोटी नाव चलती हैं।</p>
+<p>सन् १८८१ में मोटे तवर के अनुमान से जिले में ११०३०० मनुष्य थे; अर्थात् ९४००० अनेक भांति के नागा, ८८०० मिकिर, ३५०० कचारी, २६०० कूकी, १००० असामी और ४०० एटानिया। इन लोगों का खास हथियार वर्जी, दाव और ढाल है।</p>
+<p>इतिहास—सन् १८६७ ई॰ में नागा पहाढ़ी एक डिपूटी कमिञ्चर के आधीन एक जिल्ला वनाया गया। अव तक उस देश की पैमाइश ठीक तौर से नहीं हुई हैं। उसमें प्रायः सम्पूर्ण आदि निवासी अर्थात् पहाड़ी जातियां वसती हैं, जिनको नागा कहते हैं। वे आसाम के अहम राजाओं के साथ मेल से रहते थे; किंतु देश पर अझरेजी अधिकार होने पर उत्तर ओर नौंगाव और शिवसागर जिलों में और दक्षिण-पश्चिम कचार में ळूट पाट करने लगे। सन् १८३२ और १८५१ के वीच में उनको डरवाने के लिये इथियार वन्द अङ्गरेजी सेनाओं ने १० वार से अधिक उनके देशी पहाहियों में आक्रमण किए। नागा लोग अगम स्थानों में रहते हैं। १२ वें आक्रमण के पीछे सन् 205 १८८१ की फरवरी में भारत गवर्नमें ट ने निक्चय किया कि कोहिमा की अङ्गरेजी अधिकार कायम रहे, एक अङ्गरेजी रेजीमें ट सर्वदा पहाडियों में रहा करे और जिले का मबंध अङ्गरेजी राज्य के तौर पर किया नावे, उसके षाद ऐसाही सब मबंध हो गया।</p>
+<p>डिब्रगढ़।</p>
+<p>. शिवसागर से ४० मीछ से अधिक पूर्वोत्तर (२७ अंश, २८ कला, ३० विकला उत्तर अक्षांश और ९४ अग्श, ५७ कला, ३० विकला पूर्व देशांतर में) अह्मपुत्न और डिन्नू नदी के संगम से ४ मीछ पूर डिन्नू नदी के किनारे पर आसाम मवेश में लेक्सिमपुर जिले का मधान कसवा और सदर स्थान डिव्रूगढ़ है। तेल्पुर से डिझूगढ़ तक मार्ग के पास चाय के वाग फैळे हुए हैं।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय डिन्नगढ़ और छावनी में ९८७६ मनुष्य ये; अर्थात् ७१०१ हिंवू, २३९५ गुसलमान, २३८ एनिमिष्टिक, ९० इत्तान, ४७ जैन, ४ वौद्ध और १ वूसरे।</p>
+<p>छावनी में छगथग ५०० छड़ाके सिपाही रहते हैं। आसपास हजारहां एकड़ भूमि पर चाय की खेती होती है और कई एक झरने और अनेक कोयछे की खान हैं। चाय डिझूगढ़ से दूसरे स्थानों में भेजे जाते हैं।</p>
+<p>लक्सिमपुर जिला-यह जिला आसाम मवैश के पूर्व में ब्रसपुत नदी के दोनों और लगभग ११५०० वर्ग मील में फैला हुआ है। जिले के अधिक विभागों में पहाड़ी जातियों के लोग रहते हैं, जो अंगरेजी गवर्नमंट के साधा- रण अधिकार को स्वीकार नहीं करते। जिछे का वंदोयस्ती हिस्सा हाळ के पैंगाइश से ३७२३ वर्ग मील हुआ है। जिले के उत्तर डफला, मीरी, अबर, और मिशमी पहाड़ियां; पूर्व मिशमी और सिगाफो पहाड़ियां; दक्षिण नागा पहाङ्यिां इत्यादि और पश्चिम शिवसागर और दरंग जिला है। उत्तर और पूर्व को सीमा निक्चय नहीं हुई है। झह्मपुत नदी और इसक़ो सहायक अनेक छोटी नदियां जिळे में बहती हैं। जिले के सब भागों में चिना जोती हुई चखगाइ की भूमि फैळी हुई है। जंगकी पैदावारों में प्रधान देशम,</p>
+<p>909 मधुमचल्बी का मोम, रंग और भांति भांति की जड़ी यूटी हैं। इनको पहाड़ी लोग हाटों में बेचते हैं। जंगलों में हायी, गेडे, भैंसे, वनैली गाय, भालू, इत्यादि सब भांति के वर्नैले जंतु रहते हैं। गवर्नमेंट को हाथी वझाने वालों से मति वर्ष २०००० रूपये से ३०००० रूपये तक मिलता है। इसके अलाबे गवर्न- मेंट हाथी पत्तड़नेवाकों से मति हाथी १००७ छेती है।</p>
+<p>सन् १८८१ की मनुष्य-गणमा के समय हाछ की पैमाइझ की हुई ३७२३ वर्ग मील वंदोवस्ती हिस्से में १७९८९३ मनुष्य थे। उनमें विना पैमाइश की हुई भूमि के कुछ पहाड़ी कौम भी झामिळ थे। इनमें १५२१९० हिंदू: १६३८२ पहाड़ी कौम, जो अब तक अपने पत पर हैं; ५८२४ मुसलमान, ४६५७ वौद्ध; ८३७ कुस्तान और ३ जैन थे। जातिओं के खाने में ५१५८८ अरम, १८६९९ कचारी, १६७०८ चोटिआ, ११७६५ होम, ११६८७ मीरी, ७७४२ कलिता, ४५९८ कोच, २८८३ कापरी, श्रेप में दूसरी जातियां थीं, जिन में २०७० कायस्य, १७९१ राजपुत और १३६३ ज्ञाहाण थे। जिले में लक्तिमपुर और सदिया में देशी काम के लिये कपड़े तैयार होते हैं और थोड़ी विजारत होती है।</p>
+<p>परशुरामकुण्ड ।</p>
+<p>भारतवर्ष के पूर्वीचर की सीमा पर, जहां ब्रह्मपुल नदी हिमालय पर्वत से निकल कर आसाम के मैदान में प्रवेश करती है, परशुरामकुंड है। जो पूर्वकाल में व्ह्राकुंड करके प्रसिद्ध या । कुंड के चारो ओर पहाड़ियां हैं। व्रह्मपुत्र की खास धारा पूर्वा चर से फुण्ड के समीप आई है। ऐसा मसिद्ध है कि झझपूत . नदी पर्वत से आकर इस कुण्ड में गुप्त हो गई और फिर आसाम के मैदान में प्रकट हुई, इसी कारण से अर्थात् ब्रह्मकुण्ड में गुप्त होकर फिर प्रकट होने से इस नदी का नाम ब्रह्मपुत पड़ा। उस कुण्ड के पास ब्रह्मपुत नदी देवपाणि के नाम से प्रसिद्ध है और वहां से कुछ दूर नीचे आकर ब्रह्मपूत के नाम से विख्यात हुई है। कुण्ड के निकट कोई गृह नहीं है; दूर की पहाड़ी पर एक पहाड़ी वस्ती है। कुण्ड के समीप गुफा के भीतर १ झरना और वाहर २ झरने हैं। कुण्ड का जल वड़ा ठंढा है। यातीगण विशेष करके साधु सन्यासी दूर दूर से आते हैं और कुण्ड में गोता मार कर झरने के जल से स्नान करते हैं। १८० ऐसा प्रसिद्ध है कि विष्णु के अवतार परशुरामजी ने २१ वार क्षतियों का विनाश कर के अँत में ब्रह्मकुण्ड पर परशु को त्याग दिया और वहां तपस्या करके वह पाप से विमुक्त हुए । तभी से उस कुण्ड का नाम परशुराम- कुण्ड हुआ।</p>
+<p>-65-16-91-33-</p>
+<p>ग्यारहवां ऋध्याय।</p>
+<p>.(सूबे बंगाल में) बुगड़ा, रामपुरबौलिया, कुष्टिया,</p>
+<p>ग्वालंडो, पवना, सिराजगंज, फरीदपुर, नोआ-</p>
+<p>खाली, सीताकुंड, बलवाकुंड, चटगांव,</p>
+<p>कोमिलां, टिपरा, नारायणगंज,</p>
+<p>ढाका और मैमनसिंह।</p>
+<p>बुगड़ा ।</p>
+<p>पाबतीपर जंक्शन से ४९ मील दक्षिण नवावगंज रेलवे का स्टेशन है। स्टेशन से ३० मीछ से अधिक पूर्व सूवे बंगाल के राजशाही विमाग में बुगड़ा- नदी के पश्चिम किनारे पर जिछे का सदर स्थान वुगड़ा एक छोटा कसवा है।</p>
+<p>सन् १८८१ की मनुष्य गणना के समय बुगड़ा में ६१७९ मनुष्य थे; अर्थात् ३४६३ मुसलमान, २६६७ हिन्दू और ४९ दूसरे । कसबे में देखने योग्य कोई इमारत या दूसरी बस्तु नहीं हैं; कालीतला और मालतीनगर दो हार हैं। क्षेत्रफल में फैला है। जिले में बहुतेरी छोटी नदियां वहती हैं। जंगली पैदा- वारों में अनेक भांति के रंग और मधुमक्खियों का मोम है। जंगलों में बाघ, र्भेसे, सूथर और तेंदुए रहते हैं। जिले में गाजीमियां के नाम से मुसलमानों के वहुतेरे तिहवार और वेळे होते हैं।</p>
+<p>सन् १८८१ की मनुष्य-गणना के समय जिले में ७३४३५८ मनुष्य थे;</p>
+<p>862 अर्थात् ५९३४११ मुसलमान, १४०८६॰ हिंदू, ५४ जैन, २७ क्रस्तान, २ वौद्ध और ४ दूसरे। जातियों के खाने में ११९५५ कोच; पाली और राजवंशी, १५५६६ केवरत, ११३१४ वैष्णव इत्यादि, ९८९२ चंडाल और शेप में बूसरी जातियां थी;जिनमें ४६१४ ब्राह्मण,३७४९ कायस्य और केवल ३७२ राजपूत थे।</p>
+<p>इतिहास-वुगड़ा का कोई खास इतिहास नहीं है। सन् १८२१ में राजशाही दीनाजपुर और रंगपुर में निकाल कर यह एक जिला वनाया गया । सन् १८६९ में यह स्वाधीन जिला वना और जिले में कलकटर और मजिष्ट्रेट नियत हुए।</p>
+<p>रामपुरवौलिया ।</p>
+<p>नवावगंज से ३९ मीछ ( पार्वतीपुर जंक्शन से ८८ मीछ) दक्षिण नाटउर का रेलवे स्टेशन है। नाटउर राजशाही जिले में सवडिवीजन का सदर स्थान एक कसवा है, जिसमें सन् १८८१ में ९०९४ मनुष्य थे, अर्थात् ५३६८ मुसल- मान, ३७२१ हिन्दू और ५ दूसरे । कसवे के मध्य में नाटउर के राजा का 'जो वासण हैं', सुंदर मकान बना हुआ है।</p>
+<p>नाटजर के रेलवे स्टेशन से ३० मील पश्चिम (२४ अंश, २२ कला, ५ विकला उत्तर अक्षांश और ८८ अंश, ३८ कला, ५५ विकला पूर्व देशांतर में ) पदा नदीं के वाएं सूर्वे वंगाल के राजशाही विभाग में राजशाही जिले का सदर स्थान और प्रधान कसवा रामपुरवोळिया है।</p>
+<p>सन् १८९१ की मनुष्य गणना के समय रामपुरवोळिया में २१४०७ मनुष्य थे; अर्थात् ११२५५ हिन्दू, १००४९ मुसलमान, ७८ क्रस्तान, १३ जैन, १० वोद्ध और २ दूसरे।</p>
+<p>कसवे की उन्नति हाल में हुई है। इसमें तिजारत वहुत होती है। पदा की वाढ़ कसवे में घुसजाती है। रामपुरचौंछिया में जिले के मघान हाकिमों के अतिरिक्त कमिशंनर साहव भी रहते हैं।</p>
+<p>कसवे से १५ मीछ पूर्व पोठिया गांव में एक वंगाली ब्राह्मण राजा है । वहां महाराज जगतनारायण राय की स्त्री महारानी मुवनमयी का बनवाया हुआ भूवनेञ्चरनाथ महावेच का विशाल मन्दिर देखने में आता है।</p>
+<p><em>Scan pages 185–194 of the <a href="https://archive.org/details/wg180">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-11.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. भारत-भ्रमण, तीसरा खण्ड, नवां अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. भारत-भ्रमण, तीसरा खण्ड, नवां अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-13.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. भारत-भ्रमण, तीसरा खण्ड, ग्यारहवां अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. भारत-भ्रमण, तीसरा खण्ड, ग्यारहवां अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

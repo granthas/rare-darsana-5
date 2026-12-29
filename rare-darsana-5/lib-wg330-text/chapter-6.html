@@ -1,0 +1,529 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg330-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. अथ उद्धवजीकी विदालीला - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. अथ उद्धवजीकी विदालीला
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1897 -Brajcharitra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brajacaritra.html" class="md-nav__link">
+<span class="md-ellipsis">
+Brajacaritra
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+अथ बजचरित्रका सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अथ बजचरित्र प्रारंभः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ गोपिनके प्रेमकी उन्मत्त अवस्था लीला
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथ हिंडोरावर्णन लीला
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अथ उद्धवजीकी बज गमन लीला
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. अथ उद्धवजीकी विदालीला
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. अथ उद्धवजीकी विदालीला
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 अथ उद्धवजीकी विदालीला
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+शुद्धाशुद्धपत्र
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 अथ उद्धवजीकी विदालीला
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: अथ उद्धवजीकी विदालीला<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 अथ उद्धवजीकी विदालीला<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>दोहा-अब मुहिं आयसु दीजिये, अति प्रसन्न सुख पाय ॥</p>
+<p>और सँदेशो जो कहो, कहूँ कृष्ण सों जाय॥ चौबोला-कहूं कृष्ण सों जाय ऊधोकी सुनी प्रेमकी बानीजी ॥ नन्द बबा अरु यशुमतिं माता जात ऊधो यह जानीजी॥ उमँग्यो प्रेम हृद्य अति भारी ठाढी यशुमति रानीजी ॥ उरवर इयाम विरहकी पीरा बहत हगनते पानीजी ॥ 9 ॥ यशुदाकी आशीश सुनाई कहियो हरिसों जाईजी॥ कोटि युगनजीवो दोड भाई कमल नैन सुखदाईजी ॥ तुम विन दुखित यशोदामाई कहियो यह समुझाईजी॥ इतनी दया मातकी छींने एकबार मिलें आईनी ॥ २ ॥</p>
+<p>अथ उद्धवजीकी विदालीला।</p>
+<p>दोहा-नन्द दोहनी भारे दुई, कह्यो नैन भरिनीर ॥</p>
+<p>वा धौरीको दूध यह, भावत हो बलवीर ॥ चौबोला-भावतहो बलवीर मुरलिया दई यशोमाति माईजी ॥ प्यारी ही आति इयाम सुन्दरकी ऊधो दीजो जाईजी॥ ऊघोलै माथे धर लीनी बहु विधि विनय सुनाईजी ॥ चल्यो योगकी नाव बुड़ाई भयो गोप बज आईजी॥ १॥ जाय कृष्णको इािंश नवायो प्रभु हित कंठ लगायेजी॥ कहिये सखा कुश्रूल सों आये ब्रजमें बहुदिन लायेजी॥ नन्दुबबा अरु यञ्चमति माई कहो कौन विधि पायेजी॥ बसत प्राण मोहींमें जिनके कैसे दिवस बितायेजी ॥ २ ॥</p>
+<p>दोहा-कहा दुशा बज तियनकी, राखत मोसों प्रीति॥</p>
+<p>पुलकि गात ऊधो भये, समुझत बजकी रीति॥ चौबोला-समुझत ब्रजकी रीति भूलगयो यदुपति नाम बड़ाईजी कह्यो सुनो गोपाल गुसांई ब्रजगति कहत न आईजी॥ ब्रजबासिनको दुरज्ञ दिखायो मुहिंको तहां पठाईजी॥ तादिन गयो तुम्हें शिरनाई पहुँचे गोकुल जाईजी ॥ १ ॥ दूरहिते रथ ध्वजा देखि अरु पीतां वर ग्रुभकारीजी॥ जान तुम्हें आवत आति हर्षित धाये नर अरु नारीजी॥ रहे ठगेसे सब बजबासी रथपर मोहिं निहारीजी ॥ परे धरणि मुछित अति व्याकुल चली हगन जल धारीजी ॥२॥</p>
+<p>दोहा-विरह घाव सुरजे सोई, गये बहुरि मनु फूट॥</p>
+<p>भये सकल व्याकुल अति, गई आज्ञां सब टूट ॥ चौबोला-गई आज्ञा सब टूट तुम्हारो पठयो जब मुहि जानीजी॥ छे नँदु सदन माहिं अतिहितसों कारे आदर सनमानीजी ॥ बूझी कुशल सम्रात तुम्हारी यशुमाती अति अकुलानीजी॥ तृषित चातकी लौं रट लाई कृष्ण कृष्ण जक बानीजी ॥ १ ॥ प्रभु प्रताप हम जान्यों नाई बार बार पछिताईजी॥ अब कसकत करनी वह मोहीं बाँधे ऊखल लाईजी॥ परम अभागी नाहिंन गोहन बज अब शून्य लखाईजी॥ ठाढी रही ठगोरी छाई तजि गये कुँवर कन्हाईजी ॥ २ ॥</p>
+<p>दोहा-तजे प्राण दुझरथ तबै, अपने सुतहित लागि॥</p>
+<p>अति कठोर मेरो हियो, देखत रही अभागि॥ चौबोला-देखत रही अभागी अब जनु ऐसेही मरजाईजी॥ बहुरि न इयामहिं गोद खिलैहों ऐसे कहि अकुलाईजी॥ यों तुम्हरे हित यशुमति माता अतिहि दुखित बिळखाईजी॥ नन्दहु सुमिरत तुम गुण नामा सब निज्ञ कहत बिताईजी॥ १॥ में उनको बोधे बहुतेरे तुम बिन कछु न सुहाईजी॥ तिनकी दुआ निहारि मोहि तब युग सम रात छखाईजी॥ गयो प्रात वृषभानु पुरामें नन्दहि कहि समुझाईजी ॥ धाम कांज तजि बाम सकल तहँ सुनतहि आईं धाईजी ॥ २ ॥</p>
+<p>लावनी। मोहिं तुम्हारो निज जन जान्यो सनमान्यो सब ब्रजनारी ॥ लखि पट भूषण चिन्ह तुम्हारे भई विवस सब सुकुमारी ॥ टेक-सिथिल अंग भरि आये नैना पूँछी सब मिल कुज्ञलाई॥</p>
+<p>कह्यो संदेशो तुम्हारो सुनत साँच मनमें आई॥</p>
+<p>बीती घरिक धीर उर जान्यों मेरी बात सुनीनाई ॥</p>
+<p>कछुक परेखो तुमहिं सों दूषण कुबिजाकोगाई॥</p>
+<p>तिनकी बात नजात बखानी प्रेम पंथमें सब भारी॥</p>
+<p>लखि पट भूषण चिह्न तुम्हारे भईं विवस सुकुमारी॥ १॥</p>
+<p>वह रस रीत देख उनकेरी मेरी बात न मनभाई ॥</p>
+<p>अंथ युक्ति सब कथा सुनाई बहु विधि कहि मैं समुझाई॥</p>
+<p>कहिबे में न कछू सक राखी भई पवन ज्यों सुसमाई ॥</p>
+<p>ज्ञानपंथ जो श्रीमुख बानी सो न कोऊ मनमेंल्याई॥</p>
+<p>के इक कही बनाय अनेका उन हढ वत एके धारी ॥</p>
+<p>लखि पट भूषण चिह्न तुम्हारेभईविवरा सब सुकुमारी२</p>
+<p>मेटि वेद विधि नीति गही उन गहन एकही मनमाई॥</p>
+<p>रहीं विश्व भारे जीति तुम्हारे गोप भेष भजि सुखदाई॥</p>
+<p>जो विधि जाय सिखावाहे तिनको तो वे कबहुँ सुनतनाईं</p>
+<p>वहां जाउ तो जानहुँ में सब तुम्हरी चतुराई॥</p>
+<p>क्षमा करो आयसु जो पाऊँ अपनी बात कहूँ सारी ॥</p>
+<p>लखि पट भूषण चिह्न तुम्हारे भई विवरा सबसुकुमारी ३</p>
+<p>योग कथा कहि अबलन पाहीं होय इतो दुख क्योंनाई॥</p>
+<p>में निर्गुण गुण एक बखानी सोऊ पूरी नहिं आई॥</p>
+<p>वे सब उमँगे बाँरिध ज्योंई जामें थाह नकोउ पाई ॥</p>
+<p>कह्यो एकमें पहरेक माई वे कोटिक कहि क्षणमाई ॥</p>
+<p>कौन कौनको उत्तर आवै सुनत नहीं बाते नारी ॥</p>
+<p>ललि पट भूषण चिह्न तुम्हारे भई विवज्ञ सब सुकुमारी</p>
+<p>दोहा-प्रेम प्रीति उनकी छखी, धरी रही मो बात ॥</p>
+<p>रह्यो चकित मन जिमि हिरन, भूल चोकरी जात ॥ चौबोला-भूल चोकरी जात हरी मैं योग काहि सिखराईजी ॥ वेषटवेत्ता सकल सहजमें बारह खडीहि पढाईजी॥ अबलन बचन सुनतही मेरे आम्ने जिमी घृत पाईजी॥ बहुत भांति कर मैं सब याची कची कोऊ नाईजी ॥ १ ॥ यथा पपीहा घन मन छाई सगुण प्रेम हढ जानाजी॥ कहा निरोगहि वैद हरी तुम यह जानो अनुमानाजी ॥ रयाम राम अंबुज नयन न सों तिन्हें निरंतर ध्यानाजी ॥ अविलोकन उनको भजन जिन लागत फीको ज्ञानाजी ॥ २ ॥</p>
+<p>लावनी।</p>
+<p>में देख्यो रहि पट मास तहां निज जाई ॥</p>
+<p>एकहिंहै घरघररीति सकल ब्रजमाईं॥</p>
+<p>टेक-ज्यों बाढत धन कुरुक्षेत्र दियो अधिकाई॥</p>
+<p>त्यों बढत प्रेम त्रजवासिनको तुम माईं॥</p>
+<p>परगट तुम्हरे गुणगात देह सुधि नाई ॥</p>
+<p>कोउ कहत गये गोचारन कुँवर कन्हाई॥</p>
+<p>सुखदाई॥</p>
+<p>मारचो अध बनमें जाय तहां<sup id="fnref:p658-1"><a class="footnote-ref" href="#fn:p658-1">1</a></sup></p>
+<p>एकहि है घर घर रीति सकल ब्रजमांई ॥ ९ ॥</p>
+<p>कोउ कहत इन्द्र चढि आयो गिरिहि उठावे॥</p>
+<p>एकहि है घर घर राति सकछ त्रजमाई॥</p>
+<p>कोड कहत यमुनते नाग नाथले आवे॥</p>
+<p>कोड कह खेळत नँदुछाछ घरनमें जावे॥</p>
+<p>कोउ कहत जाय ग्वालन में धेनु दुहावे॥</p>
+<p>कोउ कहत कुटिल चनर्याम वसे कहुँ जाई॥</p>
+<p>एकहि है घर घर रीतिं सकछ ब्रजमाई ॥ २ ॥</p>
+<p>त्रज छखी तियनकी रीत छगी मुहि प्यारी॥</p>
+<p>ऐहों मै कहि गयो बेगसो सुरत विसारी॥</p>
+<p>तब भई सुरत मधुपुरिकी मनहिं विचारी॥</p>
+<p>षट मास बीत गये मुहिया ब्रजहि मझारी॥</p>
+<p>तब उपज्यो उर अति सोच चल्यो उठधाई॥</p>
+<p>एकहि है घर घर रीति सकल बज माई ॥ ३ ॥</p>
+<p>अब कहां मोहिं सुख वह रस परम सुहायो॥</p>
+<p>जो कह्यो जात नहिं बडभागी जन</p>
+<p>पाया॥</p>
+<p>सो बस्यो न कछु तिन माहिं वृथा जग आयो॥</p>
+<p>श्वति शेष ब्रह्म नाईं पात सो गोपिन गायो॥</p>
+<p>वह प्राति राति ब्रजजनकी मोमन आई॥</p>
+<p>एकहि है घर घर रीति सकल बज माई॥ ४॥</p>
+<p>दोहा-निरखत मूराति यदापि इहां, तदापि वहाँ मन धाय॥</p>
+<p>गुंजमाल अरु मुकुट झिर, मुरली मधुर बजाय ॥ चौबोला-मुरली मधुर बजाय सुभग तनु गोरज आति छाबि छाईजी तिरछी चितवन चारु हँसन मन सो छवि बराने न जाईजी ॥ गोपी ग्वालन सों हरि बोलत डोलत ब्रजके माईजी॥ तब वह सुख समुझत मन भावे इत छखि कहत न आईजी ॥ १ तुमरी अकथ कथा तुम जानो अति शुभ कहिय न जावेजी ॥ मैं कहा जानो मूढ अयानों ब्रह्मादिक नाहें पावेजी ॥ तुम प्रभु हो करुणाके आलय यह मुहि अचरज आवेजी॥ होत कठोर कठिन मन काहे ब्रजवासिन तरसावेजी ॥</p>
+<p>दोहा-निगम कहत वज्ञा भक्तके, पूरण सब सुखंसाज ॥</p>
+<p>करि सुदृष्टि ब्रज पेखिये, गहो विरद्की लाज॥ चौबोला-गहो विरद्की लाज सकल ब्रज दुरुश तिहारो चावैजी॥ अतिहि दुखित तनु क्षीण भये सब तुम विन कछु न सुहावैजी॥ तुम तन मन धन लीन भये अब चातक लौं रट लावैजी ॥ कहों कहा गति प्रभु राधाकी विरह व्यथा दुख पावैजी ॥ १ ॥ भूषण विन अति क्षीण शरीरा रह्यों नैन जल छाईजी ॥ रहत बावरी ज्यों घरमाई सुधि बुधि तनुकी नाईजी॥ कबहुँक नाम आपनो गांवै कबहुँक कहत कन्हाईजी॥ विवदिज्ञ आग्न काठ कृमि जैसे तैसे विरह सताईजी ॥ २ ॥</p>
+<p>दोहा-छहत न क्योंहूं धीर मन, रहत मौन शिरनाय॥</p>
+<p>समुझावत समुझत नहीं, कोटि कहो कोउ आय ॥ चौबोला-कोटिकहो कोउ आय गृह जन देखि देखि दुखपावैजी सुखी नलनी जिम विन पानी लेखि लखि यत न आवैजी॥ आज्ञा अवधि प्राण तन जैसे तृणपर ओस सुहावैजी ॥ अचरज मोहिं बड़ा यह आवै प्रभु तुमको कहा भावैजी ॥ १ ॥ भक्तन हित तनु धारचो स्वामी करुणामय सुखदाईजी ॥ ब्रजजन मरत जियावहु तिनको दुरशन दीजे जाईजी॥ यह मुरली दे अतिहि विलखके कह्यो यशोमति माईजी॥ एक बार हित नन्दमहरके दरश दिखावहु आईजी ॥ २ ॥</p>
+<p>दोहा-आप चराई हेतु करि, जिन गैयनको इयाम ॥</p>
+<p>विडरी कुंजनमें फिरत, बहुरि न आई धाम ॥ चौबोला-बहुर नआई धाम ऊधोके बैन सुनत सुखदाईजी ॥ उमँगे प्रेम भरे दोउ नैना ब्रजजनकी सुधि आईजी॥ भये विवश जन प्रण प्रतिपाली लै मुरली उर लाईजी॥ धरि वन ध्यान रहे अरगाई सहज कृपाछ सुहाईजी ॥ १ ॥ पुनि हा त्रज कहि छांडिं उसासा पोंछ हगन पट पीराजी ॥ भले सखा झिख दे बज आये ऐसे कहि बल्वीराजी ॥ ब्रजभक्तन मम रूप अधारा मोबिन धरत न धीराजी॥ मेरे मुक्ति बडी निध सो ये ब्रजजन जानत नीराजी ॥ २ ॥</p>
+<p>दोहा-ताते जो जनके मनहिं, सोइ करत बन आत॥</p>
+<p>ममप्रण भक्ताधीन सोइ, ब्रजजन मोहिं सुहात ॥ चौबोला-ब्रजजन मोहिं सुहात ताहिते ब्रजमें रहत सदाईजी ॥ इन सम और हितू नहिं कोई तजत एक क्षण नाईजी ॥ सब समरथ प्रभु सब गुणसागर विहारन कुँवर कन्हाईजी ॥ मन करि हरि ब्रजमें रहे मिल ब्रजवासिनके माईजी ॥ १ ॥ तनक सुरन हित काज द्वारिका नाथ धरायो नामाजी॥ नटवरवपु मुरली धरे हरि सदा बसत व्रज इयामाजी॥ कोटि काम लावण्य निध प्रभु ब्रजजन पूरण कामाजी ॥ बसत सदा ब्रज कुँवर कन्हाई विहारन जन सुखधामाजी ॥ २ ॥</p>
+<p>दोहा-कृष्ण प्रेम पूरण भरी, सब मिल गोपकुमारि॥</p>
+<p>कबहूं न्यारी इयामते, होत नहीं त्रजनारि॥ होत नहीं ब्रजनारि इयामके सब गोपी मन भावेजी॥ नित्य नवल नित बनाईं विहारा नित नव विविध उपावैजी ॥ नित्य धाम वृन्दाबन पावन नित रस रास सुहावैजी॥ शिव सनकादि शेष जिहिंध्यांवे सुर सुनिध्यान लगावैजी॥ १॥ त्रज गोपिनकी महत बड़ाई एक समय विधि गाईजी॥ भगु नारद आदिकने भक्ता पूछी विनय सुनाईनी॥ वेद ऋचा सब ब्रज तिय जानो कह्यो विरांचे समुझाईजी ॥ इन सम होत लक्ष्मी नाई सत्य कहूँ तुम पाईजी ॥ २ ॥</p>
+<p>दोहां-नहिं न्यारी क्षण कृष्णते, इन सम और न कोय॥</p>
+<p>इनके भाव भजे कृष्ण कोउ, प्रीति रीत हढ होय ॥ चौ०-प्रीतिं रीतिं हढ होय कृष्णको भुजै जो कोउ मनलाईजी॥ नारि पुरुष कोऊ किन होई वेद ऋचा गाते पाईजी ॥ धोरें ज्ञीज्ञ चरण रज इनकी वृन्दाबनके माईंजी॥ सोऊ गति इनकी लहैं जन यामें संज्ञाय नाईंजी ॥ ९ ॥ महिमा श्रीव्रज गोपिन केरी यों विधि कही डुझाईजी॥ पावन बृहतपुराण माहिं सोइ वेद व्यासजी</p>
+<p>गाईजी॥ ताते भुगु आदिक नारद मुनिं ब्रह्मादिक सुर राईजी॥ वृन्दावन रज बांछित रहहीं हरि भक्तन मन भाईजी॥ २॥</p>
+<p>लावनी ।</p>
+<p>ब्रजरज अति दुर्छभ श्रुति भाषें बडभागी जन जो पावे॥</p>
+<p>चितधर सोई विमल रज ब्रजचरित्र विहारन गांवे ॥</p>
+<p>टेक-कृष्ण चरित्र ब्रजवन निकुंजको सार सकल सुख सुकृतनको</p>
+<p>सार ध्यान अरु विज्ञान ज्ञानको वेद शास्त्र पुराणनको॥</p>
+<p>सार बहुरि अतिहास भजनको योग जाप बहु यज्ञनको</p>
+<p>सार अमित सबसंत मतनको हरिपद यत्नप्रेम मनको ॥</p>
+<p>सार जन्म अरु सुगति मुक्तिको गावहिं सो भक्तीपावें॥</p>
+<p>चितधर सोई विमल रज ब्रजचरित्र विहारन गावें ॥ १॥ सार सकल रस रसिकाईको कहे सुने आनँद आवे॥ सार सकलको परम सुहावे ब्रजचरित्र भक्तन भावे॥ सहित सुभाव प्रीति जो ध्यावे ते गाती गोपिनकी पावे।। यह ब्रजलीला प्रीतिकर नर नारी कोऊ गावे॥ सीखें सिखावें पढें रुचिकर प्रेमानन्द मन उपजावे॥ चित धरसोई विमल रज बज चरित्र विहारनगावे॥२॥ धरिभाब भरता श्री कृष्ण सों उरहि कमलपदुचितलाई इयाम राधिका कृपा करें तब ब्रज गोपिनकी गतिपाई पूरण सब मनकाम सकल सुख धाम सुहरिपद सुखदाई दुलन दारिद दोष दुख भव यमहिं कालको भयनाई॥ यह जान गावहिं सुजन हरि यश सोजन परमानंदपावे चित धर सोई विमल रज बज चरित्र विहारनगावे॥ ३॥ ब्रजचरित्र ब्रजराज कियो सो पार न कोऊ कहिपायो॥ भक्त भावकारे गावत हारेजन भजन भावमन में छायो॥ श्री ब्रजवासी दास कह्यो सो ब्रजविछास जगमें छायो ॥ दास विहारी देखि अति मगन भयो मनमें भायो॥ सो छीछा छाखि बहुरि विहारन चौबोछा कहिके ध्यावे॥ चित धर सोई विमलरज ब्रजचरित्र विहारन गावे॥४॥ दोहा-ब्रजचरित्र ब्रजराजको, को कहि पाँवे पार॥ भजन भाव उर आनि सब, गावतमति अनुसार ॥ जिहि तिहि विधि हरि गाइये, कहत सकल श्रुति वेद ॥ उलटो सीधो कहो कोउ, सोनहिं होत निषेदु ॥ विहारन को कछु है नहीं, कविताईको भान ॥ भजन भाव उरमें धरचो, कियो नामको गान॥ राभा राभ जिन देखियो, हरिजन संत सुजान॥ काहियो सुनियो प्रीति करि, नाम हरीको जान ॥ हरिको नाम विचार मन, गायोकर विस्तार ॥ निज युक्ती यामें नहीं, ब्रजविलास अनुसार ॥ व्रजबिछास अनुसारछे, कह्यो यथा मति गाय॥ जन्म जन्म गाऊँ यहै, यहै रह्यों मन चाय ॥ सोवत जागत चलत में, निज्ञ दिन प्रभु पद ध्यान ॥ सब हरिजन करिके कुपा, देहु यहे बरदान॥ नहिं तप तीरथ दान बल, नहीं कर्म व्यवहार ॥ विहारन जनको सब विधी, राधा इयाम आधार॥ धोखेहूँ कोऊ कहत, मुखते श्रीगोपाल ॥ विहारन ताके पग तरे, मेरे तनुकी खाल॥ ब्रज चरित्रके माहिं सो, कहूं सकल विस्तारु॥ एक सहस्र पंचरात, दोहा मनोहर चारु॥ युगल सहस्र अरु यह सत, दे मास दिन जान॥ इतने याके माहि सब, चौबोला परमान॥ वेद ज्ञास्त्र पुराण सब, ब्रह्म मिलाकर देख॥ इतनी जानो छावनी, और बारता सबको नुष्पछंद करि, दुश सहस्र अनुमान॥ खंडित होन न पावही, लिखियो देखि सुजान॥ इति श्रीवजचरित्र विहारीदासकृत संपूर्णम् ॥</p>
+<p>पुस्तक मिलनेका ठिकाना-</p>
+<p>खेमराज श्रीकृष्णदास,<sup id="fnref:p664-1"><a class="footnote-ref" href="#fn:p664-1">2</a></sup></p>
+<p>जाहिरात।</p>
+<p>श्रीरामाश्वमेधभाषाटीका खुलापत्रा और</p>
+<p>केवलभाषा जिल्दबँधी ।</p>
+<p>इसमें परब्रह्म परमेश्वर नररूपधारी खरारी कोशलपुरविहारी श्रीमन्महाराज रामचन्द्रजीके अश्वमेधयज्ञकी कथा सविस्तर अत्यु- त्तम ब्रजभाषामें वर्णित है, विशेषकर इसमें वीररसका उद्दीपन है, महाबली भरतपुत्र पुष्कल व राष्ट्रघ्नजीका ससैन्य अश्वरक्षामें नियुक्त हो दिग्विजकेअर्थ बड़े बड़े बड़ी राजा महाराजा तथा राक्षस पिज्ञाचोंको संयाम भूमिमें अनुप मपराक्रम प्रगटकर जीतना और अन्तमें रामपुत्र छव कुशसे महाघनघोर संग्राम होना, जानकी जीका पाताल प्रवेश और यज्ञसमाप्तीका पूरा वृत्तान्त व और भी बहुत उत्तम परमपवित्र रामचरित्र वर्णितहै, सुंदर पुष्ट कागजपर, छपी है भाषाकी जिल्दभी अत्यन्त हढू और सुंदर विलायती कपड़ेकी है कीमत सबके सुगमार्थ भाषाटीकाकी ४ रु. और केवल भाषाकी की॰ २ रु॰ है।</p>
+<p>ताजिकनीलकंठी भाषाटीका।</p>
+<p>एक्त ग्रंथका भाषानुवाद तीनो तंत्र एक्तत्रित कर ज्योतिर्विद पं० महीधरजीने ऐसा कठिन ग्रंथ होनेपरभी ऐसी सरल टीका तथा गूढ़ाशयों का प्रकाश कियाँहै कि जिसके द्धारा सामान्य श्रेणीके मनुष्यभी भलीभांति वर्ष जन्मपत्र फलादेश प्रश्नादि बता सक्तेई वैंसेही शुद्धतापूर्वक टैंपमें चक्र और उदाहरणों सहित उत्तम कागजमें छापी गई है जिसके देखनेसे चित्त प्रसन्न होजायगा और उत्तम विलायती कपड़ेकी जिल्द बाँधी गईई, मूल्य केवल १॥ रु॰ मात्र है शाङ्गंधर बैद्यक दत्तराम चौबे कृतभाषाटी का सहित।</p>
+<p>यह टीका आढमछी और गूढ़ार्थ प्रकाशिका जो इस्की संस्कृतटीका हैं उनके अनुसार भाषाटीका करीगई है.</p>
+<p>यद्यापे इस मंथकी टीका कई भिषग्वरोंने कीहें परन्तु इस रीतिसे गुढ़ाइायोंकी टिप्पणी समन्वितकर विस्तार पूर्वक किसीने नहींकी है तिसपरभी मुल्य केवल तीन ३ रु॰ रक्खाई विलायती कपड़ेकी जिल्द बँधीहै और नया छपाहै।</p>
+<p>पातंजलि-योगद्र्जन तथा सांख्यद्र्जन भाषानुवाद सहित।</p>
+<p>देखो ! इसपातंजछि सूत्र मात्रका ऐसा बहुत और ठचिर भाषानुवाद किया गया है कि पढ़ते २ ग्रंथका आशय चित्तमें चुभ जाता है । मूल्य केवड योगद्वी का १ ठ॰ और सांख्यद्र्शनका १॥ ठ० है।</p>
+<p>पुस्तक मिलनेका ठिकाना-</p>
+<p>खेमराज श्रीकृष्णदास.<sup id="fnref:p666-1"><a class="footnote-ref" href="#fn:p666-1">3</a></sup></p>
+<p>महर्षि श्रीवेदव्यास प्रणांत और पंचमवेद संज्ञा होनेसे विशेष प्रशंसा करना निरर्थक है ये वही पुस्तक गणपतकृष्णाजीके</p>
+<p>भक्तमाला रामरसिकावली।</p>
+<p>उपरोक्त यंथ में सतयुग से कलियुग पर्यन्त चारों युगों के भगवद्धकों के जीवनचरित्र रोचक सरछ दोहा चौपाई कवित्तादि छन्दों में श्रीमहाराजा साहब रीवांधिपति श्रीरघुराजसिंहदेव जू बहादुर जी ने रचे हैं, काव्य की रोचकता से बांचतेही हृदयमें भक्ति उत्पन्न होजाती है । यंथ पृष्ठ १९५८ में पूर्ती है, जिल्द् बँधी है। मूल्य केवल ४ रु॰ मात्र॥</p>
+<p>महाभारत सबलसिंह १८ पर्व।</p>
+<p>महाज्ञयो ! आजतक यह अमूल्य यंथ जहाँ तहाँ छपा, परन्तु अपूर्ण होनेसे भारतकथाभिछाषियोंका अभीष्टप्रद न हुवा। अतएव हमने वर्षोंसे ढूँढूते २ बहुत बड़े परिश्रमसे संपूर्ण ( १८ ) पर्व एक- त्रितकर स्वच्छतापूर्वक सुन्दर अक्षरोंमें मुद्रित की है विलायती कपडेकी अच्छी जिल्द बंधीहै मुल्य केवल २॥ रु० मात्र रक्खे हैं सर्व सामान्यकी सुगमताके छिये चार भागकर मू॰ एक एक रु॰रक्खाहै.</p>
+<p>और भी भाषाकाव्यकी नाना प्रकारकी प्राचीन नवीन पुस्तकें छपकर विक्रयार्थ प्रस्तुत हैं।</p>
+<p>पुस्तक मिलने का ठिकाना-</p>
+<p>खेमराज श्रीकृष्णद्रास,</p>
+<p>“श्रीवेङ्कटेश्वर” छापाखाना</p>
+<p>बम्बई.</p>
+<p><em>Scan pages 655–668 of the <a href="https://archive.org/details/wg330">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p658-1">
+<p>समुद्र। २ छहाँशास्त्रज्ञाना। ३ कमला।&#160;<a class="footnote-backref" href="#fnref:p658-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p664-1">
+<p>श्रीवेंकटेश्वर ” छापाखाना ( मुंबई. )&#160;<a class="footnote-backref" href="#fnref:p664-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p666-1">
+<p>श्रीवेंकटेश्वर ” छापाखाना-मुम्बई. छापेकी है जो पूर्वकालमें ८०। ६० रुपयेको मिलताथा उसीको हमने सब छेकर ४० रुपयेमें देते हैं. टपाल महसूल ५ रु० अलग है; परंतु अब थोड़ी पुस्तर्के रहगई हैं, महाभारतके प्रेमीलोगोंको र्शाघ्र लेना चाहिये कुछ कालके पीछे मुल्य अधिक होजायगा. ऐसा ग्रंथ उत्तम छपनेकी आज्ञा कमती है-छीजिये. ट॰ खर्चा सहित मूल्य पैंताछीस ही ४५ रुपये हैं. मिताक्षरा(धर्मशास्त्र)पद योजना तात्पर्य्यार्थ भाषाटीका। इस असारसंसारमें मर्यादा स्थितीके हेतु अनेक प्राचीन आ- चार्योंका मत छेकर “आचार” “व्यवहार” प्रायश्वित्त” नामक तीनभागोंमें महर्षि याज्ञवल्क्यजीने भारतवर्षके चतुर्वणोंके नीति- पूर्वक स्वधर्ममें तत्पर रहनेके हेतु रचनाकी. आचाराध्यायमें गर्भाधा- नसे छेकर मरण पर्यन्तके समस्त संस्कार, सबजातियोंकी उत्पत्ति, ब्राह्मणादि चतुर्वणौंके धर्माचरण, आठ प्रकारके विवाहोंके लक्षण, भक्ष्याभक्ष्य पदार्थोंका विवेक, दानलेनेदेनेकी विधि, श्राद्ध तथा नवग्रहोंकी ज्ञान्ति, राजाओंके धर्माचरण वर्णित हैं। शुकसागर अत्थांत् श्रीमद्रागवत भाषा। इसमें शंका समाधान और अनेकानेक दष्टांत इतिहास तथा उत्तमोत्तम दोहा चौपाई भजन कवित्त भिश्रित सुंदर वार्त्तिक प्राकृत भाषामें बडे २ अक्षरोंमें छपी है. आजपर्य्यत ऐसी उत्तम पुस्तक अन्यत्र कहीं नहीं छपी. कीमत डाक महसूद्ध सहित १२ इ. १० आ० है. प्रतीकके लिये श्लोकांकभी डालेगये हे ॥&#160;<a class="footnote-backref" href="#fnref:p666-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. अथ उद्धवजीकी बज गमन लीला">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. अथ उद्धवजीकी बज गमन लीला
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: शुद्धाशुद्धपत्र">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+शुद्धाशुद्धपत्र
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

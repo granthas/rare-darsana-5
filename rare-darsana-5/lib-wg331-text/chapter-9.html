@@ -1,0 +1,709 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg331-text/chapter-9.html">
+<link rel="prev" href="chapter-8.html">
+<link rel="next" href="chapter-10.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. कर्त्तव्य-कौछटी। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. कर्त्तव्य-कौछटी।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1922 -Kartvaya Kaumudi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्घात
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+हिन्दी कर्त्तव्य कौमुदी के प्रथम खराड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. कत्तव्य / ंत्रन्धारम्स
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. कर्त्तव्य-कोसदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. द्वितीय परिच्छेद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. कर्त्तव्य कौम्रदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. [ चतुर्ध परिच्छेद / कर्त्ताव्य-कौम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. कर्त्तव्य-कौछटी।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-9.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. कर्त्तव्य-कौछटी।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 कर्त्तव्य-कौछटी।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. < प्रथम छएड कत्तेव्य कौछरी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. कर्त्तब्य कोमुदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. क्सिय-कोम्रदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. फत्तेच्य-कौम्रदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दिशम परिच्छेद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. कर्त्तब्य-कोमुदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. विय-कोस्त्री के हितीय खराड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. कर्तव्य-कोमुदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. गभे के संस्कार से शिला से प्रारंभ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. कर्त्तव्य-कोम्रदी। पंचम परिच्छेद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारोग्य की आवइयकता।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. [सप्तम परिच्छेट / ७६ द्वितीय खरह ]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. निवम परिच्छेट
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. कर्त्तस्य-कोम्रही ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. । दशम परिच्छेर / .१०२ द्वितीय अगड ]... कत्तेव्य-कोंधदी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. [दयम परिष्ठेर / कत्तव्य-कौमुशी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. णकारग परिच्छेर / फर्त्तव्य-कौम्रदी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. कत्तव्य-कौमुदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. िट्टादरा परिच्छेर / कत्तंब्य-कीमुशी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. १३० द्वितीय खराड] / कर्त्तन्य-कोम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. [चनुद्रंश परिच्छेद। / कर्त्तब्य-कोम्रटी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. कर्त्तब्य-कोम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. पिंचदश परिच्छेद ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. कर्त्तब्य-कोमुद्दा ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. [ पोड़श परिच्छेद / कर्त्तव्य-कौस्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. पोडगं परिच्छेर / कर्त्तब्य-कौमुदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. १४२ हितीय खगह ] कर्नभ्य-क्रोम्री।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. [पोड़ग परिच्छेर। / कत्तव्य-कोम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+कर्तव्य-कौमुदी के तृतीय खंड की
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. कतंच्य-कोंमुदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. ्रिथम परिच्छेट / कर्त्तंय-कौछदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. कर्तव्य-कोमुद्री।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. [ तृतीय परिच्छेद / कर्त्तव्य-कीमुटी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. कुट्रम्याहिकों का विधवाओं के साथ कैंसा व्ययहार फरना चाहिये ? ४१
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. [ चतुर्थ परिच्छेंद / कत्तीव्य-कौमुदी।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 कर्त्तव्य-कौछटी।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-">Chapter 6: कर्त्तव्य-कौछटी।<a class="headerlink" href="#chapter-6-" title="Permanent link">&para;</a></h1>
+<h2 id="61-">6.1 कर्त्तव्य-कौछटी।<a class="headerlink" href="#61-" title="Permanent link">&para;</a></h2>
+<p>अभ्युदय होता है; अर्थात् अशुद्ध निमित्त हे.ते हुए भी कर्त्तव्य का प्रवाह फिर से प्रचेलित हो जाता है। चिद्वृत्ति के अनुगेदन से और चित्त के ग्रुभ विचार से प्रवृत्त होने पर मध्य में कोई पेसे संयोग आकस्मिक़ रीति से आ जाते हैं कि जिनसे मनुष्य के कार्य की दशा यदल जाती है; जब ऐसा हो जाय तब समझ लेना, चाहिये कि मनुष्य के चित्त में ग्रनिए संयोगों के साथ दुए विकार उपद्रव करने लगे हैं और उन विकारों का पराभव करने को उसकी चिद्- बुत्ति असमर्थ है। चित्त रे दुष्ट विकारों का पराभव करने में चिद्वृत्ति असमर्थ होते हुए भी उस समय उसकी सहा- यता को सङ्घलप-शक्ति अवश्य ही आती है. यह सङ्घलप-शक्ति त्रधवा मानसिक प्रवलता यदि चिद्वुछि की सहायता में उपस्थित होती है. ता उसके फल से दुए विकार चित्त में श्रधिक समय तक स्थान नहीं पा सकते. उन विकारों को वह मारकर भगा देती है और फिर गुभ-कार्य की गति उसकी पूर्व-दिशा सी प्रवाहित हो जाती है। चिद्वुत्ति और सङ्गर. शकि के येगा से सुबुद्धि का सुखदाई परिणाम अनुभव में आया हुआ कई समय द्रुएि गोचर होता है।</p>
+<p>शुभ-कार्थ से चलित होने पर भी चिद्वृत्ति श्रौर सङ्गरुप शकि के योग से फिर शुभ कार्य में अचल रीति से सिर रहने वाले गुद्धं ज्ञत्रियं वीर नर महाराणा प्रतापसिंह का द्रप्टान्त भारतवर्ष के इतिहास में से प्राप्त हो जाता है। सम्राट् अकवर ने चित्तौड़ जीत लिया तव प्रतापसिंह ग्रपने परिवार सहित पर्वतों में रहकर दिन विताने लगे। उस समय उनके पास सैनिक भी न थे। केवल थोड़े से भील लोग उनकी सहायना के लिये थे; वे ही उनके सोजन का प्रवन्ध कर देतेथे। राणी पद्मावती गिरिकंदरा में हाथ से रोटियां करती और प्रतापसिंह तथा उनके पुत्र पुत्री खा जेते थे। ऐसा होते हुए भी अवतक प्रतापसिंह ने अकवर को सिर न मुकाया। एक समय अपने पुत्र पुत्री को एक रोटी के टुकड़े के लिये लड़ते. देखकर प्रतापसिंह राने लगे और अपनी एस समय की तथा पूर्व समय की सिति की तुलनाकर उनका हदय दुः से से द्वी-भूत हो गया। उसी समय वहां पर अकवर का दूत आ पहुंचा, तब आद्र चित्तवाले प्रताप ने सन्धि पत्र लिख दिया और अक्षयर का अधिपत्य स्रष्ट रोति से स्वीकृत कर लिया। शरीर को अनेक कप्ट होते हुए भी अभी तक पकत्रित कर ग्क्ला हुआ ज्ञात्रित्व का वह शुद्ध रक्त ज्याभर के आवेश में नष्ट हेा गया। प्रतापसिंह इस प्रकार सुमार्गच्युत हुए। निकटवर्ती संगोगों के वश रहे हुए उनके चित्त ने और उसचित्त में उत्पन्न हुए विचारों ने उन्हें उनके सचे मार्ग से चलित कर दिया। चिद्वृति का यल उस समय निरर्थक हुआ और और चित्त के विचारों के आधार से ऐसा साहस हों गया। परन्तु तुरन्त ही संङ्करप शक्ति त्रिद्वृत्ति की सहायता के किये उ गसित हो गई। प्रधम का अनिष्ट विचार विलीन हे। गया और 'कार्य साधयामि वा देहं पातयामि' पेसी अपनी प्रतिज्ञा दूढ़ सङ्खल्प का उन्हें भान आया। उसी समय निष्चय किया कि चाहे जैसे दुःख सुगतने पर भी चत्रिय धर्म का कलङ्कित तो करना ही नहीं चाहिये। पुनः छुमार्गः च्युत 'प्रताप' सुमार्गाम्नह इए और अमपर के साथ किया हुआ सन्धि पत्र रह किया।<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">1</a></sup></p>
+<p>सङ्कल्प शक्तधीना कत्तेव्यसिद्धिः ॥२६॥ म।वल्यंमसुता मभूतविभवः माज्यंच राज्यं यशः। साम्राज्यञ्च समाजनायकपदं, सेनाधिपत्यं तथा।। प्रण्याधीनमिः नरस्य निखिल, साध्यं न शक्त्या खनः । कर्त्तव्यन्तु यथोचितं शुभमनः,सङ्कल्पशक्त्याश्रितम् ॥ कत्तेव्यके। पूर्व-कर्म की अपेत्ता सङ्घल्प-शकि की विशेष</p>
+<p>आवश्यकता ।</p>
+<p>भावार्थ:-अपने पत्त कें। प्रवल चनाना हो, वड़प्पन माप्त करना हो बहुत दृब्य मिलाकर वैभवी और धनाख्य बनना हो, बड़े राज्य के उत्तगधिकारी वनना हो, चारों त्रोर कीचि फैलाना हो, सत्ता जमाना हो, समाज के अग्रसर बनना दो, अथवा सेनाधिपति का पद प्राप्त करना हो ते। उसमें पूर्व पुएय की आवश्यकता है। पुएय विना उपरोक्त समृद्धियाँ मनुष्य के। केवल ऐहिक पुरुषार्थ से प्राप्त नहीं होती, यह बात निस्सन्देह है। परन्तु कतंच्य पालन हा ते। उसमें कुछ पूर्व पुएय की उतनी आवश्यकता नहीं पड़ती किन्तु केवल शुभ सङ्खरण और मानसिक यत्त ही की उसमें आवश्यकता है। इस कत्तेव्य का मैं अवश्य पालन करूंगा, ऐसे सङ्घल्प नीति बल सहित किया हो ते। चाहे जिस सिनि में और चाहे जिस स्थान पर कर्त्तव्य पालन कर सकते हैं।</p>
+<p>विवेचनः--- कर्म- वादियों में तथा ईश्वर वादियों में एक प्रकार का समान्य दे।ष वहुधा देखने में आता है। कर्मवादी संसार के सब व्यवहारों में कम का प्रधान गिनते हैं ; श्रीर ईश्वर वादी ईश्वर को सृष्टि के पिता, जन्मदाता तथा संसार के सब व्यवहारों के कर्त्ता गिनते हैं। इस कारण से कर्म-वादी कोई कार्य में इस प्रकार मान्यता करते हैं कि "कर्म में जैसा था वैसा हुआ" और ईश्वर वादी ऐसा मानते है कि "ईश्वर ने जैला किया वैसा हुआ।" यह वात ते। सत्य है कि पूर्वभव के पुरुष के पुद्गलों से वँधा हुआ सुकर्म मनुष्य का इस मन में अरेक प्रकार की आदि, सिदि, कीति, महत्ता इत्यादि देता है और केवल पुरुषार्थ पूर्व-मव के पुएय बिना ये वस्तुपं उपलब्ध भी नहीं होतीं । परन्तु मनुष्यत्व को येाग्य कर्त्तव्य पालन करने में 'कर्म के उदगानुसार हुआ' या 'ईश्वर ने जैसा किया वैसा हुआ' ऐसा मानकर कर्त्तब्य में शिथिलता दिखाना पक प्रकार का दोष है। पुरुषार्थ किये विना ते। भारय हो वह भी नहीं फलता, कहा है कि :--</p>
+<p>पूर्वजन्मकृतं कर्म तद्वैवमिति कध्यते ।</p>
+<p>तस्मात् पुरूपकारेगा विनादेवं न लिध्यति ॥</p>
+<p>अर्थात् पूर्व जन्म के किये हुए जे। कुछ कर्म हैं वे ही दैव कहलाते हैं, और इसी माँति पुरुषार्थं किंग बिना तो दैव भी फजीभून नहीं होते। शेक्सवियर ने “जुलीयस सीजर” में पक स्थान पर कहा है कि मनुष्य कई समय उनके साग्य के स्वामी बन बैठते हैं जो कुछ देाप हाता है यह अपने प्रहों का नहीं, परन्तु अपने स्वतः का ही होता है। कहने का तात्पर्य यह है कि सर्वधा देव और कर्म पर ही आधार रखकर बैठे रहना और उद्यम या पुरुषार्थ नहीं करना यह एक प्रकार से कर्म पर की अद्धा नहीं परन्तु कर्म पर की अअज्ञा ही है। कारण कि पूर्व जन्म में भी जे। कुछ सुकर्म वाँधे होंगे वे भी पुरुषार्थं किये विना वंधे न होंगे । ऐहिक पदार्थों की प्राप्ति के लिये पूर्व जन्म में बंधे हुए कर्म ग्रीर उनके साथ इस जन्म के पुरुषार्थ की अवश्य ही आवश्यकता है परन्तु जहाँ कुछ कर्तव्य पालन करना है वहाँ तो केवल शुभ ७२ प्रथमसगड संकल्प ग्रौर नीति वल पूर्वक उत्तम प्रकार के पुरुषार्थ करने ही की श्रावश्यकता रहती है ‘दस कतव्य का में चाहे जैसा अम कर- चाहे जितना आत्म भाग देकर. भी पालन करूँगा ? ऐसा दूढ़ संकहप हे। तभी उस कर्तव्य के पालन करने में प्रवृति हेाती है मुझे कमें ने जिस प्रकार वुद्धि सुमाई वैसा कार्य मैं करता हूं ऐसा बचाव करनेवाले एक प्रकार से आत्मविघातक ही गिनने येाग्य हैं। भाग्य पर या ईश्वर पर अपने अच्छे बुरे कार्य का सार डालकर स्वतंत्रता से व्यवहार करनेवालों की रोकने के लिये और कर्तव्य निष्ठ रखने के लिये श्रीकृष्ण भी गीता में उपदेश देते हैं कि 'कर्मएय वाधि कारस्ते ा फलेषु कदाचन ॥ इललिये पूर्व जन्म में वंधाये हुए भाग्य के मरो से न रहकर सङ्कल्प वत्त प्राप्त, करना उसी से कतव्य सिद्ध हे। सकता है।</p>
+<p>[ सङ्करेप शक्ति इतनी आवश्यक होने पर भी वर चिद्वृति के आधार -पर चन्ने तभी हितकर है, नहीं ते। संकल्प गक्ति अहित कर हो जाती है, श्रव यह कथन करने में आता है।</p>
+<p>संकल्पशकिर्मयादितैव हितकरी ।।२७॥</p>
+<p>एषा नैवच सर्वथा सुखकरी संकल्पशाक्तिः स्वयं ।</p>
+<p>किन्त्वात्मोन्नतभावनानियमिता यत्रास्ति तत्रैव साः ॥</p>
+<p>यत्राज्ञानापेशाचपाशकलितादुर्वासना वासितां।</p>
+<p>स्यात्तत्रादितसम्भवः क्षतिततिः सञ्जायतेऽनेकशः ॥</p>
+<p>सङ्कल्पशक्ति मर्यादा में ही छुखकर है।</p>
+<p>भावार्थ'-सङ्कल्प शक्ति यद्यपि कार्य साधक है</p>
+<p>परन्तु उस पर ग्रात्मा की उद् त भावना और चैतन्य शक्ति का</p>
+<p>श्रंकुश होना चाहिये जहाँ ऐसा होता है वहीं वह उत्तन कार्य सिद्ध हो सकता है। यदि वह चैतन्य शक्ति के अंकुश. में न हेा और अज्ञान, स्वच्छन्दता और औद्धत्य रूप पिशाच के फांस में फंस गई हो, और दुर्वासना से वासित हो गई हो ते। वहाँ सङ्गल्प शक्ति हितकर कार्य साधने के सान पर बड़ा अनर्थ कर डालती है और संसार को उलटे मुँह डाल यद्रुत हेर फोर करने का कार्य कर देती है। इसलिये सङ्घल्प शकि पर ज्ञान का श्रंकुश रहना चाहिये ॥२७॥</p>
+<p>विवेचनः-सङ्घरुप शक्ति और मानसिक प्रवत्तता एकं साँचे के समान है। वह साँचा जो चिद्वृत्ति के यन्त्र को लग जाय तो चित्त में उत्पन्न हुई कुबुद्धि या अग्रुभ विचारों का पराभव कर सके. परन्तु जे। वह चिद्वृत्ति के। त्याग कर . चित्त के अशुभ विचारां ही 4.1 लग जाय और उन्हों की सहायता में रहे तेा उसका फल बड़ा अनर्थकारी होता है। अपने व्यवहार में देखते हैं कि मनुष्य की कोई एक विशिष्ट शकि का यदि वह सदुपयेग करता है ते। उसका फल भी श्रच्छा ही मिलता है और यदि वह दुरुपयेग करता है ते। उसकी वही विशिष्ट शक्ति उसे दुर्गुंगी गिनाने के उपरान्त . बुरा फल प्राप्त कराती है । यही नियम सङ्घल्प शक्ति के सम्बन्ध में भो लागू हो लकता है। जे। सङ्गल्प शक्ति स्वच्छन्दता और उद्धता रूप पिशांच के हाथ में चली गई हो तो वह शान्त और आत्म हितकारिणी चिद्रुवृत्ति के सहाय में नहीं आती परन्तु चित्त में जे। अशुभ संयोगों से अशुभ विचार जन्मे हैं उनकी सहायता में वह आती और चिदूवृत्ति का पराभवकर चित्त के दुष्ट विंचारों के। विजय प्राप्त कराती है। पश्चात् उसका फल यह मिलता है कि दुष्ट विचार शरीर को भी दुष्ट प्रवृत्ति में लगाते हैं और अनर्थ की परम्परा चलाते हैं। जा सङ्गल्प शक्ति पर ज्ञान का श्रंद्वश हो ते। यह दुए विचारें के सहाय में खड़ी भी नहीं रहती और चिद्वुति के सहायभूत होती है। इससे समझ लेना चाहिये कि स्वच्छन्द विहारिणी, सङ्कल्पशकि हितकारिणी नहीं परन्तु बान के श्रंकुश में रहने वाली सङ्घलपशक्ति ही हित- कारिणी है।</p>
+<p>यहां श्रमर्यादित सङ्गल्प शक्ति के परिणाम का एक द्रष्टान्त प्रासंगिक है। सम्राट् अलाउद्दीन खिलजी जे। किसामान्य रीति से 'अलाउद्दीन खूनी' के नाम से पहिचाना जाता है, उसका इतिहास उसकी अमर्यादित सङ्गल्पशक्ति के परिणाम कप विलक्षण देखने में आना है। प्रलाउदीन अपढ़ था परन्तु गांदी पर वैठने के पक्ष्चात् वह कुछ पढ़ गया था अन्य देशों पर आक्रमण करके अपनी राज्य सीमा बढ़ाने की श्रौर अपने का 'दूसरा सिकन्दर' कहलाने की इच्छा ' उसने अपने सङ्ग्रहप वल से पूर्ण की थी। इतना होने पर भी वह महा घात ही, उद्धत श्रीर विचित्र स्वभाव का राजा हुआ कारण कि उसको सङ्कल्पराक्ति अमर्यादित थी। उसने लोगों में सुख बढ़ाने की इच्छा की, परन्तु चिद्वृत्ति के अभिप्राय विना सङ्गल्प के सहारे 'उसने पेसी याजनाएं की कि जा लोकों में सुख वढ़ाने के बदले उन्हें आपत्ति जनक हुईं। उसने श्रपने राज्य के अन्तिम वर्षों में प्रत्येक जोति के धान्य के भाव राज्य की ओर ठहराये और उससे न्यूनाधिक द्न वाले के लिये दंड ठहराया। किसानों के। श्रमुक स्थान श्रीर अमुक ढोरों से अधिक न रखने देना इसका भी ठहराव किया; उसी प्रकार खानगी या सर्वसाधारए में राज्य समझधी चर्चा न चलाने का ठहराव किया। राज्य के उमरावेां के लग्न राज्य की अनुमति विना न होवें. ऐसी आज्ञा निकाला । कर वसूल करने में भी उसने प्रजा के बहुत कए दिया</p>
+<p>चिद्रनृति और सहरूप-यक्ति को सुधारने का प्रयक्ष जिससे प्रजा त्राहिं २ चिल्ला उठी। भिक्ष २ देश की जीतनें वाला एक यशस्वी राजा जे। चिंदूवृत्ति के सद्यारे चलती हुई मर्यादित सङ्कलप शक्ति वाला होता ते। वह 'श्रलाउद्दीन खूनी' न कहलातां घरन् महान अकबर कहलाता ॥२७॥</p>
+<p>[ चिद्वृति और सम्यन्ध्यक्ति का प्रमाव चित्त पर किस प्रकार हेाता हे और उसका आत्मा तथा देह के साथ केसा सम्यन्ध हे ? वह समभा - कर अब चिद्वृति तथा संकल्पयक्ति अशुद्ध हो ते। उसको शुद्ध करने के लिये किस प्रकार का प्रयव सेवन में आना चाहिये . वह निम्न श्लोंक में दर्शाने में आता है। कर्तब्य के परिपालन के लिये हृद्य जैत्र शुद्ध होने की आवश्यकता है और यह आवश्यकता चिद्वुति और सङ्ख्यशक्ति की शुद्धता से पूर्ण होती हैं। उसकी शुद्धि करने के पूर्व उसकी शक्ति क षिस्तृत विवचन करने में ग्राया है ग्रीर जे। इस विवेचन को बाद में क तो १६वें श्लोक के साथ इस आगे के श्लोक का प्रनुसंधान समझ कि जिस स्रोक में हृद्य जैत्र को शुद्धि का मार्ग दर्शाने चाया है ]</p>
+<p>चिद्रवृत्तिसङ्कल्पशक्तिविषये प्रयत्नः ॥२८॥ वाल्यादेव तथाविधोऽनवरतं यत्नो विधेयो जन- रभ्यासोषि तथैव धर्मचरणं शास्त्रमवेशस्तथा॥ चिद्रष्टात्तेविमला यथैंव भवति ज्ञातुं पुनः शक्यते। सत्सङ्कल्पवलं यथा च नियतं शुद्धात्मभावैः सदा॥</p>
+<p>चिद्यृत्ति श्रौर सङ्गरप-शक्ति को सुधारने का प्रयत्न।</p>
+<p>भावभः :-- प्रत्येक मनुष्य को याल्यावस्था ही से शिल्य, ज्यवहार, वर्ताव, धर्मानुष्ठान, शास्त्रश्रवण श्रीर प्रत्येक चेष्टा में सद्वेव ऐसा ध्यान रखना चाहिये कि चिदूवृत्ति श्रीर सङ्ग्रहप-शक्ति को विलकुल कलङ्क न लगे आंतरिक निर्मलता रहने के साथ वे दोनें। सदैव निर्मल रहें श्रौर विधिनिपेधि रूप उनकी स्फुरणा अपनी समझ के वाहर न जाय. उसी भांति आत्म भावनाएं भी ऐसी गुद्ध और हड़ रहें कि सङ्गल्प शक्ति उसकी सीमा के वाहर टेढ़े मेढ़े जाकर भी अनर्थ न करावे किन्तु सीमा में रहकर उत्तम कर्त्तस्य पालन करने में सहायभूत हो ॥२८॥</p>
+<p>विवेचनः — अशुद्ध हदय दोत्र को मनुष्यत्व के गुणों से भूषित करने के लिये उसे शुद्ध करना चाहिये ! हृत्य त्तेत्र के जे। कुछ परमतत्व हैं, उन तत्वों की शुद्धता हीं हृद्य चेत्र की शुद्धता गिनी जाती है। इस कारण से पहिले हृदय च्रेत्र के परमतत्व कहां २ हैं और उनकी शक्ति कैसी है. यह समआया गया। अब वे परमतत्व जो अशुद्ध हों तो उन्हें शुद्ध करने के लिये किस प्रकार का प्रयत्न करना उचित है, उसका निदर्शन यहां करने में आता है। चिद्वृत्ति और सङ्गल्प शक्ति ये दोनें। यदि सद्ज्ञान के श्रङ्गुश तले हैं। अर्थात श्रेष्ट प्रकार की हां ते।फिर चित्त कुछ भी करने की समर्थ नहीं, ऐसा दर्शा दिया गया है और हदय संत्र के; परमतत्व, चिद्वृत्ति और सङ्गल्प शक्ति को ही गिनना उचित है। इन परमतत्वों को शुद्ध करने का प्रयत्न चाल्यावस्था से ही करना चाहिये। एक वालक अपनी चिद्वृत्ति या सङ्करप शक्ति के देाष नहीं देख सकता, ते। भी उन दे। पों के। उनके वाल्यावस्था के स्वभावों द्वारा. उनके माता पिता देख सकते हैं। इसलिये भविष्य में वालक की ये उभय-शक्तियां श्रेष्ठ प्रकार की वनाने के लिये उनके माता पित। को वालक से उचित प्रकार के प्रयत्न कराना चाहिये। सुशिलण, संद्वर्तन, धर्मानुण्ठान, और शास्त्र अव. णादि से वृत्तियां और विचार निर्मल वनते हैं, ऐसा प्रायः माननें में आता है और प्रन्धकार भी वृत्तियों की गुद्धता के लिये यह मार्ग अयस्कर गिनते हैं। मुशिज्य के लिये यहा करना हितकर है, उसके लिये कहा है कि 'कुत्र विधेये। यत्नो ? विद्याभ्यासे सदौपधे दाने' अर्यात् यत कहां करना ? विद्या- भ्यास में, ग्रुभ औपधि में और दान सरने में। धर्माचरण से कहां तक उन्नति होती है उसके लिये 'आपस्तंघ' धर्म- सूत्र में कहा है कि 'धर्म-चर्य या जघन्ये। वर्णः पूर्व पूर्व वर्ण- मापद्यते ज्ञाति परिवृत्तौ अर्थात् ज्ञाति वदलने में इलका वर्ण भी धर्माचरण कर अपने से उत्तम वर्णता को पाप्त होता है; उसकी इस वाक्य में सूचना है। धर्म-शास्त्र का सदैव श्रवण करने का आदेश करते 'धर्म-चिन्दुकार' 'प्रत्यहं धर्म अवण' पेसे शब्द का उच्चारण करते हैं। इस प्रकार ये सव शुभ कियापं ग्रुम परिणाम देती हैं। 'कथा छनते फूटे कान तो भी न आया वहाझान' इस प्रकार केवल उपरोक्त कियाएं वाह्या- इम्बर-पूर्वक करने में आने से अपरेक्त बचनानुसार लाभ नहीं हो खकता किन्तु ये सब निष्फल जाती हैं और इसलिये ये सब कियापं करते समय जे। मुख्य सूचना प्रन्यकार देते हैं वह यह हैं कि "चिद्यू कि न्विंमला यधैय भवति' इत्यादिअर्थात् चिद्युक्ति निर्मल हो और सङ्गरप वल बढ़े. इसी प्रकार आत्म साचनाएं भी शुद्ध वनें, मुख्य ध्यान रखकर शिल्ण प्राप्त करना, शास्त्र श्रवण करना, धर्माचरण करना श्रयादि । धहुधा लाग केवल एक येगार टालने की भाँति शास्त्र श्रवण कर जाते हैं, धर्माचरण करते हैं, शिद्धा प्राप्त करते हैं, परन्तु उनसे चिद्वृत्ति और सङ्घल्प-शक्ति की निमलता का लाभ हो; पेंसे विचारों में उनका चिच लीन नहीं होता, और इस प्रकार शुभ छति को केवल एक वेगार की भाँति कर डालने से भी शुभ परिणाम नहीं होता। इस श्ठोक में 'यथा' शब्द साफ़ तौर से कहता है कि जिस ७८ प्रथम खराड ]</p>
+<p>िपंचम पारच्छेद प्रकार उपरोक्त लाभ हे। उसी प्रकार वे कियाएं करने में हर्य चेत्र के तत्वों के साथ साथ हदय चेत्रं की भी युद्धता होती है ॥२८॥</p>
+<p>[ शक्तियों केा कर्तव्य में लगाने की रीति अप यतलाते हैं ]</p>
+<p>स्वल्पशकावपि कत्त्वयसाधने युक्तिः ॥२६॥ उद्दिक्यैककृतिं कथञ्चि दपि चेत्संयोज्यशक्तीःसमा । दीनाइदीनतरोपि यत्ननिरतः, किंचित्फलं प्राप्नुयात् ॥ लत्तीकृत्य समस्तकार्यानेकरं, शक्तीः, प्रसार्याखिलाः। कर्तुं चेत्सइसोद्यतोपि वलवान्नाप्नोति सिद्धिं कचित् ॥</p>
+<p>शक्तियों के कर्त्तब्य में लगाने की रीति ।</p>
+<p>भावार्थ और विवेचनः-एक मनुष्य कम से कम वलवान् हा श्रौर निर्धन ले निर्धन हो श्रधिक अशक हो परन्तु वह मनुग श्रपनी शक्ति के अनुसार अनुक एक कार्य पर लज्ञ लगाकर पूर्ण उत्साह सं उस कार्य का सिद्ध करने में सर्ष-शकियेां का उपयोग करें तो अन्त में उस कार्य से कुछ न कुछ फल प्राप्त करने के। समर्थ हे। ही जाता है। उसके विरुद्ध श्रधिक से अधिक शक्तिमान् मनुष्य एक साथ वहुत से कार्य अपने लिये उठावे श्रीर श्रपनी शक्तियों के। भिन्न २ कार्यों में लगावे ते। एक भी कार्य में वह पूर्ण सफलता प्राप्त नहों कर सकता। श्रर्थात् कम २ श्रौर धोरे २ भी एक कार्य का सिद्ध कर दूसरे कार्य में लक्त लगाया जाय तो बहुत से कार्यों में सफलता माप्त हेा जाती है और पक सांध ही अनेक कार्यों में शक्तियां सगा देने से व शक्तियां भी खरिडत हे। जाती हैं श्रीर कार्य भी सिद्ध नहीं होता। अङ्गरेजी में एक कहावत है कि Jack of all trades is the master of none अर्थात् एक साथ ही बहुत से व्यापार करने लगे ते। एक भी व्यापार में ऊ्या लता नहीं मिलतों। ऐसा होने का कारण यह है कि प्रत्येक पारा गया । नपारा । प्रा धारा ना ना पा प ध ध ता अत्यनमजुन्य के कार्य की शकि मयादित है. वह शकि जो ओड़ेकार्यों में यटी हुई हो तो वे घोड़े कार्य सफल हो जायँ, वहां तक पहुंच सको हे और जे। यहुत से कार्यों में वटी हरे हैं। तो एक भी कार्य सफल नहीं हो सकता। प्रार्शन कहते</p>
+<p>हैं कि "जिस मनुष्य की गति सय दिशास्रों में है उस मनुष्य</p>
+<p>की गति किसी भी दिया में नहीं रहतो।'' कहने का तात्पर्य</p>
+<p>गा ग सा गरग गा ररगा में स्व प्रकार लगाना कि ग्रिहे कि स्वराकि को कत्तेव्य में इस प्रकार लगाना कि</p>
+<p>जिससे वे ओड़े कार्य भो सवांश से सिद्ध हो आये अनेक</p>
+<p>कार्य में शक्ति का वितरया करने से एक कार्य भी सफल</p>
+<p>नाय न रगपा गा प्राप्य के आहे कार्य भी समपूर्णता से सफलनहीं है। सकता। इससे ओड़े कार्य भी समपूर्णता से सफल</p>
+<p>करना, यही हितकर मार्ग हे (२६)</p>
+<p>षष्ठ परिच्छेद</p>
+<p>कत्तेन्य-परायग्ता</p>
+<p>कतेन्यमेवोन्नति मूलम् ॥ ३० ॥</p>
+<p>नो देशस्य सग्रन्नतिहिहतर्रवमेवर्रमयिते ।</p>
+<p>नो द्रव्यंनेच दिव्यहम्यनिकेःरेनकिंगेजेः सेनिके ॥</p>
+<p>स्वान्योद्धारकनीतिरीतिङगुरुः कर्त्तव्यनिष्ठेः सदा।</p>
+<p>गांन्तित्तान्तिपरायेणः सुपुरुषेदेश्वोन्नतिर्मीयते ॥</p>
+<p>कत्त्वयकी उन्नतावस्या ही देशोन्नति है।</p>
+<p>भावार्थ:-किसी देश की उन्नति का माप करना हो ते। उस देशके बड़े और सुदूद दुर्गों से, राज्य के बड़े केंग से, वहां के चासियों की बड़ी २ इवेलियों से, हाथी, घेड़ा की अधिक संख्या से, सेना के विस्तार से, देश की उन्नति का माप नहीं होता. परन्तु अपना तथा दूसरों का उद्धार करने वालों से, नीति रीति में कुशल, शान्ति में मग्न, जमा के धारक श्रीर कर्त्तन्य पालन में लीन, ऐसे सज्जन पुरुपों की विशेष संख्या ही से देश की उन्नति का माप हाता है अर्थात् जिस देश में कत्त्व्य परायग मनुष्यों की श्रधिक संख्या हो ; उसी देशकी अधिक उन्नति समझना चाहिये और जिस देशमें सम्पत्ति इत्यादि अधिक हो परन्तु नीति अष्ट, कर्त्तन्य हीन मजुष्यों की अधिक भरती हो, ते। वह देश अवनति का आ- भूषण है, ऐसा समझना चाहिये । ३० ।</p>
+<p>विवेचनः--सामान्यरीतिसे एक देश की जनसंख्या अथवा उन्नति सम्वधी जो माप करने में आता है, वह उचित नहीं. पेसा आशय इस श्ठोक में दिसाया है। अपनी स्थून दृष्टि से स्थून वस्तुओं में ही सम्पूर्ण संसार समा गया है; ऐसा लोग मानते हैं. परन्तु ऐसा मानने में एक बड़ी गम्भीर भूल होती हुई दृष्टि गत होती है। अमुक देश के राजाके अधिकार में इतने अधिक विस्तार वाले देश हैं, इसलिये वह देश उन्नति के मार्ग पर आसद है अथवा उस देश के पास इतनी सेना फौज है, इतना धन है, इतनी व्यापार सम्पत्ति है, उस देशकी इतनी जन संख्या है, इसलिये वह देश वड़ा है, यह मानना पक प्रकार की भूल हैं। सब प्रकार की स्थूल सम्पत्ति वाला पक देश उन्नति के मार्ग पर आरुढ़ हुआ नहीं गिना जाता; कार्य कि सम्पत्ति के प्रमाण से उप्रति का प्रमाण यांधना यथोचित नहीं। सम्पत्ति उत्पन्न, करने वाले मनुष्यों के गुण जिस देश में विशेष परिमाण से हैं वही देश उन्नत हुआ फहलाता है। तात्पर्य यह फि स्घूल यस्तुओं को जन्म देने वाली स्दम वस्तुप मनुष्य में गुण होने से विशेष पलवान् सिनी.जाती हैं। जिस देश में अधिक गुखवान, मनुष्प हो अर्थात् जिस देश की प्रजा में अपनी तथा दूसरों की उद्यार करने की भावना प्रवलता से जग रही हो।, जिल देश भी प्रजा नीति रीति में कुशल हाकर सन्तत सदुयोग में लीन रहती हो, कलदादि का त्यागका धान्ति में मग्न रहती हो, युद्धादि जैसे अनिष्ट प्रसन्न उपस्तिन रोने देती हो, यही मजा अपने कर्त्तम्य में लीभ गिनी जाती है और वही प्रजा उचलि के शिखर पर पहुँची हुई समभ्ती जाती है। देश की प्रज्ञा फर्त्तच्यनिष्ठ नहो, ते। चाहे जिल देश में संख्यावर हड़ हुर्ग हों. परन्तु उम्रसे क्या ? देश में द्रय्व अधिक हो परन्तु धनवान् फर्त्तब्य निष्ठ नहीं श्रीर उनमें श्रनीति का प्रचार सवसे श्रधिक हो ने। क्या वह देश अधेगति को पहुँचा एया नहीं गिना जाता ? अवरय। किसी देशमें इवेलियां अधिक सुन्दर होनेसे यह देश चछुयां को झवर्य रमग्रीक प्रतीत होता है परन्तु इन सुन्दर र्यदेलियां का. उपयोग फर्नच्य को न समभाग घाले प्रजा जन विलाखादि में करते ही तो वे एवेलियां उस देश को उक्तत गिनाने में नाधन मृत हो सफती हैं ? देश में घोड़े हाथी या सैनिकों का पारावार है। परन्तु परस्पर हेप भाव से घिरेहां तो क्या राजु के सन्मुल रापने देश का रक्षण करने में स्थक- त्रेच्य के भगन को त्यागी हुई यह सेना कुछ भी उपयागी गिनी जाती है ? इसके विंधज, चाहे उस देंग में अधिक युर्ग न हों, धन न हो। खुन्द्र एयेलियें या यही सेना न हो परन्तु येवल</p>
+<p><em>Scan pages 105–118 of the <a href="https://archive.org/details/wg331">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p106-1">
+<p>कत्तीव्य की सिद्धि कितने ग्रधिक ग्रंग में सङ्करप-गत्ति के आधार पर निर्भर है उसका निम्न श्लोक में निरूपण करते हैं ]&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-8.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. [ चतुर्ध परिच्छेद / कर्त्ताव्य-कौम्रदी ।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. [ चतुर्ध परिच्छेद / कर्त्ताव्य-कौम्रदी ।
+</div>
+</div>
+</a>
+<a href="chapter-10.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. &lt; प्रथम छएड कत्तेव्य कौछरी।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. < प्रथम छएड कत्तेव्य कौछरी।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

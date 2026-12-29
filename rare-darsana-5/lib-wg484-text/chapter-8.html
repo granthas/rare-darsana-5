@@ -1,0 +1,552 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg484-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. अधि० ३ सू० ३ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. अधि० ३ सू० ३
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1934 -Brahmasutra - Shankarbhashya Ratnaprabha Vol 1 Of 2 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+महर्षिश्रीवेद्व्यासप्रणीतं
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्राङ्करभाष्यरत्नमभाभाषानुवादसहित
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीपरमात्मने नमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अ० १ पा० १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अधि० १ सू० १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ब्रह्मस्रत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अधि० २ सू० २
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. अधि० ३ सू० ३
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. अधि० ३ सू० ३
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 अधि० ३ सू० ३
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अधि० ४ सू० ४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अधि० ५ सू० ५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अधि० ५ सू० ७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अधि०५ सू० ९
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. अधि० ६ सू० १२
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अधि० ६ सू० १३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. अधि० ६ सू० १५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. अधि०६ सू०१६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अधि०६ सू०१७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. अधि० ६ सू० १८
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अधि० ६ सू०१९
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 अधि० ३ सू० ३
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5">Chapter 5: अधि० ३ सू० ३<a class="headerlink" href="#chapter-5" title="Permanent link">&para;</a></h1>
+<h2 id="51">5.1 अधि० ३ सू० ३<a class="headerlink" href="#51" title="Permanent link">&para;</a></h2>
+<p>( द्वितीय वर्णक ) अस्त्यन्यमेयताप्यस्य किं वा वेदेकमेयता । घटवात्सिद्धवस्तुत्वाद् ब्रह्मान्येनापि मीयते ॥ रूपलिङगादिराहित्याचास्य मान्तरयोग्यता । तं त्वौपनिषदेत्यादौँ प्रोक्ता वेदैकमेयता ॥</p>
+<p>अधिकरणसार ] र्मंग्रय-ब्रह्म अन्य प्रमाणोंसे भी जाना जाता है अथवा केवल वेदसे ही जाना जाता है ?</p>
+<p>प्रवेपक्ष--- घडेकी तरह सिद्धवस्तु होनेसे ब्रह्म अन्य प्रमाणोंसे भी जाना जाता है।</p>
+<p>सिद्धान्त--- रूपे और लिंगें आदिसे रहित ब्रह्म अन्य प्रमाणोंसे नहीं जाना जा</p>
+<p>‘तं त्वौपनिषदम्’ इत्यादि श्रुतियोंमें ब्रह्म केवल वेदसे ही जाना जाता है सकता । ऐसा कहा गया है।</p>
+<p>(१) इसका विषय---''तं त्वौपनिपदं पुरुषं पृच्छामि'' यह वाक्य है । पूर्वाधिकरणसे इसकी एकफलकत्व संगति है।</p>
+<p>(२) रूप, रस आदिसे रहित वह्य इन्द्रियों द्वारा जानने योग्य नहीं है।</p>
+<p>( ३ ) लिंग, सादृश्य आदिसे रहित ब्रह्म अनुमान आदि प्रमाणों द्वारा भी जानने योग्य नहीं है।</p>
+<p>(४) 'नावेदविन्मनुते तं बृहन्तम्' । ( तै० वा० ३ । १२ । ९ ) वेद को न जाननेवाला पुरुष उस परिपूर्ण परमात्मा को नहीं जान सकता ।</p>
+<p>(५) 'वेदहेतुरपि वहा तद्वेदादेव मीयते ।' ( ल्घुवातिक १। १। ३) व्रह्म यद्यपि वेद का हेतु है, तो भी उसका ज्ञान वेद से ही होता है।</p>
+<p>भाष्य</p>
+<p>जगत्कारणत्वप्रदर्शनेन सर्वज्ञं ब्रह्मेत्युपक्षिप्तं तदेव द्रहयज्ञाह- ‘शास्त्रयोनित्वात्त’ इति ।</p>
+<p>भाष्यका अनुवाद</p>
+<p>ब्रह्म में जगत्कारणता दिखलाने से सर्वज्ञता सूचित हुई अब उसीको दृढ़ करते हुए कहते हैं ---</p>
+<p>रत्नप्रभा</p>
+<p>यस्य निःश्वसितं वेदाः सर्वार्थज्ञानशक्तयः ।</p>
+<p>श्रीरामं सर्ववेत्तारं वेदवेद्यमहं भजे ॥ १ ॥</p>
+<p>वततत्वानुवादेन सङ्गतिं वदन् उत्तरसूत्रमवतारयति-जगदिति । चेतनस्य ब्रह्मणो जगत्कारणत्वोक्त्या सर्वज्ञत्वमर्थात् प्रतिज्ञातं स्तत्रकृता, चेतनसृष्टेर्ज्ञानपूर्व- कत्वात् । तथा च ब्रह्म सर्वज्ञम्, सर्वकारणत्वात्, यो यत्कर्ता स तज्ज्ञः, यथा कुलाल इति स्थितम्, तदेवार्थिकं सर्वज्ञत्वं प्रधानादिनिरासाय वेदकर्तृत्वहेतुना द्रढयन् आहेत्यर्थः । हेतुद्वयस्य एकार्थसाधनत्वाद् एकविषयत्वमवान्तरसङ्गतिः । यद्रा, वेदस्य नित्यत्वाद् ब्रह्मणः सर्वहेतुता नास्ति इत्याक्षेपसङ्गत्या वेदहेतुत्व- मुच्यते । “अस्य महतो मूतस्य निःश्वसितमेतघदग्वेदो यजुर्वेदः सामवेदोऽथर्वा- ङ्गिरसः” ( बृ० २।४।१० ) इति वाक्यं विषयः । तत् किं वेदहेतुत्वेन ब्रह्मणः सर्वज्ञत्वं साधयति, उत न साधयति इति सन्देहः । तत्र व्याकरणादिवत्</p>
+<p>रलप्रभाका अनुवाद</p>
+<p>भगवान् भाष्यकार पूर्व अधिकरणमें कहे गये विषयका अनुवाद करके संगतिको दिखलाते हुए अगले सूत्रकी अवतरेणिका देते हैं--- ‘‘जगत्’’ इत्यादिसे । चेतन ब्रह्म जगतका कारण है इस कथनसे अर्थतः सूत्रकारने ब्रह्म सर्वज्ञ है ऐसी प्रतिज्ञा की है, क्योंकि चेतनै ज्ञानपूर्वक ही सृष्टि करता है। अतः अनुमान होता है कि ब्रह्म सर्वज्ञ है, क्योंकि वह सवका कारण है। जो जिसका कर्ता होता है वह उसको सर्वत्मना जानता है, जैसे कुम्हार घड़ेको । सारांश यह है कि प्रधान आदि अन्य कारणोंका खण्डन करनेके लिए ब्रह्ममें अर्थतः सिद्ध सर्वज्ञताको वेदकर्तृत्व रूप हेत्से दढ़ करते हुए कहते हैं---( शास्त्रयोनित्वात् )। जगत्कारणत्व और वेदकर्तृत्व ये दो हेतु एक ही विषयके साधक हैं, इसलिए इन दो अधिकरणोंकी एकविषयत्व अवान्तर संगति है। अथवा वेद निस है इसलिए ब्रह्म सबका कारण नहीं है ऐसा आक्षेप करके ब्रह्म वेदका कर्ता है ऐसा कहते हैं। अस्य महतो०' ( ऋग्वेद, यजुर्वेद, सामवेद और अथर्ववेद इस महान् सत्य व्रह्मके श्वासमात्र हैं ) यह वाक्य सूत्रप्रतिपाद्य अधिकरणका विषय है । यह वाक्य वेद- कर्तृत्वरूप हेतुसे व्रह्ममें सर्वज्ञत्व सिद्ध करता है या नहीं ऐसा सन्देह होता है, पूर्वपक्षी</p>
+<p>(१) पुनः कथन । (२) सूत्र उतारनेका कारण । (३) चैतन्ययुक्त ।</p>
+<p>रत्नप्रभा वेदस्य पौरुषेयत्वे मूळप्रमाणसापेक्षत्वेन अप्रामाण्यापातात् न साधयतीति पूर्वपक्षे जगद्धेतोश्चेतनत्वासिद्धिः फलम् । सिद्धान्ते तत्सिद्धिः । अस्य वेदान्तवाक्यस्य स्पष्टब्रह्मलिङ्गस्य वेदकर्तरि समन्वयोक्तेः श्रुतिज्ञास्नाध्यायपादसङ्गतयः । एवमा- पादं अत्यादिसङ्गतय उद्धाः । वेदे हि सर्वार्थप्रकाज्ञनज्ञक्तिरुपरुभ्यते, सा तदु- पादानेब्रह्मगतशक्तिपूर्विका तद्गता वा प्रकाशनशक्तित्वात् ; कार्यगतशक्तित्वाद् वा, मदीपशक्तिवत् इति वेदोपादानत्वेन ब्रह्मणः स्वसम्बद्धारोषार्थप्रकाशनसामर्थ्यरूपं सर्वसाक्षित्वं सिद्धचति । यद्वा, यथा अध्येतारः पूर्वक्रमं ज्ञात्वा वेदं कुर्वन्ति, तथा विचित्रगुणमायासहायोऽनावृतानन्तस्वप्रकाशचिन्मात्रः परसेश्वरः स्वकृत- पूर्वकल्पीयक्रमसजातीयक्रमवन्तं वेदराशिं तदर्थान् च युगपत् जानन् एव करोतीति न वेदस्य पौरुपेयता । यत्र ह्यर्थज्ञानपूर्वकं वाक्यज्ञानं वाक्यसृष्टौ कारणं तत्र पौरुषेयता, अन्न च यौगपद्यात् न सा, अतो वेदकर्ता वेदमिव तदर्थमपि स्व- सम्बद्धं नान्तरीयकतया जानातीति सर्वज्ञ इति सिद्धान्तयति-----------------------------------</p>
+<p>रत्नप्रभाका अनुवाद कहता है कि व्याकरण आदिके समान वेद पौरुषेय---पुरुषप्रणीत है और मूलप्रमाणकी अपेक्षा रखता है, इसलिए वेद अप्रमाण है , अतः यह वाक्य ब्रह्ममें सर्वज्ञत्वकी सिद्धि नहीं कर सकता। इस पूर्वपक्षका फल जगत्कारण ब्रह्ममें चेतनत्वकी असिद्धि करना है। सिद्धान्तमें यह वाक्य ब्रह्ममें सर्वज्ञत्वकी सिद्धि करता है और ब्रह्मके चेतनत्वकी सिद्धि इसका फल है। इस वेदान्त-वाक्यमें ब्रह्मलिंग स्पष्ट है, इस सूत्र तथा वेदान्त वाक्यका वेदके कर्ता ब्रह्ममें समन्वय कहा है, इसलिए इस सूत्रके साथ श्रुति, शास्त्र, अध्याय और पादकी एकार्थप्रतिपादकत्वरूप संगति हैं। इस प्रकार पादके अन्त तक श्रुति आदिकी सूत्रके साथ संगति समझ लेनी चाहिए। वेदमें सव अर्थोंको प्रकाशित करनेकी शक्ति पाई जाती है, वह शक्ति उसके उपादान कारण-वह्यमें रहनेवाली शक्तिसे प्राप्त हुई है, क्योंकि प्रदीप शक्तिके समान वह प्रकाश करनेवाली है। अथवा ब्रह्मगत ही है, क्योंकि कार्यमें रहनेवाली है। इन अनुमानोंसे ब्रह्म वेदका उपादान है, इसलिए उसमें अपने संबन्धके समस्त पदार्थोंके प्रकाशनकी सामर्थ्यरूप सर्वसाक्षिता सिद्ध होती है। अथवा जैसे अध्ययन करनेवाले पूर्वकम ( वेदानुपूर्वी ) का स्मरणकर वेद पढ़ाते हैं, इसी प्रकार अघटित घटना पटीयसी मायाकी सहायतासें आवरण रहित अनन्त, खप्रकाश, चिन्सात्र, परमेश्वर पूर्वकल्पके कम-आनुपूर्वींके अनुसार वेदराशि और उसके अर्थोंका एक साथ ही ज्ञान करके प्रकाश करता है, इसलिए वेद पौरुषेय नहीं है। जहाँ अर्थज्ञानपूर्वक वाक्यज्ञान वाक्यकी उत्पत्तिमें कारण होता है वहाँ पौरुषेयता होती है र ईश्वरको एक समय ही अर्थज्ञान और वाक्यज्ञान होता है, इसलिए वेदमें पौरुषेयता नहीं है। इस कारण वेदकर्ता खरचित वेदके समान उसके अर्थकों भी विना व्यवधान जानता है इसलिए ब्रह्म सर्वज्ञ है. ऐसा सिद्धान्त करते हैं---- "शास्त्रयोनि" इत्यादिसे ।</p>
+<p>भाष्य</p>
+<p>महतः ऋग्वेदादेः ज्ञास्त्रस्यानेकविद्यास्थानोपचंहितस्य प्रदीपवत्सर्वार्था- वद्योतिनः सर्वज्ञकल्पस्य योनिः कारणं ब्रह्म। न हीदराख शास्त्रस्य ऋग्वेदादि-</p>
+<p>भाष्यका अनुवाद</p>
+<p>अनेक विद्यास्थानों से उपकृते, प्रदीपके समान सब अर्थोंके प्रकाशनमें समर्थ और सर्वज्ञकल्प महान् ऋग्वेद आदि शाखका योनि अर्थात् कारण वस है। ऋग्वेद आदिरूप सर्वज्ञगुणसम्पन्न शासकी उत्पत्ति सर्वज्ञको छोड़कर दूसरेसे</p>
+<p>रत्नप्रभा</p>
+<p>शास्त्रं प्रति हेतुत्वात् ब्रह्म सर्वज्ञं सर्वकारणं च इति संगतिद्वयानुसारेण सूत्र- योजनामभिष्रेत्य पदानि व्याचष्टे---महत इति । हेतोः सर्वज्ञत्वसिद्धये वेदस्य विशेषणानि । तत्र ग्रन्थतोऽर्थतश्च महत्त्वम्, हितशासनात् शास्त्रत्वम् । शास्त्र- शब्दः शब्दमात्रोपलक्षणार्थ इति मत्वा आह--अनेकेति । “पुराणन्यायमीमांसा- धर्मशास्त्राणि शिक्षाकल्पव्याकरणनिरुक्तच्छन्दोज्योतिषाणि षडङ्गानि'' इति दश विद्यास्थानानि वेदार्थज्ञानहेतवः, तैरुपकुतस्य इत्यर्थः । अनेन मन्वादिभिः परि- गृहीतत्वेन वेदस्य प्रामाण्यं सूचितम् । अबोधकत्वाभावादपि प्रामाण्यमित्याह---- प्रदीपवदिति । सर्वार्थप्रकाशनशक्तिमत्त्वेऽपि अचेतनत्वात् सर्वज्ञकल्पत्वं योनिरुपादानं</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>बह्य शास्त्रके प्रति हेत् है इसलिए एकार्थविषयत्व तथा आक्षेप इन दो संगतियोंके अनुसार वह सर्वज्ञ और सबका कारण है ऐसी सूत्रकी योजना करनेके अभिप्रायसे पदोंका व्याख्यान करते हैं---- "महत" इलादिसे । ऋग्वेदादिका हेतु ब्रह्म सर्वज्ञ है, यह सिद्ध करनेके लिए वेदके विशेषण दिये हैं। 'महान्' अर्थात् शब्देंसे और अर्थसे वडा। हितका उपदेश करता है इसलिए उसे 'शास्त्र' कहते हैं । शास्त्र शब्द हितशासन शब्दमात्रका दोर्हक है, ऐसा विचारकर हितशासन मन्वादिकी व्यावृत्तिके लिए कहते हैं---‘‘अनेक'' इत्यादि । पुराण, न्याय, मीमांसा, धर्मशास्त्र, शिक्षा, कल्प, व्याकरण, निरुक्त, छन्द और ज्योतिष ये दस विद्याएँ वेदके अर्थ- ज्ञानमें कारण हैं। आशय यह है कि उनसे वेदकी व्याख्या होती है। इस विशेषणसे यह सूचित होता है कि मनु आदिने वेदको स्वीकार किया है, इसलिए वेद प्रमाण है, सब अर्थोंका बोध करानेसे भी वेद प्रमाण है ऐसा कहते हैं--- ‘‘प्रदीपवत्’’ इत्यादिसे । सव अर्थको प्रकाशित करनेकी वेदमें शक्ति है, तो भी अचेतन होनेके कारण वेद 'सर्वज्ञकॅल्प' ( सर्वज्ञसदश ) है,</p>
+<p>( १ ) अर्थं जाननेके हेतु, वेदका अर्थ जाननेमें सहायक शास्त्र । ( २ ) अन्यसे जिसका उपकार हुआ हो, अर्थ समझानेमें जिसको दूसरेसे सहायता मिले । (३) सर्वज्ञता गुणसे युक्त । (४) अवोधकत्व वोधक न होना, अवोधकल्वका अभाव—न्वाधक होना । (५) ज्ञब्दविस्तार । ( ६ ) दिखलानेवाला । (७) ईषदून अर्थमें कुल्प प्रत्यय है।</p>
+<p>साब्य लक्षणस्य सर्वज्ञगुणान्वितस्य सर्वज्ञादन्यतः सम्भवोऽस्ति । यद्यदिस्तरार्थं ज्ञास्तं यस्मात्युरुषविश्वेषात्सम्भवति, यथा व्याकरणादि पाणिन्यादेन्नेंयैकदेन्नार्थ-</p>
+<p>भाष्यका अनुवाद नहीं है। जो जो विस्तर्रार्थ शास्त्र जिस पुरुषेविशेषसे रचे जाते हैं, जैसे ज्ञेयेंका एकँदेश जिनका अर्थ है, ऐसे भी व्याकरण आदि पाणिनि आदिसे, वह ( पुरुष विशेष ) उससे ( शास्त्रसे ) अधिर्कंतर ज्ञानवान् है, यह लोकमें प्रसिद्ध है,</p>
+<p>रत्नप्रभा कर्त्र च । ननु सर्वज्ञस्य यो गुणः सर्वार्थज्ञानशक्तिमत्त्वं वेदस्य तदन्वितत्वेऽपि तद्योनेः सर्वज्ञत्वं कुत इत्यत आह-नहीति । उपादाने तच्छक्तिं विना कार्ये तदयोगात् वेदोपादनस्य सर्वज्ञत्वम् । अनुमानं तु पूर्वं दर्शितम् । न च अविद्यायाः तदापत्तिः, शक्तिमत्त्वेऽपि अचेतनत्वात् इति भावः। वेदः स्वविषयाद्धिकार्थज्ञान- वज्जन्यः, प्रमाणवाक्यत्वात्, व्याकरणरामायणादिवत् इति अनुमानान्तरम् । तत्र कर्तुर्ज्ञानस्यार्थीधिक्यं सूचयति । दृश्यते चार्थवादाधिक्यं वेदे ।</p>
+<p>रत्नप्रभाका अनुवाद सर्वज्ञ नहीं है। 'योनि' अर्थात् उपादान कारण और 'कर्ता' निमित्त कारण। यद्यपि सर्वज्ञका गुण सर्वार्थज्ञानशक्तिँभत्त्व वेदमें अन्वित है, तो भी उसके कारणमें सर्वज्ञत्व कहाँसे है ? तो कार्यमें उस शक्तिका योग नहीं बनता, इसलिए वेदके उपादान कारण व्रह्ममें सर्वज्ञत्व सिद्ध होता है। इस विषयमें अनुमान पहले दिखलाया गया है। यदि कहिए कि उस अनुमानसे अविद्यासें भी सर्वज्ञत्वकी प्राप्ति होती है, ऐसा नहीं कह सकते, क्योंकि अविद्यासें यद्यपि सर्वार्थ- शक्तिमत्त्व है तो भी चेतनत्व नहीं है इसलिए वह सर्वज्ञ नहीं है। वेद अपने विषयसे अधिक अर्थज्ञसे रचा गया है, प्रसाणवाक्य होनेसे, व्याकरण, रामायण आदिके समान, यह दूसरा अनुमान है। इस अनुमानमें व्याप्ति दिखलाते हैं----‘‘यवत्’’ इत्यादिसे। विस्तर अर्थात् शब्दविस्तार। इससे शास्त्रमें अर्थतः अर्थको अल्पता दिखाकर शास्त्रकी अपेक्षा उसका रचयिता अधिक अर्थ जानता है यह सूचित करते हैं और वेदमें बहुतसे अर्थवाद हैं इस- लिए वहाँ शब्दोंका आधिक्य है ही।</p>
+<p>(१) जिसमें बहुत शब्द हों अर्थात् विस्तीर्ण। (२) विशिष्टपुरुष, असाधारण पुरुष। (३) जानने योग्य। (४) एकभाग। (५) व्याकरणके कर्ता पाणिनि आदि। (६) अधिक अर्थमें तरप् (तर) प्रत्यय लगाया है। (७) सव अर्थोंके ज्ञानकी ज्ञाक्ती होना। (८) युक्त, पोया हुआ।</p>
+<p>साष्य मपि, स ततोऽप्यधिकतरविज्ञान इति प्रसिद्धं लोके, किम्रु वक्तव्यमनेक- शाखाभेदभित्रस्य देवतिर्यङ्मनुष्यवर्णाश्रमादिप्रविभागहेतोः ऋग्वेदाद्या-</p>
+<p>भाष्यका अनुवाद तो अनेक शाखीभेदसे भिन्न, देव, पशु, सनुष्य, वर्ण, आश्रम आदि विभागका हेतु, सर्वज्ञानका आर्कर, ऋग्वेदै आदि संज्ञकका अनायास ही लीलान्यीयसे पुरुष-</p>
+<p>रत्नप्रभा</p>
+<p>8-10-5-</p>
+<p>अत्रैषा योजना-यद्यत् शास्त्रं यस्मात् आप्तात् सम्भवति स ततः शास्त्रादधि- कार्थज्ञान इति प्रसिद्धम्, यथा शब्दसाधुत्वादिः ज्ञैयैकदेशोऽर्थो यस्य तदपि व्याकरणादि पाणिन्यादेरधिकार्धज्ञात सम्भवति । यद्यल्पार्थमपि शास्त्रमधिकार्थज्ञात् सम्भवति तदा ‘‘अस्य महतः’’ ( वृ० २।४।१० ) इत्यादिश्रतेर्यस्मान्महतोऽ- परिच्छिन्नाद् भूतात् सत्याद् योनेः सकाशाद् अनेकशाखेत्यादिविशिष्टस्य वेदस्य पुरुषनिइश्वासवत् अप्रयत्नेनैव सम्भवः, तस्य सर्वज्ञत्वं सर्वशक्तिमत्त्वं च इति किमु वक्तव्यमिति । तत्र वेदस्य पौरुषेयत्वराङ्कानिरासार्थं श्रुतिस्यनिरुश्वसितपदार्थमाह- अप्रयत्नेत्तेति। प्रमाणान्तरेण अर्थज्ञानप्रयासं विना निमेषादिन्यायेन इत्यर्थः । अत्र</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>यहाँ ऐसी योजना है--जो जो शास्त्र जिस आर्प्त पुरुषसे रचा जाता है, वह पुरुष उस शास्त्रसे अधिक अर्थका ज्ञाता होता है, यह प्रसिद्ध है। जैसे शर्व्टदसाधुत्व आदि ज्ञेयके एकदेशका प्रतिपादन करनेवाले व्याकरण आदिकी रचना उनसे विशेष अर्थज्ञ पाणिनि आदिसे हुई है। यादे अल्पार्थ शास्त्र भी अधिकज्ञानवालेसे उत्पन्न होता है तो 'अस्य महतः' इत्यादि श्रुतियोंके प्रमाणसे जिस अपरिच्छिन्न, निःसीम और सत्य कारणसे, 'अनेक शाखाओंमें विभक्त' आदि विरेषणविशिष्ट वेदकी पुरुष निःख्वासके समान प्रयत्नके विना ही उत्पत्ति हुई है, उसके सर्वज्ञत्व और सर्वशक्तिमत्त्वमें तो कहना ही क्या है। वेद पौरुषेय है यह राका दूर करनेके लिए श्रुतिमें स्थित निःख्वसित पदका ‘‘अप्रयत्नेन’’ इत्यादिसे अर्थ करते हैं । अभिप्राय यह है कि आँखके पलक मारनेमें जैसे श्रम नहीं होता और न यत्न ही करना पडता है, उसी प्रकार ईश्वरने अन्य प्रमाणसे अर्थजाननेका प्रयास किए बिना ही वेदकी रचना की है।</p>
+<p>यहाँ</p>
+<p>(१) भिन्न भिन्न भाग। (२) खान, खजाना। महान् विस्तीर्ण प्रमाणरूप यन्थ आकर यन्थ कहलाता है। (३) ऋग्वेदादि जिनकी संज्ञा है। (४) खेलके समान। (५) प्रामाणिक, विश्वासयोग्य । (६) शब्दकी शुद्धि व्याकरणसे स्पष्ट समझमें आती है कि कौन-सा शब्द शुद्ध है और कौन-सा अशुद्ध है। ख्यस्य सर्वज्ञानाकरस्याप्रयत्नेनैव लीलान्यायेन पुरुषनिःश्वासवद् यस्माद् महतो भूताद्योनेः सम्भवः, 'अस महतो भूतस्य निःश्वसितमेतद्यदग्वेदः' (बू० २।४।१०) इत्यादिश्रुतेः, तस्य महतो भूतस्य निरतिशयं सर्वज्ञत्वं सर्वशक्ति-</p>
+<p>भाष्यका अनुवाद निःश्वासके समान जिस महान् सत्ययोनिसे संभव है 'अस्य महतो०' ( इस महान् भूतेका जो निःश्वेंसित है वह ऋग्वेद है ) इसादि श्रुतिसे जाना जाता है । उस महान सलयोनिके निरतिशॅंय सर्वज्ञत्व और सर्वशक्तिमत्त्वमें तो कहना ही क्या</p>
+<p>रत्नप्रभा अनुमानेन “यः सर्वज्ञः” ( मु० १।१ ) इति श्रुत्युक्तसर्वज्ञत्वदार्ढ्याय पाणिन्या- दिवद् वेदकर्तरि अधिकार्थज्ञानसत्तामात्रं साध्यते, न तु अर्थज्ञानस्य वेदहेतुत्वम्, निःश्वसितश्रुतिविरोधात् , वेदज्ञानमात्रेण अध्येतृवत् वेदकर्तृत्वोपपत्तेश्च</p>
+<p>। इयान् विशेषः---अध्येता परापेक्षः ईश्वरस्तु स्वकृतवेदानुपूर्वीं स्वयमेव स्मृत्वा तथैव कल्पादौँ ब्रह्मादिषु आविर्भावयन् अनावृतज्ञानत्वात् तदर्थमपि अवर्जनीयतया जानातीति सर्वज्ञ इति अनवद्यम् । इति प्रथमवर्णकम् ॥</p>
+<p>रत्नप्रभाका अनुवाद अनुमानसे ‘यः सर्वज्ञः’ इस श्रुतिमें कहे हुए सर्वज्ञत्वकी दढ़ता करनेके लिए पाणिनि आदिके समान वेदकर्तामें केवल अधिक अर्थ ज्ञानकी सत्ता सिद्ध की गई है, अर्थज्ञान वेदका हेतु है, ऐसा सिद्ध नहीं किया गया, क्योंकि ऐसा करनेसे निःश्वसित श्रुतिसे विरोध होता है और वेद- ज्ञानमात्रसे अध्येताकी तरह वेदकर्तृत्वकी उपपत्ति भी हो सकती है। भेद इतना ही है कि अध्येताको दूसरे गुरु आदिकी अपेक्षा रहती है, किन्तु ईश्वर स्वयं रचे हुए वेदकी आनुपूर्वीका स्मरण करके उसी क्रमसे कल्पेंके आरंभमें ब्रह्मा आदिमें उसका आविर्माव कराता है और ईश्वरके ज्ञानमें आँवरण न होनेके कारण उसके अर्थको भी अवश्य जानता है, इसलिए वह सर्वज्ञ है।</p>
+<p>(१) 'स यथाद्रैंधान्नेरभ्याहितात् पृथग्धूमा विनिश्चरन्त्येवं वा अरेऽस्य महतो भूतस्य निःश्वसित- मेतद्यदृग्वेदो यजुर्वेदः सामवेदोऽथर्वाङ्गिरस इतिहासः पुराणं विद्या उपनिषदः श्लोकाः स्त्राण्यनुव्या- ख्यानानि व्याख्यानान्यस्यैवैतानि सर्वाणि निःश्वसितानि' [ वृ० २:४।१० ] ( जिस प्रकार गीले ईन्यनसे चिनगारी, अंगार, प्रकाश आदि वाहर निकलते हैं, इसी प्रकार मैत्रेयि !</p>
+<p>इस महान् सत्यस्वरूप परमात्माका यह निःश्वसित है, अर्थात् निःश्वसित जैसा है, जैसे विना प्रयत्न ही पुरुषका श्वास चलता है ऐसा है। ऋग्वेद, यजुर्वेद, सामवेद, अथर्वाङ्गिरस, इतिहास, पुराण, विद्या, उपनिषद्, श्लोक, सूत्र, अनुव्याख्यान और व्याख्यान इन सवकी अभिव्यक्ति पुरुषके निःश्वासके समान है, पुरुपवुद्धि प्रयत्नपूर्वक नहीं है ) इसलिए वेद पौरुपेय है ऐसी रांका न करनी चाहिए । (२) सत्यस्वरूप ब्रह्मका । (३) श्वासमात्र । (४) श्रेष्ठ । (५) इजार चौयुगीका ब्रह्माका एक दिन जो ४३२०००००० तैतालीस करोड़ वीसलाख हमारे वर्षोंके वरावर है। (६) पर्दा, ढकन। मत्त्वं चेति । अथवा यथोक्तमृग्वेदादिशास्तं योनिः कारणं प्रमाणमस्य ब्रह्मणो यथावत्स्वरूपाधिगमे । शास्त्रादेव प्रमाणाद् जगतो जन्मादिकारणं बहा अधिगम्यते इत्यभिप्रायः । शास्त्रगुदाहतं पूर्वसत्रे--- 'यतो वा इसानि भूतानि जायन्ते' इत्यादि । किमर्थं तहींदं सत्रम् ? यावता पूर्वसत्रे</p>
+<p>भाष्यका अनुवाद है। अथवा पूर्वोक्त ऋग्वेद आदि शाख ब्रह्मके यथार्थ खरूपके ज्ञानमें योनि--कारण अर्थात् प्रसाण हैं, इसलिए ब्रह्म केवल वेदसे जाना जाता है। शाखरूप प्रमाणसे ही ऐसा समझा जाता है कि ब्रह्म जगत्के जन्म आदिका कारण है यह अभिप्राय है। पूर्वसूत्रमें 'यतो वा' इत्यादि झास्रोंका उदाहरण</p>
+<p>रत्नप्रभा</p>
+<p>अधुना ब्रह्मणो रुक्षणानन्तरं प्रमाणजिज्ञासायां वर्णकान्तरमाह--अथवेति । लक्षणप्रमाणयोर्ब्रह्मनिर्णयार्थत्वाद् एकफलकत्वं सङ्गतिः । “तन्त्वौपनिषदं पुरुषम्” ( वृ० ३।९।२६ ) इति श्रुतिर्ब्रह्मणो वेदैकवेचत्वं ब्र्ते न वेति संशये, कार्यले- झेनैव रूषिवात् कर्तुरेकस्य सर्वज्ञस्य ब्रह्मणः सिद्धेर्न ब्र्ते इति प्राप्ते वेदप्रमाण- कत्वात् ब्रह्मणो न प्रमाणान्तरवेद्यत्वम् इति सिद्धान्तयति --- शास्त्रयोनित्वादिति । तद्याचष्टे अथोक्तमिति । सर्वत्र पूर्वोत्तरपक्षयुक्तिद्वयं संशयबीजं द्रष्टव्यम् । अत्र पूर्वेपक्षे अनुमानस्य एव विचार्यतासिद्धिः फलम्, सिद्धान्ते वेदान्तानामिति भेदः । अनुमानादिना ब्रह्मसिद्धिः पूर्वसूत्रे पसङ्गात् निरस्ता । किञ्च, विचित्रप्रपञ्चस्य</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>अव व्रह्मके लक्षणके अनन्तर ब्रह्मके प्रसाणकी जिज्ञासा होनेपर ‘‘अथवा’’ इत्यादिसे दूसरा वर्णक आरम्भ करते हैं। लक्षण और प्रमाण ब्रह्मके निर्णायक हैं इससे इन दोनों सूत्रोंकी एकफलकत्व संगति है। 'तं त्वौपनिषदं' यह श्रुति ब्रह्म केवल वेदसे ही वेद्य है, ऐसा प्रतिपादन करती है या नहीं, ऐसा संशय होने पर कार्यत्वरूप लिंगद्वारा ठाघवसे एक कर्ता सर्वज्ञ ब्रह्मकी सिद्धि होती है। इस कारण अनुमानसे भी वेद्य व्रह्मको श्रुति केवल वेदवेद्य नहीं कहती है ऐसा पूर्वपक्ष होने पर वेद व्रह्ममें प्रमाण है इसलिए व्रह्म अन्य प्रमाणोंसे वेद्य नहीं है ऐसा सिद्धान्त करते हैं--- ‘‘शास्त्रयोनित्वात्’’ इस सूत्रसे । ‘‘यथोक्तम्’’ इत्यादिसे सूत्रका व्याख्यान करते हैं । सर्वत्र पूर्वपक्ष और उत्तरपक्षकी युक्तियोंको संशयका कारण समझना चाहिए । यहाँ पूर्वपक्षमें अनुमान ही विचार्य है और अनुमानका विचार करना चाहिए, यह फल है, और उत्तर- पक्षमें वेदान्त विचार्य है और वेदान्तकी विचार्यतासिद्धि फल है, यह भेद है। पूर्वसूत्रमें प्रसङ्गवज्ञ कहा गया है कि अनुमान आदिसे ब्रह्मकी सिद्धि नहीं होती है। और</p>
+<p>साध्य एव एवंजातीयकं शास्त्रमुदाहरता शास्त्रयोनित्वं ब्रह्मणो दर्शितम् । उच्यते-</p>
+<p>पूर्वसृत्राक्षरेण स्पष्टं शास्त्रस्यानुपादानात् जन्मादि केवलमनुमान- নঙ্গ मुपन्यस्तमित्याशङ्कचेत, तामाशङ्कां निवर्तयितुमिदं सूत्रं प्रवृत्ते--'शास्त्र- योनित्वात् इति ॥ ३ ॥</p>
+<p>भाष्यका अनुवाद दिया है। जब पूर्वसूत्रमें ही ऐसे शाखका उदाहरण देते हुए सूत्रकारने ब्रह्म शाखयोनि है ऐसा कह दिया है, तब फिर इस सूत्रका प्रयोजन ही क्या है ? इस विषयमें कहा जाता है--पूर्वसूत्रके अक्षरोंसे शास्त्रका स्पष्ट उपादान नहीं किया गया है, इसलिए जगतके जन्म आदिका केवल अनुमान रूपसे उपन्यास किया है ऐसी कोई शंका करे तो उस आशंकाको दूर करनेके लिए 'शास्त- योनित्वात्' यह सूत्र प्रवृत्त हुआ है।</p>
+<p>रत्नप्रभा प्रासादादिवत् एककर्तृकताबाधात् न लाघवावतारः । न च सर्वज्ञत्वात् कर्तुः एक- त्वसम्भवः, एकत्वज्ञानात् सर्वज्ञत्वज्ञानं ततः तत् इत्यन्योन्याश्रयमभिष्ठत्य आह---- शास्त्रादेवेति। किं तत् शास्त्रमिति तद् आह—शास्त्रसिति। पृथगारम्भमाक्षिपति--- किमर्थमिति । येन हेतुना दर्शितं ततः किमर्थमित्यर्थः । जन्मादिलिङ्गकान्- मानस्य स्वातन्त्र्येण उपन्यासज्ञङ्कानिरासार्थं पृथक् सूत्रमित्याह--उच्यते इति ।</p>
+<p>इति तृतीयसूत्रम् ॥ ३ ॥</p>
+<p>रत्नप्रभाका अनुवाद प्रासौद आदिका एक कर्ता नहीं होता तो विचित्र जगत्का एक कर्ता कैसे हो सकता है ? इस प्रकार एक कर्ताके बाधित होनेसे लाघवका भी अवकाश नहीं है। सर्वज्ञ होनेके कारण ही कर्ता एक है ऐसा भी संभव नहीं है, क्योंकि एकत्वज्ञानसे सर्वज्ञत्वका ज्ञान होता है और सर्वज्ञत्वके ज्ञानसे एकत्वका ज्ञान होता है, इस प्रकार अन्योन्याश्रय दोष आता है इस अभिप्रायसे "शास्त्रादेव" इत्यादि कहते हैं। वह शास्त्र कौन है ? इस प्रश्नके उत्तरमें कहते हैं---- "शास्त्रम्" इत्यादि । पूर्वसूत्रमें शास्त्रका उदाहरण दिया है तो फिर पृथक् सूत्रके आरंभका आक्षेप करते हैं--- ‘‘किमर्थम्’’ इत्यादिसे । अभिप्राय यह है कि पूर्वसूत्रमें शास्त्रका उछेख कर सूत्रकारने जव ब्रह्मको शांस्रयोनि कह दिया है, तब फिर इस सूत्रकी क्या आवश्यकता है ? जगत्के जन्म आदि जिसके लिंग हैं ऐसा स्वतन्त्र अनुमानका ही पूर्वसूत्रमें उपन्यास किया है यह राका दूर करनेके लिए प्रथक सूत्र है ऐसा ‘‘उच्यते’’ इत्यादिसे कहते हैं।<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">1</a></sup></p>
+<p>तजु समन्वयात् ॥४॥</p>
+<p>पदच्छेद---तत् तु समन्वयात् ।</p>
+<p>पदार्थोक्ति—किन्तु तत् ब्रह्म वेदान्तात् स्वातन्त्र्येण एव अवगम्यते न तु कर्त्तृ-देवांदिमतिपादनद्वारा कर्मरोषतया उपासनांगतया वा । देवताके प्रतिपादन द्वारा कर्म वा उपासनाके अङ्ग होकर नहीं कराते।</p>
+<p>[ ४ समन्वयाधिकरण ]</p>
+<p>( प्रथम वर्णक ) वेदान्ताः कर्त्तदेवादिपरा ब्रह्मपरा उत । अनुष्ठानोपयोगित्वात् कत्रीदिप्रतिपादकाः ॥ भिन्नप्रकरणात् लिंगषट्काच ब्रह्मबोधकाः । सति प्रयोजनेऽनर्थहानेऽनुष्ठानतोऽत्र किम् ॥</p>
+<p>[ अधिकरणसार ]</p>
+<p>सन्देह---वेदान्त कर्ता, देवता आदिके प्रतिपादन द्वारा कर्मके अङ्गतया ब्रह्मका प्रतिपादन करते हैं अथवा स्वतन्त्रतया प्रतिपादन करते हैं ?</p>
+<p>पूर्वपक्ष---वेदान्त ब्रह्मका प्राधान्येन प्रतिपादन नहीं करते हैं, क्योंकि ब्रह्मप्रति- पादनमें कोई फल नहीं है; किन्तु परम्परया स्वर्गादि फल होनेसे कर्मापेक्षित कर्ता, देवता आदिका प्रतिपादन द्वारा ही ब्रह्मका प्रतिपादन करते हैं।</p>
+<p>र् सिद्धान्त—वेदान्त कर्मकाण्डके अन्तर्गत नहीं हैं, किन्तु कर्मकाण्डसे उनका प्रकरण भिन्न है । और तात्पर्य परिचायक उपक्रम आदि षड्विध हेतुसे भी वेदान्त ब्रह्मका ही प्राधान्येन प्रतिपादन करते हैं और अनर्थनिवृत्तिरूप प्रयोजन होनेसे ब्रह्मका प्राधान्येन प्रतिपादन निष्फल भी नहीं है।</p>
+<p>(१) 'सदेव सोम्येदमय आसीत् सत्यं ज्ञानमानन्दं व्रह्म' इत्यादि वाक्यार्थ इस अधिकरणका विषय है। पूर्व सूत्रके द्वितीय वर्णकसे इसकी आक्षेप संगति है।</p>
+<p><em>Scan pages 147–156 of the <a href="https://archive.org/details/wg484">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p155-1">
+<p>तृतीय सूत्र समाप्त *</p>
+<p>(१) ग्रहण । (२) सूचना, उपक्षेप । (३) महल ।&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. अधि० २ सू० २">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. अधि० २ सू० २
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. अधि० ४ सू० ४">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. अधि० ४ सू० ४
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,508 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg253-text/chapter-11.html">
+<link rel="prev" href="chapter-10.html">
+<link rel="next" href="chapter-12.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. जीवेश्वरविवेक - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. जीवेश्वरविवेक
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1921 -Vedant Pushpanjali (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वेदान्तपुष्पांजलि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्रन्थकर्त्तुंवरिचय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+ओम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+संज्ञाप्र०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अविद्यापर्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+मङ्गळाचरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुबन्धचतुष्टय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. तृतीयप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. आत्मविवेक
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. जीवेश्वरविवेक
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-11.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. जीवेश्वरविवेक
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 जीवेश्वरविवेक
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. प्रतिविम्बवाद खण्डन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भास्तिवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अंशांशिवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आभासवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. प्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. विक्रक्षणत्वाधिकरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. स्वप्नविवेक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. जगद्वैलक्षण्य
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. प्राप्यविवेक
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 जीवेश्वरविवेक
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: जीवेश्वरविवेक<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 जीवेश्वरविवेक<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>फेवल इतना है कि सांख्य, योग आत्मा की अनेक, और वेदान्त एक मानता है।</p>
+<p>जीवेश्वरविवेक। \~ सिद्धान्तलेश नाम फे ग्रन्ध में अप्ययर्दाक्षित ने ईश्वर और जीव के सरूप का विस्तार से तिरूपण किया है। उन में से दो चार वातें यहां दिखलाई जाती हैं। ईप्रवर और जोव कौन है ? प्रकटार्थ विष- रण में कहा गया है कि अनादि; अनिर्वाच्या, और भूत! प्रकृति एक माया है जो शुद्ध ब्रह्मके आश्रय में रहती है। उस माया में जो चित् ( शुद्धवहा ) का प्रतिविम्य वह ईश्वर है और उसी 'माया के अनन्त परिछिन्न खएड २ जो नाना अंग्र उन्हे अविद्या कहते हैं। उस अविद्या में जो चित्वतिविम्व उसका नाम जोव है।</p>
+<p>तत्वविवेक में कहा गया है कि मूलप्रकृतिके देा. इप हैं १-रजो- गुण और तमागुण से अनभिभूता ( न द्वाई हुई ) शुद्धसत्वप्रधाना एक माया है और दूसरी रजाेगुण और तमागुण से युक्ता अविद्या है इस प्रकार माया और ।अविद्या का भेद कल्पित कर मायाप्रतिविम्ब ईश्वर और अविद्याप्रतिविम्ब जीव है ऐसा कहा है।</p>
+<p>इस पूर्वोक्त पक्ष में कोई आचार्य्य इतना व्याख्यान और बहाते हें-यद्यपि मूज प्रजृति एक दें तथापि इस में विक्षेप और आंवरण दो शक्तियां हैं विश्लेपशक्ति के कारण साथा कहळाती है और माया नाम से ईश्वर की उपाधि होती है और आवरणशक्ति के कारण आंवेचा कहलाती और इस नाम से जीव की उगाधि होती है इस हेतु उपाधि सेंद के कारण ईश्वर में सर्वज्ञता और जोव में अल्प्रक्षता सिद्ध होती है।</p>
+<p>संक्षेप शागीरक में लिखा है। "काझ्योंपाधिरयम् जीवः कारणो- पाधिरीश्वरः”। अर्थ-जीव की उपाधि अन्तः करणका कार्य्य है और ईश्वर की उपाधि सायाखप कारण है इस श्रुति के अनुंसार मायामें · चित्प्रतिविम्ब ईश्वर और यन्तः करण-में चित्पतिश्विम्ब जीव है।</p>
+<p>शङ्ग-जैसे घट से अवछित्र आकांश होता है येसे अन्तः ,करण से अवछिन्न जब जीव है तब अन्तःकरणावछिन्न ही जीव क्यों न कहां जाय ।</p>
+<p>समाधान-अन्तःकरणविशिष्ट प्रतिबिस्व की जीव इसलिये कहते हैं कि कृतहान अकृताभ्यागम दोय न दो। किए हुए कमों के फलों का नाश और न किए हुए कमों के फठों की प्राप्ति न हो । इस का आशय यह है कि जिस अन्तः करण से जीव यहां कर्म करता है वह यहां ही विनप्ट हो जाता वह दूसरे में जाकर यदि अन्य अन्तः करण से फल भोगे तेा कृतहान अकृताभ्यागम दोप होगां क्योंकि जिस अन्तः करण ने कर्म किया धावह यहां ही नष्ट हुआ और अव दूसरा अन्तः करण फल सोग रहा है। यदि कहें कि अन्तःकरण का लेका- न्तर में गमन का पक्ष वेदान्त में स्वीकृत है। अतः दोष नही । किन्तु यह जयन ठीक नहीं क्योंकि जैसे घट एक स्थान से दूसरे स्थान में जय नीयमान होता तब तदवछिन्न आकाश का गमन नहीं होता प्रतिचिम्च में यह नियम नहों। क्योंकि जल से पूर्ण और सूर्य्य के · प्रतिविम्ब से युक्त यदि घट की अन्य देश लेजाते हैं ते। प्रतिविम्य के गमनागमन में भेद नहीं होता । अर्थात प्रतिचिम्व भी घट के साथ छाथ जाता आता है इस लिये प्रतिविम्च पक्ष में दोप नहीं।</p>
+<p>इन पूर्वोक्त उदाहरणों से सिद्ध है कि माया में चित्यतिबिम्ब ईश्वर और अविद्या में ;चित् प्रतिविम्व जीव है । यह 'एक पक्ष है । दितीय पक्ष यह है कि माया में चित्प्रनिविम्ब ईश्वर और अन्तःकरण में चित्प्रतिचिम्च जीव है इन स्थलों में चित् शब्द का अर्थ शुद्ध ब्रह्म है वही पिम्ब स्थानीय और मुक्त पुरुषों का प्राप्य शुद्ध चैतन्य है ईश्वर नहीं। क्योंकि शुद्ध विम्य से हो अमेर को सम्भावनाहे ।क्योंकि एक उपाधि के विनास होने से उस के प्रतिविम्य का अन्य प्रतिवि- म्च से अभेद नहीं होता किन्तु अपने विस्व से ही अभेद होता है।</p>
+<p>जैसे.जल पूर्ण अनेफ घठों में सूर्य्य का जहां प्रतिविम्व पड़ रहा हो</p>
+<p>षहां जिस वट का नाश होगा उस के प्रतिविस्व का अमेट सर्यक्रप बिम्ब से होगा न कि अन्य घटस्थविम्वों से। इस हेतु ईश्वर भी एक प्रतिविम्व होने से मुक्त प्राप्य नहीं किन्तु शुद्ध ब्रह्म ही प्राप्य हे।</p>
+<p>ंषट् अनादि पदार्थां की सिद्धि</p>
+<p>पूर्वोक्त लेख से छः प्रकार अनादि परार्थ सिद्ध होते हैं । १-ग़ुद्ध चेतन्य २-ईश्वर चेतन्य ३-जीव चेतन्य ४-अविद्या ५-अविद्याचेतन का परस्पर सम्बन्ध ६-और इन पांचीं का परस्पर भेद इन सें चेतन् के तीन मेद कहे गए हैं।</p>
+<p>प्रतिबिस्ववाद</p>
+<p>श्री धर्मराजवीक्षित वेदान्तपरिभाषा में पूर्वोक्त विषय (का इस प्रंकार वर्णन करते हैं। १-जीवेश्वर विभाग रहित शुद्ध चैतन्यमात्र का नाम विम्ब है। २-उसी विम्व का अविद्यात्मिका माया में जो प्रतिधिम्व वह ईश्वर चैतन्य कहाता है। ३-और उसी विम्व का जो अन्तः करण में प्रतिविस्व उसका नाम जीव चैतन्य ।</p>
+<p>इस से यह मिन्द होता है कि जैसे अधिकप्रदेशस्थ जलाशय में और एक अल्प शराव ( कटोरा ) गत जल में सुर्य्य के प्रतिबिम्ध के समान ईश्वर और जीव में भेद है। अर्थात् महान् जलाशय का प्रतिबिम्व समान ईश्वर और छघु जछाशय का प्रतिविम्ब समान जीव है। जिस हेतु उपाधिरूपा माया व्यापिका है। अतः तदुपा- धियुक्त ईश्वर भी व्यापक होता है और । अन्तःकरण परिछिन्न है अतः तद्रपहित जीव भी परिछिन्न होता है। इस मत में अविद्याकृत देाष जीच और ईश्वर देानेंा में तुल्य हेंगे। क्योंकि उपाधि प्रति- बिम्ब का पक्षपाती होता है। अतः यह मत समीचीन नहीं प्रतीत . होता ॥</p>
+<p>कोई कहते हैं कि बिस्वात्मक ही ईश्वर चैतन्य है। उन का यह आंशय है-एक हो चैतन्य विम्बत्वाकान्त ईश्वर चैतन्य और अतिचिम्बत्वाकान्त जीव चैतन्य है । बिम्बप्रतिबिम्ब- कल्पनेापाधि पक जीववाद में अविद्या और अनेक जीववाद में अन्तःकरण ही है। इस मत में ईश्वर अविद्योपाधिक और जीव अन्तः करणोपाधिक सिद होता है। उपाधिकत दोप प्रतिविम्ब जीव में होंगे किंन्त विम्बलह्प ईरवर में नहीं। क्वोंकि उपाधिप्रतिविम्व पक्षगती होता हैं। इस मत में अकाशस्थ सुदर्य के समान ईश्वर और जहादिक में भासमान जो प्रतिविम्बरूप सूर्य्य वह जीव हे यह ईर्वर जीव का सेद है।</p>
+<p>शङ्घा-जैसे दर्पण प्रदेश में त्रीवास्थ तुल का अभाव . के कारण प्रतिविस्व पड्ता हे चेसे ही विस्व चैतन्य :परमेश्वर का जीय प्रदेश में सर्वान्तर्यामित्व सिद्ध न होगा।</p>
+<p>'उत्तर-जैसे मेघ नक्षत्र सहित थाकाश का जल में प्रतिविम्य होता यहां यद्ययि मेघादि सहित आकाश का सम्बन्ध न भी हो तथापि महाऽऽकाश का सन्धन्ध जलप्रदेश में रहता ही । वैसे परिछिन्न विंग्व का यद्यपि प्रतिविग्वस्थल में सम्पन्ध न भी हो तथापि अगरिछिन्न चिम्ब का प्रतिचिम्च प्रदेश में सम्बन्ध होना ਦੱਸ਼ੰਬ है ।</p>
+<p>पुनः चेदान्तपरिभाषा के अन्यस्थल में कहा गया है कि अन्तः- करणावछित्र चैतन्य जीव है ओर अन्तःकरणोपहित चेतन्य जीव साक्षी हैं। यहां एक ही संन्तःकरण जीव को चिशेषण और जीव साक्षी का उपाधि है यही दोनें। का भेद है। कार्ध्यान्वयीव्यावतेक . का नाम विशेषण है और कार्य्यानन्वयीव्यावर्तक:का नाम जेपाधि ं है। जैसे रूपविशिष्ट घट अनिख है यहां रूप विशेषण है और न्याय शास्त्र के अनुसार कर्णशप्कुल्पवाछित्र जो आकाश उसके। श्रोत्र कहते हैं। यहां कर्णशप्कुली उपाधि हे इस उपाधि का नैय्यायिक परिचायक कहने हैं। विशेषण और उपाधि की व्याख्या निम्न प्रकार समभिन्ये। खरूप में जिस का प्रवेश हो ऐला जो ज्यावर्तक वस्तु उसे विशेषण कहते हैं। इतर पदार्थ से भिन्नता । फरके चस्तु के खहुए की जो जनावे वह व्यावर्तका । जिस को भिन्नता करके जनावे से। ज्यावर्स कहलाता है। जैसे नीलघट यहां घट का नीलता विशेषण हैं। क्यों कि नोल घट में नीलता का प्रवेश है और पीत श्वेतादिक से भिन्नता करके जनाता है। इस हेतु व्यावर्चक है इस रीति नील- ता घट का विशेषण है और घट परिछेद्य हैं द्योंकि पीत श्वेतादिक से भिन्नता करके.प्रतीत होता हैं। जो भिन्नता पूर्वक प्रतीत हो वह पुरिछेद्य है परिछेद्य व्यावर्त्त और विशेष एकार्थक है । और जिसका कार्य्य में अन्वय न हो अर्थात् जो खरूपमें प्रविष्ट न होकर व्यावर्त्तक हो वह उपाधि है जैसे कर्णशप्कुली श्रोत्र को उपाधि है यहां श्रोत्र को खरूप में कर्णशाण्कुली का प्रवेश नहीं है किन्तु वाह्य आकाश से भिल्न करके श्रोत्र के। जनाता है। इस लिये व्यावर्च क है। उपाधि .से यक्त की उपहित और विशेषण से युक्त की चिथिष्ट कहते हैं।</p>
+<p>प्रस्तुत चिषय में अन्तः करण जड़ होने से विषय का भासक न होगा इस हेतु विपय भाखक चैतन्य का वह उपाधि माना गयाहै। घह जीव साक्षी प्रत्यगात्मा में नाना है क्योंकि ,एक मानने से मेच के ज्ञान से चैत्र का भी ज्ञान हो । और ईश्वर साक्षी मायेंग्वहित चैतन्य है और वह एक ही है। क्योंकि तदुपाधिभूतमाया एकहै। इन्द्रे। मायाभिः पुरुरूप ईयते ।</p>
+<p>यहां बहुवचन माया पद से मायागत विशेष शक्ति सत्वरजतम का अभिपाय है इस लिये। मायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम्॥</p>
+<p>अजामेकां लोहित गुबलकृष्णांवहिःमजा- स्तजमानां सरूपाः । अजीहीको जुपमाग्रीन् शेते जहात्येनां भुक्त भागामजोत्यः ॥ तरत्य- विद्यां विततां हदियस्मिकिवेशिते ॥ योगी मायाममेयाय तस्मै विद्यातमने नमः ॥</p>
+<p>इत्यादि श्र तिस्मृति वाक्यों में एक वचन देखने से माया एक है यह निश्चय होता है तदुपहित ज़ैतन्य ईश्वर साक्षी है ओर उपाधि माया के अनादि होने से वह अनादि है मायावछिन्न जो चैतन्य वह परमेश्वर यहां माया के विशेषणत्वं में ईश्वरत्व और उपाधित्व में साक्षीत्व है इस प्रकार ईश्वरत्व और सीक्षीत्व में भेद है धर्मा ईश्वर और साक्षी में भेद नहीं ॥</p>
+<p>चैतन्य चातुर्विध्य ।</p>
+<p>विद्यारएयस्वामिकृत पञ्चद्शीप्रन्थ के चित्रदीप प्रकरण में ‘‘जीव- ईशों विशुदाचित्” इस के अनुसार त्रैविध्य प्रक्रियां का छोड़ कर चातुर्विध्य प्रक्रिया इस प्रकार वर्णन करते हैं'। १-जितना आकाश जलप्रितं घट की चारों तरफ घट संयुक्त वाहर भीतर आधारकंप से विद्यमान है उतना आकाश घटाकाश हि । २-उस घट में जो जल उंस में जितना आकाश मेघनथत्र सहित प्रतिविम्वं होता है उतना जनाकाश । ३-अनवछिन्न ( अवछित्र नहीं।अर्थात् सर्वत्रव्यापेक ) जो व्याकाश वह महाकाश । ४-महाकाश मध्यवत्तों जो मेघ वह जलमय हे इस में सन्देह नहीं उस में जितना आकाश प्रतिबिम्वित होता है उतना मेघाकाश। इस प्रकार आकाश का उपाधि और अनुपाधि भेद से चार भागों में विभाग ,कर सकते हैं। वस्तुगला आकाश एकही हे इसी प्रकार चैतन्य चार प्रकार के हैं यथा-पञ्चज्ञानेन्द्रिय, पञ्चक- मेंन्द्रिय, पञ्चप्राण, मन और :युद्धि ये १७ सत्तदर्श अवयव मिल कर, स्रक्ष्म शरीर कहाता है। स्यूल शरीर 'प्रत्यक्ष है। इन दोनों शरीरों का अधिष्ठान और देहद्रयावछिन्न कुरचत् निर्विकार जो चैतन्य उस का नाम क्रुटस्य चेतन्य है। २-उस में कहिपत जो अन्तः करण उस में प्रतिविम्बित जो चैतन्य उसे संसार येग्गो जीव कहते हैं। ३-अ- नवछिन्न चैतन्य ब्रह्म उस ब्रह्माश्रित जो मयातमागुण उस में स्थित जो सर्वप्राणियों की धी ( युद्धि ) वासनाएं उन में प्रतिबिम्वित चैतन्य का ईश्वर कहते हैं सुपुप्तावस्था में जी दुद्धि की सूक्ष्मावस्था उसे वासना कश्ते हैं । केवल बुद्धिवासनाः में प्रतिबिम्बःको ईश्वर कहे तो बुद्धिवासना की अनन्तता होने से ईश्वर भी अनन्त होगा। इस हेभु बुद्धिवासना विशिष्ट अज्ञान में प्रतिविम्य का ईश्वर कहते हैं।</p>
+<p>परमात्मा के खप्तरूप।</p>
+<p>परमात्मा के अधिद्वेवत सविशेष ,तीन रूप हैं और अध्यात्म सविशेष तीनरूप हैं। वहां अधिदैवंत तीन और एक शुद्धचेतन्य ऐसे चार रूप हैं। चित्रद्वीप में चित्र द्रप्टान्त/से इस प्रकार कहते हैं। जैसे एक ही चित्र पर की चार अवस्थाएं होती हैं। खतःशुक्छ पंद श्रौत महाता है। अन्नों से लिप्त घट्टित। मपी के आकार युक्त 'लाञ्छित। और विविध रङ्गों से पूरित रखित । वैसा ही १-गरमात्मा मायात- त्काय्योपाधिरहित शुद्धकहाता है। २-मायेापहित ईश्वर । अपञ्चीकृत जो भूतकार्य्य और समछि सूक्ष्मशरीर इन देानें। से उपहित हिरएय- गर्भ। और पञ्चीकृत जो भूत कार्य्य और समष्टिस्थुल शरीर इन दोनों से उपहित चिराट् पुरुप। एक ही परमात्मा के अवस्था भेद से चार क्रप हैं। इस चित्र पटल्यानीय परमात्मा में चित्र ,स्थानीय स्थावर जङ्गमात्मक प्रंपश्च है। जैसे चित्रगत मनुष्यों के चित्राधार वस्त्र सहरा ही वस्त्राभास लिखे जाते हैं। वैसे ही परमात्मा में अध्यस्त / जीवां के अधिष्ठान चैतन्य सहश चिद्ाभास कल्पित होते हैं। वे जीवात्मा लंसारी होते हैं।</p>
+<p>अध्यात्म तीन रूप।</p>
+<p>१-विश्व २-तेजस ३-प्राइ मेद से तीन होते हैं। १-एक सुष् किसमय चिलीन अन्तःकरण में अज्ञान मात्र साक्षी प्राज्ञ चेतन्य;। जो यह यहां आनन्द्रमय कहाते हैं। स्वप्न में व्यष्टि सूक्ष्मशरीाभि- मानी तैजस चैतन्य । और जागरण काल में व्याप्रस्थूल शरीराभिन मानी विश्व ।</p>
+<p>त्रिविच चैतन्य</p>
+<p>द्वक दूर्श्य विवेक में चित्रदीपोक कूस्थ का जीवकांटि अन्तर्भाव</p>
+<p><em>Scan pages 145–151 of the <a href="https://archive.org/details/wg253">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-10.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. आत्मविवेक">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. आत्मविवेक
+</div>
+</div>
+</a>
+<a href="chapter-12.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. प्रतिविम्बवाद खण्डन">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. प्रतिविम्बवाद खण्डन
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,512 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg253-text/chapter-19.html">
+<link rel="prev" href="chapter-18.html">
+<link rel="next" href="chapter-20.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. जगद्वैलक्षण्य - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. जगद्वैलक्षण्य
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1921 -Vedant Pushpanjali (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वेदान्तपुष्पांजलि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्रन्थकर्त्तुंवरिचय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+ओम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+संज्ञाप्र०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अविद्यापर्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+मङ्गळाचरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुबन्धचतुष्टय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. तृतीयप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. आत्मविवेक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. जीवेश्वरविवेक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. प्रतिविम्बवाद खण्डन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भास्तिवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अंशांशिवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आभासवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. प्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. विक्रक्षणत्वाधिकरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. स्वप्नविवेक
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. जगद्वैलक्षण्य
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-19.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. जगद्वैलक्षण्य
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 जगद्वैलक्षण्य
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. प्राप्यविवेक
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 जगद्वैलक्षण्य
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12">Chapter 12: जगद्वैलक्षण्य<a class="headerlink" href="#chapter-12" title="Permanent link">&para;</a></h1>
+<h2 id="121">12.1 जगद्वैलक्षण्य<a class="headerlink" href="#121" title="Permanent link">&para;</a></h2>
+<p>जगहेलक्षएय 295 धर्म पाये जाते हैं। क्वोंकि आहार, निद्रा, भय और स्मरण इत्यादि सब धर्म तुल्य हैं। वैज्ञानिकों ने यहां तक लिख किया है कि कुत्ता प्रभृति देा चार वर्षी' के परचात् भी अपने वियुक्त स्वामी का पह- खानता है। यह प्रसिद्ध है कि वहुन से पक्षी एक देशका त्याग ट्रसरे देश चले जाते हैं। नियमपूर्वक वे वैसा करते हैं। उन्हें किस अरत में कहां उपयुक्त बाहार मिळेगा, यह माळूम रहता है। इत्यादि विचार से प्रतीत होता है कि पश्वादि जन्तु भो स्वप्न देखऩे होंगे। जो कुछ हो, मैं तो यह कहती हूं कि मनुप्यस्वप्त देखता हे और यह मिथ्या हे इस का सव काई जानते हैं। इस हेतु इस परअधिक न विचार कर आगे आत्मविभूति देख । जगद्वेलस्रग्य ग्रीर उसका खमन्वय</p>
+<p>यहं सम्पूर्ण जगत् विलंशण हे इस के। अतिपामर जन भी जानते हैं क्योंकि प्रत्यस वस्तु के लिये किसी शास्त्र को अपेक्षा नहीं होती इसके लिये गुरु के निकट अध्ययन कोई नहीं करता। मर्प के काटने सें मनुष्य का प्राणान्त होता है। किन्तु तत्समान ही अन्य पिपोलिका के देशन से कुछ नहों होता। एक अन्न जितना मधुर है उतना दूसरा नहीं। जितना दूध गी और भेंल दे सकती है उतना मूगी नहीं। कहीं शीतलता है ते। दूसरों जगह अत्युप्णता है। कहां तक मैं वर्णन करू मुफे यहां मनुष्य की विल्झता दिखलाना ही अमीप्रहै। इसी जाति के कल्याण के लिये समस्त येदों और शास्त्रों की प्रवृत्ति है। विधि अयवा निषेध, लज्जा अयवा मान मर्यादा और प्रतिष्ठा मुक्ति ओर बन्धन इस के लिये: ही है । इस 'लिये इस जाति का जिस से उद्धार है। वैसा करना उचित है । अतः इस में जो वडी विलक्षणता हैं संक्षेप से उसे दिखलाती हूं।</p>
+<p>देव और असुर में महती विलक्षणता है । इस के चहुत से उदाहरण शास्त्रों में हैं। किन्तु इन देानों के वर्णन के पूर्व यह कह देता उचित समझती हूं कि कदाचित् तू देव शब्द से सूर्य, चन्छ,</p>
+<p>200 अग्नि, वायु, इन्द्र न समफले और अनुर शब्द से हिरएय कशिष, वलि, वृत्र,नमुचि, इत्यादि का ग्रहण न करले। परन्तु मेरा अभिप्राय केवल मनुष्य जाति से है । अनुक्तल वेदविहित ज्ञानिविज्ञानि सम्पत विज्ञानानुकूल प्रकृत्विकूल खार्थ और परार्थ के तत्वचित् परद्रोहादि से निवृत्त सानुत्वक भद्र पुरुषों की देव और तद्विपरीशें को असुर में कहती हूं। इस परिसापा के अनुसार मन्ष्यों में कैसी विरुक्षणता है तू विचार। वैदिकशान विना किसी घस्तु का निश्चय फरना यद्यपि अतिकठिन हे तथापि व्यवहार के हिये वहुत सी हपवस्थाएं भी नियमितहृप से और कार्ग्य में परिणत इस में देखती हैं। प्रथम हिंसा फेा तू पाप जान। इसमें अणुपात्र सन्देह नहाँ। जिन्तु इससे कितने मनुप्य निवृत्त हैं। इस पृथिवी के आज कल कें भूगेल के अनुसार परिडतगण पांच सात विभाग करते हैं । मुख्य विभाग ये हैं-पशिया, यूराप, अफ्रिका और चतुर्थ अमेग्जा । धर्म भी मुख्य ये हैं-चेदिक, किस्तानी, इसलामी और यौद्ध । अब में जगत् से पूछती हूं कि हिंसा का साज्य कहने वाले भी अहिंसक कितने हैं । यूरोपवासी प्रायः सय ही जन्तुयों की खाते हैं। हां, अपनी मनुष्य जाति के ऊपर उनकी दया है। किन्तु इन्हें रोटी और साक्षके समान न खाकर इनकी क्या २ दुईशा करतेहें यह चेतिहासिक पुरुषों से पूछी या इतिहासों में पढ़ कर देखा । इसी प्रकार मुललमान, वौद्ध, पारसी आदिक भी मांसभक्षी हैं। अय चेट्रिक धरमांचलन्बी केवल इस भारतवर्ष में हैं, उनकी दशा देखा। एक जैनधर्मावलम्वी और कुछ वेष्णघ अमांसभक्षी हैं। ग्राह्मण से लेकर चर्मकारपर्य्यन्त हिन्दू हिंसक हैं। सछलियां उनके लिये शाक चटनी हैं। इजारों मग नहीं २ लाखों मन गगा से और शन्यान्य नदियों से मत्स्य पकड़े और मारे जाते हैं। इन के खाने चाले हम ही भारतवासी हैं। हे पुत्री! लाबों मत्स, लाखों पक्षो, लाखें पश प्रतिदिन भारतवर्ष में ही मारे जाते हैं और अन्यान्य महाद्वीपों में कितने सारे जाते हैं उनकी गणना कौन कर सकताहे। इस प्रकार देखने और हिसाब छग ने से शत संख्या में एक भी अहिंसावती सिद न होगा। यह भी छोग सिद करते हैं कि ज़ैसा आत्मा मनुष्यशरीर में है वेसा ही इतर प्राणियों में भो। अब इतने भर्णनंके पश्चात् विलक्षणताकी और आ। एक भी यदि अवैधहिंसा अर्थात् कानूनविरुद्ध मनुप्य हत्या हे। जाती हे ते। कितनी आपत्ति राजा की ओर से उस घातक पुरुष के ऊपर आती है। किन्तु वही मनुष्य घातक लाखों मत्स्यों और पशुयोंकी मार दे ते। वह न समाज में घातक, अपराधी, अथवा पःतकी अथवा अधर्मी अथवा तिन्द्य माना जाताहै। इस से क्या सिद्ध हुआ। अथवा क्या निर्णय होगा। हिंसापाप है अथवा कुछ नहीं। यदि हिंसा पाप है ते। हिंसा के पान कहने वाला इस स नार से कहीं दूसरी जगह चला जाय । अथवा मनुष्यमात्र से उस का घृणा होनो चाहिये । क्नोंकि शत संख्या में एक आध ही अहिंसक सिद्द हीता है। हे पुत्री ! यह कितने आएंचय की वात है कि एक मनुष्य की हत्यापर इतना कालाहल और दूसरी ओर सहस्र जीवों की हत्या पर भी मौनावलम्यन ! इतना ही नहीं किन्तु पृथिवी पर के समस्त धरमंपुस्तकों में वलिदान का छिधान है। प्राचीन काल से अब तक सैंकड़ेगोछे निनानये आदमी इसबलिदानकी उचित ईश्वरीपदिए सत्पु- र्षो से अनुष्ठित और अनुमोद्ति सममते आप हैं । आजकल काली के ऊपर और भगवती के नाम पर कितने सकरे चढ़ाए जाते हैं । आश्विन मास की दुर्गा पूजा में इस दृश्य का भयङ्कर नाटक खेला जाता है। खान २ में मेंसे भी यलि दिये जाते हैं। आधुनिक श्रीत पुस्तकोंमेंविचित्र २वधसे पशुयेके मारनेकी विधीलिखीहर्ईहै।“वैदिकी हिंसा हिसा न भवति" यह एक प्रकार का न्याय होगया है। पर- मेएयोगी गौव और बैलों का भी इमारे मुहम्मदीय भाई बलिदान देते हैं । इन बलिदानां का टेले कर बायबिल के जिहोचा आदि देवता, कुरान के अल्लाह, तन्त्र की दुर्गा आदि देवियां और अन्या-</p>
+<p>न्यदेवगण बड़े प्रसन्न होते हैं। छे।गों को ऐसी ही आरणाहै। अब</p>
+<p>जगद्वैद्धयय -</p>
+<p>305 र्तरी ओर देख मनुष्य का घलिदान देवता नहीं छेते प्रत्युत् हठात् यदि काई मनुष्य वलिदान दे तेा देवता असन्तुष्ट हेाते हैं । धाययिल मे उत्पत्तिके २० वें बध्याय में लिखाहै कि जव इब्राहीमका पुत्र इस- हाक उत्पन्न हुआ तब वह १०० एक सी वर्ष का था। वह अपने पुत्र, को घलिदान देना चाहता था। किन्तु इब्राहोम ने छुरी लेने का र्ज्योही हाथ वढ़ाया कि अपने पुत्र की वछि करे सोंही जिहोवाके दूत ने स्वर्ग से उसकेा पुकार के कहा कि है इब्राहीम ;, उस ने कहा ज्या आहा ? दूत ने महा इस लड़के पर हाथ मत. वढ़ा और न उस से इछ कर क्योंकि तूने जो मुफ से अपने पुत्र वल्कि एकलौते पुत्र के। भी नहीं रख छोड़ा इस से अब में जान गया कि तू परमेश्वर का भय मानता है। यह सुन के इब्राहीम ने आंखें उठाई और क्या देला फि मेरे पीछे एक मेंढ़ा अपने सींगेां से एक फाड़ी में उलफा हुआ है सो इब्राहोम ने जाके उस मेंद्रे का लिया और अपने पुत्र सन्ती होम- बलि करके चढ़ाया। इत्यादि बाइविल की कथा है। क़ुरान के ३७ वें अध्याय में कुछ परिवर्त्तन के साथ इब्राहीम और इसहाक के बलि- दान का घर्णन है। वैसे ही पेतरेय ब्राह्मण में कथा आई है कि हरि- श्वन्द्र अपने पुत्रके स्थान में शुनःशेप का बलिदेना चाहते थे। जिसं के सम्बन्य में मनु जी लिखते हैं:-</p>
+<p>अजोगत्तेः सुत हन्तुमुपासर्पदुवुमुक्षितः ।</p>
+<p>न चालिण्यत पापेन क्षत्प्रतोकारमांचरन् ॥</p>
+<p>अजीगर्च अपने लड़के का मारने के लिये आगे बढ़ा ती भी कह पाप से छिप्त न हुआ।</p>
+<p>इस कथा का वर्णन यें है कि राजा हरिश्चन्द्र के पुत्र नहीं होता था। नारदादिक कतिएय ऋषियों ने कहा कि यदि आप वरुण देवता. की आराधना करें तो पुत्र आपके अवश्य होगा। राजा ने वरुण की. आराधना की। किन्तु प्रसन्न होकर चरुण ने कहा कि यदि तू उसी पुत्र से मेरी पूजा करे ते। तुम्हे पुत्र दूंगा। अन्ततो गत्या राजा के 200 पुत्र हुआ। वह जय यौवनावस्था में प्राप्त हुआ तो अपने स्थान में एक ब्राह्मण पुत्र की खरीदकर टाया और पिता हरिश्चन्द्र से कहा कि बहुण देवता के ऊपर इसो का चलिदान चढ़ाइये। इस के पिता अजोगर्स की साथ इस लिये छे आये हैं कि यही अपने पुत्र का हनन भी करेगा। इत्यादि</p>
+<p>हे पुत्री ! देख मनुष्य का कितनां अविवेकः और अन्याय हें। विद्वानें ने स्थिर कियाहै कि सकछ प्राणी समान हैं और भगवान् में ही उनकी भी बनाया है। जिस प्राकृत नियम से मानव सृष्टि हुई है उसा नियम के आधीन कीटाणु की भी उत्पत्ति हुई है । मनुष्य सणि में कोई भी विचित्रता नहीं। अथवा मानलें कि इनमें विचित्रता हो ती भी का ? देवगण क्योंकर पशु बलिदान से प्रसन्न हीं और मछुष्य मलिदान से रुए। हे पुत्री ! ये सब केवल कुल्पित वार्ते हैं। न कोई चेतन देव वुभुश्ति हैं और न देविया, जिन्तु मनुष्य की बद्धि का यह एक विकाशमात्र है। पक्षपात है। अत्याय और मूर्खता है। जल्बर, पृथिवीचर नभइचर प्राणियों का जाकर भी मनुष्य तस न कदापि हुआ न होगा। अन्मत्त मनुष्यजाति अपनी .. स्वार्थसिदि के लिये अपने अनुकूल नियम चनातीहैं। उसी की धर्म और कानून आदि के नाम से पुकारते हैं।</p>
+<p>.हे पुनी ! अब तू अच्छी तरह से मन में विचार देखा। किस की ग्यायो, किस की अत्याचारी, किस की आवतायी कहेगी? तू क्या निश्चित सिद्धान्त सापित करेगी ? मनुष्यों की बुद्धियों और धर्म पुस्तकों की यदि चक्कर में और परोक्षाओं में पड़ेगी ता निःसन्देह द 'पगली हाजायगी। परन्तु मैं तुम से पूछती हूं कि चदि कोई तेरी अर्दन काटने के लिये दाँड़े अधवा तुम्हें नाना प्रकार से क्लेश पहुंचावें तों क्या तू इस कुकम की सहन करेगी। निःसन्देह अपने सामर्थ्यमर अपने प्रिय शरीर की रक्षा;करेगी ? किन्तु असमर्थावस्था में तू कुछ नहीं कर सफती । अभी तू इस नगर से बाहर अकेली नानाभूषणादि स्थारण कर निकल । देखेगी कि तेरी क्या द्या होती है । इसी प्रकार</p>
+<p>जगद्वलक्षणय</p>
+<p>355 ये सकल पशु और पक्षी असमर्थ और अवाक् हैं। इस लिये इन पर मनुष्यों का अस्त्र शस्त्र सहजतया चल पड़ता है। मनुष्य के ऊपर मनुष्य की शंस्त्र चलाने में बहुतसी बाधाए उपस्थित होतो हैं। हे पुत्री ! जैसे अपने का हम और तु मरवाना नहीं चाहतीं । इसी प्रकार संकेल प्राणी हत्या से उरते हैं। इस कारण हिंसा पापजनक है इस में किञ्चित्मात्र सन्देह नहीं। किसी द्यालु ने कहा है:- माणा यथात्मनेाऽमीष्टा भूतानामपिते तथा। छात्मीपम्येन भूतेषु दयां कुर्वन्ति साधवः चेाऽत्ति चस्य यदा मांसमुभयेाः पश्यतान्तरम्। एकस्य क्षणिका प्रीतिरन्यः प्राणैविमुच्यते॥</p>
+<p>- जैसे अपने प्राण अभीष्ट हैं चैसे ही अन्यान्य प्राणियों के भी। अपने आतमा के समान हो साधुगण भूतों पर दया करते हैं । जो जिसका मांस खाता है इन दानों में अन्तर देखी। अक्षक की क्षणि- का प्रीति होती है और अक्ष्य का प्राण ही निकल जाता है।</p>
+<p>राजकुमारी-माता यह निश्चय यहुत दिनों से मुझ की हैं आज आप के उपदेश से द्रढ़ हा गया कि, हिंसा महापाप है भी सृष्टिलीला देख कुछ शङ्का होती है। उस को निवृत्ति श्रीमती के उपदेश से ही होगों। पार्श्वाखविद्यानें के प्रन्थों में हिंसा अहिंसा के ऊपर विवाद अथवा निर्णय नहीं रहता । सामजिकता की लक्ष्य 'कर के मनुष्यंव्यंवेसा में हिंसा का निषेध अथवा युद्ध आदि का 'निषेधं रहता'है।'परन्तु, भारतवधी य बहुत से आचाय्यों के जन्यों में इस पर बृहद्विवाद देखते हैं। देा चार आचांय्यों का छोड़ अन्तते। गत्वा अहिंसा ही परम अर्म हैं। इसीका यहां के आचार्थ्य सिरं करते हैं। परन्तु में अपनो युद्धि यालमाव से शंडूा करती हूं। श्रीमंती जो अवश्य क्षमा करेंगी । क्या मनुष्य जाति हिंसासे निष्टत्तरह सकती हैं? शास्त्र कहता है कि चार प्रकार के जीवों में एक उझ्लिजीव हें। परन्थ इन्हीं उद्धिंडजों के ऊपर विशेष कर मनुष्यों का जीवन निभर है। जितने खाद्य गेहूं, चावल, मूंग आदि अन्न हैं। शाक और तर- कारियां हैं। वे सब इन उद्धिज्जों से ही उत्पन्न होते हैं-। इस के अतिरिक्त पवित्र से पवित्र जिस जल का पान हम सब करती हैं उस जल में सूक्ष्मनिरोक्षण यन्वद्वारा अगएय अणुकीट दीखते हैं। पुनः प्लेग हैजा आदि रोग इन कीटों से ही उत्पन्न होते हैं। औषधद्वारा उन रेागकीटों का हनन न किया जाय तेा वे रोग कदापि शान्त नहीं हा सकते । चलते फिरते कितने जीवों की हत्या है:ती है । इम लेग उलपर किञ्चिन्मात्र भी घ्यान नहीं देते । मनुष्य जाति को छोड़ अन्यान्य पर्श्वादि जातियों में हिंसा की मात्रा बहुत बलवती दीलती है। कोई २ पक्षी दे। चार सहस्र कीटीं :की खाकर अपना निर्वाह करता है। ज्येां ही पांख वाली चींटियां आकाश में उड़ने लगती हैं सोंही नभश्वर विहगगण उन्हें खाने लगतेहें। सिंह गीदड आदिकों 5. s की,गीदड प्रशाकादिकों की खा जाते हैं। मत्स्य मत्स्यों का संहार कर- ते हैं । जब इस प्रकार हिंसामय संसार खतः बना हुआ है दुर्बटों का खाकर बलवती जातियां अपना निर्वाह करतो हैं तो सर्वबलवान, मनुष्य इतर जातियों की खाकर यदि अपना निर्वाह कर छेते हैं तो इसमें क्षति ही पना ? और धर्मलोप ही क्यों हेा ? में समझती हूं जब ऋछ यादमी हिसा से डरने और इसकी पाप मानने लगे तब ही विवेकी विद्वानें ने कहा है।गा कि उपर्थ हिंसा करना पाप है। . फिन्तु उन पथ्वादिकों से देवताओं और'पितरों की अर्चना करके यदि मनुष्य उन पशुयां का खाय तो इस में कुछ देाव नहीं । मत्युत श्रहुधांश में पुरुष होता और पशुयों का पशुत्व माचन से उपकार हीता है। देवता भी इस से प्रसन्न होते हैं ?</p>
+<p>रूपकुप्रारो-इस में सन्देह नहों कि मनुष्यजाति सर्वहिंसा से ग्निवृत्त नहीं रह सकती । प्रथम उज्जिङजों के काटने खाने पोने और मर्दन आदि से हिंसा होतो है या नहीं ? इस पर थे।ड़ा विचार यह है कि अभिमानी जीव जिस शरीर में रहता है। उस शरीर के हनन से हिंसा होती है किन्तु जिस में अनुशायी जीब बास करते हैं उस</p>
+<p>• जगवेलक्षण्य</p>
+<p>363 के छेदन मेदन से हिंसा नहीं कहलाती । जरायुज, अपडज और जण्मज शरीरों के जीव अभिमानी हैं। उद्धित्व शरीरोंके जीव अनु- शायो हैं। यह मेरा शरीर है ये मेरे पुत्रादिक हैं-इन के वियोग और संयोग से दुःख और सुख होते हैं। इत्यादि बोधयुक्त जीव की अभि- मानी कहते हैं। ओर भो-हिलक के। देख ये तीनों प्रकार के जीव भागते हैं। अपनी रक्षा का उपाय सोचते हैं। सुख दुःज ःका पूरा अनुभव करते हैं। हनन के समय यहत क्लेश के साथ रोतें और चिल्लाते हैं। कर से कर मतुष्य का साइन को हत्या के समय करणा होती है। किन्तु उन्निज्त शरीरोंमें प्रत्यक्ष करसे सुज दुःजा- चुभव को कोई चष्टा प्रतीत नहीं हेाती और न इन में अभिमान हो वेख पडता हैं। इसो कारण भगवान् ने इन का स्थावर रूपमें वनग्या हे और अन्यात्य जीवों का जङ्गनका में। यह एक महान् भेद है। जङ्गम जीव एक स्थान का खाग दूसरे स्थान में जा अपना निर्वाह कर सकते हैं। स्थावरों में यह शक्ति नहीं। अतः स्थावर :के छेदन भेरन से हिंसा नहीं होतो। यत्किञ्चिन् यति सूक्ष्म देाय होता भी है। तो वह अनिवार्य्य और खन्तव्य है।</p>
+<p>अव अणु जीव जो जलादिक में निवास करते हैं : और रोगों में 'उत्पन्न होते हैं। वे श्वणिक हैं। श्रण २ में उत्पत्ति और विनाश इन का स्वयम् हेाता रहता है। पेट में जाने पर भो तद्वस्थित ही रहते हैं। अथवा उदरस्थ जीव रक्तस्यजीव एक दूसरे का खाया।करते हैं। परस्पर जीविकार्थ इनमें घोर संग्राम होता है । औषधादियांसे इनकी युद्धि रोकी जाती है। इन की वृद्धि अंपनी अनुकूल दशा में अगएय रूप से होती है। दा चार पठों में पर्क दा रेगकांटों से दा चार सहस्र है। जाते हैं। वे स्वयम् भी क्षण २ भर में मरते और जीते रहते हैं इस लिये इन की भी हिसा हिंसा नहों। अब तू ने जो यह बात कही कि जब हिसामय जगत है ते। मनुष्य पश्वादिकों को मार कर खाय ते। क्या क्षति-इस पर यह विचार है: कि पूर्व में में कह आई हूं कि चिधि निषेध मनुष्य जाति के लिये है। और मी- इसमें विवेक और ज्ञान की अधिकता है। यहाँप 'जरायुज, अएंडज और पिएडज अन्यान्य सब धम्मी में समान हैं तथापि, ज्ञान और विवेक में अन्यान्य जीवों से मनुष्य की असमानता है। इसी कारण मनुष्य जाति को उत्तरोत्तर उजति होती गई। विवेक ्चिता रही है सौर साक्षी दे रहा है कि मनुष्य के लिये हिसा करना अनुचित है। हम मनुष्य अपने सुख दुःखं का जैसा अनुभव करते हैं, वैसे ही इन पश्वों के क्लेश के ऊपर भी खुभाव से ही दया; का अनुभव फरते हैं। वे हम से डर कर भागते हैं और अपनी रक्षा का उपाय भी करते हैं। यहां तक देखा गया है कि जहां अधिकव्याध रहते हैं चहां से पशु और पक्षी आग जाते हैं। परस्पर व्याध के, गमन की सूचनों भी अपनी वोलियों से देते हैं। इत्यादि कारणवंश मनुष्य के छिये हिंसा निषिद्ध है। : 🚈 🗠</p>
+<p>1.11</p>
+<p>ं और भी-मनुष्य जोति अन्यान्य बहुते उपायों से अपना निर्वाह बारने में समर्थ है। खेती से, फंडों की उपजाने से, कन्दी और मूठी के सेवन से इस का अच्छी तरह से निर्चाह है। सकता है। प्रकृति ने इतने फल, वृक्ष और वनस्पतियां दे रे मेली हैं कि इन का संगढ कर मनुष्य परम सुखी रहः सकता है। और भी-जसे पशुः और पक्षियों में वहुत से ऐसे हैं जो फलों, अन्नों और घासों पर ही निर्भर हें और बहुत से मांसों पर। जो घाल भोजी गौ हिरण और अन्न भोजी शुकादिक हैं वे कभी मांसाहारी नहीं होते और हुगाझादिक मांसाहारी जीव घासाहारी नहीं होते. । किन्तु इस से विपरीत मतुष्य मांसाहारी, फलाहारी, अन्नाहारी, शाकाहारी अपने अस्यास संश सब ऊछ हो गया है। इस अवस्था में इसे उचित है कि मांस की छोड़ अन्नाहारो ही सदा थना रहे। - अय इस पर अधिक न विवेचना कर अन्य विषय को लेती है . क्योंकि एक एक विषय पर एक एक छोटा मेरटा जन्य वन, सकता है शौर बना हुआ भी है। यहां मुफ़े केवल बैलक्षएय दिखलाना है। सब विषयों के निर्णय करने का स्थान बेदान्त में नहीं। जहां तेक</p>
+<p>324 आत्मोदार के लिये चैराग्यादिकों की आवश्यकता है वहां तक ही मैं वर्णन कर सकती हूं। अतः पुनः थिछद्वणता की और ध्यान दे। हिसा के सम्बन्ध में यह चिलक्षणता दिखलाई गई कि एक मनुष्य की हत्या के वदले के लिये घोर संग्राम उपस्थित हो सकता है। कंचहरीमें लाखों रुपये खर्च हा जातेहें । किन्तु लक्षों पशुयांको हत्या के लिये कोई चिन्ता नहीं । अब परस्पर मनुष्य ही में विलक्षणता देख। यदि एक राजा निरपराध दश वीस मनुष्योंको अथवा दोसहस्र मनुप्योंकाअपनेखार्थ सिद्धिके लिये देशके देशोंका मारदे, जलादे, भस्म मरदेतें कुछ चिन्ताकी यात नहीं। तद्विपरात यदि एक साधारणजन अपराधी, उन्मत्त राजा को भूल से भी मार दे ती यह कितना घोर पाप और बनुचित समभा जायगा '। राजचश साक्षात् देवजात माना जाताई । ब्राह्मण मुखसे, क्षत्रिय बाहु से, बैश्र अवसे, शूद्र पद से उत्पन्न हुआ। इतना मिथ्या गढ़ने पर भी सन्तुप्ट न होकर राज- गण कर्तने कहचाने खगे कि हमारा वंश साक्षात् सूर्य्य मगवान् से, चन्द्रदेव से, अग्नि से पैंदा हुआ है। अमुक राजा साक्षात् इन्द्रका ही अवतार है। सम्राट् केवल एक हो देवता के अंश से नहीं। किन्तु आठ दश देवां के अंशों से होता है। इसी प्रकार को कल्पना सर्वेचं इस पृथिवी पर विद्यमान हैं। यद्यपि समान रूप से मनुष्यता एक ही है। तथापि अपने २ स्वार्थ के लिये अनेक प्रकार की कल्प- नाएं करते गये। पुनः आगे देखे। यूरोपनिवासी अफ्रिकानिवासीयतु- च्यों की ऐसी दुईशा करनेपर लगगए कि एक एक का एकप्रकार नाश कर दिया। पश्चिर्व और शाकों के समान उनहवशियों का वाजुग्री में वेचा करते थे। दांसीं का कय विक्रय अतिप्राचीन काल से चला आता है। राजधानियों में बहुत से मतुप्य खेन्ज बनाकर रकले जाते थे और अब भी रकले जाते हैं। एक एक पुरुष कभीर सहस्रशः स्त्रियों को रख छेता है। ऐसा घेारतर दूर्य आज भी विद्यमान है। इसके अतिरिक कोई इस संसार को तुच्छ समभ कौपीन घारण करना भी व्यर्थ समझता है। एक कौड़ी भी अपने साथ रखना पाप मानता है और कोई एक फूटी कोड़ी का मो बड़े यत्नसे यचा रखताई । कोटियां रुपये उपार्जन करके भी सन्तुष्ट नहीं होता । इत्यादि धिलक्षणता के ऊपर ध्यान दे । यह सब देवी सम्मति का दिग्दर्शन है।</p>
+<p>अब आसुरी सम्पत्ति को भोर था। वहुत मनुष्य इस अभिवाय से तप. श्मशानसाधन और मन्त्र जप करते हैं कि मैं सदा अमर होऊ' किसी प्रकार कवाणि न मरु'। ऐसे ही मनुष्यों की इपि में रखकर नमुचि, हिरएयकशिपु और रावण आदि की कथा कव्पित हई है। कोई इस लिये सिद्ध यलना चाहता है कि जगत् की सुन्द- रियां, अप्सरापं, किन्नरियां, गन्धर्वकन्यांप, देवस्त्रियां और सारी सम्पत्तियां मुभ्हे प्राप्त हों। इसी प्रकार सहस्रशः घिलक्षणताएं केवल मनुध्यसमाज में विद्यमान हैं।</p>
+<p>यहां यह विचार करनाहै कि इस प्रथिवीपर कोईभी सी दोसीवर्ष से अधिक न रहा। जी अपने का यागी यागिराज कहते थे। क्या चे भाज कहीं हैं? चछि, विभीषण, माकेएडेय, ज्यास आदि इस पृथिवी पर कहां हैं? बड़े २ पृथियों के विजयियों का नाममात्र भी नहीं है सभ्यता की आद्यावस्था से अद्यावधि अगण्य असंख्य राजा हुए फिन्तु एफका भी नाम इस भूमिपर अवशिष्ट ? वे,मदोन्मत्त भूपति: गण, अपने समय में अपने का अजर अमर देवाभिमानी सर्वश्रेष्ठ समझते थे। परन्तु जैसे कुत्ताआदियों का नाम मरने पर मिटजाता है वैसा ही वे लेग भो आए और चले गए । इत्यादि मानवदशा पर विचार करने से क्या सिद्ध होता है ? जब दोनें। प्रकार के साधु अलाधु इस पृथिवी परके क्षणिक अतिथिहैं तो कौनसा मार्ग अवलः म्बनीय है। यह तो अपने शास्त्रों अरेर विचित्रसृष्टियां के देखने से विदित होता है कि पुनर्जन्म अवश्य है । यदि मानव शरीर पोकर आत्मोद्धार न किया तो निस्सन्देह किस २ जाति में गिर कर जन्म लेकर क्या २ दुःख भागना होगा। इस की कौन कह सकताहै! फिर पेसा ज्ञानी और विवेकी सातवदेइ सिटेगा या न सिटेगा इस का भो कौनसा निश्चय ?</p>
+<p>• जगहेल्क्षंप</p>
+<p>329</p>
+<p>इस लिये हे पुत्री ! इस कर्मक्षेत्र की प्राप्त कर जो आत्माद्वार नहीं करता उसका व्यापार उस निर्वद्धि के समान है जो चन्द्रन का काट. कर अर्कवृक्ष लगाना चाहता है। सोने की हण्डिका (हांड़ी) में लगुन पकाचे। सोने के हल्से जीतकर भांग का खेत करे। गी का न पोप कर दूध की आशा से गद्ही का पाछे। इस में सन्देह नहीं कि इस मानवशरीर को प्राप्तकर जो तप नहों करता वह मानेा अपने गृइ में सांपों के। पाल रहाहै। वह जानकर अपने चारों ओर काटों का खेत कर रहा है। वह अमृत के स्थान में विप का संग्री है। जब इस शगेर से उत्तम से उत्तम मुक्ति काे पा सकता है तो उसकाे न पाना कितनी हानि की घात है। श्रुति कहती है:-</p>
+<p>इह चेदवेदोदथ सत्यमस्ति न चेदिहावेदी- न्महती विनांष्टः ।</p>
+<p>यहां यदि जान लिया तो ठीक है। यदि न जाना तो महान थि- नाश है। इस हेतु अपने का जानने की ,पूरी चेप्रा करनी चाढिये। बहुत मनुष्य इस विचार में रहते हैं कि चतुर्थाश्रम में ही इस का - साधन करू गा। यह ठीक है कि मुकि का साधन बिना संन्यास के नहीं हेंसिकता । किन्तु वह संन्यास तव लिया जाय तव सव इन्द्रियां .शिथिल होजायं । शरीर जड़र्जर हाजाय । केश पकजांय । दंवचाएँ ढीली पड़जाय अर्थात् सर्वथा असमर्थावल्या प्राप्त होने पर संन्यास अहण किया जाय । निःसन्देह ऐसे संन्यास से कदापि ।मुक्ति की · आशा_नहीं। वृद्धावस्था में मननशकि और अवणशकि का हास होजात.है । तब वह कैसे “ अहम् ब्रह्मास्मि ” इत्यादिवाका द्वारा अथवा ब्रह्म चिन्तन अथवा अमेद्झान कर सकता है।</p>
+<p>आश्चर्य अथवा अति आश्चर्य यह है कि मनुष्य जान कर भो क्यों इस व्यामीह में फंस जाता है इस का पता नहीं लगता। मूढ़ा. तिमूद से वातें करे। ता उसके मुखसे भी अनायास यह :शब्द निक- लेगो कि यह संसार मिथ्या जो क्षणिक है । विड़े प्रतापी दुर्योधन 358 रावण बादि सम्राट् कहां चले गये और कोटियां जोव कहां चले जा रहें हैं ? । मैं क्या कहूं मैं सब जानता हूं परन्तु घर के जञ्जलने ऐसा घेर रक्खाहै कि इससे छटकारा एकक्षण भो नहीं होता। लेग फहते हैं कि गरहे का चन्धन मरने पर भी नहीं छुटता। कुछ दिन हुए कि बेटियें। के घिवाइ से निश्चन्त हुआ अब दूसरी हो िन्ता लगी । दो चार नाती पोतों का विवाह वहुत जलदो करना है । दूसरी शोर माके धादमें कईली ऋण देशगये। इधर राजेन्द्रकी भामी वरा- बर रुग्ण रहनी है। क्यों कहूं दवा देते २ हारगया। अजी ! महारोज आप से दो चार धातें कर छेतेकी भी मुफ़े फ़ुरसत नहीं। इत्योदि२ ज्ञान और अज्ञान दोनें। को चातें सब करेंगे किन्तु कोटियें। में एक आध् ही। साधनंहरूपन्न हो आत्मदर्शनके लिये यत्न करेगा। जानता भी हैं कि नाना नरकादियों में में नाना कडेश सहुंगा । यम यातना तीवता से मेरे ऊपर आवेगी। में संसारसागर में डूवकर अगन्त र षढेश मोगूंगा-इत्यादि । तथापि आत्माद्धार में लेगां की प्रवृत्ति नहीं । इस चैलस्रख्य का देख यदि तू उस भगवान् को शरणमें आना चाहती है तो बहुत शीघ्र आजा ।</p>
+<p>इति श्रीरूपकुमारी छते वेदान्तपुष्पाज्जलौ</p>
+<p>खप्न-जगद्वैलक्षण्य-विवेकनिरूपणा-</p>
+<p>भिधेयेा गुचछः समाप्तः ।</p>
+<p><em>Scan pages 390–402 of the <a href="https://archive.org/details/wg253">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-18.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. स्वप्नविवेक">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. स्वप्नविवेक
+</div>
+</div>
+</a>
+<a href="chapter-20.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. प्राप्यविवेक">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. प्राप्यविवेक
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

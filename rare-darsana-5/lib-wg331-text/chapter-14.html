@@ -1,0 +1,687 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg331-text/chapter-14.html">
+<link rel="prev" href="chapter-13.html">
+<link rel="next" href="chapter-15.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. दिशम परिच्छेद - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. दिशम परिच्छेद
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1922 -Kartvaya Kaumudi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्घात
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+हिन्दी कर्त्तव्य कौमुदी के प्रथम खराड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. कत्तव्य / ंत्रन्धारम्स
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. कर्त्तव्य-कोसदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. द्वितीय परिच्छेद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. कर्त्तव्य कौम्रदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. [ चतुर्ध परिच्छेद / कर्त्ताव्य-कौम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. कर्त्तव्य-कौछटी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. < प्रथम छएड कत्तेव्य कौछरी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. कर्त्तब्य कोमुदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. क्सिय-कोम्रदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. फत्तेच्य-कौम्रदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. दिशम परिच्छेद
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-14.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. दिशम परिच्छेद
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 दिशम परिच्छेद
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. कर्त्तब्य-कोमुदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. विय-कोस्त्री के हितीय खराड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. कर्तव्य-कोमुदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. गभे के संस्कार से शिला से प्रारंभ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. कर्त्तव्य-कोम्रदी। पंचम परिच्छेद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारोग्य की आवइयकता।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. [सप्तम परिच्छेट / ७६ द्वितीय खरह ]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. निवम परिच्छेट
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. कर्त्तस्य-कोम्रही ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. । दशम परिच्छेर / .१०२ द्वितीय अगड ]... कत्तेव्य-कोंधदी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. [दयम परिष्ठेर / कत्तव्य-कौमुशी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. णकारग परिच्छेर / फर्त्तव्य-कौम्रदी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. कत्तव्य-कौमुदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. िट्टादरा परिच्छेर / कत्तंब्य-कीमुशी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. १३० द्वितीय खराड] / कर्त्तन्य-कोम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. [चनुद्रंश परिच्छेद। / कर्त्तब्य-कोम्रटी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. कर्त्तब्य-कोम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. पिंचदश परिच्छेद ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. कर्त्तब्य-कोमुद्दा ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. [ पोड़श परिच्छेद / कर्त्तव्य-कौस्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. पोडगं परिच्छेर / कर्त्तब्य-कौमुदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. १४२ हितीय खगह ] कर्नभ्य-क्रोम्री।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. [पोड़ग परिच्छेर। / कत्तव्य-कोम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+कर्तव्य-कौमुदी के तृतीय खंड की
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. कतंच्य-कोंमुदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. ्रिथम परिच्छेट / कर्त्तंय-कौछदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. कर्तव्य-कोमुद्री।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. [ तृतीय परिच्छेद / कर्त्तव्य-कीमुटी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. कुट्रम्याहिकों का विधवाओं के साथ कैंसा व्ययहार फरना चाहिये ? ४१
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. [ चतुर्थ परिच्छेंद / कत्तीव्य-कौमुदी।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 दिशम परिच्छेद
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11">Chapter 11: दिशम परिच्छेद<a class="headerlink" href="#chapter-11" title="Permanent link">&para;</a></h1>
+<h2 id="111">11.1 दिशम परिच्छेद<a class="headerlink" href="#111" title="Permanent link">&para;</a></h2>
+<p>अनेक दुर्गुंगों से भरा होता है। मनुष्य इसलिये उसे भी शुद नहीं कर सकते और इससे उसकी प्रवृति फिर अकत्तेव्य ही की त्रोर मुकी रहती है। इसलिये कर्त्तव्य की त्रोर रुचि रखने वाले मनुष्यों को सदा मत्सर भाव से दूर रह कर संसार में विचरना चाहिये, यही कर्त्तन्य निष्ठता है ॥ ४६ ॥ मूर्ख मनुष्य जय कर्त्तव्य की क्रिप्टता के कारण कर्त्तव्य निष्ठ नहीं चन सकते और अकर्त्तव्य ही में प्रवृत्तं रहते हैं तब अपनी निर्वलता या दोयों को छिपोने के लिये कर्त्तव्यनिष्ठ श्रान्यजनों के सरकायों की निन्दा करने को प्रस्तुत होते हैं। पेसा करने से वे कर्त्तव्य मार्ग च्युत हुर्जन दो प्रकार के पाप के भागी होते हैं, एक तो पाप यह है कि वे स्वयं कत्तेव्य नहीं पाल सकते और दूसरा पाप कर्त्तव्य पालने चाले की निन्दा करना है। यह निन्दा मनुष्यों में इतनी दृढ़ जड़ जमा कर वैठा है कि उसके त्यांग करने का उपदेश प्रचार करने के लिये प्रन्थकार इस प्रकरण को कुछ विस्तार से समभाने के लिये उद्यत हैं।</p>
+<p>निन्दापरिहार: ॥४६॥ निदाऽसत्यसहोदरा गुणहरा, सौजन्यसंहारिणी। दोषारोपणकारिणी गुणिगणे, क्रेशस्य संचारिणी ॥ चारित्रांशविद्यातिनी जनमनः, सन्तापिनी पापिनी खाज्या दोषविनाशनाय विदुषा, कत्त्व्यससिद्धये ॥</p>
+<p>निन्दा का परित्याग</p>
+<p>सावार्थ-निन्दा भी कत्त्विय के मार्ग में वड़ा भारी. दोष उत्पन्न कर मनुष्य को कर्णव्य अष्ट बनाती है ; इसलिये कर्त्तव्य की शुद्धता चाहनेवाले चतुर मनुष्यों को इस दोष क</p>
+<p>निन्दां का परित्यांग ।</p>
+<p>159 नाश करने के लिये शीघ्र ही निन्दा का त्याग करना चाहिये। कारण कि यह निन्दा असरय की तो सगी यहिन है अर्थात असत्य के प्रतिपत्ती सत्य को तो दूर घसीट निकालती है। धैर्य, शान्ति, गाम्भीर्य्य इत्यादि गुणो का नाश करती है, कत्तव्य के मुख्य गुण, लौजन्यका सी विनाश करती है। गुण के समुदाय में दोपों का आरोपण करती है, गुणवान् मनुष्यों में छेश के गीज को फ़ैलाती है, देशसे सर्चधा चारित्र का चिनाश करती है, मनुष्यों के मन में खन्ताय उत्पन्न करती है, सारांश यह कि अधिक पापस्पानको जन्म देने वाला निद्य से निंध यह एक दुर्गुंग है इसलिये शीघ्र ही इसका परित्याग करंना चाहिये। षिग्रेचन-अपनी निर्वलता छिपाने के लिये किसी समर्थ मनुष्य के मान मर्दन करने का अनुचित उद्योग प्रारम्भ करना- ही निन्दा कहलाती है। अपने दोप की ओर लज्ञ न देकर दूसरों के दोयों को प्रकाशित करके उन पर इच्छानुसार टीका टिप्पणी करना यही निन्दा का सचा स्वरूप है। तिन्दा का एक रप्रान्त रस प्रकार है। एक समय एक यात्री एक बड़े नगर में आ पहुंचा। वह नगर छुशोमित और देखने ये।ग्य होने से वह राज मार्ग पर चारों त्रोर दृष्टि डालता, तथा आस पास के सुशोभित और चित्रित महालय देखता २ आनन्दित होता गुम्रा चला जाता था। चलते २ उसे अचानक ठोकर लगी और वह गिर पड़ा। हाथ पेर के चर्म पर चोट आने से लोह भी निकलने लगा। उसने आस पास कट्ठे हुए लोगों से कहा, "इस नगर के कारीगर सचमुच ही में मूर्ख होने चाहिये, कारण कि उनसे ग्रच्छी सड़क भी न वन सकी. जिससे मुझे ठोकर लगी। इससे मालूम होता है कि ये वड़े महालय भी बिना माल के और मूर्ख कारीगरों की संकड़ों मूर्वता से भरे होंगे !" इस प्रकार नगर के मिलियों की निन्दा करने से यात्री दो प्रकार के दोप की भागीं चनता है। वह अपना दोप नहीं देखता, और दूसरे के गुए की अवगुए कहता है। स्वतः मार्ग पर जाते हुए ध्यान से दृष्टि रख कर नहीं चला और न महालयों को देखने हो में दृष्टि से काम लिया इसलिये ठोकर लगी और वह गिर पड़ा। इसमें संड्रक वांधने वाले का दोष न था, परन्तु अपने मझान का ही दोप था। वह अपने दोप को छिपाने के लिये इदय में दम्म को अश्रय देता है और इससे सुजनता का स्वामाविक रोति से ही त्याग करता है। करीगरों की कुरालता कि जिससे ललचा कर उसकी दृष्टि मार्ग पर खिर न रह संकी, उसे तो चह ध्यान में भी नहीं लाता है और इसके चदने दन पर भी व्यर्थ दोपारोपण करता है इस प्रकार वह दो दोप करता है। निन्दा करने के स्वभाव के वश होने से सदैव क्रेश ही में मग्न रहता है। उपरोक्त दोपों के परिणाम से संचारित्र होना अस- ग्मव प्रतीत होता है परन्तु ट्सरों के मन को सन्तप्त करती रहता है, कारण किं अपने गुण का आदर होने के बदले अपने पर जब व्यर्थ दोपारोपण होता हुआ वह देखता है तब निन्दा करने वाले के प्रतिरिक्त जिसकी निन्दा की जाती हैं उसके चित्तं को भी सन्ताप ही प्राप्त होता है। निन्दा करने वाला किंतने दुर्गुंखों का पांत्र होता है यह इससे सहज ही समर्क में आजायगा । निन्दक रतने देावीं का उत्पाइक होने से बह कदापि कत्त्व्यनिष्ठ नहीं रह सकता । चक्रवति स्रिने ऐसा कहा है कि-</p>
+<p>परपरिभवपरिवादातमोत्कर्पाच्च चध्यते कर्म ।</p>
+<p>नीचे गोति प्रतिमेवमनेकभवकोटिदुमीचम् ॥</p>
+<p>निन्दा दूसरे गुणों पर पानी फोरने वाली है । १२३</p>
+<p>अर्थात-दूसरे का परिभव और निन्दा करने से उसी प्रकार अपना उत्इ. र्प करने से अनेक कोटिमवों में भी न छूट सकेपेंसा नीच गोव मर्म प्रत्येक भव में वह मनुष्य बांधता है। किसो के सच्चे दोप किसी के सामने निष्पत्तपात से, तनिक भी अतिशयोक्ति विना, अपने स्वतः का कुछ भी स्वार्थ न होने से तथा किसी का भला होना हो तो। यह समझ कर, कहना निन्दा नहीं है। परन्तु मनुष्य का स्वभाव ऐसा विल- ज्ञण है कि वह पर-दोप का कथन करते २ जिन्दा के प्रवाह में आकस्मिक् रीति से घुस जाता है। इस कारण से कत्तव्य निष्ठ रहने के लिये अथवा भूल चूक से भी निन्दा के चारे न लगें, इसलिये मुनिजनों ने उपदेश दिया है कि "बोलो तो किसी के गुए ही वालो नहीं तो चुप रहो।" अर्थात् सदा किसी के मी गुए का कथन करना परन्तु दोप का कथन कमी नहीं करना कि जिससे अकस्मात् दोप कथन से निन्दावाद के कुमार्ग पर न चढ़ सको, निन्दां का परित्याग करने के लिये दोप कथन ही न करना सर्वात्तम है।</p>
+<p>निन्दासत्त्वेऽपरगुगानां निष्फलता ॥४६॥ आस्तां सचरणे पराथकर्रणे पीति. सुनीतौरति- धैर्यं वीर्यमनुत्तमं भवतु वा शुद्धं मुबुंद्ध मनः ॥ विज्ञानं विंधुलं तथापि किंमहों काँयं शुभैस्तद्गुणे । रेको यद्रसनाश्रितों रसहरी निदाभिधों दुर्गुणः ॥</p>
+<p>निन्दा दूसरे गुणा पर पानी फेरने वाली है।</p>
+<p>मावार्थ तथा विवेचन-सदाचरंगु परायण रहने में, और परापकार के मार्ग चलने में चाहे प्रीति हो, म्याय और नीति के मार्ग में अहिंग निश्चल चलने की रीति साध्य की हो, विपत्ति के वादलों का चूर २ करने के लिये धोरज भी रख सकते हो, उत्तम से उत्तम मानसिक वोर्थ भी खिला हो, मन भी सुन्दर उपदेश से शुद्ध हो, श्रीर अनेक शास्त्रों के तत्व को समस कर विक्वान भी पाप्त किया हो, ये सब गुए तब तक ही उपयोंगी और हितकर हैं कि जय तक एक निन्दारूपी हुर्गुंग का पंजा न लगा हो; परन्तु जो कदाचित् दुर्भाग्य से अधिक नहीं तो एक ही निन्दाम्रपो हुर्गुग का स्वभाव मनुष्य को लग गया तो समभ लेना कि अब उसका जीवन व्यथ गया श्रीर सद(चार परायणता प्रभृति गुण थोड़े ही समय में नण्ट होने वाले हैं। पूर्व श्लोक में निन्दारूपी दुर्गुणों से प्रवेश होने का कथन किया है, वे दुर्गुंग ऐसे हैं कि मनुष्य के चाहे जैसे सद्गुणों को भी गुप्त कर संकते हैं । मनुष्य सदाचारी हो, धेर्यवान हो, बुद्धिमान् हो, नीति रीति में प्रीति करने वाला हो, मन का गुद्ध हो, परन्तु यदिउसमें केवल एक निन्दा ही का दुगु ग हो तो भी निन्दा साजन्य का नाश करने वाली होने से उक्त लव सद्गु यों का चिनाश कर डालती है। ४३।</p>
+<p>[ अव निन्दारूपी दुर्गु गा को सजीवारोपण कर अंधकार उसके दोप दिखाते है, और अप्रशस्त वस्तुओं के साथ उसकी तुलना कर जनसमाज उससे पृथक् रहना ये! ग्य समझें इसलिये नीचे के संयुक्तिक श्लोकों की रचना करते हैं]</p>
+<p>निन्दाशूक्रयोः सम्बन्धः ॥४७॥</p>
+<p>रेल्वं काऽसि ? न बेचि मां किमु</p>
+<p>भवानिन्दा भिधानास्म्यहं।</p>
+<p>त्वं चैंका ? नहिं ग्रूकरोऽस्ति सहजः</p>
+<p>कार्येक्यमस्त्यावयोः ॥</p>
+<p>किंकार्य युवयोः भवोत्किमपरं</p>
+<p>मुक्त्वा च शक्ति कियां।</p>
+<p>भोड्यं किं? मलमाझे मानसमहं</p>
+<p>बंधुस्तु तज्जाठरम् ॥</p>
+<p>पृष्ठमांसे।पमा निन्दा ॥४६॥</p>
+<p>तस्मादेव पिशाचिका त्वमसि किं</p>
+<p>चाण्डालिका डाकिनी। नो चेद्वृहि किमन्यकारण महो॰</p>
+<p>सद्यो व्रुवे श्रुयताम् ॥</p>
+<p>भोज्यं मेऽन्तिमतीर्थकृत्समुदितं</p>
+<p>तेत्पृष्ठ सांसोपमं ।</p>
+<p>तस्मान्मां कथयन्तु केनचिदिमे</p>
+<p>नाम्ना सहे सर्वथा॥</p>
+<p>निन्दा ग्रौर ग्रुकर (सुअर) का सःवन्धा</p>
+<p>भावार्थ - (एक समय किसी मनुष्य को स्वप्न में एक छी के समान श्राभास हुआ और उससे वातचीत करते निम्न रोति से सम्मापण प्रारम्भ हुआ ) स्री-मया तुम मुक्तं नहीं पहचानते ? मैं एक स्त्री हूँ।</p>
+<p>लोग मुर्भ "निन्दा" के नाम से पहिचानते हैं और</p>
+<p>युलाते हैं। मनुष्य-क्या त् यहां अफ़ेलां ही आई है यां दूसरा कोई तेरे साथ ?</p>
+<p><em>Scan pages 157–162 of the <a href="https://archive.org/details/wg331">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-13.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. फत्तेच्य-कौम्रदी।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. फत्तेच्य-कौम्रदी।
+</div>
+</div>
+</a>
+<a href="chapter-15.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. कर्त्तब्य-कोमुदी ।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. कर्त्तब्य-कोमुदी ।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

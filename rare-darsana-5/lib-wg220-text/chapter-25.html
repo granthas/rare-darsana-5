@@ -1,0 +1,568 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg220-text/chapter-25.html">
+<link rel="prev" href="chapter-24.html">
+<link rel="next" href="chapter-26.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>20. गरुडपुराण १७ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#201" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+20. गरुडपुराण १७
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1936 -Ashtadash Puran Darpan (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराण दर्पण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराणदर्पणकी विषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराणदर्पण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ब्रह्मपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. वायुपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. नारदीयपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. पद्मपुराण २
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. विष्णुपुराण ३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. शैव वा वायुपुराण ४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भागवतपुराण ५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. देवीभागवतपुराण ६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. नारदपुराण ६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. मार्कण्डेयपुराण ७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. आग्नेयपुराण ८
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भविष्यपुराण ९
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ब्रह्मवैवर्त्तपुराण १०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. शिवपुराण ११
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. वराहपुराण १२
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. स्कन्दपुराण १३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. वामनपुराण १४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. कूर्मपुराण १५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. मत्स्यपुराण १६
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+20. गरुडपुराण १७
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-25.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+20. गरुडपुराण १७
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#201" class="md-nav__link">
+<span class="md-ellipsis">
+20.1 गरुडपुराण १७
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ब्रह्माण्डपुराण १८
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#201" class="md-nav__link">
+<span class="md-ellipsis">
+20.1 गरुडपुराण १७
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-20">Chapter 20: गरुडपुराण १७<a class="headerlink" href="#chapter-20" title="Permanent link">&para;</a></h1>
+<h2 id="201">20.1 गरुडपुराण १७<a class="headerlink" href="#201" title="Permanent link">&para;</a></h2>
+<p>संख्या १४–१५ सहस्रमात्र हैं; किन्तु देवीभागवतके मतसे आदिमत्स्यके १९००० श्लोक हैं। ऐसे स्थल्जे आदिमत्स्यके अनेक यिषयही रह गये हैं ऐसा ज्ञात होता है इसमें फेरफार न्यून है । स्मार्तरघुनन्दनके वृषोत्सर्गतत्त्वमें “स्वल्पमत्स्यपुराण”से श्ठोक उद्धृत हुए हैं.</p>
+<p>गरुडपुराण १७. पूर्वखण्डमें-- ३ सूतनैमिषीय संवादमें सूतकी गरुडपुराण कथनप्रतिज्ञा, २ गरुडपुराणोत्पात्ते कथा, ३ गरुडपुराण वर्णनके निमित्त सूत- कर्तृक शौनकको अवधान सम्पादन, ४ रुद्र और विष्णुसम्बादमें मृष्टि- कथन, ५ प्रजापतिसर्ग, ६ दक्षकी प्रचेतास्वरूपउत्पत्ति, काश्यपकत सृष्टि, ७ सूर्य्यादिकी पूजाकथन, ८ विष्णुपूजा कथन, ९ दीक्षाविधि, ३० छक्ष्मीपूजा, ११ नवब्यूहार्चना, १२ पूजाकमकथन, १३ विष्णुपञ्जर कथन, १४ संक्षेपसे योगउपदेश, १५ विष्णुके सहस्रनामकथन, १६ विष्णुध्यान और सूर्य्यकी पूजाकथन, १७ प्रकारान्तरसे सूर्य्यकी पूजा, १८ मृत्यु अयकी पूजा, १९ गारुडविया, २० शिवका काथित सर्पमंत्र,<sup id="fnref:p401-1"><a class="footnote-ref" href="#fn:p401-1">1</a></sup><sup id="fnref:p401-2"><a class="footnote-ref" href="#fn:p401-2">2</a></sup><sup id="fnref:p401-3"><a class="footnote-ref" href="#fn:p401-3">3</a></sup><sup id="fnref:p401-4"><a class="footnote-ref" href="#fn:p401-4">4</a></sup> संस्थान कथन, भारत वर्षविवरण, ५६ वृक्ष द्वीपके राजपुत्रोंके नाम- कीर्त्तन, ७७ सप्त पाताल नरककीर्त्तन, ५८ सूच्यादिप्रमाण और संस्थान कीर्त्तन, ५९ ज्योतिस्सार कीर्तनारम्भ, नक्षत्राधिपयोगिन्यादिकीर्तन, ६० दशादि विचार, ६१ चन्द्रसूर्य्यादि कथन, ६२ लग्नमानकथन, चरस्थिरादिभेदसे कार्य्यविशेषकी कर्त्तव्यता निर्णय, संक्षेपसे पुरुषके शुभाशुभसूचक लक्षणकथन, ६४ संक्षेपसे म्रियोंके शुभाशुभलक्षण कथन, ६५ सामुद्रिक लक्षण कीर्त्तन, शाल्यामशिला भेदकथन, तीर्थकथन, प्रभवादिसाठवर्ष कीर्त्तन, इज पवनविजयादि, इट रत्नपरीक्षामें रत्नोत्पात्ति कथन और रत्नपरीक्षा कथन, ६९ मुक्ताफलपरीक्षा, ७० पद्मरागपरीक्षा, ७३ मरकतपरीक्षा, ७२ इन्द्रनीलपरीक्षा, ७३ वैदूर्य्यपरीक्षा, ७४ पुष्पराग परीक्षा, ७५ ककैंतनपरीक्षा, ७६ भीष्मरत्नपरीक्षा, ७७ पुलकपरीक्षा, ७८रुधिराख्यरत्न परीक्षा, ७९ स्फटिक परीक्षा, ८० विद्रमपरीक्षा, ८१ संक्षेपसे बहुतीर्थका माहात्म्य कथन, ८२ गयाका माहात्म्य और गयातीर्थकी उत्पत्ति कथा, ८३ गयाके स्थानभेद और कार्य्यभेदसे फल्लभेदकथन, ८४ फल्गुनदीमें स्नान और रुद्रपदमें पिण्डदानका फलकीर्त्तन और विशालराजाका इतिहास, ८५ प्रेतशिलादिमें पिण्ड- दानका फल, ८६ प्रेतशिलामें आदकर्त्ताको फलकथन, ८७ चतुईशमनु, मनुपुत्र, तदन्तरीय सप्तार्ष और देवगणका कथन, ८८ मार्कण्डेय क्रोष्ट्र- कि सम्बादमें रुच्युपाख्यान, ८९ रुचिछत पितृस्तव, पितृगणके निक- टसे रुचिको वरप्राप्ति, ९०रुचिपरिणय और रौच्य मनुकी उत्पत्ति वर्णन,<sup id="fnref:p402-1"><a class="footnote-ref" href="#fn:p402-1">5</a></sup> ९९ आद्वविधि, १०० विनायकशांति, १०९ यहशांति १०२ वान- प्रस्थाश्रम विवरण, १०३ यतिधर्म्भ, १०४ पापाचिह्न कथन,१०५ प्रायाश्वित्ताविधि, १०६ अशौचादिनिर्णय, १०७ पाराशर धर्म्भशास, १०८ नीतिसार, १०९ नीतिसारमें धनरक्षणादिका उपदेश, ९९० नीतिसारम धुवपरित्याग, निषेधादिका वर्णन, १९१ नीतिसारमें राजलक्षण, ११२ नीतिसारमें भृत्यलक्षण निर्णय, ११३ नीतिसारमें गुणवन्नियोगादिका कीर्त्तन, ११४ नीतिसारमें मित्रा- मित्र विभाग, ११५ नीतिसारमें कुभार्य्यादि पारित्यागका उपदेश, ११६ वतकथन आरंभ, ११७ अनंगत्रयोदशीवत, ११८ अखण्डद्वादशीवत, ११९ अगस्त्यार्ध्यवत, १२० रम्भातृतीयावत, १२१ चातुर्मास्यवत, १२२ मासोपवासनत, १२३ भीष्मपञ्चकादिवतांवधि, १२४ शिवरात्रि वत, १२५ एकादशीमाहात्म्य, ९२६ विष्णुपूजन, १२७ भीमैकादशी कीर्त्तन, १२८ वतनियम, १२९ प्रतिपदादिवतकथन, १३० षष्ठी सप्तमीव्तकथन, १३१ रोहिण्याष्टमीवतकथन, १३२ बुधअष्टमीवत, १३३ अशोक अष्टमीवत, १३४ महानवमीवत, १३५ महानवमीवत- प्रसंगमें कौशिक मंत्रकथन, १३६ वीर नवमीवत,१३७ दमननवमीवत, १३८ दिग दशमीवत, १३९ एकादशीवत, १४० वामनद्वादशीवत, १४१ मदनत्रयोदशीवत, १४२ सूर्य्यवंशकथन, १४३ अवणदादशीवत, १४४ चन्द्रवंशकथन प्रसंगमें पुरुवंशकीर्त्तन, १४५ जनमेजयवंश कथन, १४६ विष्णुकी अवतारकथा, पतिवताका माहातम्य, १४७ रामायणकथन, १४८हारेवंशकथन,१४९भारतकथन,१५०आयुर्वेदकथनमें सर्वरोगनिदान, १९१ज्वरनिदान, १५२ रक्तपित्तनिदान, १५३कासनिदान, १५४ श्वास- निदान, १ ५५ हिकारोग निदान १ ५६ यक्ष्म निदान, १ ५७ अरोचकनिदान, १५८हद्रोगादिनिदान, १५९मदात्ययादिनिदान, १६०अशॉनिदान, १६१ अतिसारनिदान, १६२ मूत्राघातनिदान, १६३ प्रमेहानिदान, १६४ विद्रधिनिदान, १६ ५ उदरनिदान, १६६ पाण्डुशोथनिदान, १६७-१६८ कुष्ठरोगनिदान, १६९ क्रमिनिदान, १७० वातव्याधिनिदान, १७१ वातरकनिदान, १७२सत्रस्थान, १७३ अनुपानादिकथन, १७४ज्वरादि चिकित्सा कथन, १७५ नाडीवणादिचिकित्साकथन, १७६ स्नीरोगादि- चिकित्सा कथन, १७७ इव्यनिर्णय, १७८ घृततैलादिकथन, १७९ नानायोगादि कथन, १८० नानारोगकी औषधकथन, १८१नेत्ररोगादिकी औषधकथन, १८२वशीकरण,१८३ दन्तेश्वरीकरण, १८४स्रीवशीकरण और मशकवारणादि कथन, १८५ नेत्रश्लादिकी औषधकथन, १८६ रतिशक्तिवृद्धिकरणका उपायकथन, १८७यहणादिकी औषध कथन, १८८ कटिश्रलादिकी औषध कथन, १८९ गणेशपूजा, १९० प्रमेहादिकी औषध कथन, १९१ मेधावृद्धिकी औषध कथन, १९२ आघातस्रुतरक, १९३दन्तव्यथा प्रशमनकी औषधकथन,१९४गण्डमालादिकी औषधकथन, १९५ सर्पकी औषध कथन, १९६ योनिव्यथादिकी औषध कथन, १९७ पशुचिकित्सा १९८ पाण्डुरोगादिकी औषध कथन, १९९ बुद्धि निर्मेछकरणकी औषध कथन, २००विष्णुकवचकथन, २०१ विष्णुविद्या, २०२ विष्णुधम्मांख्यविद्या,२०३ गारुडविद्या, २०४ त्रिपुराकल्प, २०५ प्रश्नगणना, २०६वायुपूजा, २०७ अश्वचिकित्सा, २०८ औषधका नाम- निर्देश,२०९व्याकरण नियम,२१०उदाहरणसमूह, २११ छन्दःशास्त्रारंभ, २१२मात्रावृत्त कथन, २१३ समवृत्तकथन, २१४ अर्द्धसमवृत्त कथन, २३५ विषमवृत्त कथन, २१६ प्रस्तारादि निर्देश, २१७ धर्म्म उपदेश, २१८ स्नानविधि, २१९ तर्पणविधि, २२० वैश्वदेवविधि, २२१ सन्ध्याविधि, २२२ आद्धविधि, २२३ नित्यश्राद्धविधि, २२४ सपि- ण्डीकरण, २२५ धर्म्मसारकथन, २२६ श्रूइको उच्छिष्टभोजनके निमित्त प्रायश्वित्तकथन, २२७ युगधर्म कथन, २२८ नैमित्तिक प्रलय कथन, २२९ संसारकथन प्रस्तावमें पाप पारेणाम कथन,२३०अष्टांग- योग कथन, २३१ विष्णुभक्ति कथन, २३२ नारायण नमस्कार, २३३ नारायणाराधन, २३४ नारायणध्यान, २३५ विष्णुका माहात्म्य,२३६ चूसिंहस्तव, २३७ ज्ञानामृत कथन,२३८ माकण्डेय कथित नारायणका स्तव, २३९ ब्रह्मकथित विष्णुका स्तव, २४० ब्रह्मज्ञान कथन,२४१ आत्मज्ञान कथन, २४२ गीतासार, २४३अष्टांगयोगका प्रयोजन कथन.</p>
+<p>उत्तरखण्ड प्रेतकल्पमें-१ वैकुंठमें नारायणके प्रति गरुडके विधि प्रश्न, २ गरुडके प्रति भगवानूकी और्ध्वदेहिक विधि कथन, ३ नरकका रूपवर्णन, ४ गर्भावस्थाकीत्तन, ५ दशदानादि कथन और पूर्ण नरदाह विधि, ६ अशौच लक्षण, काल निरूपण,७ वृषोत्सर्ग कथन,८ पञ्चेत्रतका उपाख्यान, ९ और्ष्वदेहिक कम्मीधिकारी कीर्त्तन, १० बभुवाहन और भेतसंवाद, ११ अनेक प्रकारसे श्रान्दकी तृति जनक विधि, १२ मनुष्यजन्मलाभका कारणादि कथन, १३ मनुष्य तत्त्वकथा, १४ मेतत्व नाशक कम्मे कथन, १५ आतुर और प्रियमाणका दानवर्णन, १६-१८यमनगरका मार्ग निर्णय,१९चित्रगुप्तपुरमें गमनकी कथा,२०प्रेत गणका वासस्थान निर्णय, २१ प्रेतलक्षण और प्रेतत्व मुक्तिका उपाय, २२ प्रकारान्तरसे पंचप्रेतका उपाख्यान, २३ प्रेतगणका रूपानिरूपण, २४ मनुष्योंकी आयु निर्णय, बालकका पिण्डदानादि कथन, शैशवादि विभेद, आकौमारोंके विशेषकर्त्तव्य उपदेश, २६ सपिण्डीकरण विधि, २७ बभ्रुवाहन और प्रेतसम्बाद, २८ विशेषज्ञानके निमित्त नारायणके प्रति गरुडका प्रश्न, २९ और्ध्वदेहिक इत्यकथन आरम्भ, ३० दानाबीधि, ३१ दानमाहात्म्य, ३२ जीवकी उत्पत्ति कथा, ३३ यमलीकके विस्तारादिका कथन, ३४ गुगभेदसे धम्में कार्घ्य व्यवस्था, दाहक- गणको सगोत्रके कर्त्तव्यमें उपदेश, अशौचादिनिरूपण, ३५ सपिण्डीकर- णकी विशेषविधि और अविधि कथन, ३६ अनाहारमें मरणका फलकथन, ३७ उदकुम्भदानादि कथन,३८ अपमृत गणकी गति और उनके उद्धार- का उपाय, ३९ कार्त्तिक्यादिमें वृषोत्सर्ग विधान, ४० पूर्वछतकर्म्मका कर्तृअनुबन्धित्व कथन, विशेषदान प्रकार कथन, ४१ जलाग्नि बन्धन भ्रष्टादिका प्रायाश्वत्त कथन, ४२ आत्मघाति गणका आदनिषेध कथन, ४३ वार्षिक आद कथन,४४ पापमेदसे चिह्रभेद जन्मभेद आदि कथन. ४५ मृतके निमित्त अनुताप, उसकी मुक्तिका उपाय और गरुडपुराणके गठका फल कथन.</p>
+<p>अब देखना चाहिये ाक उक्त गरुडपुराणको हम आदि गरुड कहकर ग्रहण कर सकते हैं या नहीं.</p>
+<p>मत्स्य पुराणके मतसे-</p>
+<p>" यदा च गारुडे कल्पे विश्वाण्डाद् गरुडोद्रवम् ।</p>
+<p>अधिकृत्याऽव्रवीद्रिष्णुगरिंडं तदिहोच्यते ॥</p>
+<p>तद्रष्टादुशकं चैव सहस्राणीह पठचते''। ५३। ५६।</p>
+<p>विष्णुने गारुड कल्पमें गरुडके उद्भवन्नसंगमें विश्वाण्डसे आरम्भ करके जो पुराण वर्णन किया है, उसका नाम गारुड है । इसके १८००० श्होक हैं। नारद पुराणके मतसे-</p>
+<p>“मरीचे शृणु वच्म्यद्य पुराणं गारुडं शुभम्।</p>
+<p>गरुडायात्रवीत् पृष्टो भगवान् गरुडासनः ॥</p>
+<p>एकोनविंशसाहसं तार्क्ष्यंकल्पकथाचितम् ।</p>
+<p>पुराणोपकमो यत्र सर्गसंक्षेपतस्ततः ॥</p>
+<p>सुर्य्यादिपूजनविधिईींक्षाविधिरतः परम् ।</p>
+<p>श्वादिपूजा ततः पश्चान्नवव्यूहाईमं द्विज ॥</p>
+<p>प्रजाविधानं च ततो वैष्णवं पञ्चरं तथा।</p>
+<p>योगाध्यायस्ततो विष्णोर्नामसाइस्रकीर्तनम् ॥</p>
+<p>ध्यानं विष्णोस्ततः सूर्य्यपूजामृत्यु अयार्चनम् ।</p>
+<p>मालामंत्राः शिवार्चाथ गणपूजा ततः परम् । गोपालपूजा त्रेलेक्यमोहनं श्रीधरार्चनम् ॥ विष्ण्वर्चा पञ्चतत्त्वार्चा चकार्चा देवपूजनम् । न्यासादिसन्ध्योपास्तिश्च दुर्गार्चाथ सुरार्चनम् ॥ पूजा माहेश्वरी चातः पवित्रारोहणार्चनम् । मूर्तिध्यानं वास्तुमानं प्रासादानाञ्च लक्षणम् ॥ प्रतिष्ठा सर्वदेवानां पृथक् पूजाविधानतः । योगोऽष्टाङ्गो दानधर्म्भः प्रायश्चित्तं निधिकिया ॥ द्वीपेशनरकाख्यानं सुर्य्यव्यूहश्च ज्योतिषम् । सामुद्रिकं स्वरज्ञानं नवरत्नपरीक्षणम् ॥ माहात्म्यमथ तीर्थानां गयामाहात्म्यमुत्तमम् । ततो मन्वन्तराख्यानं पृथक् पृथक् विभागशः ॥ पित्राख्यानं वर्णधम्मी द्रव्यशुद्धिसमर्पणम् ॥ श्राद्धं विनायकस्यार्चा ग्रहयज्ञस्तथाश्रमाः । मननाख्या प्रेताशौचं नीतिसारो व्रतोक्तयः ॥ सूर्य्यवंशः सोमवंशोऽवतारकथनं हरेः । रामायणं हरिवशो भारताख्यानकं ततः ॥ आयुर्वेंदे निदानं प्राक् चिकित्सा द्रव्यजा गुणाः । रोगन्न कवचं विष्णोर्गारुंड त्रेपुरो मनुः ॥ प्रश्नचूडामणिश्चान्ते हयायुर्वेदकीत्तनम् । औषधीनामकथनं ततो व्याकरणोहनम् ॥ छन्दःशास्त्रं सदाचारस्ततः स्नानविधिः स्मृतः । तर्पणं वैश्वदेवञ्च संध्या पार्वणकम्म च॥ नित्यश्राद्धं सपिण्डाख्यं धर्म्मसारोऽघनिष्कृतिः । प्रतिसंकम उक्तोऽस्माद् युगधर्म्माः कृतेः फलम् ॥ योगशास्त्रं विष्णुभक्तिर्नेमस्कृतिफलं हरेः । माहात्म्यं वैष्णवञ्चाथ नारसिंहस्तवोत्तमम् ॥ ज्ञानामृतं गुह्याष्टकं स्तोत्रं विष्ण्वर्चनाह्वयम् । वेदान्तसांख्यसिद्धान्तं ब्रह्मज्ञानं तथात्मकम् ॥ गीतासारफलोत्कीर्त्तिः पूर्वखण्डोऽयमीरितः॥ अथास्यवोत्तरे खण्डे प्रेतकल्पः पुरोदितः ॥ यत्र तार्क्ष्येंण संपृष्टो भगवानाह वाडवः । धर्म्मप्रकटनं पूर्वयोनीनां गतिकारणम् ॥ दानाधिकं फलञ्चापि प्रोक्तमन्त्रौर्द्धदेहिकम्। यमलोकस्य मार्गस्य वर्णनञ्च ततः परम् ॥ षोडशश्राद्धफलकं वृत्राणाञ्चात्र वर्णितम् । निष्कृतिर्यममार्गस्य धर्म्मराजस्य वैभवम् ॥ प्रेतपीडाविनिर्देशः प्रेतचिह्ननिरूपणम् । प्रेतानां चरिताख्यानं कारणं प्रेततां प्रति ॥ प्रेतकृत्यविचारश्च सपिण्डकरणोक्तयः । ष्रेतत्वमोक्षणाख्यानं दानानि च विमुक्तये ॥ आवश्यकोत्तमं दानं प्रेतसौख्यकरं हितम् । शारीरकविनिर्देशो यमलोकस्य वर्णनम् ॥ प्रेतत्वोद्धारकथनं कम्मेकर्तृविनिर्णयः । मृत्योः पूर्वकियाख्यानं पश्चात् कर्म्भनिरूपणम् ॥ मध्यं षोडशकं श्राद्धं स्वर्गप्राप्तिकियोहनम् । सतकस्याथ संख्यानं नारायणबलिकिया ॥ वृषोत्सर्गस्य माहात्म्यं निषिद्धपरिवर्जनम् । अपमृत्युकियोक्तिश्च विपाकः कर्मणां नृणाम् ॥ कृत्याकृत्यविचारश्च विष्णुध्यानं विमुक्तये। स्वर्गतौ विहिताख्यानं स्वर्गसौख्यनिरूपणम् ॥ भूलोंकवर्णनं चव सप्तधा लोकवर्णनम् । पञ्चोध्वलीककथनं ब्रह्माण्डस्थितिकीत्तेनम् ॥</p>
+<p>ब्रह्माण्डानेकचरितं ब्रह्मजीवनिरूपणम्।</p>
+<p>आत्यन्तिकलयाख्यानं फलस्तुतिनिरूपणम्।</p>
+<p>इत्येतद्नारुंड नाम पुराणं भुक्तिमुक्तिदम् ॥ ”</p>
+<p>हे मरीचे ! सुनो,में तुम्हारे निकट शुभ गरुडपुराणका कीर्त्तन करता हूं । यह पुराण भगवान् श्रीऋष्णने गरुडके निकट कहा है,यह उन्नीस सहस्र श्लोकमें पूर्ण और तार्क्ष्यकल्पीय कथायुक्त है.</p>
+<p>( पूर्वखण्ड ) इसके प्रथममें सर्गसंक्षेपसे पुराणोपक्रम और पश्चात् सूर्य्यादि पूजाविधि, दीक्षाविधि, श्रीआदि पूजा, नवव्यूहादि अर्चना,पूजा- विधान,वैष्णवपञ्चर, योगाध्याय, विष्णुके सहस्र नाम कर्त्तिन, विष्णुध्यान, सूर्य्यपूजा, मृत्युआय पूजा, मालामन्त्र, शिवाचन, गणपूजा, गोपालपूजा, श्रीधरार्चन, विष्णुपूजा, पञ्चतत्त्वार्चन, चक्रार्चन, देवपूजा न्यासादि, सन्ध्यो-पासन, दुर्गार्चन, सुरार्चन, माहेश्वरी पूजा, पवित्रारोहणार्चन, मूर्तिध्यान, वास्तुमान, प्रासाद छक्षण, सर्वदेव प्रतिष्ठा, अष्टांग योग, प्रायश्वित्त विधि, द्वीपेश नरकाख्यान, सूर्य्यव्यूह, ज्योतिष, सामुाद्रिक, स्वरज्ञान, नवरत्न- परीक्षा,तीर्थ समुदायका माहात्म्य, उत्तम गयामाहात्म्य, पृथक् २ रूपसे मन्वन्तराख्यान, पित्राख्यान, वर्णधम्म, द्रव्यशुद्धि, आद्ध, विनायकार्चना, ग्रहयज्ञ, आश्रम, प्रेताशौच, नीतिसार, सूय्यवंश, सोमवंश, हारे अवतार कथा, रामायण,हारेवंश,भारताख्यान, आयुर्वेद निदान चिकित्सा,इव्यगुण, विष्णुकवच,गारुड और त्रेपुर मन्त्र,पश्नचूडामणि, हयायुर्वेदकीत्तन, औषधी नाम कीर्त्तन, व्याकरण और छन्दःशास्त्र, सदाचार, स्नानविधि, वैश्वदेव तर्पण, सन्ध्या पार्वणकम्म, नित्यश्राद्ध, सपिण्डाख्य श्राद्ध, धर्म्भसार,योग-शास्त्र, विष्णुभक्ति, हारेनमस्कार फल, वेष्णव माहात्म्य, नारसिंह स्तव, ज्ञानामृत,गुद्दाष्टकस्तोत्र, विष्णुकी अचा, वेदान्त और सांख्य सिद्धान्त, बह्लज्ञान और गीतासार फलकीर्त्तन, विष्णुकी अर्चा.</p>
+<p>अनन्तर इसके उत्तरखण्डमें प्रेतकल्प वर्णित हुआ है । जिसमें गरुढके पूछनेपर भगवान् द्वारा धर्म्भ प्रकटन; सर्वयोनि समुदायका गतिकारण, दानाधिकफल और और्द्धदोहिक किया कही गई है, और यमलोक मार्गका वर्णन, षोडश आदका फल, यममार्ग निष्कृति, धर्म्मराजका वैभव, मेतपीडा निर्देश, मेतचिह्न निरूपण, मेतगणका चारताल्यान, मेतलके प्रति कारण, प्रेतकत्व विचार, सपिण्डकरणोक्ति, प्रेतत्व मोक्ष कथन, मुक्तिके निमित्त दान, प्रेतसौख्यका आवइयकीय दान, शारीरक निर्देश, यमलोक वर्णन, प्रेतत्व उद्धार, कम्मेकर्चुक विनिर्णय, मृत्युकी पूर्वकिया कथन, कम्म निरूपण, षोडश आख, सूतक संख्यान, नारायणबढि किया, वृषोत्सर्भ माहात्म्य, निषिक परित्याग, अपमृत्यु किया उक्ति, बनुष्य गणका कम्मे विपाक, इत्याइत्य विचार, विष्णुध्यान, स्वर्गगति सम्बन्धमें विहिताख्यान, स्वर्गसुखनिरूषण,भूछोक वर्णन, सप्तछोक वर्णन, ऊर्ध्वेलोक कथन, बलाण्डस्थिति कीर्तन, बलाण्डके बहु चारेत, बल जीव निरूपण, आत्यन्तिक छय कथन और फलस्तुति निरूपण, यह सम्पूर्ण कीत्तित हुआ यह गारुड नामक पुराण भुक्ति और मुक्ति देता है.</p>
+<p>मात्स्य और नारदीय पुराणके लक्षणानुसार इस गरुडको हम सर- छतासे ही मूछ पुराण कहकर यहण कर सकते हैं । प्रचलित गरुडपुराणके दूसरे अध्यायमें गरुडकी उत्पत्ति और गरुड पुराणकी नाम निरुक्ति और तीसरे अध्यायमें विष्णुकर्त्तुक रुद्रसमीपमें अण्डसे जगत् मृष्टि प्रसंगमें पुराणाख्यान पाठ करनेपर इस गरुडको आदि गरुडके लक्षण युक्त कहकर यहण करनेमें कोई आपत्ति नहीं रहती, नारद पुराणमें जो अनुकमणिका दीगई है, उसके पायः सम्पूर्ण विषय ही प्रचछित गरुड पुराणमें पाये जाते हैं, केवल श्लोक लेकरही गडबड है, आदि गरुडकी श्लोक संख्या १८००० है, किन्तु प्रचलित गरुड पुराणकेसंख्यास्थलमें प्रायः सात हजार श्लोक कम होते हैं, फिर भविष्य राजवंशाख्यानका पूर्वांश पाठ करनेपर ज्ञात होता है कि यह पुराण जन- मेजयके समयमें त्रथम संकृतिि हुआ था, १४४-४२ पश्चात् भविष्य राजवर्णन स्थलमें राजा शूइक पर्यन्त नाम होनेसे (१४।८) एवं विष्णु मत्स्य आदि समान अन्ध्रगुप्त आदि राजगण उन्नेखन होनेसे, प्रचलित गरुड हमको प्रचलित विष्णुमत्स्य आदि पुराणकी अपेक्षा अधिक प्राचीन बोध होता है। शुद्रकके समयमें हिन्दू बौद्ध लोग मिल गये थे, उनके समयके राचित मुच्छकृटिक नाटकोंग तत्कालीन बौद्ध और हिन्दू समाजकी अवस्था बहुत कुछ पाई जाती है, उस समय बौद्धोंका बहुत कुछ प्रभाव आर बुद्ध देवकी उपासना सर्वत्र प्रचलित थी, ( १ ) इस गरुड पुराणमें भी इसी कारण बुद्धदेव २१ वें अवतार गिने गये हैं (२) और बुद्धके पिता और वंशधरका नाम देखा जाता है ( ३ ) गरुड पुराणमें अनेक विषयका प्रसंग देखनेसे विलसन साहबने इसकी आधुनिक रचना समझी है किन्तु उसमें आधुनिकत्व प्रमाणित नहीं होता । जो जो विषय गरुड पुराणमें विवृत्त हुआ है,गरुडके अतिरिक्त अनेक प्राचीन ग्रन्थोंन उनका परिचय पाया जाता है । जो कुछ भी हो, आदि गरुडका सम्पूर्ण अंश न होनेपर भी और वर्त्तमान रूप धारणकाल्टेंग स्थान विशेषमें प्रक्षिप्त अंश संयोजित होनेपर भी गया- माहातम्य छोड यह प्रचलित गरूडपुराण यथायोग्य पाया जाता है. - त्रिवेणी स्तोत्र, पञ्च पर्व माहात्म्य, विष्णु धम्मौत्तर, वेंकटगिरि- माहातम्य, श्रीरंग माहात्म्य, सुन्दरपुर माहात्म्य आदि कई पोथी गरुड- पुराणके अन्तर्गत कहकर प्रचलित हैं, पर मूल्फें नहीं है. (१) गरुड पुराण १। ३२।<sup id="fnref:p411-1"><a class="footnote-ref" href="#fn:p411-1">6</a></sup></p>
+<p><em>Scan pages 401–411 of the <a href="https://archive.org/details/wg220">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p401-1">
+<p>पञ्चवऋपूजा, २२ शिवपूजाकथन, २३ प्रकारान्तरसे शिव- पूजा कथन, २४ गणपत्यादिकी पूजा, २५ पारुकापूजन, २६ करन्यासादि कथन, २७ विषहरण, २८ गोपालपूजाकथन, २९ श्रीधरादिष्रूजाका मंत्रकथन, ३० सविस्तार श्रीधरपूजाकथन, ३१प्रकारान्तरसे विष्णुषूजाकथन, ३२ पञ्चतत्वार्चन, ३३ सुदर्शन पूजादि,&#160;<a class="footnote-backref" href="#fnref:p401-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-2">
+<p>हयग्रीवपूजा, ३५ हयग्रीव पूजाविधि, ३६ गायत्री न्यासादि कथन,&#160;<a class="footnote-backref" href="#fnref:p401-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-3">
+<p>गायत्रीमाहात्म्य,३८ दुर्गादिपूजनविधि, ३९ प्रकारान्तरसे सूर्य्यपूजा कथन,४०महेश्वरपूजा,४१ नानाविद्याकथन, ४२ शिवपवित्रारोहण, ४३ विष्णुपवित्रारोहण, ४४ मूर्त्यमूर्तिध्यान, ४५ शालग्रामलक्षणकथन,४६ वास्तुनिर्णय, ४७ प्रासाद लक्षण, ४८ देवप्रतिष्ठा कथन, ४९ योगधम्मादि कथन, ५०आह्निक निर्णय, ५१ दानधम्म कथन, ५२-&#160;<a class="footnote-backref" href="#fnref:p401-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-4">
+<p>अष्टानिधि कथन, ५४ प्रियवत वंशवर्णनमें सप्रद्वापादि कथन, ५५&#160;<a class="footnote-backref" href="#fnref:p401-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p402-1">
+<p>हारेध्यान, ९२ प्रकारान्तरसे हरिका ध्यानवर्णन, ९३ याज्ञवल्क्य कथित धर्म्भादेशादिकथन, ९४ उपनयनकीर्त्तन,९५ गृहधर्म्भनिर्णय,९६ संकीर्णजाति, पञ्चमहायज्ञ, सन्ध्या और उपासनादिका कीर्त्तन, गृहधम्मे और वर्णधर्म्मादिका कथन, ९७ इव्यशुद्धिकथन, ९८ दानधर्म&#160;<a class="footnote-backref" href="#fnref:p402-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-1">
+<p>(२) 'शुद्धोदनो राहुलश्च सेनजित् शुद्धकस्तथा।" १४५। ८ ( ३ ) गयामाहात्म्यका अंश इतना प्राचीन ज्ञात नहीं होता । यह, अंश बौद्ध प्रभाव खर्व होनेपर सम्भवतः ख़ृष्टीय ८ म शताब्दीमें राचित हुआ है।&#160;<a class="footnote-backref" href="#fnref:p411-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-24.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 19. मत्स्यपुराण १६">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+19. मत्स्यपुराण १६
+</div>
+</div>
+</a>
+<a href="chapter-26.html" class="md-footer__link md-footer__link--next" aria-label="Next: 21. ब्रह्माण्डपुराण १८">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+21. ब्रह्माण्डपुराण १८
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

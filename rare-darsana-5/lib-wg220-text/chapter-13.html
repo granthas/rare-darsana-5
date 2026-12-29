@@ -1,0 +1,687 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg220-text/chapter-13.html">
+<link rel="prev" href="chapter-12.html">
+<link rel="next" href="chapter-14.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. देवीभागवतपुराण ६ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. देवीभागवतपुराण ६
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1936 -Ashtadash Puran Darpan (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराण दर्पण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराणदर्पणकी विषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराणदर्पण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ब्रह्मपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. वायुपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. नारदीयपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. पद्मपुराण २
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. विष्णुपुराण ३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. शैव वा वायुपुराण ४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भागवतपुराण ५
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. देवीभागवतपुराण ६
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-13.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. देवीभागवतपुराण ६
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 देवीभागवतपुराण ६
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. नारदपुराण ६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. मार्कण्डेयपुराण ७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. आग्नेयपुराण ८
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भविष्यपुराण ९
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ब्रह्मवैवर्त्तपुराण १०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. शिवपुराण ११
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. वराहपुराण १२
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. स्कन्दपुराण १३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. वामनपुराण १४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. कूर्मपुराण १५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. मत्स्यपुराण १६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. गरुडपुराण १७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ब्रह्माण्डपुराण १८
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 देवीभागवतपुराण ६
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8">Chapter 8: देवीभागवतपुराण ६<a class="headerlink" href="#chapter-8" title="Permanent link">&para;</a></h1>
+<h2 id="81">8.1 देवीभागवतपुराण ६<a class="headerlink" href="#81" title="Permanent link">&para;</a></h2>
+<p>कथन, जिस २ द्वापरमें जिस २ व्यासको उत्पत्ति हुई उसका विषय, भागवत माहात्म्य कथन, सूत समीपमें शुकदेव जन्म विषयक प्रश्न, व्यासेदेवकी अपुत्र निबन्धन चिन्ता, व्यास ममीपमें नारदका आगमन, पुत्रके लिये नारदके निकट व्यासका प्रश्न, हारेको ध्यानस्थ देखकर त्रह्नाका संशय, विष्णुकी शक्तिही सबका कारण है इस विषयका वर्णन, देवी माहात्म्य वर्णन, ५-८ ऋषियोंका हयग्रीवविषयक प्रश्न, देवगणोंका निद्रागत विष्णु समीपमें गमन, ब्रह्मादि देवगण कर्तृक भगवानकी निद्रा भंगमें मंत्रणा, वम्री नाम कीटकी उत्पत्ति, विष्णुके छिन्नमस्तकका अन्त- र्द्धान, दुःखित देव और देवगण कर्तृक जगदम्बिकाकी स्तुति, देवगणोंके प्रति आकाशवाणी, विष्णुके मस्तक छेदनका कारण, दैत्य हयत्रीवकी तपस्यादि, हययीव दैत्यका मस्तक छेदन और विष्णुका यीवादेशमें संयोजन, ऋषियोंका मधुकैटभयुद्ध विषयक प्रश्न, मधुकैटभकी उत्पत्ति, दोनों दैत्योंको अपनी उत्पत्तिका कारण अनुसंधान, दोनों दैत्योंका वाग् बीजकी उपासना करना, दोनों दैत्योंको विष्णु नाभिसे उत्पन्नहुए ब्रह्माका दर्शन, दोनों दैत्योंका युद्धके छिये ब्रह्माके निकट प्रार्थना करना, बलकर्तुक विष्णुका स्तव, विष्णुकी निदामंग न होनेसे बलकर्तृक भगवतीका स्तव, विष्णुकी शरीरसे योगानिदाका निःसरण और पार्श्वमें अवस्थान, सत समीपमें ऋषियोंका शक्तिविषयक प्रश्न, शक्तिका प्राधान्यवर्णन, ९ विष्णुकी निद्राभंग, विष्णुके साथ मधुकैटभका युद्धो- योग, विष्णुकर्त्तन महामायाका स्तव, मधुकैटभवध, १० ऋषियोंका शुकदेबोत्पत्ति विषयक प्रश्न, व्यासदेवका भगवतीकी आराधनामें गमन, व्यासको घृताची अप्सराका दर्शन, ११ बृहस्पातिकी स्त्री ताराके साथ<sup id="fnref:p168-1"><a class="footnote-ref" href="#fn:p168-1">1</a></sup> राजाका वनगमन, सुगुन्नराजाका स्नीत्वलाभ, सुगुन्नराजाको इलानाम प्राप्ति, इलाके साथ बुधका मिलन, पुरूरवाकी उत्पत्ति, इलाकर्तृक भगव- तीका स्तव, सुयुम्नकी मुक्ति, १३ पुरूरवा समीपमें उर्वशीका नियम, पुरुरवाको उर्वशी दर्शन, ३४ घृताचीका शुकीरूप धारण, शुकोत्पात्त, शुकके गृहस्थाश्रम अवलम्बन करनेमें व्यासका अनरोध, शुकदेवकी विवाहमें अस्वीकारता, १५ शुकदेवका वैराग्य, व्यासके प्रति शुकदेवकी. उक्ति, शुकदेवको भागवत पढनेके छिपे व्यासका अनुरोध, वटपत्रशायी भगवान्का श्लोकाई अवण, विष्णु समीपमें भगवती प्रादुर्भाव, १६ विष्णुको ।विस्मित देखकर भगवतीकी उक्ति, विष्णु कर्तृक श्लोकाई विषयमें प्रश्न, श्लोकार्द्धका माहात्म्य वर्णन, ब्रह्माके निकट भगवती कर्तृक माहातम्य कीर्तन भागवतका छक्षण शुकदेवको चिंतित देखकर जीवन मुक्त जनकके निकट गमनार्थ व्यासका उपदेश, शुककी मिथिला गमनेच्छा, १७ शुकदेवका मिथिछा गमन, शुकके साथ द्वारपालका कथोप- कथन, शुकदेवका जनकगृहमें विश्राम, १८ शुकका आना सुनकर राजा जनकका सत्कार करनेके छिये उनके पास आना, शुकका आग- मन कारण वर्णन, शुकके प्रति जनकका उपदेश, जनकके साथ शुकका विचार, १९ शुकदेवका सन्देह निराकरण, शुकदेवका विवाह, शुककी तपस्या और अन्तर्द्धान व्यासदेवका “ पुत्र पुत्र” कहकर पुकार- नेमें पर्वतादिका प्रत्युत्तर दान, व्यास समीपमें महादेवागमन, व्यास द्वार। शुककी छाया दर्शन, २० पुत्र विरहातुर व्यासदेवका स्वजन्म स्थान द्वीपमें आगमन और दाशराजके साथ मिलन, सरस्वती तटपर व्यासका वास, शन्तनु राजाकी मृत्यु वर्णन, चित्राङ्गदको राज्य प्राप्ति, चित्राङ्गदके साथ गन्धर्व चित्राङ्गदका युद्ध, चित्राङ्गदकी मृत्यु और विचित्रवीर्यको राज्य प्राप्ति, स्वयम्बरमें भाष्मद्वारा परित्यक्त काशी- राजकी ज्येष्ठ कन्याका शाल्व समीपमें, गमन भीष्म और शाल्वकर्तृक निराछत काशीराजकन्याका तपस्यार्थं वनगमन, विचित्र वीर्घ्यकी मृत्यु, धृतराष्ट्र प्रभृतिकी उत्पत्ति.</p>
+<p>द्वितीय स्कन्धमें-१ ऋषियोंका सत्यवती विषयक प्रश्न, उपारेचर नूपति वृत्तांत, मत्स्यराज और मत्स्यगंधाकी उत्पत्ति, २ पराशरमुनिका आगमन, कामार्च पराशरके प्रति मत्स्यगंधाकी उक्ति, मत्स्यगंधाके योज- नगंधा नामप्राप्ति, व्यासदेवकी उत्पत्ति, ३ महामिष नृपतिका ब्रह्मसदनमें गमन, महामिष और गंगाके प्रति ब्रह्माका अभिशाप, अष्टवसुका वसिष्ठाश्रममें गमन, यौनामक वसु कर्त्तृक वसिष्ठका गोहरण, वसुग- णोंके प्रति वसिष्ठका शाप, गंगा और वसुगणोंका मिलन, शन्तनु- राजाकी उत्पत्ति, ४ शन्तनुराज कर्च्चक रूप धारिणी गंगाका विवाह, सप्तवसुओंकी क्रमशः गंगागर्भसे उत्पत्ति, और तत्कर्तृक जलमें निक्षेप, भीष्मकी उत्पत्ति, भीष्मको यहण करके गंगाका अन्त- र्द्धान, शन्तनु राजाको गंगासमीपसे फिर भीष्म प्राप्ति, ७ शन्तनुरा- जाको सत्यवती दर्शन, दास निकटमें सत्यवती प्रार्थना, दासवाक्यमें शन्तनुकी चिन्ता और गृहमें प्रत्यागमन, शन्तनुके प्रति भीष्मकी डाक्त, भीष्मका दासग्रहमें गमन, भीष्मकी प्रतिज्ञा और सत्यवती आनयन ६ कर्णोत्पत्ति विवरण, दुर्वांसा ऋषिका कुन्तिभोजगृहमें आगमन, कुन्तीको दुर्वासाका मंत्रदान, कुंतीकर्त्तृक स्पर्यका आह्वान, कर्णकी उत्पत्ति, मंजूषाद्वारा कर्णका गंगाजलमें पारित्याग, पाण्डुके साथ कुंतीका विवाह, पाण्डुके प्रति मृगरूपी मुनिका शाप, युधिष्ठिर आदिकी उत्पत्ति, पांडुकी मृत्यु, पुत्रोंके साथ कुंतीका हस्तिनापुर गमन ७। ८ परीक्षितकी उत्पत्ति, धृतराष्ट्रका वन गमन, विदुरकी मृत्यु, देवीके प्रसादसे युधि- ष्ठिर आदिका मृत दुर्योधनादिका दर्शन, धृतराष्ट्रकी मृत्यु, यादन गणों और रामकृष्णकी मृत्यु, अर्जुनका द्वारका गमन और दस्युद्वारा छष्णपरनी हरण, परीक्षितको राज्यप्राप्ति, परीक्षितका शमीकमुनिके गटेमें सर्प डालना, परीक्षितके प्रति ब्रह्मशाप रुरुवृत्तान्त वर्णन, ९ रुरुका विवाहोंचोंग, रुरुपत्नीका सर्प दंशनसे मृत्यु, रुरुद्वारा पत्नीको जीवनदानका उद्योग, रुरुपत्नीका जीवनलाभ, परीक्षितका तक्षक भय निवारणकी चेष्टा करना, १०। ११ तक्षकका आगमन और मार्गमें कश्यप बालणका दर्शन, तक्षकका न्ययोध वृक्ष दर्शन, कश्यपकर्त्तृक वृक्षको जीवन दान, कश्यपका गृहमें प्रत्यागमन, परीक्षितको मंत्रादि दारा वेष्टित देखकर तक्षककी चिन्ता, अनुचरसपोंका बाह्मण वेषमें परीक्षितके निकट गमन, बाह्रणरूपधारी सर्पके निकटसे राजाका फल बहण करना, राजाकी तक्षक दर्शनसे मृत्यु, जनमेजयके राज्यप्राप्ति, जनमे- जयका विवाह, उत्तङ्गमुनिका हस्तिनापुरमें आगमन, उत्तंगमुनिके साथजनमजयका कथोपकथन, रुरुकी सपेहननमें प्रतिज्ञा, डुण्डुभ सप्केसाथ रुरुका कथोपकथन, सपयज्ञारंभ, आस्तीक कर्त्तृक सपयज्ञ निवाररण, १२ जरत्कारु मुनिद्वारा गर्त्तमें छम्बमान पितृगणोंका दर्शन, आदित्य अश्व दर्शनमें विनता और कडुका कथोपकथन, सर्पगणोंके प्रति 'कडुका शाप गरुड़का इन्द्रलोकसे अमृत आहरण, वासुकि आदि सपौंका ब्रह्माके समीपमें गमन, जरत्कारु मुनिका दारपारेंग्रह, अस्तीककी उत्पत्ति, जनमेजयके प्रति भागवत अवणमें व्यासका आदेश.</p>
+<p>३ य स्कन्धमें-१ ब्रह्मा, विष्णु और महेश्वर आदिके कथनसे ब्यासके निकट जनमेजयका प्रश्न, २ ब्रह्मांके निकट नारदका आराध्य निर्णय प्रश्न, ब्रह्माका स्वकारण अन्वेषणार्थ पुद्रसे नचि आगमन, ब्रह्माको शेषशायि जनार्दन दर्शन, ब्रह्मा और विष्णु- समीपमें रुद्रका आगमन, ब्रह्मा विष्णु और रुद्रके प्रति देवीकी उक्ति, देवीके दिये हुए विमानमें ब्रह्मादिका आरोहण, ३ विमानमेंचड़कर ब्रह्मादिका अनेक प्रकारकी वस्तुओंका दर्शन, अन्य ब्रह्मा,द्वीन, अन्य शिवदर्शन, अन्य विष्णुदर्शन, ब्रह्मादिको देवीदर्शन, ४ भगवता समीपमें गमनोचत ब्रह्मादिको स्नीत्वकी प्राप्ति, देवीके चरणकम- लोंमें विश्व ब्रह्माण्ड दर्शन, विष्णु दारा भगवनीकी स्तुति, ५ शिवकृत भगवतीस्तव, ब्रह्माकर्तृक भगवती स्तव, ६ ब्रह्मादिके प्रति भगवतीका उपदेश, ब्रह्माको महासरस्वती प्रदान, महादेवको महाकाली प्रदान, बह्नाको पुनर्वार पुरुषत्व प्राप्ति, ७ निर्गुणत्व कथन, गुण प्रभेद बारा तत्त्वस्वरूप वर्णन, ८ गुणसमूहका रूप संस्थान वर्णन, ९ गुणनिकरका छक्षण, जनमेजयके निकट व्यासदारा आराध्य निर्णय, १० मुनि समाजमें आराध्य निर्णयमें संदिहान जमदावका प्रश्न, लोम- शदारा पूर्व प्रश्नकी मीमांसा, सत्यवत ऋषिका उपाख्यान, विष देवदत्तका पुत्रकी इच्छासे यज्ञारंभ, देवदत्त प्रति गोभिलका शाप, देवदत्तके पुत्रो- त्पति, उतथ्यका वैराग्यलाभसे वनगमन, ११ उतथ्यको सत्यवन नाम- प्राप्ति, सत्यवतका सरस्वती बीजको उच्चारण करना, बीज माहात्म्यसे सर्वज्ञत्व शाप्ति, देवीमाहातम्य, १२। १३ अन्वायज्ञ विधि वर्णन, जनमे- जयके प्रति अन्वायज्ञ करनेमें वेद व्यासका उपदेश, विष्णु प्रति देव- वाणी, १४ ध्रवसंधिराज्यका वृत्तान्त, ध्रवसंधिकी मृत्यु, राजपुत्र सुदर्शनको राज्यप्रदानकी मंत्रणा, युधाजितका आगमन, १५ युधाजित और वीरसेनका युद्ध, वीरसेनकी मृत्यु, सुदर्शनको टेकर टीटावतीका प्रस्थान, सुदर्शनका भरदाज आश्रममें वास, १६ सुदर्शन विनाशकी इच्छासे युधाजितका भरदाजके आश्रममें जाना, जयद्रथका द्रौपदी हरण वृत्तान्त, १७ विश्वामित्रकथा, युधाजितका अपने नगरमें लौटना, सुद- र्शनको कामराजबीज प्राप्ति, काशीराजकन्या शाशिकऌाका सुदर्शनके प्रति अनुराग, १८ शशिकछाका स्वयंवरोधोग १९ सुदर्शनके प्रति शशिकलाका गाढानुराग वर्णन सुदर्शन और अन्योन्य राजाओंका काशीमें आगमन, २० सुदर्शन और नृपगणोंका कथोपकथन, शाशक- कलाकी स्वयम्वरसभामें आनेमें अनिच्छा, २१ काशीपतिके मुखसे उस कन्याकी अन्य नृपतिको वरण करनेकी अनिच्छा सुनकर युधा।जितकां तिरस्कार, युद्धकी आशंकासे काशीपतिकी कन्याके प्रति उक्ति, २२ सदशनका विवाह, काशीपतिका राजाओंको विदा करना, २३ काशीसे सुदर्शनकी विदामें युद्धकी इच्छासे दूसरे राजालोंगोंका आना, सुदर्शनके साथ राजगणोंका युद्ध और देवीका आविर्भाव, युधाजितकी मृत्यु, काशी- पतिकर्तृक देवीका स्तव, २४ दुर्गाका काशीमें वास, सुदर्शनका अयोध्यामें आगमन, २५ सुद्शनका अयोध्यामें देवीस्थापन, २६ नवरात्र वत विधि, कुमारी विधि वर्णन, वर्जनीय कुमारी वर्णन, सुशीलवणिकका उपाख्यान, २८ रामलक्ष्मण भरत और शत्रुच्नकी उत्पत्ति, रामका दण्डका. रण्यमें गमन, मायामृग वध, भिक्षुकवेषमें राणका आगमन, सीतासमीपमें रावणका परिचय दान, २९ सीताहरण, रामका जानकी अन्वेषणमें उद्योग, जटायुद्शेन, सुग्रीवके साथ रामचन्द्रकी मित्रता, शोकान्वितरामके प्रति लक्ष्मणकी उक्ति, ३० राम और लक्ष्मण समीपमें नारदका आगमन, नवरात्रवत करनेका उपदेश, रामचन्द्रका वत विधान, रामके प्रति भग- वतीका वाक्य, रावण वध.</p>
+<p>४ र्थ स्कन्धमें-१ वेदव्यास समीपमें जनमेजय कतृक रूष्णावतारादि विषयका प्रश्न, २ कर्म्भ फलका प्राधान्य निर्णय, ३ कश्यपदारा वरु- णका धेनु हरण , कश्यप प्रति वरुणका अभिशाप, कश्यपके प्रति ब्रह्माका शाप, पुत्रानेमित्त दितिका वत करण अदितको दितिका शाप, दितिको सेवार्थ तत्समीपमें इन्द्रका गमन, इन्द्रदारा दितिका गर्भच्छेदन, ४ । ५ कश्यपका चौर वृत्तान्त सुनकर जनमेजयको संशय, मायाका प्राधान्य कीर्तन नर, नारायण वृत्तान्त, दोनें। ऋषियोंका तप देखकर इन्द्रकी चिन्ता, तप भंग करनेके लिये इन्द्रका अप्सरा गणको भेजना, ६ नर नारायणके आश्रममें सहसा वसन्तऋतुका आविर्भाव, अकालमें वसन्त देखकर नारायणकी चिन्ता, ऋषियोंके सम्मुख अप्सराओंका आगमन, उर्वेशीउत्पात्ति, ७ समस्त ब्रह्माण्डकी अहंकार आवृत्तता वर्णन, ८ प्रह्लादको राज्यलाभ, प्रह्लादसमीपमें यवनकी तीर्थविषयक उक्ति, प्रह्लादका नैंमिषारण्यमें आगमन, ९ प्रह्लादको नरनारायण दर्शन, प्रह्लादके साथ नर- नारायण ऋषिका युद्ध, प्रह्लाद समीपमें विष्णुका आगमन, प्रह्लादके प्रति विष्णु- की उक्ति, १० प्रहादका इन्द्रके साथ युद्ध और पराजय तथा तपस्यामें जाना, पराजित दैत्यगणोंका शुक्रसमीपमें गमन, १ १शुक्राचार्य्यका पुत्रप्रा- प्तिके लिये महादेव समीपमें गमन, शुक्रकी तपस्या, देवपीडित दैत्योंका शुक्रज- ननीके समीपमें गमन,शुक्रजननीके साथ देवगणोंका युद्ध, शुक्रजननीवध, १२विष्णुके पति भृगुका शाप, शुक्रमाताको जीवन लाभ,इन्द्र द्वारा शुक्र- समीपमें स्वकन्या जयन्तीका प्रेरण,जयन्ती द्वारा शुक्रकी परिचय्यी,शुक्रा- चार्यको वरलाभ, शुक्रका जयन्तीको पत्नीत्वमें वरण, दैत्योंके समीपमें शुक्ररूपमें बृहस्पतिका आगमन, १३ बृहस्पतिका शुक्ररूपमें देत्योंको ठगना,शुक्राचार्य्यका दैत्योंके निकट गमन और स्वरूपधारी बृहस्पतिदर्शन, १४ दैत्योंके प्रति शुक्राचार्य्यकी उक्ति, दैत्यगण द्वारा शुक्राचार्य्यका प्रत्या- ख्यान, दैत्योंके प्रति शुकाचार्य्यका शाप, प्रह्लाद आदि दैत्योंका शुकसमी- पमें गमन,शुक्राचार्यका पुनर्वार दैत्यपक्ष अवलम्बन करना, १ ५देव दानव युद्ध,देवगणोंकी पराजय, और इन्द्रद्वारा भगवतीका स्तुतिपाठ, भगवतीका आविर्भाव, प्रह्लाद द्वारा भगवतीका स्तव, दैत्यगणोंका पाताल प्रवेश, १६ विष्णुके नानावतार कथन, १७ अप्सरागणोंके प्रति नारायणकी उक्ति, उर्वशीको छेकर अप्सराओंका स्वर्ग गमन,ऋष्णावतार विषयमें जनमेजयका प्रश्न, १८भाराक्रान्त पृथिवीका स्वर्गलोकमें गमन, देवगणोंके साथ ब्रह्माका विष्णुंसदनमें गमन, विष्णुका निज पराधीनत्व कथन, १९ विष्णुआदि देवगणोंका भगवतीकी स्तुति करना, देवगणोंके प्रति भगवतीकी उक्ति, २० देवी माहात्म्य, बसुदेवंके साथ देवकीका विवाह और कंसप्रति देव- वाणी, कॅंसका देवकी हननमें उद्योग, कंसके प्रति वसुदेवकी उक्ति, कंसके हाथसे देवकीकी मुक्ति, २५ देवकीके पुत्रोत्पत्ति, कंसको पुत्र देनेके लिये वसुदेव और देवकीका कथोपकथन, वसुदवका कंसको पुत्रदान, कंससमीपमें नारदका आगमन, कंसद्वारा वसुदेवके सब पुत्रोंकी हत्या, २२ षट्गर्भ वृत्तान्त,मरीचि पुत्रगणोंके प्रति बाह्मणका शाप और उनका दैत्ययोनिमें जन्मग्रहण,हिरण्यकशिपुको पुत्रगणोंकी ब्रह्माके निकटसे वरप्राप्ति,पुत्रगणोके प्रति हिरण्यकशिपुका शाप, छःगभौंकी देवकीके गर्भसे उत्पात्ते,देवगणोंका अंशावतारकथन, असुरगणोंका अंशावतार कथन,२३ देवकीके आठवें गर्भका आविर्भाव,देवकीकी कारागारमें रक्षा, श्रीछष्णका प्रादुर्भाव, वसुद्वका गोकुलमें ले जाकर अपने पुत्रकी रक्षा, गोकुलसे यशोदाकन्याका आनयन, कंसदारा कन्या विनाशका उद्योग और कंसके प्रति भगवतीकी उक्ति,पूतना धेनुक आदि दैत्योंका गोकुलमें गमन,२४छष्णका पूतनादि वध, ऋष्ण बलरामका मथुरामें आगमन और कंसवध,रूष्णआ- दिका द्वारवती गमन, रुक्मिणी हरण प्रयुम्नहरण और रुष्णकर्तृक भगव- तीकी स्तुति, २ ५ छण्णका शोक मोहादि देखकर जनमेजयका प्रश्न,व्यासका उत्तर प्रदान, रूष्णकी शिवाराधना, रूष्णके प्रति महादेवका वरदान, रूष्णके प्रति देवीकी उक्ति, महामाया भगवतीका सर्वेश्वर रत्न संस्थापन.</p>
+<p>५ म स्कन्धर्मे-१ सूतसमीपमें शौनकादि ऋषियोंका कृष्णविषयक प्रश्न, व्याससमीपमें जनमेजयका शिवोपासनाविषयकप्रश्न, विष्णुकी अपेक्षा रुद्रका प्राधान्य वर्णन, ब्रह्मादि स्तम्ब पय्येन्त समस्त पदार्थोंका माया- धीनत्व वर्णन, २ व्याससमीपमें जनमेजयकी देवी माहात्म्य अवणेच्छा, महिषासुरकी वपश्चय्या, महिषासुरको वरप्राप्ति, रम्भ और करम्भकी तपस्या और करम्भ वध, रंभको महिष छाभ,रंभासुरकी मृत्यु,महिषासुर और रक्तबीजकी उत्पत्ति, ३महिषासुरका इन्द्रसमीपमें दूत प्रेरण, इन्द्रका दूतसमीपमें महिषासुरकी निन्दाकरना, महिषासुरके निकट दूतका प्रत्याग- मन, दूतवाक्य श्रवणसे महिषासुरका युद्धोधोग, ४ देवगणोंके साथ इन्द्रकी मंत्रणा ( सलाह ) इन्द्रको बुहस्पातिका उपदेश करना, ५ ब्रह्माके निकट इन्द्रका गमन, इन्द्रके साथ ब्रह्माका कैलास और वैकुण्ठमें जाना, दानवोंके साथ देवगणोंका युद्ध, विडालाख्यका युद्ध, ताम्रासरका युद्ध, ६ दिक्पालोंके साथ महिषासुरका युद्ध, ७ देव और दानव सेनाका तुमुल युद्ध, महिषासुरका विभिन्नरूप लेकर तुमुलयुद्ध, देवगणोंका रणभंग, महिषासुरका इंद्रपदयहण, देवगणोंका ब्रह्माकीस्तुति करना, देवगणोंका ब्रह्मा और शंकरके साथ वैकुंठगमन, ८ विज- यका विष्णुके निकट देवगणोंके आनेका समाचार कहना, विष्णुके साथ देवगणोंका महिषासुरवधकी मंत्रणा करना, त्रत्येक देवके शरीरसे तेजकी उत्पत्ति, उस तेजसे भगवतीकी उत्पत्ति, किस देवतासे भगवतीके किस अंगकी उत्पत्ति हुई उस विषयका वर्णन, ९ देवगणोंके प्रति भगव- तीका ऊंचे स्वरसे हॅंसना, शब्दानुकरणके निभित्त महिषासुरका दूतप्रेरण, महिषासुरके निकट दूतका समस्तवृत्तान्त कथन, देवींके निकट महिषा- सुरका दूत प्रेरण, १० द्वगणोंको राज्य सौंपकर महिषासुरके पाताल जानेके निमित्त दूतके निकट भगवतीका कथन, ११ मंत्रियोंके साथ महिषासुरकी मंत्रणा, ताम्रासुरका युद्धमें गमन, १२ ताम्रके निकट देवीकी उक्ति, महिषासुरकी फिर मंत्रियोंके साथ मंत्रणा, बिडाला- ख्यकी उक्ति, दुर्मुखकी उक्ति, बाष्कलकी युक्ति, दुर्द्वरकी उक्ति, १३ बाष्कल और दुर्मुखका युद्देंग गमन, बाष्कलका युद्ध, बाष्कलकी मृत्यु, दुर्मुखका युद्ध, दुर्मुखकी मृत्यु, १४ चिक्षुराख्य और ताम्रका युद्धमें गमन, चिक्षुरारूप और ताम्रका युद्ध, चिक्षुरारूय और ताम्रकी मृत्यु, १५ असिलोमा और बिडालाल्यका युद्धमें गमन, असिलोमा और बिडाला- ल्यकी मंत्रणा, बिडालाख्यका युद्ध और मरण, असिलोमाका मुद्ध, असिलोमाकी मृत्यु, दानवसेनाका रणभंग, १६ महिषासुरका मनुष्य- रूप धारण करके युद्धमें जाना, देवीके प्रति महिषासुरकी उक्ति, १७ देवीके निकट महिषासुरका मन्दाेदरी उपाख्यान कथन, मन्दाेद्रीका विवाहोयोग, मन्दोदरीकी विवाहमें इच्छा, वीरसेनराजाको मन्दोदरी दर्शन, वीरसेनकी विवाहेच्छा और मन्दोदरी द्वारा उसका प्रत्याख्यान, १८ मन्दोदरीकी बहन इन्दुमतीका स्वयंवर, उक्तस्वयम्वरमें मन्दोद्रीका विवाह, मन्दोदरीका अनुताप, महिषासुरके प्रति देवीका तिरस्कार, महिषासुरका अनेकरूप धारण करके देवीके साथ युद्ध, देवीदारा महिषासुरका वध, १९ देवगण दारा भगवतीकी स्तुति, देवगणोंके प्रति भगवतीकी उक्ति, २० जनमेजयद्वारा देवीछीछाका माहात्म्य कीर्त्तन, अयोध्याके स्वाभी शत्रुव्वको महिषराज्य प्राप्ति, महिषासुर वधके निमित्त जगन्मंगल वर्णन, २१ शुम्म निशुंम कथारंम और शुम्म निशुंमकी तपस्या, शुंभ और निशुंभको वरप्राप्ति, शुम्भका स्वर्गविजय, २२ बृहस्पतिके साथ देवगणोंकी मंत्रणा, देवगणोंके निकट बृहस्पतिका, भगवतीके आराधनाका उपदेश, देवगणद्वारा भगवतीकी स्तुति, देवगणके निकट भगवतीका आविर्भाव, २३ कौशिकी और काळिका उत्पत्ति,चण्ड और मुण्डका अंबिका दर्शनके अनंतर शुम्भके निकट जाकर देवीको घरमें लानेका उपदेश देना, आम्बिकाके निकट सुमीवकी उक्ति, सुमीवके प्रति देवीकी उक्ति, २४ सुमीवके निकट देवीकी प्रतिज्ञा कथन- दूतका वचन सुनकर शुंभ और निशुंभका परामर्श, धूम्रलोचनका युद्धम गमन, २५ धूम्रलोचनके प्रति देवीकी उक्ति धूम्रलोचनका युद्ध, धूम्रलो- चनका वध सुनकर शुंभ और निशुम्भका परामर्श, २६ चण्ड और मुंडका युद्धमें गमन और देवींके प्रति उक्ति, चण्ड और मुंडके प्रति देवींका तिरस्कार,चण्ड और मुण्डका देवीके संग युद्ध, कालीकी उत्पत्ति, चण्ड- मुण्डवध, देवीका चामुण्डा नामकरण, २७ शुम्भके निकट रणभंग, सेनाकी उंकि, भन्नसेनाके मति शुंभका तिरस्कार, रक्तवजिका युद्धमें गमन, देवीके प्रति रक्तवीजकी उक्ति, २८ शुम्भसेनाका उद्योग देखकर ब्रह्माणी आदि देवशक्तियोंका आगमन, शिवदूतीका विवरण, दानवोंके समीपमें शिवका दौत्यकार्य्य, देवशक्तियोका युद्ध, २९ रक्तबीजका युद्धमें आगमन, बहुतेसे रक्तबीजोंकी उत्पत्ति और देवगणोंका त्रास, देवगणोंको डराहुआ देखकर कालीके प्रति अम्बिकाकी उक्ति, रक्तबीजवध, भयातुर दानवोंके पति शुम्भकी उक्ति, निशुम्भका समरगमनोद्योग, ३० निशुम्भ और शुम्भका युद्धमें आगमन, निशुम्भके साथ देवीका चोरयुद्ध, निशुमकी मृत्यु, शुम्भके निकट रणभंगसेनाकी उक्ति, ३१ भग्नसेनाके प्रति शुम्भका तिरस्कार, शुंभका युद्धमें आगमन, देवीके साथ शुंभका युद्ध, शुंभवध, ३२ व्याससमीपमें जनमेजयका भगवती माहातम्य विषयक प्रश्न, सुरथ और समाधिका वृत्तान्तारम्भ, सुरथराजाका वनगमन और सुमेधऋषिके आश्रममें स्थिति, सुरथराजाके साथ समाधि वैश्यका मिछन, सुरथके साथ समाधिका कथोपकथन, ३३ ऋषिके निकट सुरथका महामाया विषयक प्रश्न, सुरथ और समाधिके निकट महामाया माहात्म्य कथन, ब्रह्मा और विष्णुका वाक्ययुद्ध, ब्रह्मा और विष्णुको छिंग मूर्तिदर्शन, छिङ्गका आदि अन्त जाननेके निमित्त विष्णुका पातालमें और ब्रह्माका आकाशमें जाना, ब्रह्माका केतकीकी दल्जबहण और विष्णुके निकट मिथ्या कथन, केत- कीका मिथ्या साक्षी देना, केतकीको महादेवका शाप देना, ३४ भगवतीकी पूजा विधि, नवरात्रविधिकथन, सुरथ और समाधिके प्रति देवीकी आराधना विषयक उपदेश, ३ ५ सुरथ और समाधिका देवीकी उपासना करना, देवीका प्रत्यक्ष आगमन, सुरथ और समाधिको वर प्राप्ति.</p>
+<p>६ ष स्कन्ध-१ ऋषियोंके निकट सूतका वृत्रासुरवृत्तान्त</p>
+<p>कथन विश्वरूपकी उत्पत्ति, विश्वरूपकी तपस्या, २ विश्वरूपका वध करनेके निमित्त इन्द्रका गमन, विश्वरूपकी मृत्यु, विश्वरूपके छेदनार्थ इन्द्र और त्वष्टाका कथोपकथन, वृत्रासुरकी उत्पत्ति, ३ इन्द्रको जीतनेके निमित्त वृत्रासुरका स्वर्गमें गमन, बृहस्पतिके साथ इन्द्रकी मंत्रणा, इन्द्रका युद्धमें गमन, देवगणोंकां भागना, वृत्रासुरका तपस्या करनेको जाना, ४ वृत्रासुरके प्रति ब्रह्माका वरदान, वृत्रासुरके साथ देवगणोंका पुनर्वार युद्ध, जम्भिकाकी उत्पत्ति, देवगणोंका पलायन और वृत्रासुरका स्वर्गराज्यलाभ, वृत्रासुरके वधके निमित्त सब देवगणोंका वैकुण्ठमें गमन, 'परेवगणोंके प्रति विष्णुकी उक्ति, देवीकी आराधनाके निमित्त विष्णुका उपदेश, देवगणद्वारा भगवतीकी स्टुति, देवगणोंको देवीका वरदान देना,६ इन्द्रके साथ वृत्रकी बन्धुता स्थापनार्थ ऋषियोंका गमन, इन्द्रके साथ वृत्रका कपट बंधुत्व स्थापन, समुद्र समीपमें इंद्रद्वारा वृत्रासुरका वध, ७ इंद्रके प्रति त्वष्टाका शापदान, देवगण द्वारा इंद्रकी निंदा, इंद्रका घर छोड़- कर मानससरोवरमें जाना, नहुषको इंद्रत्व प्राप्ति, ८ नहुषको इंद्राणीके प्राप्त करनेकी इच्छा, नहुषके साथ शचीका नियम करण, शचीकी भगवती पूजा, शचीक प्रति भगवतीका वरदान, ९ इन्द्रके साथ शचीका मिलन, नहुषका सप्तर्षियानमें आरोहण, नहुषके प्रति अगस्त्यमुनिका शाप, इन्द्रको पुनः स्वर्गराज्य प्राप्ति, १० कम्म्फिलाफलकथन, ११ कलियुगका माहात्म्य कीर्तन, १२ तीर्थनामकथन, जनमेजयका आडीव- क्युद्धका कारण पूँछना, संक्षेपसे हरिश्वन्द्रका उपाख्यान, वरुणके प्रति हरिश्वन्द्रको छलना, हारिश्वन्द्रके पति वरुणका अभिशाप, १३ हरिश्वन्द्रके प्रति वशिष्ठको कृतपुत्रद्वारा यज्ञकरणका उपदेश, यज्ञपशुके निभित्त शुनःशेषको लाना. शुनःशेषके रोनेमें विश्वामित्रकी करुणा, वशिष्ठ और विश्वामित्रका परस्पर शाप प्रदान, आडीवकका युद्ध, वाशिष्ठ और विश्वामि॰ त्रकी शापमुक्ति, १४ वशिष्ठका मैत्रावरुणी नामक हेतुकथन, निमिके यज्ञ करनेकी इच्छा, निमिके प्रति वसिष्ठका शाप, वसिष्ठके प्रति निमिका शाप, अगस्त्य और वसिष्ठकी उत्पत्ति, ३५ सब प्राणियोंके नेत्रमें निमिका वांस, जनककी उत्पत्ति, कामकोधादिका दुर्जयत्व कथन, १६ हैहयगणद्वारा भृगुवंशीयगणके निकट धन प्रार्थना, हैहयगणद्वारा भृगु- वंशीय गणका विनाश, लोभ निन्दा कथन, १७ हैहयपात्नियोंकी गौरी- पूजा, और्वऋषिकी उत्पत्ति, हैहयगणोंकी शांति, लक्ष्मीका रेवंत दर्शन, लक्ष्मीके प्रति नारायणका शाप, १८ लक्ष्मीका वडवाह्वप धारण करके शंकरकी आराधना करना, लक्ष्मीद्वारा हारे और हरका ऐक्यभाव कथन, लक्ष्मीके प्रति शंकरका वरदान, हरदारा विष्णुसमीपमें चित्ररूपका प्रेरण, विष्णु समीपमें दूतकी उक्ति, विष्णुका अश्वरूप धारण करके लक्ष्मीके निकट जाना, हैहयकी उत्पात्त, लक्ष्मीका नवजातपुत्रको छोड- कर बैकुण्ठ गमन, १९।२० चम्पाख्या विद्याधरको शिशुप्राप्ति, विद्या- धरका शिशु लेकर इंद्रके निकट जाना,इन्द्रवाक्यसे विद्याधरद्वारा शिशुकी अपने स्थानमें रक्षा, तुर्वसुके निकट नारायणका गमन, तुर्वसुको पुत्र- लाभ, २१ हैहयको राज्यमें स्थापनानन्तर तुर्वसुका वन गमन, २२ कालकेतुद्वारा एकावलीका हरण, एकावलीका हैहयवरणकी इच्छा कथन, हैहयका कालकेतुके भवनमें जाना, २३ कालकेतुके साथ हैहयका युद्ध और कालकेतुकी मृत्यु, एकावलीके साथ हैहयका विवाह, २४ जनमे- जय द्वारा विष्णुकी अश्वयोनिका कारण पूंछना, नारदसमीपमें व्यासका संसार विषयक प्रश्न, व्यासके साथ सत्यवतीका कथोपकथन, २ ७काशि- राज सुताके पुत्रोत्पत्ति, नारदसमीपमें व्यासका मोहकारण पूंछना, २६ संसारमें सबही मोहके अधीन हैं,इस वृत्तांतका कहना, संजयके घर पर्वत नारदकी स्थिति, नारदके प्रति दमयंतीका अनुराग, पर्वत शापसे नार- दको वानर मुखप्राप्ति, नारदके साथ दमयंतीका विवाह, पर्वतके वरसे नारदको सुन्दर मुखकी प्राप्ति, महामायाका बलकथन,२७१२८ नारदका श्वेतद्वीपमें विष्णुके समीप गमन, विष्णु द्वारा नारदसमीपमें मायाका अजयत्व कथन, नारदको माया दर्शनकी इच्छा,नारदको स्नीरूप प्राप्ति, नारदको तालध्वज राजाका दर्शन, २९ नारदके साथ तालध्वज राजाका विवाह, नारदके पुत्रोत्पत्ति, नारदकी मायामञ्चता वर्णन, नारदका पुत्र- मृत्यु अवणसे विरुाप, और नारायणका बाह्यण वेषमें वहां आना, नार- दको पुनर्वार पुरुषरूप प्राप्ति, ३० तालघ्वज राजाका पत्नीके विरहमें विलाप, तालध्वजके प्रति भगवान्का उपदेश,महामायाकी महिमा वर्णन, ३१ नारदको दुःखी देखकर ब्रह्माका पूंछना, ब्रह्माके निकट नारदका निज वृत्तान्त कथन, व्यास द्वारा गुणमाहातम्यकीर्त्तन.</p>
+<p>७ म स्कन्धमें-१ इन्द्र और सूर्य्यवंशकी कथारम्भ, दक्षप्रजापति द्वारा प्रजासृष्टि, नारदद्वारा दक्षपुत्रोंका दूरीकरण, नारदके प्रति दक्षका शाप प्रदान, सूर्य्यवंश वर्णन, च्यवनमुनिका उपाख्यान, शर्घ्याति कन्या द्वारा च्यवनके नेत्र विद्ध करण, च्यवनके निकट शर्घ्यातिका विनय, च्यवनदारा शर्म्यातिकी कन्याकी प्रार्थना, कन्यादानके विषयमें मंत्रियोंके साथ राजाकी मंत्रणा, शर्घ्यातिका च्यवन ऋषिको कन्यादान, २।३।४ शर्घ्याति कन्याकी पतिसेवा, अश्विनीकुमारका च्यवनपत्नीदर्शन, अश्विनीकुमारकी च्यवनपत्नीके प्रति उक्ति, ५ च्यवनको यौवनप्राप्ति, च्यवन और अश्विनीकुमार दोनोंकी समानाकति देखकर सुकन्याद्वारा भगवतीकी स्तुति, भगवतीके प्रसादसे सुकन्याका च्यवनलाभ, ६शय्यी- तिका च्युवनाश्रममें गमन, शय्यांतिके प्रति यज्ञकरणके निमित्त च्यव- नकी उक्ति, शय्यीतियज्ञमें दोनों अश्विनीकुमारोंका सोमपान, ७ शय्यी- तियज्ञमें इन्द्रके साथ च्यवनका विवाद, च्यवनविनाशके निमित्त इंद्रका वज्रत्याग,इंद्रविनाशके निमित्त च्यवनद्वारा महासुरका उत्पादन, च्यवनके निकद इंद्रकी क्षमा प्रार्थना, रेवत राजाकी उपत्ति, रेवतका निजकन्या रेवतीको ग्रहणकरके ब्रह्मछोकमें गमन, ब्रह्माके निकट रेवतका अपनी कन्याका वर पूंछना, बलदेवको रेवतीवर निर्देश, रेवत- राजाका बलदेवको कन्यादान, इक्ष्वाकुका जन्मकथन, ८१९ इक्ष्वाकुके पुत्र विकुक्षिको शशादताम पाति, कुकुत्स्थको राज्यलाभ, इंद्रको कुकुत्स्थ राजाका वाहनत्व, ककुत्स्थका वंशकीर्त्तन, यौवनाश्वका पुत्रके निमित्त ऋषियोंके समीपमें गमन, यौवनाश्वसे मांधाताकी उत्पत्ति, १० मान्धाताका वंशवर्णन, सत्यवतकी उत्पत्ति, सत्यवतका राज्यत्याग, विश्वामित्रपुत्र गाल- वका वृत्तांत, सत्यवतदारा वशिष्ठकी धेनुहत्या, वशिष्ठशापसे सत्यवतको त्रिशंकुनाम प्राप्ति, 99 सत्यवतका मनस्तापसे मृत्यूयोग, सत्यवतके प्रति भगवतीकी प्रसन्नता, राजाद्वारा सत्यवतको अयोध्यामें लाना, सत्यवतके अति राजाका उपदेश, १२ त्रिशंकुको राज्यप्राप्ति, त्रिशंकुकी शरीरसहित स्वर्ग जानेके निमित्त वशिष्ठके प्रति उक्ति, वशिष्ठके शापसे त्रिशंकुको चाण्डालत प्राप्ति, त्रिशंकुका राज्यत्याग, हारेश्चंद्रको राज्यलाभ, १३ विश्वामित्रकी चाण्डालघरमें कुक्कुर मांसभक्षणेच्छा, आपत्कालमें देहरक्षा विधि कथन, विश्वामित्रके निकट उनकी स्नीका दुर्मिक्ष विवरण, त्रिशंकु- कत उपकार वर्णन, त्रिशंकुके प्रत्युपकारार्थ विश्वामित्रका उनके समीप जाना, १४ त्रिशंकुका स्वर्गगमन, त्रिशंकुकी स्वर्गच्युति, विश्वामित्रके प्रभावसे त्रिशंकुका इन्द्र छोकमें गमन, हरिश्चंद्रकी पुत्रके निभित्त वरुणकी तपस्या करना, हारिश्वंद्रके प्रति वरुणका बरदान, हारिश्वंद्रकी पुत्रोत्पत्ति, हरिश्वंद्रकी पुत्रदारा यज्ञ करनेकी प्रतिज्ञा, १५ हरिश्वंद्रके घरमें वरुणका आगमन, हरिश्वंद्रके पुत्र रोहितका नामकरण, हारिश्वंद्रके घरमें फिर वरु- णका आगमन, रोहितका पलायन, वरुणशापसे हारिश्वंद्रको जलोदर रोगकी प्राप्ति, हारश्वन्द्रके घरमें फिर वरुणका आगमन, १६ रोहितके साथ इन्द्रका कथोपकथन, हरिश्वंद्रके प्रति बशिष्ठका कीत पुत्रदारा यज्ञकरनेका उपदेश, अजीगर्त्तका पुत्र विकय, शुनःशेपका रुदन,शुनःशेपको त्यागकरनेमें विश्वामित्रका उपदेश, शुनःशेषके त्याग करनेमें हरिश्वन्द्रका अस्वीकार, १७ शुनःशेषको विश्वामित्रका वरुणमंत्र देना, वरुणसे शुन्धेपकी मुक्ति और राजाको नीरोग करना, विश्वामित्रका पुत्र हेाकर शुनःशेषका उनके साथमें जाना, रोहितके साथ हरिश्वन्द्रका मिलन, हरिश्वन्द्रको लेकर वशिष्ठ और विश्वामित्रका विवाद, १८ हारिश्वन्द्रका वनमें रोती हुई स्नीको देखना, विश्वामित्रको छोकपीडाकारी तपस्या कर- नेसे हारिश्वन्द्रका निषेध, विश्वामित्र द्वारा हरिश्वन्द्र भवनमें मायासूकर प्रेरण, मूकर द्वारा राजाका उपवनभङ्ग, मूकरके अनुसरण कमसे राजाका गहनवनमें प्रवेश, हरिश्वन्द्र समीपमें वृद्धबाह्मण वेषसे विश्वामित्रका आना, पुत्र विवाहके निमित्त बाह्मण वेषधारी विश्वामित्रकी धन प्रार्थना, विश्वा- मित्रको हारिश्वन्द्रका राज्यदान, हरिश्वन्द्रके निकट विश्वामित्रकी दक्षिणा प्रार्थना, हरिश्वन्द्रका पुत्र और स्नीसहित राज्य त्याग, १९। २० दक्षि- णांक निमित्त विश्वामित्रका उत्पीडन, हारिश्वन्द्रका वाराणसीमें गमन, पत्नीविक्रयकथा अवणसे राजाका मोह, २१ हरिश्वन्द्रके निकट विश्वा- मित्रका फिर दक्षिणा मांगना, हारेश्वन्द्रकी स्त्रीका किसी बाह्मणके समीग धन मांगनेसे निषेध करना, क्षत्रियको भिक्षानिषेधत्व कथन, २ २हारेश्वन्द्रका पत्नीविक्रयार्थ राजमार्गमें गमन, बाह्मण वेषमें विश्वामित्रका राजपत्नी विकय, मातोक विरहमें रोहितका रोना, बाह्मणका राजपुत्र खरीदना, हरिश्वन्द्रका विलाप, विश्वामित्रको हारिश्वन्द्रका दक्षिणा देना, थोडा धन देखकर विश्वामित्रका क्रोध, २३ स्वयं बिकनेके अर्थ हारश्वन्द्रका गमन, हारेश्वन्द्रको छेनेके अर्थं चाण्डाछका आना, चाण्डाछके आत्मस- मर्पणमें असम्मत देखकर विश्वामित्रकी कटूकि, विश्वामित्रका दक्षिणा टेकर प्रस्थान, २४ हारश्वन्द्रका कशीस्थ श्मशान रक्षा, हारश्वन्द्रका अनुताप, २५ रोहितको सर्पका काटना, रानीको रोतीहुई, देखकर बासणका विलाप, नगरपालदारा राजपत्नीका तिरस्कार, चाण्डा- लदारा हरिश्वन्द्रको राजपत्नी वध करनेकी आज्ञा, हारिश्वंद्रका स्रीवध करनेका निषेध, २६ चण्डाल वाक्यसे स्रोवध करनेमें हारेथां- इका उद्योग, हारेश्वंद्रका नाम उच्चारण करके राजपत्नीका विलाप, राजा और रानीका परस्पर प्रत्यभिज्ञान, राजाका विलाप, २७- चितामें पुत्रको रखकर राजाका भगवतीकी स्तुतिकरना, हरिश्वन्द्रके निकट देवगणोंका आगमन, राजपुत्रका जीवनलाभ, हारिश्वन्द्रके साथ इन्द्रादिका कथोपकथन, हारिश्वन्द्रके प्रभावसे प्रजाका स्वर्गगमन, रोहि- तका राज्याभिषेक, २८ शताक्षी माहातम्यकथन, दुर्गम नामक दानवका यज्ञादि नाशकरण, शतवर्षव्यापी अनावृष्टि, ऋषियों द्वारा भगवतीकी पूजा, भगवतीको शाकम्भरी नामकी प्राप्ति, दुर्गमासुर युद्धमें आगमन, देवी- शरीरसे शक्तियोंका आविर्भाव, दुर्गमासुर वध, भगवतीको दुर्गानामकी प्राप्ति, २९ भुवनेश्वरी रूपकथन, हारे और हरकी शाकि शून्यता, ब्रह्मा द्वारा सनकादिके प्रति महाशाक्तिके प्रति आराधना करनेकी आज्ञा, ३० सनकादिका तपस्यामें गमन, सनकादिके निकट देवीकी उक्ति, हारे और हरका प्रकृतिस्थहोना, दक्षके घर सतीकी उत्पत्ति, दक्षके शिव विद्वेषका कारणनिर्णय; विष्णुकर्नुक सतीका देहच्छेद, पीठस्थान माहात्म्य, ३१ तारकासुरका विवरण, देवगणोंकी देवी पूजा, देवताओंके निकट देवीका आविर्भाव, देवगर्गोंकी देवीस्तुति, हिमालयक घरमें देवीका जन्म बहण कथन, ३२ देवताओंके निकट देवीका आत्मतत्त्व प्रकाश, सृष्टि प्रक्रिया कथन, पञ्चीकरण, ३३ तत्त्वदृष्टिमें मायाका अभावत्व कथन, देवगणोंको देवीका विराट् मूर्ति दिखाना, देवीके प्रति देवगणोंकी स्तुति, ३४ जन्मग्रहणका कर्मजन्मरत कथन, ज्ञानका श्रेष्ठत्व कथन, वेदान्त दर्शनका सार निरूपण, होंकारबीजका स्वरूप कथन, ३५ योगस्वरूप वर्णन, योगासन कथन, प्राणायाम कथन, प्रत्याहा- रादि कथन, मंत्रयोग कथन, षट्चकादिका स्थान निर्णय, ३६ बस्नतत्त्व निरूपण, बस्न ज्ञानोपदेशका पात्रनिर्देश, बस्नज्ञान दाताका गुरुत्व कथन,३७भक्तिस्वरूपादि,कर्तिन,ज्ञानका मुक्तिकारणत्व कथन,३८ शाकिमूर्तिके साथ देवीका स्थानकीर्तन, देवीनामगाठका फलकीर्तन, ३९ देवी पूजा निरूपण, देवीका ध्यान, ४० देवीका बाह्यपूजा कम कीर्तन.</p>
+<p>८ म स्कन्धमें- १ नारद नारायण सम्वाद, नारदके प्रति नारायणका देवी स्वरूप वर्णन, स्वायम्भुव मनुकी देवीस्तुति, मनुके प्रति देवीका वरदान, २ ब्रह्माकी नासिकासे वराहकी उत्पत्ति, वराहद्वारा पृथिवीका उद्धार, ब्ह्लाका वराह मूर्तिकी स्तुति, हिरण्याक्ष वध, ३ स्वायम्भुव मनुको पृथिवीप्राप्ति, स्वायम्भुवका प्रजासर्ग, ४ प्रियवतवंशकीर्तन, सप्तद्वीपका सामान्य विवरण, ५ जम्बूदीपका विवरण, इलावृतादि वर्षका वृत्तान्त, ६ जाम्बूनद सुवर्णकी उत्पत्ति, नदनदी और देवीमूर्त्तिका वृत्तान्त, ७ सुमेरु गिरिका विवरण, धुवनक्षत्र वृत्तान्त, गंगाधारा वृत्तान्त, ८ इला- वृत्तवर्षका वृत्तान्त, भद्राश्ववर्षका विवरण, ९ हरिवर्ष वृत्तान्त, केतु- माल वर्षका विवरण, रम्यक वर्षका वृत्तान्त, १० हिरण्मय वर्षे विव- रण, उत्तरकुरुका विवरण, किम्पुरुष वर्ष कथन, ११ भारतवर्षवृत्तान्त, पर्वत और नदीका वृत्तान्त। भारतवर्षका प्राधान्यकथन, १२ प्रक्षद्वीपवृत्तान्त शाल्माले द्वीप वृत्तान्त, कुशदीप विवरण, १३ कौआदीप विवरण, शाक- धीप वृत्तान्त, पुष्कर द्वीप विवरण. १४ लोकालोक गिरिवर्णन, उत्तरा- यणादि कथन, १५ सूच्येगति वर्णन, सूच्येरथ वर्णन, १६ मासादिका विषय वर्णन, चन्द्रस्थिति वर्णन, चन्द्रगति कथन, शुकादियहोंकी गति वर्णन, १७ धुवसंस्थान कीर्त्तन, ज्योतिश्वक वर्णन, १८ राहुकी स्थिति कीर्त्तन, पृथिवी और अतलादिका पारेमाण निर्णय, १९ अतलका विवरण, वितलका विवरण, सुतलवृत्तान्त, २० तलातल और महातलका बुचान्त, रसातल और पातालका विवरण, अनन्तम्रोत्तेका माहारम्य कथन, २१ सनातन छत अनन्तस्तुति, नरकनाम कथन, २२ विशेष पापके कारण विशेष विशेष नरक प्राप्ति, २३ अवीचि प्रमुखनरक वर्णन,<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">2</a></sup></p>
+<p>९ म स्कन्ध-१ परम बह्लरूपिणीप्रकृति, सृष्टि विषयमें गणेशजननी दुर्गा, राधा, लक्ष्मी, सरस्वती और सावित्री आदि पांच त्रकारके रूपधारण विषयक वर्णन, प्ररुतिके अंशरूपिणी गंगा तुलसी, मनसा, षष्ठि, मंगल चण्डिका-काली और वसुन्धरादिवर्णन, प्ररुतिकी कलारूपिणी वाहि- पत्नी, स्वाहा, यज्ञपत्नी दक्षिणा, दीक्षा, स्वधा, स्वस्ति, पुष्टि,तुष्टि,सम्पत्ति वृत्ति, सती, दया, प्रतिष्टा, कीर्त्ति, किया, मिथ्या, शान्ति, लज्जा, बुद्धि, मेधा, धृति, मूर्ति, शोभा, रूपा, रूक्ष्मी और निदादिका वर्णन,दुर्गा;सावित्री और लक्ष्मी आदिकी प्रथम पूजाविधि, याम्यदेवियोंकी पूजा कथन, २ मूळप्ररुतिका विषय और भगवतीका पञ्चप्रहति</p>
+<p>स्तप धारण विषयक वर्णन, गोलोक स्थित प्रकृति पुरुष वर्णन, प्रकृतिमें श्रीकृष्णका वीय्योधान, कमला और राधिकाकी उत्पत्ति, दुर्गाका आविर्भाव, श्रीकृष्णका गोपिकापति और महादेवमूर्ति धारण, ३ मूळशक्ति प्रसन्न डिम्बका विवरण, महा विराटकी उत्पत्ति, विष्णु और महादेवकी उत्पत्ति, ४ नारदका दुर्गादि पञ्चप्रकृति और कला प्रकृति विषयक पश्न, सरस्वती पूजा, स्तोत्र और कवचादि वर्णन, विश्वजय नामक सरस्वती कवच धारणका फल, ५ याज्ञवल्क्यकृत सरस्वती महास्तोत्र, गङ्गा शापसे सरस्वतीका नदीरूपसे पृथ्वीमें अवतरण और उस नदीका माहात्म्य वर्णन, विस्तारित रूपसे सरस्वतीका अवतरण वर्णन, पद्माके प्रति रानीका अभिशाप, लक्ष्मी, गङ्गा और सरस्वतीका भूलोकमें सारीदादि रूपमें अवतरण, ६ । ७ शापो- द्वारार्थ नारायणके निकट सरस्वती गंगा और कमलाका निवेदन, सर- स्वती, गंगा और लक्ष्मीका शापमोचन, भक्तलक्षण कथन, ८ सरस्वती आादका भारतमें गमन, कालिका बिवरण, काल्किअवतार वर्णन, पुनः -द्वारा पृथ्वीका उद्धार कथन, पृथिवीकी पूजा विवरण, पृथिवीका ध्यान, स्तव और मंत्रादि कथन, १० पृथिवीके प्रति अपराध करनेसे नरकादि फल्प्राप्ति, भूमि और पृथिवी आदि शब्दोंकी व्युत्पत्ति, ११ गङ्गाकी उत्पत्ति और माहात्म्य वर्णन, भगीरथकी गंगापूजा, १२ कण्व- शाखोक्त गंगाका ध्यान, विष्णुपदी नामसे गंगास्तोत्र, गोलोकसे गङ्गाकी अथमोत्पत्ति वर्णन, १३ गंगादेवी किस प्रकार विष्णुपादपद्मसे उत्पन्न हुई किस प्रकार ब्रह्मांके कमण्डलुमें स्थिति की और किस प्रकारसे शिवकी ष्यारी हुई, इस विषयमें नारदका प्रश्न,गंगाजी किस प्रकारसे नारायणकी प्यारी हुई तदिषयका वृत्तान्त वर्णन, छष्णके प्रति राधाका तिरस्कार: राधिकाक भयसे गंगाका रूष्णचरणमें प्रवेश,ब्रह्मा, विष्णु और शिवादिका गोलोकमें गमन, ब्रह्मा और महेश्वरके प्रति रुष्णकी उक्ति, रुष्णचरण- कमल्से गंगाका बहिर्गमन, गंगाजलका कुछ अंश बह्तदारा अपने कम. ण्डलुमें और कुछ अंश शिवदारा अपने मस्तकमें धारण, १४ जाह्नवीके नारायण परनीत्वका कांरण निर्देश, १५ तुलसीका उपाल्यान, उस विषयमें नारदका प्रश्न, वृषध्वजका उपाख्यान, १६ कुशध्वज पत्नी माला- वतीके गर्भमें लक्ष्मीका देववतीरूपसे जन्मग्रहणकी कथा, देववतीकी तपस्या, रावणके प्रति देववतीका अभिशाप, देववतीका सीतारूपसे जन्मग्रहण, और रामका वनगमन, मायासीताकी उत्पत्ति, रावणका मायासीता हरण, सीताका झौपदीरूपसे जन्म ग्रहण, झौपदीके पांचपतिहोनेका कारण, १७ धर्म्भध्वजका निज पत्नी माधवीके साथ विहार,धर्म्भध्वजकी ओरसे तुल्सीकी उत्पत्ति और उसकी नामनिरुक्ति, तुल्सीकी तपस्या, तुलसीका वृक्ष रूपत्व वर्णन, १८ तुलसीकी मद्नावस्था वर्णन, शंखचूडका तुलसी साक्षात्में कथोपकथन, तुलसीके गहणार्थ शंखचूडके पति ब्रह्माका उपदेश, १९ शंखचूडके साथ तुल्सीका विवाह, देवगणोंके भति शंखचूडका उपदव, देवगणोंका वैकुंठमें गमन, शंखचूडका वृत्तान्त कथन, २० महादेवकर्तृक चित्ररथको दूतरूपसे शंखचूडके निकट षेरण, महादेवके साथ स्कन्द, वीरभद्रादि इंद्र यमादि और शक्तियोंका सम्मिलन, तुलसीके साथ शंखचूडका कथोपकथन, २१ शंखचूडका युद्धोयोग, शंखचूडका महादेवके निकट गमन,शंखचूडके प्रति महादेवकी उक्ति, महादेवके प्रति शंखचूडकी प्रत्युक्ति, शिवका पुनः कथन, २२ देवगणोंके साथ असुरोंका परस्पर युद्धारंभ, स्कंदके साथ असु- रोंका युद्ध, कालीके साथ शंखचूडका युद्ध, महादेवके निकट कालीका संयाम सम्वाद प्रदान, २३ शिवके साथ शंखचूडका संयाम, हारेका वृद्ध बाह्मण वेषमें शंखचूडका कवचहरण और तुलसांके निकट गमन, शंखचूडवध, २४ नारायणका शंखचूडरूप और तुल्सीके निकट गमन, तुलसीके साथ नारायणका सहवास, नारायणके प्रति तुल्सीका अमिशाप, तुलसीका माहातम्यवर्णन, गंडकीजात शाल्यामशिलासमूहका विवरण और उनका माहात्म्यवर्णन, २५ महामंत्रसहित तुलसीपूजा, २६ सावित्रीउपाख्यान सुननेके निमित्त नारायणके निकट नारदका प्रश्न, अश्वपति वृत्तान्तकथन, गायत्रीजपका फल और जपका प्रकार निर्देश, सावित्रीवत कथन, सावित्रीका ध्यान, सावित्रीस्तव, २७ अश्वपति- कन्यारूपसे सावित्रीका जन्मग्रहण, यम सावित्रीसम्वाद, २८ यमके निकट सावित्रीका धर्म्भकर्म्मादि विषयमें प्रश्न, धर्मकर्म्मादि विषयमें यमका प्रत्युत्तर प्रदान, कौन २ कम्म करनेसे जीवोंको किस प्रकार गति पान होती है इस विषयमें धर्म्भके पति सावित्रीका प्रश्न, २९ सावित्रीके प्रति धर्म्भका वरदानाभिषायप्रकाश,धर्म्भके निकट सावित्रीको सत्यवानके औरससे शतपुत्रादि प्राप्ति, और जीवके कर्म्भविपाक अव- णकी प्रार्थना, सावित्रीके प्रति धम्मेका वरदान, जीवका कर्म्मवि- पाक और दानधम्मीदिक फलकथन, ३० किस २ कर्म्मसे स्वर्ग लाभ और अन्यान्य किस २ कर्म्मसे मनुष्योंको पुण्यलाभ होता है उस विषयमें धर्म्भके प्रति सावित्रीका प्रश्न और यमका नदिषयक उत्तरमें दानादिका फलकथन, जन्माष्टमी और शिवरात्रि आदि वतफलकथन, हारेपूजा और शिवपूजादिका फलकथन, ३१ यमका सावित्रीको शाके- मंत्र देना, ३२ पापियोंके पापके फल्लभोगार्थ नरककुण्ड कथन, ३३ भिन्न २ पातकियोंका भिन्न २ कुण्डपात वर्णन, ३४ विविध पापफल- कथन, विविध नरककुण्डवर्णन, ३५ पापियोंके निमित्त अवाशिष्ट कुण्ड- वर्णन, ३६ कुण्ड कैसे हैं ? पापी लोग उनमें किस प्रकार स्थिति करते हें ? उस विषयमें यमके प्रति सावित्रीका प्रश्न, किसप्रकार कम्मेबन्धन नष्ट होता है और यमपुरीका भय नहीं रहता, धर्म्मका उस विषयमें कीर्तन, जीवका भोग देह कथन, ३७ छियासी कुण्ड संख्या और उन सबका लक्षण निर्देश, ३८ यमके निकट सावित्रीकी देवीभाक्त प्रार्थना, यमका सावित्रीको शाकि भक्तिका वरदान, देवीके गुणकीर्त्तन और देवी. का उत्कर्ष वर्णन, ३९ महालक्ष्मीका उपाख्यान, ४० नारायणके निकट लक्ष्मीकी समुद्रकन्या होनेके विषयमें नारदका प्रश्न और नारायणका उत्तर, इन्द्रके प्रति दुर्वासाका अभिशाप वर्णन, इन्द्रका स्वर्गराज्यभंश, इन्द्रके प्रति बृहस्पतिका इपदेश, राज्यभंशाविनोदार्थ इंद्रका ब्रह्माके निकट गमन, ४१ सम्पूर्ण देवगणोंके साथ ब्रह्माका विष्णुके निकट गमन, लक्ष्मीका परित्याज्य स्थानसमूह कथन, समुद्रमें जन्म बहणार्थ लक्ष्मीके प्रति विष्णुका आदेश, सागरमंथन और लक्ष्मीकी उत्पत्ति, ४२ महाल- क्ष्मीका अर्चनाक्रम, महालक्ष्मीका ध्यान, महालक्ष्मीका स्तोत्र, ४ ३स्वाहा- का उपाख्यान, राधाके भयसे रूष्णका पळायन, दक्षिणाके प्रति राधाका अभिशाप, ऋष्णाविरहमें राधाकी खेदोक्ति, छक्ष्मीके अंगसे दक्षिणाकी उत्पत्ति, दक्षिणाका स्तव, दक्षिणाका ध्यान और पूजाविधि ४४ । ४५ । ४६ नारायणके निकट नारदका षष्ठी, मंगलचण्डी और मनसाका विवरण पूंछना, पियवतके साथ षष्ठी देवीका साक्षात् षष्ठी देवीद्वारा प्रिय- वतके मृतपुत्रको जीवनदान, षष्ठीपूजाविधि, षष्ठीस्तोत्र, ४७ मंगळ चर्रडीकी पूजा और कथा, मनसाका उपाख्यान, ४८ मनसाका ध्यान और पूजाविधि, जरत्कारु और मनसाका विवरण, आस्तीकका जन्म, मनसामाहातम्य और पूजादि, ४९ सुरभीका उपाख्यान, सुराभि पूजा, सुरभिस्तोत्र, ५० राधा और दुर्गामाहात्म्य वर्णन, राधाका बीज मंत्रादि, राधास्तोत्र, दुर्गा देवीका माहातम्य और पूजा विवरण.</p>
+<p>१० म स्कन्धमें-१ स्वायम्भुव मनुके वृत्तांत कथनमें देवीमाहात्म्य कथन, स्वायम्भुवमनुकी उत्पत्ति और उनकी देवी आराधना, २ स्वायम्भुव मनुके प्रति देवीका वरदान, देवीका विंध्यपर्वतेंम गमन, विंध्याचलका वृत्तांत कथन, ३ विंध्याचलका सर्य्यगति निरोध, ४ देवगणोंका शिवके निकट गमन और सूर्यगति निरोध कथन, '९ देवगणोंका विष्णुके निकट गमन और विष्णुस्तुति, देवगणोंके प्रति विष्णुका अभयदान, ६ देवग- णोंका विष्णुसमीपमें विंध्यका सूर्य्यगति निरोध कथन, अगस्त्यके निकट गमनार्थ देवणोंके प्रति विष्णुका उपदेश, देवगणाका वाराणसी गमन, कार्घ्यसिद्धिकरणार्थ अगस्त्यका अंगीकार, ७ अगस्त्यद्वारा विंध्याचलकी उन्नति निवारण, ८ स्वारोचिष मनुकी उत्पत्ति और वृत्तांत कथन, ९ चाक्षुष मनुकी उत्पत्ति और वृत्तांत कथन, चाक्षुषमनुको देवीका राज्य- प्रदान, १० वैवस्वतमनु और सावर्णि मनुका वृत्तांत कथन, सुरथराजाका उपाख्यान, ११ महाकालीका चारेत्र कथन, मधुकैटभ वधार्थ ब्रह्माका महामायास्तव, मधुकैटभवध, १२ सावर्णि मनुके वृत्तांत कथनमें महिषासुर- वध, शुम्भ और निशुम्भ वध वर्णन १३ शेष छः मनुके वृत्तान्त कथनमें करुष,पृषध, नाभाग, दिष्ट, शर्म्याति और त्रिशंकु इन छः राजाओंका आमरीशक्तिका आराधन करना, उक्त छै राजाओंको मन्वंतराधिपत्य प्राप्तिका वर देकर ज्ञाभरीशक्तिका अंतर्धान, ज्ञामरी देवीका वृत्तांत कथन, भामरीवृत्तांत अवणकी फल्अुति.</p>
+<p>११ स्कन्धमें-१ सदाचार कथनमें प्रातःरुत्य वर्णन, प्राणायाम विव- रण, २ शौचादिविधि, ३ स्नानविधि, रुद्राक्षमाहात्म्य और रुद्राक्ष धारण विधि, ४ । ५ एकमुख, दोमुख, तीनमुख, चारमुख और पांचमुखादि चौदह मुख पर्यन्त रुद्राक्षधारणका फल, शरीरके किस २ स्थानमें कितने रुद्राक्षधारण करने होते हैं उनका विवरण, जपमालाका विधान रुद्राक्षमाहात्म्यवर्णन, ६ रुद्राक्षका आत्यन्तिक माहात्म्य वर्णन, ७ एक मुखरुद्राक्षधारणका माहात्म्य, ८ भूतशुद्धिका विवरण, ९ शिरोवत विधा- नवर्णन, १०1 ११ । गौणभस्मका विवरण, १२भस्मधारण माहात्म्य वर्णन, १३ भरममाहातम्य १४ विभूतिधारण माहात्म्य, १५ त्रिपुण्ड्धारण माहात्म्य,दुर्वासाके मस्तककी भस्म गिरनेके कारण कुम्भीपाक नरकस्थ प्राणियोंके सुख और आनन्द्र प्राप्ति, कुम्भीपाकका पुण्यतीर्थ कथन, पुनर्वार अन्य कुम्भीपाक निर्माण,ऊर्ध्वपुण्ड्र धारण माहात्म्य, १६ संध्या- विधि, गायत्रीकी उपासना, आदमन विधि, रेचक पूरक और कुम्भक कालमें जिन २ देवताओंका ध्यान किया जाता है उनका विवरण, सन्ध्योपासना दारा सूर्य्य भक्षक मन्देह नामक तीस करोड राक्षसोंका दाहन विवरण, सिद्धासन वर्णन, न्यास विधि,गायत्रीकी चौवीस मुद्रा प्रकरण, १७ तीनप्रकारके गायत्रीका विवरण, गायत्रीकी आराधना, पुष्पोंका देवदेवी विषयमें त्रियत्व कथन, १८ देवीपूजाका विशेष विधान, देवी पूजाकालमें देय पुष्पादिकी संख्या निद्देश और फललाभ, देवीपूजा- माहात्म्य, १९माध्याह्न सन्ध्या कथन, २० ब्रह्म यज्ञादि कीर्त्तन, सायाह्न संध्या वर्णन, २१ गायत्रीका पुरश्वरण, २२ वैश्वदेवादिपञ्चयज्ञका विवरण, प्राणाभिहोत्र, २३ भोजनान्तमें पात्रान्नप्रदान, प्राजापत्य छच्छ्र, सान्तप-नादि पराक और चांद्रायणादिका छक्षण निरूपण, २४ गायत्रीकी शान्ति कथन, दोष और रोगादि शान्ति, होम और जपादि द्वारा जप और वृष्टचादि लाभ, गायत्रीजपदारा अणिमादि ऐश्वर्घ्य, इन्द्र और ब्रह्मत्वादि पारित, गायत्रीजपदारा पञ्चमहापातकसे मुक्तिलाभ.</p>
+<p>१२ स्कन्धमें-१नारायणके निकट नारदका सुख साध्य पुण्यकम्भ समूहका प्रश्न, गायत्रीमें अधिक पुण्यपद मुख्यतम क्या है ? तथा, गायत्रीके ऋषि और छन्दआदि विषयमें प्रश्न, गायत्रीके जपका सर्वश्रेष्ठत्व वर्णन, गायत्रीके छन्द और देवतादि कथन, २ गायत्रीके प्रत्येक वर्णकी शक्ति कथन, गायत्रीके वर्णोंका तत्त्वकथन, गायत्री वर्णकी मुद्रा, ३ गायत्री कवच, ४ अथर्व वेदोक गायत्री हृद्य, ५ गायत्री स्तोत्र, ६ गायत्रीका सहस्र नाम स्तोत्र, ७ दीक्षा विषयमें नारद्का प्रश्न, दीक्षाशब्दकी व्युत्पत्ति और दीक्षाविधि कथन, उस प्रसंगमें भूत शुद्रचादि कथन, मण्डललिखन, सर्वतोभइमण्डलकुण्डल संस्कार, सुक् स्रुवादि और आज्यसंस्कारहाम विधि पूर्णाहुति मंत्रमहण, &lt; शक्ति भिन्न दिजगणोंके निमित्त उपासकतत्त्वका कारण, जगदम्बिकाका यक्षरूपमें आविर्भाव, यक्षके निकट इन्द्रद्वारा अग्निका प्रेरण, यक्षके निकट बह्विका तृणचालनमें असामर्थ्य कथन, इन्द्राज्ञोसे यक्षके निकट वायुका गमन, यक्षके निकट तृणचालनमें असामर्थ्य कथन, यक्षके निकट इन्द्रका गमन, यक्षका अन्तर्द्धान, इन्द्रके प्रति मायाबीज जपके निमित्त आकाश वाणी, इन्द्रको उमामूर्ति दर्शन, इन्द्रके निकट भगवतीका मायाधिष्ठित ब्रह्ममूर्तिका सर्व विषयक कारणत्व वर्णन, शक्त्युपासनाका नित्यत्ववर्णन, ९ गौतम शापसे बाह्मणोंकी अन्य देवोपासनामें अद्धा, दुर्भिक्षके कारण बाह्मणोंका गौतमके निकट गमन, गौतमस्तवसे सन्तुष्टा गायत्रीका गौतम- को पूर्णपात्र प्रदान, पूर्णपात्र द्वारा गौतमका समस्त लोगोंको अन्न दान, नारदका गौतम सभामें आगमन, बाह्मणके प्रति गौतमका गायत्री शक्ति रहितार्थ अभिशाप, बाह्मणोंको वेद और गायत्र्यादि विस्मरण, १० मणिद्वीप वर्णन, ११ पद्मरागादि प्राकार और उसमें सेना तथा शक्ति आदिका सन्निवेश वर्णन, १२ चिन्तामाणगृहादि वर्णन, देवीका ध्यान, चिन्तामणिगहका परिमाणादि, १३ जनमेजयकत देवी मुखवर्णन, १४ देवीभागवत पुराण पाठका फल वर्णन, मुनियोंके निकटसे व्यासकी पूजा प्राप्ति, नैमिषारण्यसे सतका निर्भमन, ऊपर दोनों भागवतकी सूची उद्धृतहुई बंडेही आश्वर्य्यका विषय है कि दोनों भागवतकी श्लोक संख्या १८००० है और दोनों ही बारहस्कन्धोंमें विभक्त हैं, ऐसे स्थलमे किसको महापुराण और किसको उपपुराण कहकर बहण किया जाय, बड़ी ही विषम समस्या है मत्स्यपुराणके मतसे.</p>
+<p>“यत्राधिकृत्य गायत्रीं वर्ण्यते धर्म्भविस्तरः ।</p>
+<p>वृत्रासुरवधोपेतं तद्रागवतमुच्यते ॥</p>
+<p>सारस्वतस्य कल्पस्य मध्ये ये स्युर्नरामराः ।</p>
+<p>तद्वृत्तान्तोद्भवं लोके तद्रागवतमुच्यते ॥</p>
+<p>अष्टादशसहस्राणि पुराणं तत्प्रकीत्तितम् ॥ ”</p>
+<p>जिस ग्रन्थमें गायत्रीका अवलम्बन पूर्वक विस्तारसे धर्म्मतत्त्व वार्णत हुआ है, और जो वृत्रासुर वध वृत्तान्त पूर्ण है वही भागवत नामसे प्रसिद्ध है। सारस्वत कल्पमें जिन समस्त मनुष्य देवताओंकी कथा है, उस वृत्तान्तसे युक्त अन्थही मनुष्य समाजमें भागवत नामसे विख्यात है । इसकी श्लोक संख्या १८००० है। पद्मपुराणमें लिखा है.</p>
+<p>"पुराणेषु च सर्वेषु श्रीमद्भागवतं परम् ।</p>
+<p>यत्र प्रतिपदं कृष्णो गीयते बहुदर्शिभिः ॥ ३ ॥</p>
+<p>श्रीमद्भागवतं शास्त्रं कलौ कृष्णेन भाषितम् ।</p>
+<p>परीक्षिते कथां वक्तुं सभायां संस्थिते ज्ञुके ॥ १५ ॥</p>
+<p>उत्तरखण्ड १८९ अ॰</p>
+<p>सब पुराणोंमें श्रीमद्रागवतही श्रेष्ठ है, जिस यन्थके प्रतिपदमें ऋषियों- द्वारा अनेक प्रकारसे रूष्ण माहात्म्य कीर्तित हुआ है। कालेकालमें कृष्णद्वैपायन भाषित यह भागवतशास्त्र है। यह शास्त्र शुकदेवजीने परी- क्षत्रको कहा है. फिर नारद पुराणमें अतिसंक्षेपसे भागवतकी इस प्रकार विषयानु- कमणिका दी गई है- “ मरीचे शृणु वक्ष्यामि वेदुव्यासेन यत्कृत्तम् । श्रीमद्भागवतं नाम पुराणं ब्रह्मसम्मितम् ॥ तदष्टादशसाहस्रं कीर्त्तितं पापनाशनम् । सुरपादपरूपोयं स्कन्धेर्द्वादशभिर्युतः ॥ भगवानेव विप्रेन्द्र विश्वरूपीक्षमीरितः । तत्र तु प्रथमे स्कन्धे सूतर्षीणां समागमः ॥ व्यासस्य चरितं पुण्यं पाण्डवानां तथेव च । पारिक्षितमुपाख्यानमितीदं समुदाहृतम् ॥ परीक्षिच्छुकसम्वादे सृतिद्वयनिरूपणम् । ब्रह्मनारदसम्वादेऽवतारचरितामृतम् ॥ पुराणलक्षणं चैव सृष्टिकारणसम्भवः । द्वितीयोऽयं समुद्तिः स्कन्धो व्यासेन धीमता ॥ चरितं विदुरस्याथ मैत्रेयेणास्य संगमः । सृष्टिप्रकरणं पश्चाद्वस्रणः परमात्मनः ॥ कापिलं सांख्यमप्यत्र तृतीयोऽयमुदाहृतः । सत्याश्वरितमादौ तु धुवस्य चरितं तृतः ॥ पृथोः पुण्यसमाख्यानं ततः प्राचीनबर्हिषः । इत्येष तुय्यों गदितो विसंगें स्कन्ध उत्तमः ॥ प्रियव्रतस्य चरितं तद्वंश्यानां च पुण्यदम् । ब्रह्माण्डान्तर्गतानां च लोकानां वर्णनं ततः ॥ नरकस्थितिरित्येष संस्थाने पञ्चमो मतः । अजामिलस्य चरितं दक्षसृष्टिनिरूपणम् ॥ ब्र्त्राख्यानं ततः पश्चान्मरुतां जन्म पुण्यद्म् ।</p>
+<p>षष्ठोऽयमुद्तिः स्कन्धो व्यासेन पारेपोषणे ॥</p>
+<p>प्रह्वादचरितं पुण्यं वर्णाश्रमनिरूपणम् ।</p>
+<p>सप्तमो गदितो वत्स वासनाकम्मकीर्त्तने ॥</p>
+<p>गजेन्द्रमोक्षणाख्यानं मन्वन्तरनिरूपणम् ।</p>
+<p>समुद्रमथनं चैव बलिवैभवबन्धनम् ॥</p>
+<p>मत्स्यावतारचरितमष्टमोऽयं प्रकीर्त्तितः ।</p>
+<p>सूर्य्यवंशसमाख्यानं सोमवंशनिरूपणम् ॥</p>
+<p>वंशानुचारिते प्रोक्तो नवमोऽयं महामते ।</p>
+<p>कृष्णस्य बालचरितं कौमारं च वर्जस्थितिः ॥</p>
+<p>कैशोरं मथुरास्थानं यौवनं द्वारकास्थितिः ।</p>
+<p>भूभारहरणं चात्र निरोधे दशमः स्मृतः ॥</p>
+<p>नारदेन तु सम्वादो वासुदेवस्य कीर्तितः ।</p>
+<p>यदोश्च दत्तात्रेयेणे श्रीकृष्णेनोद्धवस्य च ।</p>
+<p>यादवानां मिथोऽन्तश्च मुक्तावेकादशः स्मृतः ।</p>
+<p>भविष्यकलिनिद्देंशो मोक्षो राज्ञः परीक्षितः ।</p>
+<p>वेदशाखाप्रणयनं मार्कण्डेयतपः स्मृतम् ।</p>
+<p>सौरी विभूतिरुद्तिा सात्त्वती च ततः परम् ॥</p>
+<p>पुराणसंख्याकथनमाश्रये द्वादशो ह्ययम् ।</p>
+<p>इत्येवं कथितं वत्स श्रीमद्भागवतं तव ॥ ”</p>
+<p>हे मर्राचे ! सुनो मैं तुम्हारे निकट वेदव्यासप्रणीत श्रीमद्रागवत नामक ब्रह्मसम्मित पुराण कहता हूँ यह अठारह सहस्रश्ठोकमें पूर्ण और पाप- नाशक है । यह बारह स्कन्धयुक्त और कल्पवृक्षस्वरूप है। हे वित्रेन्द्र ! इस पुराणमें विश्वरूपी भगवान्काही कीर्तन किया गया है ।</p>
+<p>उसके प्रथमस्कन्धमें सूत और ऋषियोंका समागम, पुण्यजनक व्यास और पाण्डवोंका चारित तथा परीक्षित्का उपाख्यान, परीक्षित् और शुक सम्वाद, स्रतिदयनिरूपण ब्रह्म और नारद सम्वादमें अवतार चरित, पुराण लक्षण और सृष्टिकारण सम्भव यह सम्पूर्ण व्यासदारा दूसरे स्कन्धमें कहे हैं । विदुरचरित और विदुरका मैत्रेयके साथ समागम, तत्पश्चात् परमात्मा ब्रह्मका सृष्टि प्रकरण और कपिछका सांख्ययोगकीर्तित हुआ है । प्रथम सतीचरित पश्चात् धुवचरित और पृथुका तथा प्राचीनबर्हिका पुण्याख्यान, चौथेस्कन्धमें यह चार बातें कही गई हैं । त्रियबत और तदंशोत्पन्न दूसरोंका पुण्यप्रद चरित,बह्लाण्डान्तर्गत लोकोंका वर्णन और नरकस्थिति आदि पांचवेंमें वर्णित हुए हैं । अजामिल चरित, दक्ष सृष्टि निरूपण, वृत्राख्यान और पुण्यप्रद मरुद्रणोंका जन्म, छठे स्कंधमें कीर्तित हुआ है। सप्तमस्कधमें पुण्यमय प्रह्लाद चरित और वर्णाश्रम निरूपित हुए हैं, गजेंद्रका मोक्ष- णाख्यान, मन्वन्तर निरूपण, समुद्र मंथन, बलिवंधन, मत्स्यावतार चरित आदि सम्पूर्ण कथा अष्टममें कही हैं । नवमस्कन्धमें सर्यवंशाख्यानऔर सोमवंशनिरूपण और वंशानुचरित आदि कहे गए हैं । रूष्णका बाल्य और कौमार चरित, जजेंम स्थिति, कैशोरमें मथुरावास, यौवनमें द्वारका वास और भूभार हरण, यह सब विश्य दशममें वर्णित हुए हैं। वसुदेव नारद सम्वाद, दत्तात्रेयके साथ यदुका और उद्धवके साथ श्रीकृष्णका सम्वाद, तथा यदुगणोंका परस्पर विनाश, एकादशमें कीर्त्तित हुए हैं । भविष्यकलिनिर्देश, राजापरीक्षित्की मोक्ष, वेदशाखा प्रणयन, मार्कण्डेयकी तपस्या, गौरी और सात्वती विभूति तथा पुरा- णसंख्या कथन, बारहवें स्कन्धमें कहे गए हैं। हे वत्स ! यह द्वादश स्कन्धात्मक श्रीमद्भागवत तुम्हारे निकट कही.</p>
+<p>मत्स्य, नारद और पद्मपुराणमें भागवतके जितने लक्षण निर्द्दिष्ट हुए हैं, श्रीमद्भागवतमें वे सब हैं। नारदीयके वचनानुसार कहा जासकता है कि त्रचलित श्रीमद्रागवत ही यथार्थ महापुराणमें गिना जासकता है, क्योंकि नारदीयकी उक्तिमें श्रीमद्रागवतका छक्षणही निर्द्दिष्ट हुआ है, देवीभा- गवतका नहीं । किन्तु मत्स्यवार्णित विस्तृतभावमें सारस्वत कल्प प्रसङ्ग श्रीमद्रागवतमें नहीं है श्रीमद्रागवमें 'पाद्मं कल्पमथोश्रणु' इस प्रकार पाछ कल्पका प्रसङ्गही विवृत हुआ है ऐसे स्थलमें श्रीमद्भागवतको सारस्वत कल्पाश्रित महापुराण कहकर ग्रहणकरनमें भी आपत्ति उत्पन्न होती है।</p>
+<p>फिर शिवपुराणके उत्तरखण्डमें लिखाँहै।</p>
+<p>“भगवत्याश्च दुर्गायाश्चरितं यत्र विद्यते ।</p>
+<p>तत्तु भागवतं प्रोक्तं न तु देवीपुराणकम् ॥ ”</p>
+<p>जिस यंथमें भगवती दुर्गांका चरित वार्णत है वही देवीमागवत नामसे असिद्ध है, परन्तु देवीपुराण नहीं.</p>
+<p>शैव नीलकण्ठरुत कालिका पुराणके हेमादि प्रस्तावमें-</p>
+<p>“यदिदं कालिकाख्य तन्मूलं भागवतं स्मृतम् । ”</p>
+<p>कालिकानामक जो उपपुराण है उसका मूल भागवत है, देवीयामलमें ऐसा पायाजाता है.</p>
+<p>श्रीमद्रागवतं नाम पुराणं वेद्सम्मितम् ।</p>
+<p>पारीक्षितायोपदिष्टं सत्यवत्यङ्गजन्मना ॥</p>
+<p>यत्र देव्यवताराश्च बहवः प्रतिपादिताः ।</p>
+<p>इदं रहस्यं चरितं राधोपासनमुत्तमम् ॥</p>
+<p>व्यासाय मम भक्ताय प्रोक्तं पूर्वं मयाद्विजे ।</p>
+<p>मत्तो रहस्यं ज्ञात्वैव राधोपासनमुत्तमम् ॥</p>
+<p>एतस्य विस्तरं चके श्रीमद्रागवते तथा ।</p>
+<p>नारदे ब्रह्मवैवर्त्ते लोकानां हितकाम्यया ॥ ”</p>
+<p>श्रीमद्भागवतपुराण वेदसम्मित, सत्यवतीसुत व्यासने परीक्षित्पुत्र जनमेजयको यह पुराण उपदेश किया है। इस बन्धमें देवीके नानावतार, देवीके रहस्य और चरित तथा राधाकी उपासना वर्णित है, हे अद्रिजे ! मैने पूर्वकाल्लमें अपने भक्त व्यासको इस राधाकी उपासाना प्रकाश की थी । इस रहस्यमें मत्त होकर व्यासने मनुष्योंकी हितकामनासे श्रीम- झागवतमें तथा नारद और बह्नवैवर्त्तपुराणमें इस राधाकी कथा विस्ता- रसे वर्णन की है.</p>
+<p>चित्सुखके भागवत कथा संग्रहमें उड़त है-</p>
+<p>“अन्थोऽष्टादशसाहस्रो द्वादशस्कन्धसम्मितः ।</p>
+<p>हयग्रीवब्रह्मविद्या यत्र वृत्रवधस्तथा ॥</p>
+<p>गायत्र्या च समारम्भस्तद्वै भागवतं विदुः ॥ ”</p>
+<p>यह यन्थ १८००० और १२ स्कन्धयुक्त है, जिसमें हयग्रीवको बह्वविद्यालाभकी कथा और वृत्रवधकथा वर्णित है और गायत्रीका अव- लम्बन करके जो पुराण आरंभ हुआ है, वही भागवत है.</p>
+<p>ऊपर जितने प्रमाण उडूत हुए हैं, उनसे देवीभागवतकोही महापुराण कहा जाता है.</p>
+<p>देवीभागवतके प्रथममेंही त्रिपदा गायत्री है, किन्तु विष्णुभागवतमें गायत्रीका “धीमहि” यह अंश मात्र है। दोनों पुराणोंमेंही वृत्रासुर वधकी कथा होनेपरभी विष्णुभागवतमें हयत्रीवका नाममात्र ( ५११८। १।) तो छिसा है, किन्तु हयग्रीवको ब्रह्मविद्यालाभकी कथा आदिमें नहीं। देवी- भागवतमें (१। ५ अ०) हयग्रीवनामक दैत्यको ब्रह्मविद्यास्वरूपिणी महामायाकी तपस्या और हयग्रीवरूपधारी विष्णुका माहात्म्यआदि विशे- षरूपसे वर्णित हुआ है। पहिलेही कह दिया है कि, मात्स्योक सारस्वत कल्पका प्रसंग विष्णुभागवतमें नहीं । स्कन्दपुराणीय नागरखण्डमें छिखा है, "सारस्वतस्तु द्वादश्यां शुक्रायां फाल्गुनस्य च।" अर्थात् फाल्गुनकी शुक्त द्वादशी तिथिमें सारस्वत कल्पका आविर्भाव हुआ है.</p>
+<p>शिवपुराणीय औम संहितामें लिखा है-</p>
+<p>“ब्रह्मणा संस्तुता सेयं मधुकेटभनाशने ।</p>
+<p>महाविद्या जगद्धात्री सर्वविद्याधिदेवता ॥</p>
+<p>द्वादश्यां फाल्गुनस्येव शुक्ठायां समभून्नृप । ”</p>
+<p>हे राजन् ! यही उन सम्पूर्ण विद्याओंकी अधिष्ठात्री महाविद्या है, जगदात्री यह मधुकैटभवधके निमित्त ब्रह्माद्वारा स्तुतहोकर फाल्गुनकी शुक्रद्वादशीमें आविर्भूत हुई थी। औम संहिताके उक्तवचनानुसार देवी- भागवतके १ म स्कन्धके ७ अध्यायमें ब्रह्मस्तुति और मधुकैटभ नाशार्थ देवीका प्राद्रभाव पाठकरनेपर इस देवीभागवतको ही सारस्वतकल्पाश्रित पुराण कहा जासकता है। जो कुछभी हो, इस समय दो मत पाये जाते हैं, नारद और पाद्ममतसे विष्णुभागवतही महापुराणोंमें गण्य है, किन्तु मत्स्यादि मतसे देवीभागवतही महापुराणमें गिना जाता है । इस प्रकार मतभेदहोनेका कारण क्या ? उपपुराणकी ताछिकासे जाना जाता है कि "भागवत" नामक एक उपपुराणभी है, यथा-</p>
+<p>“आद्यं सनत्कुमारोक्तं नारसिंहमतः परम् ।</p>
+<p>पराशरोक्तं प्रवरं तथा भागवताह्वयम् ॥ ”</p>
+<p>नीलकण्ठकत गरुडपुराणमें तत्वरहस्यके द्वितीयांशके धम्म- काण्डमें लिखा है.</p>
+<p>“पुराणं भागवतं दौंगं नन्दिप्रोक्तं तथैव च।”</p>
+<p>अर्थात् दुर्गा माहात्म्य सस्वलित भागवत और नन्दिकेश्वर प्रोक्त पुराणादि उपपुराणोंमें गिने जाते हैं.</p>
+<p>रामाश्रमकी दुर्जनमुख चपेटिकामें भी पद्मपुराणकी दुहाई देकर यह श्लोक उद्धत हुआ है.</p>
+<p>“शैवं भागवतं दौर्गं भविष्योत्तरमेव च।”</p>
+<p>इस प्रकार मधुसूदन सरस्वतीके सर्वशास्त्रार्थ संग्रहमें, नागोजी भट्टके निबन्धमें, दुर्जनमुख पद्मपादुकामें और पुरुषोत्तमके भागवतस्वरूप विष- यशंका निराश, त्रयोदश आदि मन्थोंमें देवीभागवतकी उपपुराणत्व और विष्णु भागवतको महापुराणत्व स्थापनकी चेष्टा हुई है.</p>
+<p>इधर मिताक्षरा टीकाकार प्रसिद्ध बालंभट्ट श्रीमद्रागवतको एक- साथही पुराण नहीं गिनते.</p>
+<p>इस देशके अनेक छोगोंका विश्वास है कि विष्णुभागवत सुप्रसिद्ध बोपदेवकी बनाई हुई है, वास्तविक बोपदेवरचित भागवतानुक्रमभी पाया गया है । बडे ही आश्वर्य्यका विषय है । कोल्बुकप्रमुख अनेक पाश्चात्य पण्डित भी बोपदेवको भागवतरचयिता कहकर विश्वास करते हैं। खृष्टीय १३ शताब्दीके शेषभागमें बोपदेव देवगिरिमें वर्तमान थे उन्होंने मुक्ताफल नामक भागवतका तात्पर्य्यार्थ ज्ञापक एक मंथभी लिखा था, उनके आश्रयदाता हेमादिनेभी श्रीमद्रागवतसे वचन उद्धृत किया है, ऐसे स्थलमें बोपदेवको भागवत रचयिता नहीं समझा जाता । हां उनकी बनाई भागवत विषयसची हमारे यहां मुरादाबादमें छपी मिलती है, परंतु श्रीमद्रागवतके रचयिता बोपदेव कभी नहीं हैं यह सिद्धांत हो चुकाहै।</p>
+<p>अब देखना चाहिय कि विष्णुभागवत और देवीभागवत दोनों यथ आलोचना करनेपर प्रछत प्रस्तावमें किसको हम महापुराण कहकर गणना करसकते हैं.</p>
+<p>श्रीमद्भागवतके प्रसिद्ध टीकाकार श्रीधरस्वामीने प्रारंभमेंही लिखा है “ भागवतनामान्यदित्यपि नाशंकनीयम् ” अर्थात् भागवतनामक अन्य पुस्तक है ऐसी शंकाकरनी उचित नहीं, श्रीधरस्वामीकी उस उक्तिके द्वारा ज्ञात होता है कि उनके समयमेंभी इस भागवतको पुराणत्व लेकर बखेडा चलता था और एक दूसरी भागवत भी प्रचलित, थी नहीं तो वह ऐसी बात क्यों कहते ।</p>
+<p>श्रीधर स्वामीने इस टीकाके उपक्रममें छिखा है.</p>
+<p>“ दात्रिंशत्रिशतं च यस्य विलसत् ”</p>
+<p>अर्थात् जिसकी अध्याय संख्या ३३२</p>
+<p>काशीनाथने ( दुर्जनमुख महात्रपेटिकार्भे ) पुराणार्णवसे चित्- सुखोड्त उक्तश्लोक कई श्लोकोंके साथ यह चरणभी उड्टत किये हैं-</p>
+<p>“ स्कन्धा द्वादश एवात्र कृष्णेन विहिताः शुभाः ।</p>
+<p>द्वात्रिंशत्रिशतं पूर्णमध्यायाः परिकीर्त्तिताः ॥ „</p>
+<p>इस यंथमें रूष्ण दैपायन दारा दादशस्कन्ध विहित हुए हैं और ३३२ अध्याय कीर्त्तित हुए हैं.</p>
+<p>श्रीधरस्वामीकी उक्ति और पुराणार्णवका उक्त वचन पाठकरनेसे विष्णुभागवतको ही महापुराण कहकर स्वीकार किया जाता है.</p>
+<p>विष्णुभागवतमें उसकी उत्पत्तिके सम्बन्धमें छिखा है, चार वेद- विभाग और पञ्चमवेदस्वरूप इतिहास—पुराण—समूह संकलन, एवं बी शूद्र और निन्दित बाह्मणादिकोंके निमित्त महाभारत रचना करकेभी वेदव्यासके मनमें तृप्ति नहीं हुई, अंतमें उन्होंने नारदके उपदेशसे हारे कथामृतरूप भागवत रचना करके परमतृति लाभ की थी॥ ( १ मस्कन्ध ४ थे-६ छ. अ०) भागवतके उक्तप्रमाणानुसार जाना जाता है कि, पुराण इतिहासादि रचित होनेके पीछे श्रीमद्रागवत रची गई है किन्तु ऊपर कहआये हैं कि विष्णु आदि पुराणोंके मतसे भागवत पाँचवाँ पुराण गिना जाता है, ऐसे स्थल्में सबसे अंतमें रचित विष्णुभागवत पञ्चमेतर पुराण होता है । इस विष्णुभागवतमें पुराणलक्षग कथनमें लिखा है-</p>
+<p>“ सर्गोऽस्याथ विसर्गश्च वृत्तिरक्षान्तराणि च ।</p>
+<p>वंशो वंश्यानुचरितं संस्थाहेतुरपाश्रयः ॥</p>
+<p>दशभिर्लक्षणिर्युक्तं पुराणं तद्विदो विदुः ।</p>
+<p>केचित् पञ्चविधं ब्रह्मन् महदुल्पव्यवस्थया ॥</p>
+<p>अव्याकृतगुणक्षोभान्महतस्त्रिवृतोऽहमः ।</p>
+<p>भूतसूक्ष्मेन्द्रियार्थानां सम्भवः सर्ग उच्यते ॥</p>
+<p>युरुषां युरुषां वासनामयः ॥</p>
+<p>विसगोंयं समाहारो बीजाद्वीजं चराचरम् ॥</p>
+<p>वृत्तिर्भूतानि भूतानां चराणामचराणि च ।</p>
+<p>कृता स्वेन नृणां तत्र कामाचोदनयापि वा ॥</p>
+<p>रक्षाच्युतावतारेहा विश्वस्यानुयुगे युगे।</p>
+<p>तिर्य्यङ्मर्त्यर्षिदेवेषु हन्यन्ते यैस्त्रयीद्रिषः ॥</p>
+<p>मन्वन्तरं मनुदेवा मनुपुत्राः सुरेश्वरः ।</p>
+<p>ऋषयोंऽशावतारश्च हरेः षड्विधमुच्यते ॥</p>
+<p>राज्ञां ब्रह्मप्रसुतायां वंशस्त्रिकालिकोऽन्वयः ।</p>
+<p>वंशानुचरितं तेषां वृत्तं वंशघराश्च ये ॥</p>
+<p>नैमित्तिकः प्राकृतिको नित्य आत्यन्तिको लयः ।</p>
+<p>संस्थेति कविभिः प्रोक्ता चतुर्द्धास्य स्वभावतः ॥</p>
+<p>हेतुर्जीवोऽस्य सर्गादेरविद्याकर्म्मकारकः ।</p>
+<p>यम्वानुशायिनं प्राहुरव्याकृतमुतापरे॥</p>
+<p>व्यतिरेकान्वयो यस्य जायत्स्वप्रसुषुतिषु ।</p>
+<p>मायामयेषु तद्भूझ जीववृत्तिष्वपाश्रयः॥</p>
+<p>पदार्थेषु यथा द्रव्यं सन्मात्रं रूपनामसु ।</p>
+<p>बीजादिपंचतां तासु ह्यवस्थासु युतायुतम् ॥</p>
+<p>विरमेत यदा चित्तं हित्वा वृत्तित्रयं स्वयम् ।</p>
+<p>योगेन वा तदात्मानं वेदेहाया निवर्त्ततें ॥</p>
+<p>एवं लक्षणलक्ष्याणि पुराणानि पुरा विदः ।</p>
+<p>मनयोऽष्टादश प्राहुः क्षुछकानि महान्ति च ॥ ”</p>
+<p>( भा०-१२१७१९-२२ )</p>
+<p>सर्ग, विसर्ग, संस्था, रक्षा, मन्वंतर, वंशकथन,वंशानुचरित, अलय, हेतु और अपाश्रय पण्डितोंने पुराणके यह दश लक्षण निर्देश किये हैं. कोई २ पञ्चलक्षणयुक्त अथकोभी पुराणकहते हैं, उनकी व्यवस्था यह है कि दशऌक्षण महापुराण और पञ्चलक्षण अल्प वा उपपुराण है, प्रकृतिके त्रिगुण समूहसे महान्, उससे त्रिगुणात्मक</p>
+<p>अहंकार भूत, मूक्ष्मेंद्रिय और उससे उत्पन्न जो स्थूलदष्टि उसका नाम सर्ग है। ईश्वरानुगृहीत महदादिकी वूर्व पूर्व वासनामें बीजसे बीजोत्पात्तिकी समान समाहाररूप चराचर उत्पत्तिको विसर्ग वा अवान्तर सृष्टि कहते हैं। चरभूतोंके कामविषय चराचर रूप और मनुष्योंका स्वभावतः और कामकत वा विधि बोधित जो जीवनोपाय, उसका नाम संस्था वा स्थि- ति है। संसारमें युग २ में वेंददेषी देत्योंद्वारा देव, तिर्घ्यक्, मनुष्य और ऋषियोंके कार्य्य नाशोपकममें नारायणके जो विशेष २ अवतार हैं उनका नाम रक्षा है । मनु, देवगण, मनु पुत्रगण, और ऋषिगण यह हारेके अंशावतार हैं इनके अपने २ अधिकारकालको मन्वन्तर कहते हैं । ब्रह्मे- द्भव शुद्धवंशीय राजालोगोंकी भूत, भविष्यत् और वर्तमान इस जैकालिक पुरुषपरम्परा वर्णनका नाम वंशकथन है, तथा इनके वंशमें उत्पन्नवंशधर गणोंके चारेत्रवर्णनका नाम वंशानुकथन है । नैमित्तिक प्राइतिक निख और आत्यन्तिक स्वभावसेही हो वा ईश्वरमायाक्रमसे ही हो, इस चार प्रकारके लयका नाम प्रलय है । अज्ञानवशसे कर्म्मकर्त्ता जीव इस विश्वके जन्म स्थित और नाशका कारण है, इसकाही नाम हेतु है। मायामय विश्व तैजस प्रज्ञादि जीवनिष्ठ जायत् स्वप्न और सुषुप्ति अवस्थामें साक्षि- रूपसे उनके अन्वय और समाधिकालमें, इन सर्वे अवस्थामें जिनका व्यतिरेक हो उस अधिष्ठानका नाम अपाश्रय है। जैसे घटादिपदार्थोंमें मृत्तिकादि द्रव्य और रूपनामादिमें सत्तामात्र है, उसकी समान बीजसे पञ्चत्वतक जीवकी सम्पूर्ण अवस्थामें जो युक्त और अयुक्त है, वही अपाश्रय है। पुराणवेत्ता पण्डितोंने इन सम्पूर्ण लक्षणयुक्त अठारह पुराण और अठारह उपपुराण निर्णय किये हैं.</p>
+<p>पहिले कहदिया है कि समस्त प्रधान पुराणमतसे महापुराण पञ्चलक्ष- णाकान्त हैं। अमरसिंहादि प्रमुख कोषकारोंने पुराणके पाँचलक्षण स्वीकारकिये हैं श्रीमद्रागवत और ब्रह्मवैवर्त्तके अतिरिक्त और कोईभी पुराणके दशलक्षण महण नहीं करता कोई कहते हैं कि भविष्यराजवं- शवर्णनके पीछे श्रीमद्रागवतकी रचना सप्तमशताब्दीमें हुई है इसका उत्तर हम पीछे दे चुके हैं कि भविष्यराजवंशवर्णन व्यासजीका स्वभाव है और बह अपने योगबलके परिचयका पुराणोंमें संकेत इसीप्रकार करते हैं.</p>
+<p>बडी शंका यह है कि जब पुराण भागवत और महाभारत एकही मुखसे निकछी हैं तब भाषाकी आछोचना करनेसे ऐसा ज्ञात नहीं होता, ब्रह्म विष्णु ब्रह्माण्ड और महाभारतकी रचना जैसी सरछ ओजस्वी और बीच बीचमें गाम्भीय शाली है भागवतकी भाषा वैसी नहीं है, भागवतके अनेक स्थान कठिन अलंकत विविध छन्दोंसे युक्त और गम्भीर चिन्ता संयुक्त हैं और इसको पंचम पुराणभी भागवतकारने स्वीकार नहीं किया किन्त अठारहवां माना है सूचीमें एकबेर पंचम और एकबेर अष्टम कहा है.</p>
+<p>उत्तर यह है, व्यासजीने लौकिक विचित्र और समाधिनामक तीन भाषाओमें पुराण रचना की है, लौकिक साधारण,विचित्र अध्यात्म और समाधिभाषा ब्रह्मानन्दमय मग्न होकर जो मुखसे निकली है इसीसे नानाछन्दोबद्धरूप ब्रह्मानन्दकी तरंग है और पंचम अष्टम कहकर इसके याठसे परमशान्ति और प्रकटितब्रह्मानन्द प्राप्तहोता है इस कारण इसीको सबसे गश्रवात् मानलिया है.</p>
+<p>पुराणाणीवके श्लोकानुसार विष्णु भागवतकोही महापुराण समझा जाता है, वास्तविक यह श्रीमद्रागवत नानाख्यानयुक्त एक वैष्णवीय दार्शनिक अन्थ, है गीतामें भगवान् श्रीकृष्णने जो अपूर्वमत प्रकाश कियाथा पाञ्चरात्र और भागवतगण दार्शनिकमत स्वीकार करते हैं, वेदान्तिक मतक साथ वह सम्पूर्ण तत्त्व अनेक उपाख्यानादिद्वारा विस्तारसे समझानेके निभित्त भागवत की सृष्टि है इस कारणही दार्शनिक जगत्में भागवतका अधिक आदर है,इस कारणही दूसरे सम्पूर्ण पुराणोंकी अपेक्षा इस भागवतके ऊपर सर्व साधारण हिन्दुओंका गाढ अनुराग यथेष्ट सन्मान और अचाछित भक्तिछक्षित होती है. विशुद्धवेदान्तमत इस भागवतमें अतिसुन्दर उपायसे विवृत हुआ है (१) इस कारणही भागवतकारने छिखा है.</p>
+<p>“ सर्ववेदान्तसारं हि श्रीभागवतमिष्यते ।</p>
+<p>तद्रसामृततृप्तस्य नान्यत्र स्याद्रतिः कचित् ॥” ( १२।१३।१५ )</p>
+<p>अब देखना चाहिये देवीभागवतकी मूल आलोचनाकरके कैसा पाया जाता है। देवीभागवतके दूसरे अध्यायमें छिखा है ॥ ५ ॥</p>
+<p>“ पुराणमुत्तमं पुण्यं श्रीमद्रागवताभिधम् ।</p>
+<p>अष्टादशसहस्राणि श्लोकास्तत्र तु संस्कृताः ॥</p>
+<p>स्कन्धा द्वादश एवात्र ऋष्णेन विहिताः शुभाः ॥</p>
+<p>त्रिशतं पूर्णमध्याया अष्टादशयुताः स्मृताः ॥ १२ ॥</p>
+<p>सर्गश्च प्रतिसर्गश्च वंशो मन्वन्तराणि च।</p>
+<p>वंशानुचरितञ्चेव पुराणं पञ्चलक्षणम् ॥ ” ( १।२।१८)</p>
+<p>यह श्रीमद्भागवत नामक पुराण सर्वोत्तम और पुण्यप्रद है,यह अष्टादश सहस्र संख्यक विशुद्ध श्लोक माला सम्वलित, ३१८ अध्याय पूर्ण सौख्य, मंगल मय १२ स्कन्धयुक्त है। सर्ग प्रतिसर्ग वंशावली, मन्वन्तर और वंशानु- चारित इन पाँचलक्षणयुक्त ( यह ) पुराण है.</p>
+<p>पाँचलक्षण धरनेपर यह देवीभागवतही महापुराणामें गणनाकरने योग्य हैं मत्स्यआदि पुराणोक्त लक्षणभी इस देवीभागवतमें हैं, पुराणार्णवके वचन भागवतमें 🏶 ३३२ अध्याय हैं, किन्तु देवीभागवतके मतसे ३१८-</p>
+<p>(१) इस श्रीमद्भागवतके बहुसंख्यक टीके दीखते है-अमृत, तरांगिणी, आत्मप्रिया, कृष्णपदी, चैतन्यचन्द्रिका, जयमजला, तत्त्वप्रदीपिका, ताल्पर्य्यचन्द्रिका, ताल्पर्य्यदीपिका, मगवल्लीळाचिन्तामाणि, रसमज्जरी, शुक्रपक्षीय, आनन्द्तीर्थछत भागवततात्पर्य्य निर्णय, और जनाईनभट्ट, नरहारे, और श्रीनिवासरचित उसकी टीका, श्रीधरस्वामिकत भावार्थ दीपिका और केशवदासकृत भावार्थदीपिका स्नेहपूरिणी, कल्याणरचित तत्त्वदीपिका.<sup id="fnref:p205-1"><a class="footnote-ref" href="#fn:p205-1">3</a></sup> अध्याय मात्र हैं। अध्यायसंख्या छेकर महापुराणत्व सम्बन्धमें खगोछ रहता है.</p>
+<p>विष्णुभागवतमें जिस प्रकार दार्शनिक तत्त्व प्रधान है यह देवीभाग- वत उसी प्रकार तंत्रानुसारी है। इसमें यथेष्ट तंत्रका प्रभाव लक्षित होता है। इस कारणही देवीयामळ आदि तांत्रिक मंथोंमें इस देवीभागवतका प्राधान्य स्वीकृत हुआ है.</p>
+<p>किन्हींका मत है कि देवताकी मूर्ति निर्माण करके प्रतिष्ठा करना, तांत्रिक समयकी बात है । प्रथम शताब्दीमें तंत्रका विशेष प्रचार था । ६ छठी शताब्दीकी नेपालसे तंत्रकी पोथी मिली है, देवीभागवतमें पुरातनकथा होनेपरभी तांत्रिक प्रभावके समय इसका फिर संस्कार हुआ था, राधाकी उपासनाभी इसीका फल है। विष्णुभागवतमें गोपी और छष्णका चरित बिस्तृत होनेपरभी राधाका नाम नहीं है, होता तो राधामाहात्म्य अवश्य होता । जहां देवीभागवतमें राधाचरित है वह विष्णु भगवान्से पीछेका है। कोई अंश इसमें विष्णुभागवतसे पहलेका भी हो तथापि यह संस्करण नवमशताब्दीका है.</p>
+<p>किन्हींका मत है कि पूर्वकालमें एकही भागवत थी बौद्धसमयमें बाह्यणध- र्मके शोचनीय परिणामके साथ वह पुरातन भागवत ठोप होगई जब फिर बाह्मणधर्मका अभ्युदय हुआ तब वैष्णवोंने दार्शनिक(१)श्रीमद्रागवत् और<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">4</a></sup> शाक्तिकोंने पौराणिक देवीभागवतका प्रचार किया । इन दोनों मंथोंमें पूर्व- तन भागवतके खक्षण विद्यमान हैं पूर्वतन भागवत १८०० १ अठारह सहस्र एकश्टोकोंमें थी इन्होंने भी संकलित कर दोनोंमें १८०००श्टोक रक्खे.</p>
+<p>इन दोनों शंकाओंपर हमको यह कहना है कि जब दूसरे पुराणोंमें दोनों महापुराणोंका वर्णन है तब क्योंकर एकही भागवत होगी यह निश्वय है। दोनोंमेंही पूजाप्रतिष्ठा है राधाका नाम न लिखनेका कारण यह है कि श्रीमद्रागवतको ब्यासजीने पुरुष उपासना प्रधान छिखा है इस कारण राधारूप मुख्यशक्तिका उद्धेख नहीं किया और देवीभागवतमें प्ररुति वा शक्तिको प्रधान मानकर उसका नाम यहण कियाहै । पद्मकल्पमें श्रीमद्रागवत और सारस्वतकल्पर्मे देवीभागवतकी प्रधानता रही है, विना प्ररुति पुरुषके जगतही नहीं चलता इस कारण व्यासजीने दोनोंकी महिमामें एक २ स्वतंत्र अंथकी रचना की है यह दोनोंही महापुराण हैं.</p>
+<p>इन दोनों यंथोंमें कुछ उलट फेरभी नहीं हुआ है कारण कि इधर श्रीमद्रागवतका और मिथिलामें देवीभागवतका अधिक प्रचार है इस विषयमें यदि विशेष देखनाहो तो हमारे देवीभागवतके उपोद्धात प्रकर- गको देखो.</p>
+<p>नारदपुराण ६.</p>
+<p>१-४ नारद सनत्कुमार सम्वाद, ५ भगवान्का मृकण्डुपुत्ररूपता कथन, ६-११ गंगाकी उत्पत्ति और माहात्म्यादि वर्णन, १२ वर्णसमूहमें बाह्यणको दानपात्रत्व कथन, १३ देवतायतन स्थापनमें पुण्यकथन, १४ धर्मशास्त्रनिर्देश, १ ५ नरक वर्णन, १६भगीरथका गंगानयन वृत्तांत, १७-२३ विष्णुवत कथन, २४-२५ वर्णाश्रमाचारकथन, २६ स्मार्त्त धर्म कथन, २७-२८ आद्धविधि, २९ तिथ्यादि निर्णय, ३० प्रायश्वित्त निर्णय, ३१ यममार्ग निरूपण, ३२ भवाटवी निरूपण, ३३-३४</p>
+<p><em>Scan pages 168–207 of the <a href="https://archive.org/details/wg220">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p168-1">
+<p>च्नुन्द्रमाका मिछन, चन्द्रके प्रति बृहुस्पतिका तिरस्कार, चन्द्रकर्तृक बृहरपति निराकरण और इन्द्रकर्तृक प्रत्याख्यान, चन्द्रकर्तृक इंद्रदृतका निराकरण, चन्द्रके साथ इंद्रका युद्धोधोग, बुधकी उत्पत्ति, १२ सुधुम्न&#160;<a class="footnote-backref" href="#fnref:p168-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-1">
+<p>तिथिविशेषमें देवीपूजा विधि, वार और नक्षत्र विशेषमें देवी पूजा-विधि, योग करण और मासविशेषमें देवी एक्ता निधि, देवीस्तुति सत्ययुग प्रवृत्ति वर्णन, प्राक्ठत प्रलय वर्णन, ९ साचिदानन्द परमात्मासे ब्रह्मादि समस्त शक्तियोंकी उत्पत्ति, वसुन्धराका उत्पत्ति विवरण, वराह&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-1">
+<p>श्रीभागवत १२ । ७३ । २ श्रीभागवत १२ । १३ । ५ ।&#160;<a class="footnote-backref" href="#fnref:p205-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>कौरसाध,ऋष्णभट्ट, और गोपालचक्रवत्तींकी टीका, चूडामणिचकहत्तींकी अन्बयबोधिनी, नरसिंहाचार्य्यकी भावप्रकाशिका, नरहरिकी तात्पर्य्यदीपिका नास्यण, भेदवादी यदुपति, वंछभाचार्म्य, विजयध्वज तीर्थ, विश्वनाथ चक्रवत्तीं, विष्णुस्वामी, वीरराषव, शिवराम, श्रीमिवासाचार्य्य, सत्याभिनवर्तार्थ, सुदर्शनसूरि,हारैभानुग्रुक्क आदिकी टीका इसके अतिरिक्त मधुसूदन सरस्वतीकी भागवत पुराणाद्य छोकत्रय टीका, ऋष्णदीक्षितकी सुनोधिनी, सनात- नगोस्वामीकी वैष्णवतोषिणी, वासुंदेवकी बुधरझिनी, विद्वल दीक्षितका निबन्ध विवृति प्रकाज, ब्रह्मानन्द भारतीका एकादशस्कन्ध सार आदि उल्लेख योग्य है।&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-12.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. भागवतपुराण ५">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. भागवतपुराण ५
+</div>
+</div>
+</a>
+<a href="chapter-14.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. नारदपुराण ६">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. नारदपुराण ६
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

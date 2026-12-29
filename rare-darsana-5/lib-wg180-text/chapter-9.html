@@ -1,0 +1,630 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg180-text/chapter-9.html">
+<link rel="prev" href="chapter-8.html">
+<link rel="next" href="chapter-10.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1902 -Bharat Bhraman (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण के तीसरे खंड का सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण, तीसरा खण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारत-भ्रमण, तीसरा खण्ड, पहला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारत-भ्रमण, तीसरा खण्ड, दूसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारत-भ्रमण, तीसरा खण्ड, तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारत-भ्रमण, तीसरा खण्ड, चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-9.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारत-भ्रमण, तीसरा खण्ड, नवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारत-भ्रमण, तीसरा खण्ड, ग्यारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारत-भ्रमण, तीसरा खण्ड, बारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत-भ्रमण, तीसरा खण्ड, चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारत-भ्रमण, तीसरा खण्ड, सत्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारत-भ्रमण, तीसरा खण्ड, अठारहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-">Chapter 7: भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय<a class="headerlink" href="#chapter-7-" title="Permanent link">&para;</a></h1>
+<h2 id="71-">7.1 भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय<a class="headerlink" href="#71-" title="Permanent link">&para;</a></h2>
+<p>230</p>
+<p>बरहमग्रर ।</p>
+<p>मुर्जिदावाद कसवे से ५ मील दक्षिण भागीरथी के चाए किनारे पर पुति- दावाद जिले का सदर स्थान वरहमपुर एक कसवा है ।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय वरहमपुर में २३५१५ मनुष्य थे; अर्थात् १८७७९ हिन्दुः ४२०२ मुसलमान, २८५ एनिमिष्टिक, २३६ कुस्तान और १३ जैन।</p>
+<p>वरहमपुर में कई एक गिरजा, कवरगाह, कालिज और वारक से लगभग १ मील दक्षिण-पश्चिम जिले की कचहरियां, खजाना जेलखाना, और पागलखाना है। अङ्गरेजी कोठी को तोड़दिया था, इसलिये सन् १७५७ की पलोसी की च- इाई के थोड़ेही पींछे फौजी वारक के लिये वरहमपुर चुना गया। सन् १७६५ में ३०२२७०० रुपये के खर्च से वारक तैयार हुआ।</p>
+<p>सन् १८५७ के वलवे के समय ता० २५ फरवरी को पहले पहल १९ वीँ रेजीमेंट के सिपाहियों ने इसी जगइ गोली वारूद लेने से इनकार किया था। उस समय वे वारकपुर भेजे गए और वहां उनसे अफसरों ने सम्पूर्ण हथियार छीन लिया। सन् १८७० में वरहगपुर से फौंज उठा दी गई।</p>
+<p>सातवा ग्राध्याय।</p>
+<p>(सूबे विहार में ) पुर्निया, (सूवे वंगाल में )</p>
+<p>दोनाजपुर, पार्वतीपुर जंक्शन, जल्पाई-</p>
+<p>गोड़ी, दार्जिलिंग, ( देशीराज्य )</p>
+<p>शिकम और (स्वतंत्र राज्य)</p>
+<p>भूटान ।.</p>
+<p>पुनिया ।</p>
+<p>साहवगंज से उस पार गंगा के पास मनिहारीघाट पर इष्टर्न वंगाल स्टेट रेलवे का स्टेशन है। साहवगंज से वहां तक आगवोट चलता है। मनिहारी घाट मे उत्तर २३ मील कठिहर जंक्शन और ४० मील पुर्निया का रेलवे स्टेशन है।</p>
+<p>सूचे विहार के भागळपुर विभाग में संवरा नदी के पूर्व किनारे पर जिले का सदर स्थान और जिले का मधान कसवा पुर्निया है। सन् १८९१ ई० की मनुष्य-गणना के समय इस में १४५५५ मनुष्य थे; अर्थात् ९५७६ हिन्दु, ४७५७ मुसलमान, १३३ कृस्तान, ८४ जैन, ४ यहूदी और १ वूसरे।</p>
+<p>पुनिया में जिलें की कचहरियां दीवानी और फौजदारी एक दूसरी से अलग है। उनके अलावे वहां जेलखाना, अस्पताल और कई स्कूल हैं और मामूळी सौदागरी होती है तथा कई धनी महाजनों के अच्छे मकान वनेहें। वहां का जलनायु अच्छा नहीं है । वहां वहुत वोखार हुआ करता है। किसी किसी वर्ष में तो सैकड़े पीछे ९० आदमी वोखार से वीमार हो जाते हैं; किंतु जनमें से बहुत कम आदमी मरते हैं।</p>
+<p>पुनिया जिला-जिले का क्षेत्रफल ४९५६ वर्गमील है। यह भागलपुर विभाग के पूर्वोत्तर का जिला है। इसके उत्तर नैपाल का राज्य और दार्जिलिंग जिला; पूर्व जलपाई गोड़ी, दीनाजपुर और मालदह जिले; दक्षिण गंगा नदी, चाद भागळपुर और संयाळ परगना जिला और पश्चिम भागलपुर जिला है। जिले के आये पश्चिमीभाग में मवेसी और भेड़ के झुंडों के चरागाह हैं और पूर्वी हिस्से के अपेक्षा उस भाग में वस्ती बहुत कम हैं। जिले की सम्पूर्ण नदियां गंगा में गिरती हैं। कोसी नदी नैपाल राज्य से ३ धाराओं से निकली हे और अंगरेजी सीमा में पहुंचने पर उसकी चौड़ाई लगभग १ मील हो गई है। उसकी धार वड़ी तेज हैं। प्रति वर्ष उसका स्थान वदलता है। कालीकोसी दक्षिण ओर साहवगंज के सामने गंगा में गिरती है। महानन्दा नदी शिकम के पहाड़ों से निकल कर जिले के दक्षिण-पूर्व इस जिले में मवेश करके जिले के पूर्वी सीमा पर ८ मीळ तक वहती है। वहां से वह पहले पश्चिम को, उसके माद दक्षिण को और अंत में पूर्व को वहती हुई मालदह जिले में जाकर गंगा में मिल गई है। महानंदा के किनारे पर कलियागंज, इल्दीवाड़ी, खड़खड़ी, किशनगंज, बुलारगंज और वरसूई तिजारती गांव हैं। जिले में कोसी के किनारों पर और वाखूदार टापुओं में तथा उत्तरी सीमा के जंगल में बाघ रहते हैं।</p>
+<p>जिले में सन् १८११ की मनुष्य-गणना के समय १९४०६५५ और सन् १८८१ में १८४८६८७ मनुष्य थे; अर्थात् १०७६५३१ हिन्दू, ७७११३० मुसल- मान, ८७९ कोल, ३२७ क्रस्तान और १२ यहूदी। जातियों के खाने में १३१६२९ ग्वाला. ७१८३३ कोच, ४८४६५ राजपूत, ४४२२१ कवरत, ३८१३१ तेली, ३५५८४ धातुक, ३४८२२ त्राह्मण, ३१२९० चनियां, ३१२०९ मुसहर, १२७६१ कायस्थ और ज्ञेप में दूसरी जातियां थीं। जिले के कसवे पुनिया में १५०१६, वसगांव में ६१९८, सीतलपुर में ६००२, किसनगंज में ६०००, रानी- गंज में ५९७८, भटवाग में ५७२३ और कसवा में ५१२४ मनुष्य घे। किसन- गंज और खगड़ा में मूसलमान राजा हैं।</p>
+<p>इतिहास-?३ वी' सदी वें पुनिया जिला पुसलमानों के आधीन हुआ। छोग कहते हैं कि उसमे पहले जिल्ले का दक्षिणी भाग वंगाल के अंतिम स्वाधीन राजा लक्ष्मणसेन के राज्य का एक भाग था । १७ वीं शदी में नवाव उस्तवालखां पुनिया का फौजदार था। अवदुल्लाखां उसका उत्तराधि- कारी हुआ। सन् १७२२ में चभनारखां के मरने पर सयफखां पूर्निया का मूबेदार हुआ। सन् १७५६ में वंगाल के नवाव अलिवदीलां के दामाद मैयद अइमदखां के परने पर सचकतजंग उत्तराधिकारी हुआ। नवावगंज के निकट की छड़ाई में सवक्कतजंग पारा गया। सन् १७७० में एक अंगरेजी अफ्सर मुपरिंटेंडेंट नियत हुआ । कालीकोसी के स्थान छोड़नें के कारण क्रम क्रम से सन् १८२० ई० में पूर्निया कसवा रोगवर्द्धक स्थान हो गया। इधर उसकी जन-संख्या वहुत घट गई है। लगभग सन् १८३५ में सरकारी आफीस २ मील पश्चिम ऊची भूमि पर हटा दिये गए।</p>
+<p>दीनाजपुर ।</p>
+<p>मनिहारीघाट से उत्तर २३ मीळ कठिहर जंक्शन और कठिहर, से पूर्व २४ मील वरसुई वाजार, ३७ मीळ दीनाजपुर जिले में एक सवडिवीजन रायगंज और ७० मील दीनाजपुर का रेलवे स्टेशन है । सूबे बंगाल के राज- शाही विभाग में ( २५ अंश ३८ कला उत्तर अधांश और ८८ अंश ४० कला, , ४६ विकला पूर्व देशांतर में ) पूर्णभाभा नदी के पूर्व किनारे पर जिले का सदर स्थान दीनाजपुर एक कसवा है।</p>
+<p>सन् १८९१ की मंनुष्य-गणना के समय दीनाजपुर कसबे में १२२०४ मनुष्य थे, अर्थात् ६६६६ हिंदू, ५३७३ मुसलमान, ८६ कुस्तान, ७८ जैन और १ बौद्ध।</p>
+<p>दीनाजपुर में सिविल कचहरियां, अस्पताल, पुलिसस्टेशन, स्कूल और एक राजा है। राजवाड़ी में कलियाजी का मुंदर मंदिर वना हुआ है।</p>
+<p>दीनाजपुर कसबे से १८ या २० मील उत्तर जंगल में कंतजी का विशाल मंदिर स्थित है। मंदिर के सिरो भाग पर ९ शिखर वने हैं और नीचे से ऊपर तक अनेक भांति की सैकड़ों पूर्वियां वनी हुई हैं। वहां कंतजी के भोगराग का बड़ा प्रवंध रहता है। महापुआ प्रसाद मिलता है। कंगलियों को कची रसोई खिलाई जाती है। कंतजी के पंदिर से लगभग २० मील पश्चिम जंगल में गोविंदजी का एक बडा मंदिर है।</p>
+<p>दीनाजपुर जिला-यह राजशाही विभाग के पश्चिम का जिला है, जो बंगाल के दूसरे जिलों के साथ सन् १७६५ ई॰ में अंगरेजी अधिकार में आया । जिले का क्षेत्रफल ४११८ बर्गमील है । इसके पूर्व करतोआ नदी और पश्चिम महानंदा नदी है। महानंदा नदी जिले के पश्चिमी सीमा पर लगभग ३० मील वहती हैं। छोटी नदियां अनेक हैं। जंगली पैदावार मधुमक्लियों का मोम और सिंगदाड़े का फूल, जिससे कपड़े रंगे जाते हैं, इत्यादि और लंगळी जानवरों में बाघ, तेंदुआ, मैंसे, सूअर, बारसी गा हरिन और कई प्र- कार की विल्लियां हैं। बाघ सघन बनों में और तेंदुए सबेत मिलते हैं।</p>
+<p>इस जिछे में सन् १८९१ की मनुष्य-गणना के समय १९४०६५५ और सन् १८८१ में १५१४३४६ मनुष्य ये; अर्थात् ७९५८२४ मुसलमान, ७१६६३० हिंदू, १४३५ पहाड़ी संयाल और ४५७ कृस्तान । जातियों के लाने में ४०७१२३ राजवंशी, पाली और कोच तीनों मिलकर, ३७७८५ कैवरत, ३१९३४ हाड़ी, २११४९ वनियां, १३५६० जलुआ, १२७३५ नाई, ८९१३ वाह्मण, ६८३४ भूमिज, ६८१३ संथाल, ६०२४ कायस्थ, २८८५ राजपूत और शेप में पूसरी जातियां थीं।</p>
+<p>पार्वतीपुर जंक्शन ।</p>
+<p>दीनाजपुर से १९ मील पूर्व पार्वतीपुर जंक्शन है। पार्वतीपुर से इष्टर्न बंगाल स्टेट रेलवे की लाइन ४ ओर गई है। तीसरे दर्जे का महसूल प्रति- मील २१ पाई लगता है। शिली गोड़ी से पश्चिमोत्तर दार्जिलिंग तक ५१मील तक दार्जिलिंग हिमालय रेलवे है, जिसका महमूल प्रतिमील सवाआना है। (१) पार्वतीपुर से उत्तर कुछ पश्चिम;</p>
+<p>८८ नारउर । मील---मसिद्ध संटेशन---</p>
+<p>११२ सांराघाट ( पद्मा के वाएं );</p>
+<p>१२४ दामुक दिया घाट। ६१ जल्पाईगोड़ी।</p>
+<p>(पद्मा के दहिने) ८४ सिलीगोडी । १३५ दार्जिलिंग।</p>
+<p>१४१ पोडा़दह जंक्शन। (२) पार्वतीपुर से पूर्व कुछ उत्तर;</p>
+<p>१८६ वगुला।</p>
+<p>१९८ रानाघाट लंक्शन। ं २२ रंगपुर ।</p>
+<p>२२० नईहाटी जंक्शन।</p>
+<p>३३ कौजिया।</p>
+<p>२३० वारकपुर ।</p>
+<p>२३४ सोद्पूर ।</p>
+<p>३९ तिष्टा जंक्शन।</p>
+<p>२३७ वेळघरिया ।</p>
+<p>५३ मगळहाट जंक्शन ।</p>
+<p>तिष्ठा जंक्शन से २६ मील</p>
+<p>२३९ दमदम जंकशन ।</p>
+<p>२४४ सियाछदह ( कलकत्ता )।</p>
+<p>पूर्व कुछ उत्तर यात्रापुर।</p>
+<p>मगलहाट जंक्शन से.उत्तर</p>
+<p>पोड़ादह जंब्ह्शन से पूर्व ५</p>
+<p>कुछ पश्चिम ३८ मील कुचवि-</p>
+<p>मील जगती जंक्शन, १० मील</p>
+<p>हार कसबे के पास तोरसा।</p>
+<p>कुष्टिया, और४८मीछ ग्वालंडो (३) पार्वतीपुर से दक्षिण;-</p>
+<p>ग्वालंडो से ब्रह्मपुत नदी</p>
+<p>के आगवोट के मार्ग से ७९</p>
+<p>मीळ पूर्व दक्षिण चांदपुर, और</p>
+<p>४९ नवाबगंज। चौंदपुर से २५ मीछ उत्तर ना-</p>
+<p>वनी और ३६ मीछ दमदम</p>
+<p>जंक्शन । रायणगंज।</p>
+<p>चांदपुर से आसाम वंगाल</p>
+<p>नइहाटी जंक्शन से ५ मीछ रेळवे पर ३१ मील पूर्व लक्सम</p>
+<p>पश्चिमोत्तर हुगली जंक्शन । र्जक्शन और लक्सम में दक्षिण</p>
+<p>दमदम जंक्शन से पूर्वोत्तर पूर्व २५ मील फेनी, ५७,मील</p>
+<p>२ मील दमदम छावनी, १० सीताकुण्ड, ६१ मील वलवाकुण्ड</p>
+<p>मील वारासत और ३६ मील और ८१ मील चटगांव और</p>
+<p>वनगांव जंक्शन। लक्सम से उत्तर ७ मीळ ठाल-</p>
+<p>(४) पार्वतीपुर जंक्शन से पश्चिम; माई, १५ मील कुमिला और ४५ मील अखउरा।</p>
+<p>१९ दीनाज्तुर ।</p>
+<p>नारायणगंज से उत्तर १०</p>
+<p>५२ रायगंज। मील ढाका और ८५ मील</p>
+<p>६५ वरसुई जंक्शन। मैमनसिंह ।</p>
+<p>८९ कठिहर जंक्शन।</p>
+<p>रानाघाट जंक्शन से २१ मील पूर्व वनगांव जंक्शन, बन-</p>
+<p>वरसुई जंक्शन से ३५ मील</p>
+<p>उत्तर किसनगंज। गांव से २६ मील पूर्वोत्तर जशर और जशर से ३५ मील द-</p>
+<p>कठिहर जंकशन से उत्तर</p>
+<p>१७ मील पुर्निया और दक्षिण क्षिण-पूर्व खुलना और वनगांव</p>
+<p>१६ मीळ मनिहारी और २३ मे पश्चिम-दक्षिण २६ मील वारासत, ३४ मीरु दमदम छा-</p>
+<p>मील मनिहारीघाट।</p>
+<p>जल्पाईगोडी । पार्वतीपुर के ६१ मील उत्तर जलपाईंगोड़ी का रेंलवे स्टेशन है। सूवेबंगाल के राजशाही विभाग में तिष्टानदी के पश्चिम किनारे पर जिले का सदर स्थान जल्पाईगोड़ी एक कसवा है।</p>
+<p>भारत-भ्रमण, तीसना खण्ड, सातमां अध्याय । 365</p>
+<p>सन् १८८१ की मनुष्य-गणना के समय जल्पाईंगोड़ी में ७९३६ मनुष्य थे; अर्थात् ४२४५ हिन्दू, ३६४७ मुसलमान और ४४ दूसरे।</p>
+<p>वहां पहछे फोजी छावनी थी। सन् १८६९ ई० में वह जिछे का सदर स्यान नियत हुआ । उस समय से वह प्रसिद्ध हुआ और उसकी मनुष्य संख्या मड़ने लगी। उत्तरी वंगाल स्टेट रेलवे के खुलने से उसकी और भी उन्नति हुई है। वहां सिविल कवहरियां और सरकारी आफिमें वने हुए हैं।</p>
+<p>जल्पाईगोड़ो जिला-यह राजशाही विभाग के पूर्वोत्तर का जिला २८८४ वर्गमील क्षेत्र फल में फैला है। इसके उत्तर मूटान और दक्षिण कूच- विहार का राज्य और रंगपुर जिला है।</p>
+<p>मैदानों में जगह जगह वांस, ताड और फलदार इसों के वाग, जिनमें छोटी२ वस्तियां है, देखने में आते हें। जिले के उत्तरीय भाग में पहाड़ी देश हैं। जिले में महानन्दा, करतोया. तिष्टा, जलधाका इत्यादि नदियां वहती हैं। पश्चिमी द्वार नामक सब्हीवीजन में ४०० वर्ग मील से अधिक वचाया हुआ जंगल और जलपाई गोड़ी सबडिवीजन में केवल वैकुण्डपुर नामक जंगल हैं। प- क्विमीद्वार के चरागाहों में चरने के लिए बंगाल से बहुत सी मवेशियां आती हैं। इस जिले में पहाड़ियों के निकट जंगली हायी और वनैले मवेशियां और जंगलों में वाध तेदुएं, भाळू, गेंड़ें, भैसे इत्यादि वनैळे जन्तु रहते हें।</p>
+<p>जिले में सन् १८८१ की मनुष्य-गणना के समय ५८१५६२ मनुष्य थे; अर्थात् ३६७८९१ हिन्दू, २०८५१३ मुसलमान, ४५०७ आदि निवासी अर्थात् जङ्गली ४८६ वौद्ध, ४५९ क्रस्तान और ६ लैन । खास हिन्दुओं में ३५८९६ तियर, २४५२७ वागड़ी, ५८३८ केवरत, ५४५३ तातियां, ३९०९ झासण, ३७८२ कायस्य, २६७२ वनियां, १२६९ राजपूत और घेष में दुसरी जातियां थी</p>
+<p>दार्जी लिंग।</p>
+<p>जल्पाईगोडी से २३ मील (पार्वतीपुर जंक्शन से ८४ मील) उत्तर सिलीगोडी का रेलवे स्टेशन है, जहां से ५१ मील पश्चिमोत्तर दार्जिलिंग तक दार्जिलिंग हिमालय रेलवे की छोटी लाइन गई है। यह लाइन केवल २ फौट चोड़ी है, गाडी भी बहुत छोटी छोटी हैं। ५१ मील जाने में ८ घंटा समय लग जाता है।</p>
+<p>सिलीगोड़ी से ७ मील सुकना स्टेशन के पास गाड़ी की चढ़ाई आरंभ होती है। लाइन की घुमाव वहुत टेढ़ी है। पहाड़ के वगल ऊंचे दरख्तों और जंगलों से छिपे हुए हैं । १५ मील के पास पर्वत के एक छोटे घृङ्ग के चारो तरफ गाड़ी घुमती है और १००० फीट ऊंचे खड़े पहाड़ के किनारे पर छाइन निकली है। ३० मील पर कुरसियंग के पास, जो समुद्र के सतह से ५००० फीट ऊपर है, चाय का वाग और ५१ मीछ पर दार्जिलिंग का स्टेशन है। दार्जीलिंग (२७ अन्श, २ कला, ४८ विकला, उत्तर अक्षांश और ८८ अन्श, १८ कला, ३६ विकला, पूर्व देशांतर में) सूबे बंगाल के राजशाही विभाग में जिले का सदर स्थान एक प्रसिद्ध जगह हैं। यह वड़ी रनजीत नदी की घाटी के ऊपर १००० फीट ऊंचे एक सिल सिले पर वसा है। पहाडी के वगल में विले और वंगले छितराए हुए हैं।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय दार्जिलिंग में १४१४५ मनुष्य थे; अर्थात् ८५८६ हिंदू, ३६५७ वीद्ध, १२९८ मुसलमान, ५२४ क्रस्तान, ५२ सिक्ल और २८ जैन । अपरैल के पहिले यह मनुष्य-गणना हुई थी । अपरैल से अकतूवर तक दार्जिलिंग की मनुष्य-संख्या वहुत वढ़ जाती है।</p>
+<p>एक स्थान पर वाजा वजने की जगह और पानी पीने का एक होंन वना है। पुराना सॅन्नेटरियट एक चौड़े छेट ( समतल भूमि ) पर है । संन्नेटरियट से ऊपर सेंट ई'न्ड्रूका चर्च है, जिसकी नेव का पत्यर सन् १८७० ई० में रक्ला गया। पुराना चर्च सन् १८४३ में वना। कसवे से श्मील दूर एक पहाडी पर १५० सैनिकों के रहने योग्य वारक वना है।</p>
+<p>चर्च मे करीव र् मील वाद वंगाल के लेफ्टिनेंट गवर्नर की वड़ी कोठी है। वह यहां गर्मी की ऋतुओं में समय समय पर रहते हैं।</p>
+<p>कसवे के मध्य में प्रधान वजार देखने लायक है। एतवार के दिन उसमें इतनी भीड़ होती है कि उसमे होकर निकलना मोशकिल होता है। वहां बहुत</p>
+<p>भारत-भ्रमण, तीरारा खण्ड, सानवां अध्याय। 258 लेपचा, लिम्बू, भुटिया, तिव्यती, नैपाली, पहादी, हिन्दुम्नानी, कायुली, कारमीरी और पारसी देख पड़ते हैं। मेंवछ झुट्ट के सरनों में नलढ़ारा दार्जिलिंग में पानी जाता है।</p>
+<p>दार्जिलिंग में १ मील दूर एक मुन्दर भूटिया यहती है, जिसमें तिन्यनन ढाचे का एक दिलचस्प चौद्ध मन्दिर पना हुआ है।</p>
+<p>दार्जिलिंग से यूनियां की मचसे ऊंची पहार्यी नोटियां देखी जा सकती हि। इनमें सबसे ऊंची माउंट एवरेस्ट सपुर के जल में २९००२ फीट ऊंची है। यद्यपि उसका फासिला का से कम २२० मील हैं। किंतु वह व्याघू पहाड़ी मे, जो दार्जिलिंग से ६ मील है, या जेला पहाट फोजी छावनी से देख पटनी हैं। षूसरी चोटियां, जो दार्जिलिंग या जेला पदाइसे देख पदनी 'र ये दी-</p>
+<p>चोटियों का नाग</p>
+<p>जंगाई फीट।</p>
+<p>किचि जंगा</p>
+<p>26745</p>
+<p>ចាក្...</p>
+<p>2430%</p>
+<p>कन्नू...</p>
+<p>28024</p>
+<p>चुमालरी</p>
+<p>596,93</p>
+<p>पौरन्द्री</p>
+<p>23765</p>
+<p>डोंकिया</p>
+<p>2320G</p>
+<p>वौडिम्</p>
+<p>22020</p>
+<p>नरसिंह</p>
+<p>88893</p>
+<p>वूाएक राक (काला चट्टान)</p>
+<p>१७५७२</p>
+<p>चोपुङ्गो</p>
+<p>90374</p>
+<p>इनमें में किचिजंगा ४५ मील, चुमालरी ८४ मील, डोकिया ७३ मील और नरसिंह चोटी ३२ मीछ षूर पर है।</p>
+<p>दार्जिलिंग से १० मील पर रंगमो नदी के साय रनजीत नदी का संगम है। रनजीन की धारा घना जंगल होकर दौड़ती है। रंगमो नदी सन्मूल और ऊपर से आई है, जिसपर वेंत के पुल वने हैं । उस मे नीचे रनजीत नदी का</p>
+<p>दार्जिलिंग, १८९२।</p>
+<p>259 तिएा नदी के साथ संगम है । तिएा अधिक गहरी, चौड़ी और तेज है । उसके किनारे किनारे सिलीगोड़ी जाने की राह है।</p>
+<p>दार्जिलिंग जिला--यह राजग्राही विभाग के उत्तर का जिला १२२४ वर्गमील क्षेत्रफल में फैला हैं । इसके उत्तर नदियों के सिलसिले, चाद शीकम का राज्य, पश्चिम ऊंची पहाड़ियों का सिलसिला, जो नेपाल राज्य में इसको जुदा करता हैं; पूर्व और दक्षिण जल्पाईंगोड़ी और पुनिया जिल्ला है। समूद के जलमे इस जिले के मदान की ऊँचाई केवल ३००फीट और मैदान की पहाड़ियोंकी उंचाई ६०००फीट से १००००फीट तक है। पहाड़ियों की चोटियों पर सघन जंगलों के मनोहर दृष्ट्य देख पड़ते हैं। नीचले सिल्लिले पर जहां (तहां चाय के वाग हैं। जिछे के पर्वत की सव मे ऊंची फलालुम नामक चोटी १२०४२ फीट ऊंची हैं। जिन्हे में तिष्टा, पहानन्दा और वलासन मचान नदियां हैं। तिष्टा की मघान सहायक नदियों में से एक वड़ी रंजीत नदी हैं। इन दोनों नदियों के संगम से घोड़े नीचे तिष्टा पर लटकाऊ पुछ वना है, जिसमे होकर विन्वत के साथ इस जिले में सौदागरी होवी है। महानन्दा इस जिले में छोटी घारा है और तराई के वालू में कुछ दूरतक अट्टक्य रहती है। जिछे के सरहद के वाहर इसमें कई छोटी छोटी नदियां मिल जाती हैं। जिछे की खानों से कोयला, लोहा, तांवा और स्टेट निक्रटते हैं। पहाड़ियों में कई एक गुफा हैं, जिनमें से सबसे अधिक प्रसिद्ध गुफा दार्जिलिंग स्टेशन के कवारी पहाड़ी में है। यहां के देशी छोग वित्वास करते हैं कि यह गूफा तिव्वत से लासा तक चन्नी गई है। ऊंची पहाड़ियों पर वेंदुआ, भालू, और कस्नूरी वाली हरिने होती हैं। वड़ी हरिन नीचले सिलसिलों पर और चन्द्र हायी और वाच मैदान के ऊपरी ढालू पर पाये जाते हैं। तराई में वाय, गॅड़ा, हरिन, वर्मेळे सूअर वहुत हैं।</p>
+<p>इस जिले में सन १८८१ की मनुष्य गणना के समय १५५१७९ मनुष्य थे; अर्यात् १२६७१७ हिन्दू, १८७७५ वौद्ध, ८२०४ मुसलमान, ८४२ कुस्तान, इर४ जंगछी कौंमें, १४ बाह्यो और ३ सिक्ल। अवादी का वडा भाग जंगछी कोम और वे जंगली लोग, जो अब मैदान के लोगों की चाल पर चलते हैं .880 होते हैं। इनमें नापित वहुत अधिक हैं। लेपचा वौद्धों में शामिल हैं। सन् १८८१ में ३०८०१ राजवंशी कोच थे। खास हिन्दुओं में १०७३९ ब्राह्मण ६३५ राजपूत और १०००० से अधिक दूसरी जातियां थीं।</p>
+<p>इतिहास---अंगरेजी गवनैंमेंट ने सन् १८३५ ई॰ में ३०००७ रुपये वार्षिक खेराज पर १३८ वर्ग मील भूमि गर्मी के दिनों में अफसरों के रहने के लिये शि- कम के राजा से खरीदा और पीछे उसका खेराज ६०००) रुपये कर दिए। उसके बाद शीघही गर्मों के दिनों में सूबे बंगाल के अफसर लोग दार्जिलिंग में रहने छगे। रोगग्रस्थ यूरोपियन सिपाहियों के रहने के ळिये स्थान वना। सन् १८३९ में डाक्टर कैंवळ ने वहां का चार्ज लिया । उसने २० वर्ष सुपर्रिटेंडेंट रहकर वहां वाजार, कचहरी, सड़क और चर्च वनवाया और दार्जिलिंग के दक्षिण फौजी छावनी नियत की। सन् १८७९ ई० में, जव सरकारी अफसर ज्ञिकम में कैद कर लिए गए, तव सन् १८५० में सरकारी फौज तिरस्कार के वदछे छेने के लिये शिकम में भेंजी गई । अंत में शिकम राज्य की तराई अर्थात् मोरंग जो पहाड़ियों के कदम के पास है, अंगरेजी राज्य में मिळा लिया गया और पहा- ड़ियों के दर्मियान की वहुत सी भूमि अंगरेजी राज्य में जोड़ ली गई । सन् १८६४ में तिष्टा के पूर्व का पहाड़ी देवा इस जिले में कर दिया गया। सन् १८२६ ई० में पहछे पहल हिन्दुस्तान में ऊपरी आंसाम में चाय के दरख्त और वीज आए। सन् १८५६ में चाय का वाग दार्जिलिंग में नियत हुआ। अव लगभग ५०००० एकड़ भूमि पर लगभग २०० चाय के बाग वने हें । सन् १८८२-८३ में, जब फसिल अच्छी थी, ८०००००० पौंड से अधिक चाय हुआ था। वंगाल के छेफिनॅटगवर्नर प्रति वर्ष गर्मी के दिनों में कई महीने दार्जिछिंग में रहते हैं।</p>
+<p>शिकम ।</p>
+<p>दार्जिलिंग के उत्तर शिकम एक पहाड़ी देशी राज्य है। इसके उत्तर और पूर्वोत्तर तिब्वत; पूर्व-दक्षिण स्वतंत्र राज्य भूटान; दक्षिण अंगरेजी राज्य में दार्जिलिंग जिला और पश्चिम स्वतंत राज्य नैपाल है। यह राज्य हिमालय के ऊंचे सिलसिले पर १५५० वर्ग मील के क्षेत्रफल में फैला है। इसके सब से नीचे का मार्ग समुद्र के जल से १३००० फीट ऊपर है। शिकम राज्य में तिष्ठा और उसको सहायक नदियां पहाड़ियों के वहुत नीचे अति तिव्र वेग से वहती हैं। नदियों पर कई जगह वेंत का पूछ वना है और कई जगह लोग घरनई से पार उतरते हैं। संपूर्ण वस्तियां और डालू पहाड़ियां सघन वनो से छिपी हुई हैं। वांस वहुत वड़े और वेंस मोटे तथा वड़े होते हैं। वेंतों मे हिमालय में पूछ वनाए जाते हैं। वन और पहाड़ियों में वाघ, भालू, कस्तूरीवाले मुग, वनैळे मूअर इत्यादि वनजंतु रहते हैं।</p>
+<p>क्रिकम की अनुमानिक मनुष्य-संख्या ७००० हैं; अर्थात् पाय: ३००० लेपचा, २००० भोटिया, १००० लॅंबू और १००० दूसरे । इनमें अधिकांश लोग वौद्ध मत पर चलते हैं। वहुत चौंख पुजारी अपने अपने लामा अर्थात् गुरु के आ- धीन मठों में रहते हैं। लामा लोग विना मालगुजारी दिए हुए जितना चाहे उतना खेत जोत सकते हैं। राज्य का प्रधान गांव तमलांग और कटक, जिसमें काजी का सुंदर मकान बना है, और मधान मठ छएवर्ग है।</p>
+<p>गेंहू, जब, जनेरा, और थोड़ा धान घाटियों में उपजते हैं। पश्चिम भाग में तेलहन भी होते हैं। वागों में केला, नारंगी और दूसरे फल वहुत होते हैं। तिब्वत के सौदागर जिकम होकर जाते हैं । जिकम के लोग टट्टू, भेड़ और नंगली पैदावारो को कपड़े, संवाकू आदि चीनों से वदलते हें ।</p>
+<p>राजधानी--- शिकम की राजधानी तमलांग है, जहां जाड़े और वमंत- ऋतु में राजा रहते हैं। गरमी और वरसात में राजा अपने तिव्वत की मि- लकिंयत चूंची में बहुधा जाया करते हैं। तमलांग पहाड़ी पर राजा के महल के अतिरिक्त शिकम राज्य के वहुतेरे अफसरों के मुंदर मकान वने हुए हैं। प्रत्येक मकान के चारो ओर वांस या फलदार दृक्षों के कई झुँड हैं। शिकम का वर्त- मान नरेश महाराज 'चोटाल शिक्यं नामग्यि' हैं।</p>
+<p>इतिहास-ऐसा मस्टिद्ध है कि शिकम के राजा का पुरुषा तिब्वत के लासा के पड़ोस से आकर कंटक में वसा। सन् १७७८ ई॰ में गोरलों ने शिकम पर आक्रमण करके राज्य का एक छोटा माग छेकर मुछह कर लिया। सन् १७९२ में जब गोरखों में दूसरी वार शिकम पर आक्रमण किया तब 883 चीनियों ने उनको खवेरा। नैपालियों के परास्त होने पर सन् १८१६ ई० में अंगरेज महाराज और नैपालियों से संधि हुई । उसके अनुसार शिकम के राजा का राज्य, जो नैपालियों ने छीन लिया था, उनको फिर मिल्र गया। सन् १८३५ में अंगरेजी सरकार शिकम के राजा से दार्जिलिंग लेकर उसके वदले में ३००० रूपया साळाना खिराज देने लगी । शिकपवाले अंगरेजी राज्य से लड़के चुरा कर उनको दास वना लेते थे और सन् १८४९ में शिकम के राजकर्मचारियों ने सफर करते हुए दो अंगरेजी अफसरों को पकड़ कर कैंद कर लिया। तव उनको छुड़ाने के लिये अंगरेजी सेना गई। अंत में शिकम के राज्य का एक भाग अंगरेजी गवनंमेंट ने छे लिया। तिस पर भी शिकम वाले अंगरेजी राज्य से लड़का चोरा ले जाते थे। सन् १८६१ में अंगरेजी सेना शिकप की राजधानी तक पहुँची, तव राजा ने परवश होकर सुलह किया। उसके अनुसार अंगरेजी गवर्नमेंट को शिकम में सौदागरी करने और सड़क वनाने का अधिकार होगया। सन् १८७३ में शिकम के वर्त- मान पहाराज ने दार्जिलिंग में आकर बंगाल के छोटे लाट से भेंट की थी। अव शिकम का राजा अंगरेजी सरकार के आधीन हो गया है।</p>
+<p>भूटान।</p>
+<p>शिकम से पूर्व हिमालय के पूर्व भाग में स्वाधीन राज्य भूटान है। इसके उत्तर हिमालय, वाद तिब्वत; पूर्व चीन; दक्षिण आसाम देवा और जल्पाई गोड़ी जिला और पश्चिम जिकम है। सन १८६४ में सम्पूर्ण क्षेत्न फल अनुमान से २०००० वर्ग मील और मनुष्य-संख्या करीव १५०००० यी। संपूर्ण देश में ऊंचे और नीचा ऊंचा पहाड़ हैं। वहुतेरी नदियां तंग रास्ते से वहती हुई ब्रह्म पुल में गिरती हैं।</p>
+<p>भूटिये छोग सख्त और दिछेरे होते हैं। उन का चमड़ा काळा और चेहरे चीनियों के समान हैं। उन की आदत और वदन मैळा है। उनकी खोराक चावल, जव का आटा; सलगम, गोस्त, खासकर मूअर का मांस और चाय है। सब दर्जे' के' लोग शराव आदि निशावाले अर्क पीते हें। पुरुष ऊन का ढीला</p>
+<p>भुटान, १८९२।</p>
+<p>883 कोट ठेहुने तक पहनते हैं, कमर पर कपड़े या चमड़े की पेटी वान्धते हे और जूते में लगा हुआ पायनामा और पशम की या मोटे ऊन की टोपी पहनते हैं; और सियां लम्वा जवादा ढीले अस्तीन के साथ पहनती हैं। उस राज्य में कई भाईयों के एक ही स्ती के साथ विवाह होने की रिवाज जारी है। वहां के लोग बराय नाम के बौद्ध मत वाले हैं; परन्तू वे भूत आदि की बहुतं पूजा करते हें।</p>
+<p>पहाड़ी देश होने के कारण वहां खेती कम होती है। एक मकार के घोड़े जो टांघन कहलाते हैं, भूटान में पाले जाते हैं। भूटान के दक्षिण भाग में मोटे फंचल और कपड़े वनते हैं। भूटान में एक प्रकार के वृक्ष से कांगज वनाया जाता है। वहां तलवार, वछीं और तीर वनते हैं। मायः छचे स्थानों पर वर्षी अधिक होती है। राज्य में पैदावार जिनिश और सौदागरी की वस्तुओं में से मालंगुजारी छी जाती हैं।<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">1</a></sup></p>
+<p><em>Scan pages 143–156 of the <a href="https://archive.org/details/wg180">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p156-1">
+<p>या ४ मंजिल के मकान हैं। झोपड़ियों के चारो तरफ बहुतेरी जमीन जोतने के लिये तैय्यार की जाती हैं। गेहूँ, जव, पिलेट और सलगम मधान फसिलों में से हैं। भोटिए लोग पहाड़ियों के वगलों में काट कर चबूतरों के कचार चनाते हैं' और उन पर खेती करते हैं'। जंगली में यांति भांति के वड़ो वृक्ष हैं। पहाड़ियों के नीचले सिलसिले में पहुत हाथी, तिष्ठा नदी के निकट वाघ, घाटियों में तें दुआ और इरिन, वफों में कस्तूरीवाली हरन और पहाड़ियों के वगन्नों पर सूअर और गेंड़े मिलते हैं। तिब्नती भाषाओं में से एक वहां की भाषा है।</p>
+<p>भूटान के राजा धर्मराजा कइल्राते हैं' और जो उन के राज्य में देश के प्रवन्ध करते हैं उन्हें वेवराजा कहते हैं। वह तीसरे वर्ष कौंशिल द्वारा वदल जाता है। नीचे के ओहदेवार तनखाह नहीं पाते; परन्तु अपने मातहत के छोगों से जितना हो सकता है वे छेते हैं। छूटपाट सर्वत्न जारी रहता है।</p>
+<p>धर्मराजा बुद्ध का अवतार समझा जाता है। उस के परने के एक या दो वर्ष पीछे पाय: एक अफसर के खान्दान में छड़के के शकल में नया अवतार होता है। वह मठ में शिक्षा पाता है और वालिंग होने पर राजा होता है। प्रधान शहर अर्थात् राजधानी पुनाखा स्वभाविक अभेद्य स्थान में दार्जी लिंग&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-8.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-10.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

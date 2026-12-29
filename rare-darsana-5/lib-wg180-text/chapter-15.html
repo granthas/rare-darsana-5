@@ -1,0 +1,1066 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg180-text/chapter-15.html">
+<link rel="prev" href="chapter-14.html">
+<link rel="next" href="chapter-16.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1902 -Bharat Bhraman (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण के तीसरे खंड का सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण, तीसरा खण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारत-भ्रमण, तीसरा खण्ड, पहला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारत-भ्रमण, तीसरा खण्ड, दूसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारत-भ्रमण, तीसरा खण्ड, तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारत-भ्रमण, तीसरा खण्ड, चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारत-भ्रमण, तीसरा खण्ड, नवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारत-भ्रमण, तीसरा खण्ड, ग्यारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारत-भ्रमण, तीसरा खण्ड, बारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-15.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत-भ्रमण, तीसरा खण्ड, चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारत-भ्रमण, तीसरा खण्ड, सत्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारत-भ्रमण, तीसरा खण्ड, अठारहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-">Chapter 13: भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय<a class="headerlink" href="#chapter-13-" title="Permanent link">&para;</a></h1>
+<h2 id="131-">13.1 भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय<a class="headerlink" href="#131-" title="Permanent link">&para;</a></h2>
+<p>ંરશ્ર</p>
+<p>कलकत्ते के पास के सियालदह के रेलवे स्टेशन से उत्तर ५ मील दंगदम जंक्शन, २४ मील नइहाटी जंक्शन, २४४ मील पार्वतीपुर जंक्शन और ३७९ मील दार्जिलिंग और दक्षिण ३८ मील 'डायमंड हारवर''और कलकत्ते के निकट के हवड़े के रेलवे स्टेशन से पश्चिमोत्तर ६७ मीळ वर्दवान, ७५ मीछ खाना जंक्शन, २६२ मील ( कार्ड लाईन से ) लक्षीसराय जंक्शन, ३३२ मील पटना, ३३८ मील वांकीपुर जंक्शन,३६८ मील आरा, ४६९ मीळ मुगलसराय जंक्शन, ४७६ मील वनारस, ५६४ मील इलाहावाद, ६८४ मील कानपुर जंक्शन, ८२७ मील तुंडला जंक्शन, ८४३ मील आगरा किला, और १५४ मील दिल्ली; हवड़े से पश्चिम ओर १३२ मील आसनसोल जंक्शन, ७५९ मीछ नागपुर, १११७ मील मनमार जंक्शन, और १२७८ मील बंबई का विक्टो- रिया स्टेशन और हवड़े से नागपुर और मनमार जंक्शन होकर २१९३ मील पश्चिम-दक्षिण मदरास है।</p>
+<p>खास कलकत्ता शहर भागीरथी के किनारे पर लगभग ७ वर्ग मील के क्षेत्रफल में फैला है। इसकी ळंवाई चितपुर से दक्षिण और खिदिरपुर से उत्तर ४१ मीछ और औसत चौड़ाई भागीरथी गंगा से पूर्व और सर्कुछर रोड से पश्चिम ११ मील है । खास शहर से पूर्व और दक्षिण-पूर्व नर्कुलढांगा, शिमळा, सियालदह, एंटाली, वालीगंज, भवानीपुर, अलीपुर और खिदिर- पुर ( शहरतलियां ) हैं । शहर में सड़कों की ळंवाई १२० मील है । सड़कों पर रात्ति में गैस की छालटेन से रोशनी होती है। ट्रामगाड़ी चलने पर भी प्रधान सड़कों पर घोड़ेगाड़ी और एक्कों की भीड़ रहती है। सन् १८८९- १८९० ई० में कलकत्ते की म्युनिसिपेल्टी की आमदनी ४२१७१२१ रुपये और उसका खर्च ४१२७८३१ रुपये थे।</p>
+<p>हवड़ा स्टेशन के पास आरमेनियन घाट के सामने आगीरथी गंगा की चौड़ाई लगभग ६०० गज है। राजमहल से आगे गंगा की दो धारा हो गई हैं। उनमें से मधान धारा पद्मा, जिसको पद्दा भी कहते हैं, फरीदपुर और ग्वार्छडो होकर कलकत्ते मे वहुत पूर्व समुद्र में गिरती है और दूसरी धारा भागीरथी, ( जिसको हुगळी भी कहते हैं ) जों एक समय प्रधान धारा थी, चंदरनगर,</p>
+<p>२१३ हुगली और कलकत्ता होकर दक्षिण कों वहती हुई कलकत्ते से लगभग ८० मील दक्षिण समुद में पिली है। पहिले समय में भागीरयी कालीजी के मंदिर के निकट होकर यहती थी । उसका भागर अर्थात् नाला, जिसमें याती लोग रनान करके काळी जी का पूजन करते हैं, अब तक विद्यमान है।</p>
+<p>कलकत्ते के पास भागीरथी में नाव के पुल से दक्षिण कोसों तक सैकड़ों जहाज और आगवोट सर्वदा देखने में आते हैं। इन के मस्तूल और गुनरखों का सुंदर टुक्य दृष्टिगोचर होता है। कलकत्ते की हवा खर्द हैं; वहां वार वार और भारी वर्षी हुई करती है, किंतू लगातार नहीं। वहां औसत में सालाना वर्षी ६० इंच होती है। कल- कंत्रे का समय मदरास के समय से ३३ मिन्ट और दिल्ली के समय से ४६ मिन्ट अधिक और वंबई के समय से २९ मिन्ट कम है।</p>
+<p>कलकत्ते के आसा पास कागज इत्यादि के अनेक कल कारखाने हैं। कागज के कारखाने से सन् १८९१ की मनुष्य-गणना के दफतर खाने के लिये सरकार ने २७० टन कागज खरीदा था। कलकत्ते में ओरियंटल इन्सियोरेन्स कंपनी के पास जिन्दगी का वीमा होता है। वह आदमी से उसके जीवन पर्यन्त प्रति महीने नियत रूपया ळेकर उसके मरने पर उसके वारिस को एक नियत रकम देती है। प्रतिवर्ष आपाढ़ सुदी २ को कलकत्ते में जगन्नाथ घाट से जगन्नायजी की धूमघाम से रययाता होतीहै। कलकत्ते में यहाराज यतिंद्र- मोइनठाकूर इत्यादि कई वंगाली जमीन्दारों को सरकार में महाराज तथा राजा की पदवीं मिली है। यद्यपि वंवई की मनुष्य-संख्या कलकत्ते से कम नहीं है, किंतु कलकत्ते के समान विशाल और दृढ़ इमारतें वंवई में वहुत कम हैं।</p>
+<p>रेलवे- कलकत्ते के निकट से रेलवे लाइन ३ तरफ गई है । महसूल सीसरे दर्जे का फी मीछ २१ पाई लगता है। (१) कलकत्ते से दक्षिण इष्टर्नवंगाल स्टेट मील-प्रसिद्ध स्टेशन------------------------------------ रेलवे के सद्र्न सेक्सन--- 288</p>
+<p>नइहाटी जंक्यन से ५मील १० सोनारपुर जंक्शन।</p>
+<p>पश्चिमोत्तर हुगली जंक्शन । ३८ डायमण्ड हारवर ।</p>
+<p>रानाघाट लंक्शन से पूर्व</p>
+<p>सोनारपुर जंक्शन से १८</p>
+<p>कुछ दक्षिण २१ मील वनगांव</p>
+<p>मीछ दक्षिण पूर्व केनिंग। (२)कलकत्ते से उत्तर इप्टर्नवंगाल स्टेट</p>
+<p>जंक्वान और ८२ मील क्लनों। रेलवे-</p>
+<p>पोड़ादह नंक्शन से पूर्व कुछ मील-प्रसिद्ध स्टेशन-</p>
+<p>दक्षिण ५ मील जगती जंक्शन,</p>
+<p>१॰ मील कुष्टिया और ४८ मील ५ दमदम जंक्शन। ७ वेलघरिया।</p>
+<p>ग्वालंडो । १० सोदपुर ।</p>
+<p>दामुकदियाघाट से आग-</p>
+<p>वोट गंगा के उस पार सांराघाट १४ वारकपर। २४ नइहाटी जंक्शन।</p>
+<p>को जाते हैं'। दोनों स्टेशनों का ४६ रानायाट जंक्शन।</p>
+<p>फासिला १२ मील है । सूली ५८ वगुला ।</p>
+<p>ऋतुओं में इसके वड़े हिस्से पर १०३ पोड़ादह जंक्शन ।</p>
+<p>चंदरोजा लाइन वैठाई जाती है। १२० दामुकदियाघाट ( पद्मा गंगा के</p>
+<p>सांराघाट के पास 'उतरी बंगाल</p>
+<p>रेलवे' आएंभ होंती है।</p>
+<p>दहिने किनारे पर ) १३२ सांराघाट ( गंगा के वाएँ )।</p>
+<p>ग्वालंहो से पूर्व योड़ा द-</p>
+<p>सिण ब्रह्मपुत नदी में आंगवोट १५६ नाटउर।</p>
+<p>जाती है, जिसकी राह से ७९ १९५ नवावगंज। २४४ पारवतीपुर जंक्शन ।</p>
+<p>मील चान्दपुर और १०४ मील ३०५ जल्पाईगोड़ी।</p>
+<p>नारायणगंज है। ३२८ सीछीगोड़ी।</p>
+<p>नारायणगंज से उत्तर रेळ</p>
+<p>के रास्ते में १० मील ढाका और ३७९ दार्जिलिंग।<sup id="fnref:p227-1"><a class="footnote-ref" href="#fn:p227-1">1</a></sup><sup id="fnref:p227-2"><a class="footnote-ref" href="#fn:p227-2">2</a></sup></p>
+<p>૨१५</p>
+<p>लक्सम जंक्शन से दक्षिण</p>
+<p>२१ चन्दरनगर। थोड़ा पूर्व ५७ मील सीताकुण्ड,</p>
+<p>२४ हुगली नंक्शन। ६१ मील चलमाकुण्ड और ८१</p>
+<p>२९ मगरा।</p>
+<p>६७ वर्दवान । मील चटगांव स्टेशन।</p>
+<p>दागुकदियाघाट के स्टेशन</p>
+<p>७५ लाना जंक्शन। से १२ मील पूर्व कुछ उत्तर सां-</p>
+<p>खानाजंक्शन से पश्चिमो- राघाट स्टेशन तक, जो दूसरे</p>
+<p>त्तर कार्ड लाइन पर ४१ मील</p>
+<p>अंडाल जंक्शन, ४६ मील रा- पार में हैं, पद्मागंगा में आग- बोट चलता है।</p>
+<p>नीगंज, ५७ मील आसनसोल</p>
+<p>जंक्झन, ६३ मील सीताराम्पुर</p>
+<p>पार्वतीपुर जंक्शन से पू.</p>
+<p>नंक्शन, १०८ मील मधुपुर नंक्- वौत्तर २२ मील रंगपुर, ३९</p>
+<p>शन, १२६ मील वैद्यनाथ नंक- मील तिष्टा जंक्शन और ५३</p>
+<p>शन और १८७ मीछ उक्षीस- मील मगलहाट और तिष्ठा जंक- ञ्चन मे पूर्व कुछ उत्तर २६ मीछ</p>
+<p>राय जंक्शन।</p>
+<p>खाना जंब्शन से लूपलाइन यातापुर ।</p>
+<p>पर उत्तर ६१ मील रामपुरहाट,</p>
+<p>पार्वतीपुर जंक्तन से प- -श्रिम कुछ दक्षिण१९मील दीना-</p>
+<p>७० मील नलहाटी जंक्शन, १२० जपुर, ६५ मील वरसुई जंक्शन</p>
+<p>मील तीनपहाड़ जंक्शन, १४४</p>
+<p>मील साहवगंज । और ८९ मील कठिहर जंक्शन। (३)हवड़ें से पहिचमोत्तर 'ईएइण्डियन</p>
+<p>साहवगंज से पश्चिम ४६</p>
+<p>मील भागलपुर, दृश् मील सुल- रेलवे'—</p>
+<p>तानगंज, ७९ मील जमालपुर मील-प्रसिद्ध स्टेशन-</p>
+<p>जंक्शन और १०४ मीछ लक्षी-<sup id="fnref:p228-1"><a class="footnote-ref" href="#fn:p228-1">3</a></sup><sup id="fnref:p228-2"><a class="footnote-ref" href="#fn:p228-2">4</a></sup></p>
+<p>भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय । 385 १८५२ ई० में हिंदुस्तान में वनी । इस समय तक हिन्दुस्तान में १५ हजार मील से अधिक रेलने लाइन वन चुकी हैं।</p>
+<p>स्टीम कम्पनियां-पेनिनसुलार ऐंड ओरियेन्टल स्टीम नेवीगेशन कम्पनी के आगवोट १५ दिन पर कलकत्ते के नेटियों से लंदन के लिये खुलते हें और मदरास कोलम्वो, एडेन, पोर्ट सेड, पार्सिलेस और पूर्ाइंमीय में मसाफिरों को उतारते चढ़ाते हैं।</p>
+<p>एक कंपनी के आगवोट नम्वर २३ गाईनरीच से मार्मिलेस के लिये दो इफ्ते पर खुछते हैं और मदरास, पांडीचरी, कोलम्वो, गेली, एडन, स्वेज, पोर्टसेड, मेसिना, नेपुल्स और जेनवां में मोसाफिरों को चढ़ाते उतारते हैं।</p>
+<p>एक कंपनी के आगवोट पन्द्रहवें दिन छंदन के छिये, ६ हफ्ते पर आष्ट्रे- लिया के लिये और एक इफ्ते पर वम्चे के लिये खुलते हैं और किनारे के सव वन्दरों पर लोगों को चढ़ाते उतारते हैं।</p>
+<p>एक कंपनी के आगवोट रंगून, सिंगापुर, सिलोन, वम्बे, मरीटियस और एंडमन जाते हैं।</p>
+<p>एक कंपनी के आगवोट हर पन्द्रहवें दिन छंदन के लिये खुलते हैं और कोलम्वो, स्वेज, पोर्टमंड, और मालटा में मुसाफिरों को चढ़ाते उतारते हैं।</p>
+<p>एक कंपनी के आगवोट पन्द्रहवें दिन ठँदन के लिये कलकत्ते को छोड़ते हें और मासिंछेस और छिवरपुछ के लिये वम्बे से खुलते हैं।</p>
+<p>एक कंपनी के आगवोट पन्द्रहवें दिन कलकत्ते से खुल कर मदरास, को- छम्वो, खेज केनाल और मालटा होकर लंदन को जाते हैं।</p>
+<p>एक कंपनी के आगवोट महीने में एक वार कलकत्ते से छंदन के लिये खुछते हैं और कोलम्वों में मोसाफिरों को चढ़ाते हैं।</p>
+<p>एक कंपनी के आगवोट करीव हर महोने में पने ग, सिंगापूर, और हंग- कंग के लिये कलकत्ते से खुलते हैं।</p>
+<p>' एक कंपनी के आगधोट हर शुक्र के दिन आसाम के लिये और हर &lt; मंगल को कचार के लिये .खुलते हैं।</p>
+<p>एक कंपनी के आगवोट मामूळी दिनों पर बीच के स्टेशनों पर होते हुए आसाम में डिव्रूगढ़ को और इपतावारी उड़ी में में चान्दवाळी को जाते हैं।</p>
+<p>एक कंपनी के आगवोट इररोज आरपेनियन घाट में मिदनीपुर और वीच के स्टेशनों के लिये खुलते हैं और उलवड़िया में मोसाफिरों को धड़ाते हैं।</p>
+<p>ट्रामवे-कलकत्ता ट्रामवे लाइने यह हैं;-(१) सियालदह स्टेशन मे वहूवाजार प्ट्रीट, डलहौसी स्केयर और हेयर प्ट्रीट होकर प्ट्रेंड तक, (२) चितपुर से चितपुर रोड, सामिल करते हुये नम्बर १ पुलिस कोर्ट के नजदीक ष्ट्रेण्ड तक, ( ३ ) रक्षापुग्छा से भवानीपुर, चौरंगी, एस्प्रानेड और वोछ्ड- कोर्ट हौंस प्ट्रीट होकर डलहोसी स्केयर तक । इनके अलावे धर्मतला प्ट्रीट, वेलस्त्री प्ट्रीट, एलियट रोड, कालिज प्ट्रीट, कर्नवालिस प्ट्रीट, प्ट्रेण्ड रोड इत्यादि होती हुई कई लाइन वनी हैं'। एक लाइन मैदान और पुल होकर खिदिरपुर गई है। इस भांति से करीव ५० मीछ सड़क पर द्रामवे की छाइनें वनी हैं, जिन पर ट्रामगाड़ी चलती हैं'। एक ट्रामगाड़ी को एक या दो घोड़े खेंचते हैं' और उसपर पचीस तीस आदमी चढ़ते हैं । उस पर बैठने के टिये वेंच वने हुए हैं। आदमी जिस स्थान पर चाहे वहां उस पर चड़ जाता हें और जिस स्थान में इच्छा करे वहां उतरता है।</p>
+<p>मनुष्य-गणनो-सन १८९१ ई० की मनुष्य-गणना के समय कल- कत्ते में २६०७० पक और ४७३५१ कचे मकान थे। लास शहर और शहर तलियों में ८१०७८६ मनुष्यों की गणना हुई थी, जिनमें से खास शहर में ६८१५६० मनुष्य थे; अर्यात् ४४६७४६ पुरुष और २३४८१४ सियां। इनमें ४४४८४५ हिन्दू, २०३१७३ मुसलमान; २८९९७ झस्तान, २१९९ वोद्र, १३९९ यहूदी, ४९४ जैन, २८७ सिनल और १६६ पारसी थे। शहर से वाहर दो शहर तलियों में ५९५८४ मनुष्य थे, अर्थात् ३५८४२ पुरुप और २३७४२ स्त्रियां । इनमें ४३६८७ हिन्दू, १४९८५ मुसलमान, ९०७ क्रस्तान, इ जैन, १ वौद्ध और १ पारसी थे, और दक्षिणी शहरतली में ६९६४२ मनुष्य थे; अर्थात् ३७७९४ पुरुष और ३१८४८ सियां । इनमें ३९१३१ हिन्दू, २९९६४ मुसलमान, ४६६ क्रस्तान, ५१ वौद्ध, १ लैन और २९ दूसरे थे। 286 मनुष्य-गणना के अनुसार कलकत्ता भारत वर्ष में दूसरा शहर है; किन्तु आस पास की शहरतलियां और हवडा के साथ वह पहला शहर होता है । कलकत्ते में यूरोषियन, यूरेशियन, पीर्चुगीज, आरमेनियन, ग्रीक, यहूदी, चीनी, पारसी इत्यादि परदेशी और हिन्दुस्तान के प्रत्येक विभाग के हिन्दुस्तानी लोग वसे हैं।</p>
+<p>100</p>
+<p>कलकत्ते में गंगाजी के ज्वार भाटे का समय,</p>
+<p>भारा आरम्भ</p>
+<p>ज्वार आरम्भ</p>
+<p>दिन</p>
+<p>तिथि</p>
+<p>दिन</p>
+<p>रात</p>
+<p>रात</p>
+<p>घंटा मिनट घंटा मिनट घंटा मिनट घंटा मिनट</p>
+<p>द्शमी ...</p>
+<p>20 46</p>
+<p>6 46</p>
+<p>38 86</p>
+<p>एकादशी.</p>
+<p>द्वादशी....</p>
+<p>82 38</p>
+<p>શ્ર</p>
+<p>6 32</p>
+<p>त्तयोदशी.</p>
+<p>.8 22</p>
+<p>चतुर्दशी</p>
+<p>ર્ધ</p>
+<p>શ્લ</p>
+<p>आमावस्या पुणिमा .... :..</p>
+<p>20 6</p>
+<p>80 83</p>
+<p>प्रतिपदा .....</p>
+<p>80 46</p>
+<p>द्वितीया</p>
+<p>88 88</p>
+<p>ततीया.</p>
+<p>१२ ३२<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">5</a></sup><sup id="fnref:p231-2"><a class="footnote-ref" href="#fn:p231-2">6</a></sup> परन्तु आमानस्या और पूर्णिमा के ज्वार का जल प्रति दिन के नियम से अधिक ऊँचा होता है।</p>
+<p>संक्षिप्त प्राचीन कथा---महाभारत-(उद्योग पर्व्व-१५१ वां अध्याय) जैसे आमावश्या और पूर्णमासी को समुद्र की तरंग उठती है, कैसेही पांडवों की सेना का मंहा कोलाइल शब्द आकाश मंडल को स्पर्श करने लगा । (मत्स्य- पुराण- १२२ वां अध्याय ) चन्द्रमा के वड़ने घटने के अनुसार समुद्र वढ़ता घटता है। पूर्णिमा और आंपावर्च्या के दिनों में समुद्र १५०० अंगुळ.वड़ता और घटता है । वाल्मीकिरामायण-( अयोध्याकांड--'१४ वां सर्ग ) सत्यता के कारण समुद्र अपने थोड़ी भी मर्य्यादा को नहीं छोड़ता ( अर्थात् अपने हद से अधिक नहीं बढ़ता ) है।</p>
+<p>पानी की नल-वारकपुर से २ मील उत्तर के मनीरामपुर से हुगळीनेदी का पानी कलद्वारा कलकत्ते में पहुँचाया जाता है । पंप का स्टेशन और पानी के सब होने बेलिटन स्केयर में हैं और वैसाही पंप का स्टेशन हेकीडे प्ट्रीट के पास हाल में बना है। पीने लायक पानी की नल लगभंग र्वत मील लम्बी है। पति दिनं २ करोड़ गेलन पानी खर्च होता है। इसके सिवा सड़कों पर छिड़कने के लिये विना तय्यार कियां हुआ पानी आता है, जिसकी नल ६६ मील लंबी है। सन् १८७० ई० में पानी की नलं खुली। सन् १८९१ की जनवरी तक १ करोड़ ५५ लाख रुपए इस काम में खर्च पड़े थे । पंप का नया स्टेशन भवानीपुर में वना है, जिसमें नित्य ४० छाख गेळन पानी तथ्यार होकर शहर के दक्षिण हिस्मे में (पश्चिम) खिदिर- पुर के डक से ( पूर्व ) वालीगंज तक जाता है।</p>
+<p>कलकत्ते की पुलिस---कलकत्ता शहर हाईकोर्ट के. मातहत है। पुलिस का प्रधान हाकिम पुलिस कमिश्नर कहलाता है, जिसको और 'दिपोटी- कमिक्नर को बँगाल के छेफ्टिनेंटगवर्नर' मोकरर करते हैं। पुलिस के लिये कलकत्ता शहर उत्तरीय, दक्षिणीय और मध्य तीन भागों में विभक्त है। मत्येक भाग में एक सुपरिटेंडेंट और ६ थाने रहते हैं । मत्येक थाने में १</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय । 220 इन्स्पेक्टर है। चौथा भाग हुगली नदी है, जिसके लिये १ सुपरिंटेंडेंट और ३ थाने हैं। तीनों में एक एक इन्स्पेक्टर रहते हैं। एक शाखा भी है, जिसमें एक सुपर्रिटेंडेंट है।</p>
+<p>खास शहर के प्रवंध के लिये ३ सुपरिंटंडेंट, २५ इन्स्पेक्टर, ८ दारोगा. ३१ सर्जिएन्ट (इवछदार), ६९ करपोरल ( नायक ), ५१ स्पेशल कांसटिवल और ११०० कांस्टिवल हैं । सुपरिटेंडेंटों के साथ रिजर्वड ्फोर्स १६२ आदमी और सवार पुलिस और गवर्नमेंट गार्ड में ५ इन्स्पेक्टर और ३०५ आदमी हैं।</p>
+<p>पुलिस कचहरी की नई इमारत, जिसका नम्वर १७ है, लालवाजार प्ट्रीट में सन् १८९० ई० के अकतूवर में खुली।</p>
+<p>मजिप्ट्रेंट के काम के लिये उत्तरीय और दक्षिणीय दो भागों में कलकत्ता तकसीम है;---जत्तरीय भाग के मोकदमे को उत्तर-भाग के प्रैसीडेंसी मजिष्ट्रेट और दक्षिणीय भाग के मोकदमे को चीफ मेसीडेंसी मजिप्ट्रेंट देखते हैं। फौजदारी मॉकदमें देखने के लिये इफते में ३ रोज वेंच वैठती है, जिसमें भामूळी तरह से २ मजिष्ट्रेट रहते हैं, जो अपने में से एक प्रधान चुन लेते हैं। भ्युनिस्पल्टी के मोकदमे देखने के छिये इफते में ३ दिन कचहरी होती है, जिसको एक आनरेरी मजिष्ट्रेट देखते हैं।</p>
+<p>सबर्बन पुलिस-यह भी पुलिस कमिश्नर के मातहत है। च परगने जिल्ले में कमिक्नर और दिपोधी कमिक्नर दोनों को मजिष्ट्रेट का अख्तियार दिया गया है । कलकत्ता शहर से वाहर के हिस्मे उतरी और दक्षिणी दो भागों में तकसीम हैं । इर एक में एक मुपरिंटेंडेंट और ७ थाने हैं। मत्येक थाने में १ इन्स्पेक्टर या सव इन्स्पेक्टर रहते हैं। फौजदारी मोकदमें देखने के लिए दो पुलिस कचहरी हैं । उत्तरी हिस्मे के मोकदमे को सियालदह का सवडिविजनल अफसर और दक्षिणी हिस्मे के मोकदमों को अलीपुर का दिपोटी मजिष्ट्रेट देखता है। चाहरी हिस्से की खवरगीरी के लिये २ सुपरिंटेंडेंट, १२ इन्स्पेक्टर, ४ सब इन्स्पेक्टर, २ दारोगा, १६ इवल- दार, २६ नायक, और ६२५ कांस्टिवल हैं।</p>
+<p>अन्य मुल्क के आफिसें- नाम मुल्क आदि</p>
+<p>नम्बर</p>
+<p>पता</p>
+<p>आफिस अमेरिका-आफिस------з</p>
+<p>एस्प्रानेह रो पुई। वेल्जियम् .....७</p>
+<p>लियन्स रेंज ।</p>
+<p>फेर्लेप्रिस । डेनमार्क ......</p>
+<p>रसल प्दीट। जरमन एम्पायर कंसक जनरल का आफिस...४०</p>
+<p>चौरंगी रोड। ए० कंसल का आफिस.....२--३</p>
+<p>केंब रो। ग्रीसफंसल का आफिस .....२३</p>
+<p>केनिंग प्दीट । इंपिरियल और रायल अप्दो.....१३६</p>
+<p>केनिंग प्दीट । हंगारियन कंसल का आफिस 🥵 उटली आफिस ......६६</p>
+<p>पार्क प्दीट । नेदरलैंडस आफिस .....११</p>
+<p>लालवाजार। परसिया—आफिस.....५</p>
+<p>बेटिङ्ग प्ट्रीट । षोर्चुगाल—आफिस.....१</p>
+<p>वें सी टाई रो। स्याम-आफिस-----१९</p>
+<p>राधावाजार । स्पेन-आफिस.....१</p>
+<p>वें सी टार्ट रो। स्वेडिस नरवेजियन-आफिस.....१</p>
+<p>তান্তরাজার।</p>
+<p>धर्मशाले-नीचे लिखी हुई धर्मसालाओं में ३ दिन तक मोसाफिर टिक सकते हैं । सब में रसोई के चौके और पायलाने वने हैं । हर मंजिलों में मोसाफिर रहते हैं।</p>
+<p>डेरिसनरोड (नई सड़क) और चितपुर रोड के पेल के पास डेरिसनरोड के उत्तर वगल में ( नम्वर १६५ ) रामकिसुनदास और गिरधारीयल कीधर्मशाला है, जिस के आंगन के वगलों में तीनमंजिले मकान बने हैं ।</p>
+<p>रामकिसूनदास, गिरधारीमळ की धर्मशाले के पास हेरिसन रोड के द्क्षिण वगल (नम्बर १५०) रामदेव चनियां की तीन मंजिली छोटी धर्मशाला है।</p>
+<p>ऊपर लिखी हुई धर्मशालाओं से पश्चिम-दक्षिण मलिक प्रीट के पूर्व वगल में ( नम्बर ५४३ ) राय सूर्य्यमल वहादुर की तीन पंजिली धर्मशाला है।</p>
+<p>राहर-कलकत्ते शहर के दो भाग हैं, उत्तरी और दक्षिणी; सर्कूलर रोड मे पश्चिम हुगली नदी तक बैठक खाना, बहुवाजार प्ट्रीट, और लाल- वाजार खीट है, जिस से दक्षिण के शहर को दक्षिणी भाग और उत्तर के शहर को उत्तरी भाग कहते हैं।</p>
+<p>उत्तेरी भाग में डेलहौसी-स्केयर के पश्चिमीत्तर के कार्यारी हिस्मे को छोड़ कर पायः सब हिन्दुस्तानी लोग रहते हैं। सड़क चौड़ी नहीं हैं। चन्द हिस्सों में ऊंचे गकान वने हैं और बहुतेरे हिस्सों में बैहाती मकान हैं।</p>
+<p>उत्तरी भाग में प्रधान प्ट्रीट अर्थात् सड़क, जो उत्तर से दक्षिण गई हैं, ये हैं,-स्ट्रेंडरोड; चितपुररोड; कार्नवालिस-प्ट्रीट और कालिज-प्ट्रीट,जो एकडी लाइन में हैं और दोनों के निकट एक एक स्केयर और एक एक तालाव है, और ऐम्हरेष्ट-ध्रीट और पूर्व से परिचम जाने वाले ख्रीट ये हैं; -कोलूटोला-प्रीट, जिस की लाइन में पश्चिम केनिंगब्द्रीट और पूर्व मिज़ीपुर प्ट्रीट है, हेरिसन् रोड, जो हुगली के पुल से सियालदइ के रेलवे स्टेशन तक है; म्छुआ वाजार रोड, जिस की छाइन में पश्चिम काटन प्ट्रीट हैं; वीडनप्ट्रीट, जिस की छाइन में पक्तिम नीमतल्ला प्ट्रीट है और उसके वीच में एक स्केयर वना है; और प्र ष्ट्रीट, जिस की छाइन में पश्चिम शोभावाजार-ट्रीट है । इन में का हेरिसन- रोड ७५ फीट चौड़ा है, वह सन् १८९२ में तैयार हुआ; उस पर विजुली की रोशनी होती है।</p>
+<p>इत्तरीय भाग में राधावाजार, पुराना और नया चीनावाजार और वड़ा- वाजार प्रधान वाजार हैं। राधावाजार और चीनावाज़ार में सराव, तेल, और अनेक मकार के असवाव, कपड़ा और बहुत किसिम के माल विकते हैं । वहां जानकार आदमियों को उच्चित दाम पर चीज मिछती है; पर सौदागर छोग पहले दूता तक दाम कहते हैं । वड़ावाजार में खुरदा माल, कञ्मीरीशाल, ज़ौहरी की चीजें, वेशकीमती प्रयर, वर्तन, द्वा, .कपड़े इत्यादि बस्तु बिकती हैं।</p>
+<p>दक्षिणीय भाग के वहूवाजार से दक्षिण, धर्मतल्ला से उत्तर और बंटिक- प्ट्रीट से पूर्व के हिस्से में हिन्दुस्तानी लोग, नीचे के दरजे के यूरोपियन, पोर्चुगीन और बहुत वहां के वासिन्दे रहवे हैं। वहां धनी वस्ती, देहाती मंजान, तंग गली और खराव नाले हैं।</p>
+<p>धर्मतल्ला से उत्तर चान्दनीचौक नामक वाजार है और उस हिस्मे में निऊ मारकेट नाम का भी एक वाजार बना है।</p>
+<p>धर्मतल्ला में दक्षिण बॅटिक-प्ट्रीट के पास से करोब २ मील लम्बा और ८० फीट चौड़ा चौरंगीरोड नामक सड़क हैं, जिसके पूर्व किनारे पर उत्तम मकान वने हुए हैं, जिन में वहुतेरे अपने हाते में और वहुतेरे वाग में खड़े हैं। मकानों के आगे ( पश्चिम ) किले का फैदान हुगली गंगा तक फैला है । दक्षिण की तरफ के मकानों के आगे सुंन्द्र वरंडे वने हैं। उनमें बहुतेरे मकान तीन मंजिले हैं जिनमें लंगे, चौड़े तथा ऊंचे कमरे वने हुए हैं।</p>
+<p>चौरंगीरोडं के समानान्तर पूर्व बेलस्ली-प्ट्रीट नामक उत्तम सड़क हैं, जो करीय करीव सीघी चली गयी है। वह चौड़ी सड़क बेलस्ली स्केयर और वेल्टिन स्केयर होकर गई हैं। वेल्टिन स्केयर में बड़ा हौज और नया वाटर- वक्र्स ( पानी की कल ) का पंपिंग-स्टेशन है ।</p>
+<p>वेछस्छी प्ट्रीट के पूर्व टोटोला महल्ला है, जिस के उत्तर धर्मतल्ला, द्सिण कलिंगा और पूर्व सर्कुलर रोड है। उसमें खास कर के मुसलमान खलासी और लेसकार रहते हैं।</p>
+<p>चौरंगीरोड से पूर्व-दक्षिण सर्कुलर रोड तक पार्कण्ट्रीट है। पार्कण्ट्रीट और उसके दक्षिण के महंटलों में पायः यूरोपियन लोग वसे हैं। कलकत्ते के उत्तम मकानों में से चन्द मकान वहां हैं। २५ वर्ष के अन्दर वहां अंगरेजी मकान वहुत वढ गये हैं और कई नई सड़के, कई स्केयरं और वहुतेरे मकान वने हैं। पहटे वहां देशी लोगों की वस्ती थी।</p>
+<p>कछकत्ते शहर के पूर्व की सीमा पर सर्कुछर रोड है। वहां∵कई उत्तम मकान देखने में आते हैं और सड़क के किनारों पर खुवमूरती के साथ दरख्त लगाये गये हैं। मैदान में कई उत्तम तालाव हैं।</p>
+<p>शहर के यूरोपियन हिस्से, जिन में यहुत कारोवार होता है, क्वेंव प्ट्रींट, हेयर-ष्ट्रीट, हेस्टिंग-प्ट्रीट, फूँव रो, एसछानेड, ओल्डकोर्ट, हीस-प्ट्रीट, और डेलहौसी स्केयर हैं और शयान यूरोपियन बुकानें, जिन में मैं कई एक वहुत जमदे हैं, डेलहीसी स्केयर, ओल्डकोर्टहीस प्टीट और गवर्नमंट प्रेस में देख पड़ती हैं।</p>
+<p>फोर्ट विलियम ( किला )-कल्कत्ता शहर के दक्षिण, हुगली गंगा के पूर्व किनारे पर फोर्ट विलियम नामक उत्तम किला है । किले के प- श्चिम गंगा और तीन ओर वहुत वड़ा मैदान है । सन् १७५७ ई० में लाई छैव ने इसकी नेव दी । करीव सन् १७७३ ई० में २ करोड़ रुपये से अधिक के खर्च से किला तैय्यार हुआ। उसकी शकल ८ पहली है, पर वरावर नहीं। उनमें से ५ पहल जमीन की ओर और ३ गंगा की तरफ हैं। किले के चारो तरफ ३० फीट गइड़ी और ५० फीट चौड़ी मूखी खाई है, जो जरूरत होने पर गंगा के पानी से भरदी जासकती है। किले में सेंटजर्ज गेट, ट्रेजरीगेट, चौरंगी गेट,पलासी गेट, कलकत्ता गेट और वाटर गेंट नाम से ६ फाटक हैं। प्रत्येक फाटक पर एक मकान है, जिनमें फौज का कपांहर इनचीफ और मधान अफसर लोग रहते हैं। किले के भीतर वारकों की कत्तार, तोपखाना, मंडार घर, मेगजोन और परेड की जमीन हैं। वारकों में यूरोपियन और वेशने फौजों के लोग रहते हैं । वाटर गेट के पास उत्तम तोपलाना है, जिसमें दुझ्मनों और दूसरों से लिये हुए हर किसिम के छोटे वड़े गोलों के नपूनें, हर किसिम के हथियार, और इजारों इथियार, जो इस्तमाल के लिए तैय्यार हैं, रक्ते हुए हैं'। कोयले घाट व्ट्रीट में तोपखाने के इन्स्पेक्टर जनरल के आफिस में दरखास्त करने पर तोपखाना देखने की इजाजत मिलती है । किले में एक यूरोपियन रेजीमेन्ट और एक देशी पैदछ रेजीमेंट रहता है और १०००० आदमी रह सकते हैं। किछे मे ६०० तोप दग सकती हैं । पृथ्वी में पहछे पहछ सन् १३७५ ई० में अग्नि अस्त ( अर्थात् तोप, वन्दूक ) का व्यवहार हुआ । सन् १८०७ ई० में टोपी की कल्पना हुई और सन् १८३४ से वंदुकों के काम में टोपी छाई जाती हैं; पहळे बंबूक के घोड़े में चक्रमक का टुकड़ा लगाया जाता था। सन् १८९१ की मनुष्य-गणना के समय क्तिले में ३४६८ मनुष्य थे; अर्थात् ३११९ पुरुष और ३४९ सियां।</p>
+<p>सन् १६९८ ई० में दिल्ली के वादशाह की तरफ से ईए ईण्डियन कम्पनी को अपनी हिफाजत के लिये किले वनाने का हुक्म मिला। उस समय के ईं गर्लेंड के वादशाह 'फोर्ट विकियम' के नाम से पहला फोर्ट विलियम किला वनाया गया । कोयळाघाट प्रीट से उत्तर और फेरली छेस से दक्षिण वह किला था। उस के चारो तरफ खाई नहीं थी। उसका विस्तार पूर्व मे पश्चिम २१० गज, दक्षिण १३० गज और उत्तर १०० गज था । उस में ४ वूर्झ थे, हर एक पर १० तोप रक्खी जाती थीं। उसी किळे के नाम से वर्तमान किळे का नाम फोर्ट विकियम पडा ।</p>
+<p>लार्ड नेपियर की प्रतिमा-किले से पश्चिम-दक्षिण घास जमी हुई गोलेकार जमीन पर कमांडर इन्चींफ लाई नेपियर की धातु की प्रतिमा हैं, वह जंगी पोशाक पहने हुये पिंसेप्स घाट की तरफ मुख किये हुये घोड़े पर सवार है।</p>
+<p>लार्ड डफरिन को प्रतिमा-यह सन् १८८४ ई० मे १८८८ तक हिन्दुस्तान के गवर्नर जनरल और वाइसराय थे। किले से करीव २०० गन पूर्व चौमुहानी सड़क के वीच में, जहां से किळे में २ रास्ते गये हैं, एक खूव- सूरत पायसतून पर इनकी उत्तम पत्यर की मतिमा है, जो चन्वे से बनी है। इसके बनाने में ४१ हजार रुपया खर्च पड़ा है।</p>
+<p>लार्ड सर जेम्स उटरम की प्रतिमा-यह काई डफरिन की प्रति- मा से पूर्व पार्कव्हीट के फाटक के सामने धातु से वनी हुई घोड़े पर सवार है। यह छेफ्टिनेन्ट जनरल और वड़ा जवांमर्क था, जो ६० वर्ष के होकर सन् १८६३ ई० में मरा।</p>
+<p>एशियाटिक सोसाइटी-यह नम्बर ५७ पार्क प्हीट में है, जो सन् १७८४ ईं० में एशियाखंड के इतिहास, सिख्य, साहित्य, आदि के शोध करने के लिये कलकत्ते में कायम हुई । महीने के पहिछे वुध को इसकी वैठक होती 328 है। इसमें करीव ३०० मेम्बर और एक वड़ी छाइव्रेंरी (पुस्तकालय) है, जिसमें १५ इजार जिल्द से अधिक पुस्तकें रवखी हैं, जिन में ५ इजार से अधिक मंस्कृत, अरवी,बाह्मी, नैपाली, पारसी, और हिन्दी की पुस्तकें दाय की छिखी हुई हैं । सोसाइटी में सिक्के, ताम्वा की सनवें, तस्वीरें, नक्को इत्यादि जो रक्ते हैं वे देखने लायक हैं। आनरेरी सेकेटरियों के पास दरखास्त करने पर छाइवेरी और सिकों को आदगी देख सकते हैं।</p>
+<p>अर्ल मेयो को प्रतिमा-पह सन् १८६९ इं० मे हिन्दुस्तान के गवर्नरजनरळ और वाइसराय थे, जो सन् १८७२ की तारीख १८ फरवरी को एण्डेंमन टापू में एक खूनी के हाथ से ५० वर्ष की उमर में मारे गये। अर्ळ मेयो वड़े नेक और सर्व हितैपी ये। लार्ड डफरिन की प्रतिमा से पूर्वोत्तर की ओर मीनार से तीन चार सौ गज दकिण चौमुहानी सड़क पर धातु से वनी हुई घोड़े पर सवार इनकी उत्तम प्रतिमा है।</p>
+<p>किले के मैदान का मीनार—गवर्नपटहौस से पूर्व-दक्षिण और धर्मतल्ला वाजार से दक्षिण १६५ फीट ऊंचा सर डेविड अकतरलोनी का मनु- मेंट अर्थात् समाधिस्तंभ है। उसके सिर पर चढ़ने के लिए उसके भौतर २६३ सीढ़ियां वनी हैं। ऊपर चढ़ने से सारा शहर दिखाई देता है। पुछिस कपिइनर के पास दरखास्त करने पर उसकी कुंजी मिलती हैं । अकतरलोनी ने हैदरअली के समय से हिन्दुस्तान की लड़ाईयों में काम किया घा और सन्१८२३ ई० में मालवे और राजपूताने में रेजीडेंट था।</p>
+<p>मसजिद--धर्मतरुळा ध्रीट के कोने के पास श्रीरंगपटन के सुविख्यात. टीपू सुलतान के पुल मिस गुलमहम्पद ने सन् १८४२ ई० में एक वड़ी मसजिद वनवाई, जिसमें नित्य सैकड़ों मुसलमान निमाज पढ़ते हैं । मसिद्ध पारसी सौदागर मिष्टर रुस्तमजी कवासजी ने सन् १८३७ में इसको वनवाया।</p>
+<p>पारसी टावर---यह बेलियाघाट रोड में है । इसको नौरोजी सरो-</p>
+<p>वजी पारसीं सौदागर ने सन् १८२२ में तैय्यार कराया था।</p>
+<p>म्युनिस्पल वाजार---यह म्युनिस्पल आफिस प्ट्रीट के दक्षिण वड़ा भारी तीन रोख का चौसूवा यकान हैं, जो सन् १८७४ ई॰ में ६ छाख ६५ इजार रुपये के खर्च से तव्यार हुआ । इसमें यूरोपियन छोगों के खर्च की सा- मग्री विकने के लिए सजी रहती है। इसके वाद जाएस लोगों ने धर्मतल्ला वाजार को ७ लाख रुपये में खरीद किया।</p>
+<p>प्र सीडेन्सी जेल-पह जनरक इस्पिटक के पास मैदान में १८ फीट ऊंची दीवार मे बेरा हुआ हैं। इसमें एक विमंजिला मकान है, जो खियाछ किया जाता है कि सिरानुहीवा का दिहाती मकान या । इस जेछ में औसत १३०० कैंदी रहते है, जिनमें ८० से १०० तक यूरोपियन, यूरेसियन, आरमेनियन, और यहूदी हैं । इनमें से वड़े मैयाद वाळे लगभग ७०० केंदी वंगाछ गवनेमेंट के लिये छापे और किताव की जिल्दवंदी के काम और छोटे मैंयाद वाळे कैंदी तेल पेरने और गेहूँ पीसने का काम करते हैं। जैल के छापेलाने से इर महीने में खौसत ७० ठाख से ८० ठाख तक फार्म निक्ठते हैं। कैंदियों को वर्ष दिन के काम का कीमत लगभग १२०००० रुपये हैं। सुपरिंटेंडेंट के पास दरखास्त करने पर जेळखाने देखने की इजाजत मिळती है।</p>
+<p>अलीपुर का जेल-यह डेळ वेटवेडियर और भवानीपुर के पुछ के चीच में अत्युत्तम जेळखाने का नमूना है। इसमें १७३४ कैंदी रह सकते हैं। काभग ११०० केंदी द्स्तकारी के काम में लाये गए हैं। खास करके विनाई का काम होता है। सुतरी कल दारा काती जाती है। विनाई हाव मे होती है। इसके अचाने इस जेल में बंगाल के छोटे जेलों के काम के लिए खाने, पीने और पकाने के वरतन वनवे हैं और छोहे और छकड़ी का काम होता है। बढ़ई और लोहार भी दूसरे जेल के काम के लिये यहां सिखलाये जाते हैं। लेल देखने का दरखास्त २४ घंटे पहले मुपरिंटेंडेंट के पास देना चाहिये। ऐतवार के दिन कोई जाने नहीं पाता है।</p>
+<p>मुजरिम लड़कों को चाल सुधारने का स्कूल—यह अलीपुर के जेल के सामने सन् १८८०-८१ ई० में कायम हुआ । नवनवान मोजरिमे तालीम के केंद्र में रक्तने जाते हैं। उनको अच्छे और सेइत्वर खोराक दिया રં૨૮ जाता है और तरकी के लिये पेशा सिखलाया जाता है। वे डेस्क, अलमारी, कुरसी, पलंग, इत्यादि चीजें बनाते हें। जनमें लोहें और टीन के काम करने वाले, जिल्द वान्धने वाले और छापने वाले भी हैं। सुपरिंटेंडेंट से दरखास्त करने पर इसको देखने का हुक्म मिलता है।</p>
+<p>सेंटपाल्स कैथेंडूल--यह गिरजा के मैदान के अखीर दक्षिण में है।इस इमारत की सव से अधिक लम्याई २४७ फीट, चौड़ाई, ८१ फीट और जंचाई २०१ फीट है। खास गिरजा १२७ फीट लम्बा और ६१ फीट चौड़ा है। इसमें ५० हजार पाउण्ड अर्थात् ५ ळाख रूपया खर्च पड़ा, जो हिन्दुस्तान और इंगलॅंड के लोगों के चन्दे से आया था। गिरजा सन् १८४७ में खुला। इसके पास अंगरेजों के वहुत मनूपेंट अर्थात् समाधि चिन्ह हैं, जिनमें १६ मशहूर हैं।</p>
+<p>सेंट जान्स-चर्च-यह पुराने कवरगाह की जमीन पर सन् १७८७ में २ लाख के खर्च से तैय्यार हुआ। सन् १८११ और १८६३ में इसकी तरक्की हुई। इसमें ७०० आदमी बैठ सकते हैं। यहां प्रसिद्ध अंगरेजों की वहुत कवरें हें।</p>
+<p>सेन्ट जेम्स चर्च-यह ठोवर सर्कुलर रोड पर २४४ फीट ढंवा, १९४ फीट चौड़ा और ६५ फीट ऊंचा है, जिसमें ७०० आदमी वैठ सकते हैं। यह सन् १८६४ में तय्यार हुआ। जमीन के कीमत के अतिरिक्त इसमें २ काल रूपया खर्च पड़ा।</p>
+<p>स्कूल और कालिज-कलकत्ते में प्रेसीटॅसी कालिज, संस्कृत कालिन, मेडिकल कालिन, इंजिनियरिंग कालिन, विशप्स कालिन, कल- कत्ता मदरसा, डाक्टर डफका स्कूल इत्यादि हैं, जिनमें कई स्कूल लड़कियों के लिये भी हैं। किसी में विना फीस के लोग पड़ाये जाते हें, किसी में यतीम याने विना मा वाप के लड़के शिक्षा पाते हैं, किसी में गाना वजाना और किसी में हुनर के कांम सिखलाये जाते हैं।</p>
+<p>अस्पताल----कालिन-प्रीट पर्मेडिकल कालिन का अस्पताल दुनियां के वड़े अस्पतालों में से ऐक है। इसमें ३०० मरीज रह सकते हैं। इसके पास तीन मंजिला एंडिन इस्पिटल है।</p>
+<p>अस्पताछ के पूर्वोत्तर आई इनफर्मरी याने आंख की द्वा का सफाखाना है। इसमें ५०० मरीज रह सकते हैं।</p>
+<p>पे सीहेंसी इस्पिटल में मरीजों को पतिदिन डवल कमरों के लिये 4 रुपये और १ कमरे का २ रुपये देना पड़ता है । इसमें १२१ मरदों के लिये, २८ औरतों के लिये और १२ लड़कों के लिए विस्तर हें।</p>
+<p>प्ट्रेण्ड रोड के उत्तर में ओ नेटिव इस्पिटल हैं। इसमें १२० रोगी रह सकते हैं। अस्पताल के सामने दरिया के किनारे के घाट पर शहर के मुर्दे जलाये जाते हैं।</p>
+<p>कोड़ी खाना--- यह एम्हर्ट ष्ट्रीट में है।</p>
+<p>इणिडयन सिउजियम-(अजायवखाना )---यह किले के मैदान के यूर्व चौरंगी रोड पर ( नंबर २७ और २८) है। यह ता० १ फरवरी से ता० १ नवस्वर तक १० बजे से ५ वजे तक और ता० १६ नवस्वर से ३१ जनवरी तक १० वजे से ४ वजे तक हर रोज आम लोगों के लिए खुळा रहता है, पर विद्यायियों के सिवा दूसरे छोंगों के छिए विफे और श्रुक को बन्द रहता है। ता० १ मई से १५ मई तक और ता० १ नवम्वर मे १५ नवम्वर तक सफाई और परम्मत के छिए वन्द रहता है। वन्द के दिनों में अफ़िसरों में से एक के पास दरखास्त करने पर आदमी वरामदों में जासकता है।</p>
+<p>अजायवखाने का अगवास चौरंगी रोड पर ३०० फीट लम्बा है और इ- सकी चौड़ाई सदर प्ट्रीट की तरफ २७० फीट है । अगवास की तरफ का दो मंजिला मकान बहुत ऊंचा है। दो बाजुओं में, जो आगे निक्तले हुए हैं, और मध्य के पेग्रगाइ में उपदे खंभे लगे हैं। एक चौड़ी सीड़ी, जो दोनों ओर खुळी हुई है, पेशगाइ में ऊपर वक्त चली गई हैं । एक कमरे में, जो ८० फीट लम्बा और ३० फोट चौड़ा है, मेहरावों के ३ कतार डवळ सीढ़ी के घर में चछे गये हें, जहां से दहिने और वाएं ऊपर को सीढ़ी गई हैं।</p>
+<p>अजायवखाने का आंगन १८० फीट छंवा और १०५ फीट चौंड़ा है, जि- समें घास, पेड़ और पौंचे लगे हैं' ! आंगन के चारों वगलों पर मेहरावदार सायवान हैं, दो तळे पर भी चारों तरफ वरंडा है । रपूर्व और पश्चिम ग्यारह ग्यारह और उत्तर और दक्षिण साब सात मेहरावियां वनी हैं। 230</p>
+<p>इमारत के चारो कोनों के प्रत्येक कमरा ४४ फीट छंवा और ४० फीट चोड़ा है। अजायवलाने की इमारत सन् १८७५ ईं० के पीछे तय्यार हुई। इसके बनाने में १ लाख ४० इजार पाउण्ड खर्च पड़ा।</p>
+<p>इसमें संपूर्ण एसिया की अद्भुत और अनोखी चीजें भरी है। जल और थल के अद्भुत धातु, वनस्पति तथा जीव कुनृम और स्वभाविक दोनों प्रकार के लाकर के इसमें रक्तवे गए हैं। फल, फूल, पेड़े। की टहनिया, परे हुए जीव जन्तु और नए नए भांति के पक्षी, कीट, पतंग इत्यादि शीशों के भीतर ऐसे द्वे के अर्क टेकर रक्तो गए हैं कि सब ताजे और जीवित जान पड़ते हैं। इनके अलावे इसमें भांति भांति के अन्न, वस्त्र, वर्तन, पसारी की चीजें, इत्यादि के नमूने रक्तवे गए हैं। इसके समान अजायवलाना भारतवर्ष में दूसरा नहीं है।</p>
+<p>पहळे नीचेवाळ कपरों में चारों तरफ देख कर. तव प्रधान सीढ़ी में चढ़ कर ऊपर के मंजिल में चारो तरफ देखना चाहियें।</p>
+<p>नीचे के दक्षिण-पश्चिम और दक्षिण के कमरों में अशोक के समय की वौद्ध मूर्तियां, जो २००० वर्ष से पहळे की हैं; एक वहुत पुराना तोरन (फाटक); पटने की दो वड़ी मूर्तियां; बुध गया से लाये हुए अशोक के समय के कई खंभे के नमूने और पत्थर के हिस्मे और पधुरा की संगतराशी और ळेख हैं । कबरे के दक्षिण खिड़की के आगे द फीट ऊंची वुद्ध की मूर्ति है। दरवाजे के वाएँ गुप्त वरामवे में दीवार के आस पास वुद्ध सम्वन्वी संगतराशी का उत्तम सिंछसिछा है। दूसरा गुप्त-वरामदा १६० फीट छम्वा और ४० फीट चौड़ा है। (गुप्त राजाओं ने चौथी और पांचवीं शतक में उत्तरी हिन्दुस्तान में राज्य किया था)। वौद्ध सम्वन्धी संगतराशी दहिने और वाह्मण सन्वन्धी औ जैन सम्वन्धी वाएँ तरफ है । उड़ीसे के हिन्दु के मन्दिरों की संगतराशी के नमूने का सिलसिला वाएँ की दीवार में लगा है। दूसरा सिलसिला वम्वे का है। वनारस के पास के सारनाथ से,जो चीनें आई हैं, वह अधिक मशहूर हैं। एक मार्वुल का टुकड़ा है, जिससे वुद्ध का जन्म, शिक्षा और मौत जाहिर<sup id="fnref:p243-1"><a class="footnote-ref" href="#fn:p243-1">7</a></sup></p>
+<p>फलकत्ता, १८९३।</p>
+<p>२३१ धीच मैं शीशे छगे हुए वाक्स हैं, जिनमें से एक में अनेक भांति के वेश कीमती पत्थर और दूसरे दुकड़े हैं, जो सन् १८८१ में बुद्धगया के मग्दिर के पास उसको खोदते समय मिळेथे। दूसरों में पुराने समय के कुम्हार के घरतन और धात और पत्थर के औजार हैं। एक दूसरे वाक्स में पत्थर की फुल्हाड़ी और ( लड़ाई वाला) पत्थर का इथियार, जो पुराने समय में हिन्दू- स्तान में वनते थे, हैं। चौथे वरामवे में पत्थर पर ळेख, बहुतेरी किसिम की इल्मी इमारतें और एफ्रिका के इजिप्ट देशका एक मोमी भी है। मोमी मुर्दे की उस लाशको कहते हैं, जिसको इजिप्ट के लोग मोम आदि मसाले देकर ऐसी तरकीव से रखते थे कि वह सड़ती गळती नहीं।</p>
+<p>पूर्व के कमरे में लम्बे वाक्सों में सगुद्र के जानवरों के नमूने हैं’। उनमें से चन्द समुद्र के घास पात के समान मालुम होते हैं, पर में सब मरे हुए जानवर हैं। वाएं तरफ और वीच के टेवुल वाक्सों में सीप, घोघा, कौड़ी, वड़ा केकड़ा, इर किसिम की तितळियां, उचुरुंग, कीड़े, रेशम के कीड़े, विच्छी, इत्यादि मृत जानवर हैं।</p>
+<p>जत्तर के कमरे में हर किसिम के धातु और पत्यर के दुकड़े इत्यादि है और पश्चिमोत्तर के कोने के कमरे में वहुत नक्तरो टंगे हुए हैं'।</p>
+<p>सीढ़ीघर के सिर के पास वर्दवान के महाराज महतावचन्द वहादुर की (सन् १८७७) दी हुई महारानी विक्टोरिया की मार्घुल की पतिमा है, जिसके पीछे पेशगाह के ऊपर ५९ फीट लग्वा,५० फीट चौड़ा और ५० फीट ऊंचा लाइव्रेरी का वड़ा हाल है, जिसमें सन् १८८७ ई० में करीव १३००० जिल्द पुस्तकें थीं । लाईव्रेरी के पास के वरामदे में किड़े, मकोड़े के नमुने हैं ।</p>
+<p>दक्षिण के वरामदे में मरे हुए चिड़ियों का झून्ड है। इससे दक्षिण-पूर्व के कमरे में सूखे हुए कीड़े मकोड़े हैं'। वहां चमड़े और मांस निकाळकर जानवरों की समूचा देह की हडियां जैसे के तैसे खड़ी की गई हैं, जिनमें एक वड़ी कच्छू की इड़ी है।</p>
+<p>पूर्व के कपरे में वाघ,सिंह, गेंडा,हरिन, भैंमें,विली,नेवला,खरगोस, गर्छ, आदि दूध पिळानेवाळे जानवरों की टेह के सिळसिटे उत्तम तरह से लगे हैं।</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, तेरहनां अध्याय । २३२ सपुद्र के एक महा मच्छ की तमाम इड्डी ४१ फीट लम्वी है। एक वड़ा मच्छ का जवरा है, जो मच्छ १०० फीट लम्बी होगी। ११ फीट ऊंचे एक हाथी की समूची हड़ी है। दीषारों में बहुत किसिप के जानवरों की सी'गें छटकाये गये हैं। वहां शिवालिक पहाड़ की एक बिल्ली शेर के समान बड़ी है। किड़ों के दरमियान एक मगर १८ फीट और एक सांप १८ फीट लम्वा है। पूर्वो चर के कमरे में खास कर्के मछलियां हैं।</p>
+<p>अजायव घर के पूर्वा चर के कोने से पूर्ब उसमें लगा हुआ तीन मंजिला नया अजायव खाना वना है, जिसकी दीवार की लम्वाई सदर ष्ट्रीट के अगवास पर २५६ फीट और छत की ऊंचाई ८४ फीट है । उस इमारत और उसके असवाद में ३ लाख रुपया खर्च पड़ा है।</p>
+<p>नीचे के मंजिल में हिन्दुस्तान की अनेक कोमों की जिन्दें के समान मूर्तियां, उनकी पूजा की चोजें, पोशाक, जेवर, हथियार, काम का औजार, बर्तन, इत्यादि सामान हैं।</p>
+<p>दूसरे मंजिल में बहुत नफीस कारिगरी की चीनें; असली और नकली जवहरियों की चीजें; चान्दी, पीतल और ताम्वे की चीजें; कारचोवी और फुलकारी का काम; कुम्हार की वनाई चीजें; वोनिंस किया हुआ काम, लकड़ी, हाथीदांत और मार्बुल काटकर बने हुए असवाव, सींग के असवाब, चमकीले इथियार; चटाई, दौरी, इत्यादि सामान हैं।</p>
+<p>इनके अलावे अजायवखाने में अनेक मांति के कपड़ें, छैस, कारचोवी के काम, लकड़ी और हायीदांत की वनी चीजें, कुम्हार की बनाई चीजें, घातकी दस्तकारी, हिंदूस्तान के मैदान और पहाड़ के बसनेवाळे खास कोमों अर्थात् कोल, संथाल, मुंडा, जाट, राजपूत, ब्रह्म के केरेन, ऐंडमन के नेग्राइट, इत्यादि की प्रतिमूर्तियां, रंग, तेझ, तेल के वीज, दवा, सूत, सी झने वाली चीनें. इत्यादि हैं।</p>
+<p>गवर्नमेंट हौस ( बड़े लाट की कोठी )-यह टेलीग्राफ आ- फिस से दक्षिण पश्चिम है । इसके दक्षिण २ मील तक किछे का मैदान है । ६ एकड़ के नाग के अत्तर भाग में यह खड़ा है। नाहर के घेरे में उत्तर और</p>
+<p>२३३ दक्षिण दो दरवाजे वने हैं; पूर्व और पश्चिम दो दो उमदे फाटक के रास्ते हैं। गवर्नर जनरल मार्किस आफ बेलस्ली के हुकुम से सन् १७९९ ई० में इसकी नेव पड़ी और सन् १८०४ में १३ छाख रुपये के खर्च से यह तय्यार हुआ।</p>
+<p>गवर्नपेंटहोस को ४ वाजू हैं । इसका वड़ा दरवाजा उत्तर है । प्रवेश करने पर टेवड़ी के भीतर दहिने मार्किस आफ वेळस्ळी की उजळे मार्वुळ की मतिमा देख पड़ती हैं। खाना खाने के कमरे में सफेद मार्चुल का फर्क लगा है। एक थ्रोनच्म याने शाहीतख्त का कमरा है । सुछतान टीपू का शाहीतख्त ईसमें रक्ला गया, इस लिये इसका नाम थ्रोनरूप पड़ा। इनके अतिरिक्त नास्ता का कमरा, कौन्सिल-कमरा इत्यादि हैं। खाना खाने के कमरे और उसके पास के कमरों के ऊपर नाच घर हैं। कमरों में हिन्दुस्तान के बहुतेरे गवर्नर जनरलों की और दूसरे वहुतेरे शरीफों की तस्वीरे हैं। दक्षिण के दरवाजे के सामने सिक्ख-लड़ाई से लाई हुई पीतल की एक उत्तम तोप है, जिस के दोनों तरफ सेरंगापाटन की लड़ाई से लाई हुई २ पीतल की तोपें हैं, जिन पर छेरों के सिर और पंजे अजव तरह से वने हैं और उत्तर के दरवाजे के सामने एक तरफ कावूल की लड़ाई से लाई हुई और दूसरी ओर हैदरावाद से लाई हुई पीतल की तोपें हैं।</p>
+<p>ट्रे जरी-यह गवनॅंवेंट हौस से पश्चिम बहुत वड़ी तीन मंजिली इमारत है, जिस के कई बाजू बने है। इस का काम सन् १८८२ ई० में आरंभ होकर सन् १८८४ में सगाप्त हुआ।</p>
+<p>लार्ड हार्डिंग की प्रतिमा-यह गवर्नमेंट हौस के पूर्व-दक्षिण तीन कोनी जमीन पर मिळे हुए धातु से वनी हुई घोड़े पर सवार है। पतिमा और घोड़े की वनावट उत्तम है, जो आम लोगों के चन्दे से वने हैं । लाई हार्डिंग सन् १८४४ ई० से १८४८ तक हिन्दुस्तान के गवनँर जनरल थे।</p>
+<p>लार्ड लारेंस कीप्रतिमा-गवर्नमंट होस के दक्षिण-दरवाजे के पास मिले हुए धातु से वनी हुई पूरी लम्वी इनकी प्रतिमा खड़ी, है। लाई लारेंस सन् १८६४ ई० से १८६९ तक हिन्दुस्तान के गवर्नर जनरक और वाइसराय थे।</p>
+<p>लार्ड केनिंग को प्रतिमा-यह गवर्नभेंट हौस के पश्चिम-दलिण तीन कोनी जमीन पर मिळे हुए धातु से बनी हुई घोड़े पर सवार हैं। लाई केनिंग सन् १८५६ ई० से १८६२ तक हिन्दुस्तान के गवर्नर जनरछ और बाइसराच थे।</p>
+<p>सर इस्टुआर्ट काल्विन की प्रतिमा-यह गवर्नमंड हौस के पश्चिम सड्क के पास तीन कोनी जमीम पर खड़ी हैं। प्रतिमा मार्वुल की वनी हुई पूरी छंवी है। सर इस्टुआर्ट काल्विन सन् १८८७ से १८९० ईं० तक चंगाल के लेफिटनेंट गवर्नर थे।</p>
+<p>टाउनहाल-गवर्नमंट हौस से पश्चिम और हाईकोर्ट से पूर्व टाउन हाल है, जिस को सन् १८०८ ई० में कलकत्ते केवासिन्दों ने ७० इनार पाउंड के खर्च से वनवाया ( इस समय १६ रुपये का एक पाउंड होता हे )। इस में आम लोगों की कमीटी होती है ।</p>
+<p>यह इमारत वो मंजिली है। गाड़ी खड़ी होने का वरंडा उत्तर तरफ वना है, जिसमें गोळेकार वहुत मोटे और ऊंचे ८ स्तंभ ळगे हैं। दक्षिण के कमरे में कूच- विहार की वर्तमान महारानी के पिता केशवचन्द्रसेन की वड़ी तस्वीर और अन्य लोगों की मार्बुल की ४ आधी मूर्तियां और पूर्व तथा पश्चिम दो मंजिले पर जाने की सीड़ियां हैं। दोनों सीड़ियों पर मार्चुल की दो दो आघी पतिमा देखने में आती हैं। कपरे के दक्षिण १७२ फीट लम्या और ६५ फीट चौड़ा षड़ा हाळ ( कमरा ) है, जिसमें गोळेकार वीस चीस ग्वंभाओं के दो कत्तार हैं। हाल के मध्य में उत्तर तरफ महाराज रामनाय टैंगोर वहाटुर सी एस - आई, की मार्वुल की प्रतिमा मार्वुल की कुसी पर बैठी है और पश्चिम किनारे पर हिन्दुस्तान के गवर्नर जनरल ( १७८६-१७९३ ) मार्किस आफ कानेवालिस की मार्वुल की प्रतिमा खड़ी है। इस हाल के दक्षिण एक दक्षिण रूख का दालान है, जिसमें हिन्दुस्तान के गवर्तर जनरछ ( १७७४--१७८५ ) चारेन हेएँग की मार्बुल की प्रतिमा खड़ी है, जिसके दोनों वगळों पर दो छोटी मतिमा हैं।</p>
+<p>ऊपर के उत्तरवाळे कमरे में, जिस में दोनों वगलों पर नीचे से सीढ़ी</p>
+<p>कलकत्ता, १८९३।</p>
+<p>234 गई हैं, छोटी वड़ी २३ तस्वीरें और मार्बुल की ४ आधी प्रतिमा है, जिन में मार्किस आफ बेलेस्ली,महारानी विकृोरिया, लाई मेटकाफ, लाईलेक, दारिका- नाथ टैगोर इत्यादि की तस्वीरें और राजा सर राधाकंत वहादूर, प्रसन्नो कुमार टैगोर इत्यादि की मतिमा हैं। इस कमरे के दक्षिण नीचे वाले वड़े हाल के ठीक ऊपर नीचेहीं के समान हाल है । इस में मानिकजी रुस्तमनी, सर विलियम ग्रे, छैव इत्यादि की ६ तस्वीरें हैं। हाल मे दक्षिण नीचे के दालान कें ऊपर दोनों कोनों पर ४३ फीट छम्वे और २१ फीट चौड़े दो कमरे हैं ओर मध्य में ८२ फीट लम्बा और ३० फीट चौड़ा एक कमरा है. जिस में २ तस्वीरें लगो हैं।</p>
+<p>नीचे का मंजिल २३ फीट और ऊपर का २९१ फीट ऊंचा है। नीचे के मंजिल में मार्चुल का औ ऊपर के मंजिल में टीक की लकड़ी के तख्तों का फर्श है।</p>
+<p>लार्ड विलियम वेंटिक की प्रतिमा-टाउन हाल के सामने दक्षिण पूरी लग्वी, मिले हुए धातु से वनी हुई, इन की प्रतिमा खड़ी है। यह सन् १८२८ से १८३५ ई० तक हिन्दुस्तान के गवर्नर जनरल थे।</p>
+<p>हाईकोर्ट-टाउनहाल से थोड़ा पश्चिम नई हाईकोर्ट है, जो सन् १८७२ ई० में तंय्यार हुई। इस जगह पर पुराना सुमीमकोर्ट और ३ मकान थे।</p>
+<p>वड़ा चौगान ( अंगनई ) के पूर्व और पश्चिम वगलों पर दो मंजिली और उत्तर और दक्षिण तीन मंजिली इमारत हैं। चौगान पूर्व से पश्चिम को लंवा है। इसके उत्तर और दक्षिण सत्रह सतह और पूर्व और पश्चिम नव नव मेहरावियां वनी हैं; तीन तरफ एकइरा और दक्षिण तरफ दोहरा वरंडा है। वरंडों के पीछे कपरे हैं। चौगान में फुलवाड़ी और इस के मध्य में कल के पानी का एक छोटा हौज है। प्रधान दरवाजा दक्षिण, आम छोगों की गाड़ी के (३) दरवाजे पूर्व और पीछे के ( ३ ) दरवाजे पश्चिम हैं । उत्तर को छोड़ कर तीन तरफ ऊपर जाने के लिये सीढ़ियां वनी हैं। मधान सीढ़ी दक्षिण के टावर में है । उसी जगह सर एडवाई हाइड ईष्ट की प्रतिमा देखने में आती है ।</p>
+<p>दूसरे मंजिल में ७ कचहरियां, जज लोगों और वारिष्टरों के कपरे, जज लोगों की लाइवेरी, और घार लाइवेरी, वकीलों के कमरे, और एटर्नियों के कमरे इत्यादि हैं । दूसरे मंजिल में चारो ओर चौगान की तरफ और वाहर दक्षिण तरफ तीनों मंजिल में वरंडे हैं।</p>
+<p>दक्षिण-पश्चिम केकोने में चीफ जस्टिस की कचहरी में तीन चीफ जस्टिसों की तस्वीरें हैं। दक्षिण-पूर्व के कोने के पास के सेशन जज फी कचहरी में तीन अङ्गरेजों की वड़ी तस्वीरें हैं, जिनमें २ चीफ जस्टिस थे। अपील के दूसरे दरने की कचहरी में, जो प्रधान सीढ़ीयर से पश्चिम है, हाईकोई के पहला देशी जज कश्मीर के रहनेवाले शंभनाधपण्डित की वड़ी तस्वीर है। पूर्व वारिष्टरों की लाईव्रेरी और पूर्व के कोने में एटर्नियों की लाईव्रेरी है। मायः सन कचहरियां दक्षिण तरफ हैं। उनमें ओर उन के आगे के वरंडे में वारिष्टर, वकील और साधारण लोगों की भीड़ रहती है। कचहरियों में सर्वसाधारण लोगों के बैठने के लिये वहुत सी वैंच और कुर्मियां रक्ली हई हैं।</p>
+<p>जपर वाळे तीसरे पंजिल में टैक्सिंग आफिसर, झार्क आफ दी काउन, कोर्ट रिसीवर, इनसालवॅट कचहरी का प्रधान छार्क, लीगल रिमेंब्रेसर और ऐडवोकेट जनरल के चेम्वर आदि के आफिस हैं।</p>
+<p>् इस समय हाईकोर्ट में एक चीफ जस्टिस और १२ जज हैं, जिनमें २ हिंदू, १ मुसलमान और वाकी सब अङ्गरेज हैं। इस हाईकोर्ट के आधीन वंगाल, विहार, ऊड़ीसा, छोटा नागपुर, और आसाम है, जो २००५४७ वर्ग मील में फैलते हैं और उनमें ७६८२३८२० आदमी रहते हैं।</p>
+<p>हाईकोर्ट में इन्साफ के काम इसदाई और अपीछ २ हिस्सों में तकसीम है'। इप्तदाई में केवल कलकत्ते शहर के मॉकदमे होते हैं' और अपील में फौजदारी और दीवानी मोकदमें, अपील और निगरानी होकर जिले और यूसरी मातइत की कचहरियों से आते हैं, हाईकोर्ट की इप्तदाई कचहरी की अपील भी इसी में होती हैं। कचहरी वैचों में तकसीम हैं। हर एक वेंच में एक, दो या इससे अधिक जज रहते हैं। जिस वेंच में एक जज है, उसकी</p>
+<p>कलकत्ता, १८९३।</p>
+<p>230 अपील अधिक जजों की वेंच में होती है । सुप्रीमकोर्ट और सदर दीवानी अदालत दोनों मिल कर सन् १८६२ ई० में हाईकोर्ट वनी।</p>
+<p>लार्ड नार्थन्न को प्रतिमा---यह सन् १८७२ से १८७६ ई० तक हिंदुस्तान के गवर्नर जनरल और वाइसराय थे। हाईकोर्ट के दक्षिण के खास दरवाजे के सामने पायसतून पर इनकी पूरी लंबी प्रतिमा है, जो आम लोगो के चन्दे से वनी थी। पायसतून पर अङ्गरेजी, वंगला, पारसी, और हिन्दी लेख हैं'।</p>
+<p>बंगाल वंक—हाईकोर्ट से पश्चिम हुगली गंगा के किनारे पर कलकत्ते की उत्तम इमारतों में से वंगाल वंक की इमारत है । इसका अगवास गंगा की ओर है। इसकी छत और दीवारों में सुनहरी मीनाकारी का काम बना हैं और इसके फर्श में काले और सफेद मार्वुळ के तख्ते जड़े हुए हैं। यह वंक सन् १८०९ ई॰ में कायम हुआ था। इसमें परामिसरी नोट इत्यादि का सरकारी काम होता है।</p>
+<p>एडेनगार्डन-वंगाल वंक से दक्षिण वावूघाट के पास एडेनगार्डन है। इस वाग में हिन्दुस्तान के गवर्नर जनरळ (सन् १८३६ से ४२ तक) लाई आकल्डेंड की वहिन मिस एडेन की प्रतिमा खड़ी थी, जो थोड़े दिनों से हाईकोर्ट के पास की सड़क पर रक्ली गई है। यह स्थान मुवह और ज्ञाम को टइछने के लिये वहुत खुशनुपा है। इसमें लम्बी चौड़ी जमीन पर घास जमाई गई है ; घमाव के रास्ते वने हैं; जगह २ फूळ और झाड़ लगे हैं; रात में रोशनी होती है और अच्छे मौसिम में शाम को सैकड़ों आदमी टहलते हैं। वाग के पश्चिम हिस्से में नियत दिन के शाम को एक सुन्दर अठपहले बंगले में अङ्गरेजी वाजा वजते हैं। वांग के पास कळकत्ते के क्रिकेट की जमीन है। एक जगह पानी के वगळ पर एक वर्रामज पैगोडा ( ब्रह्मा देश का मन्दिर ) खूवसूरती के साथ खड़ा है, जो सन् १८५४ की ब्रह्मा की लड़ाई के पीछे इसा के शहर प्रोम से लाया गया और सन् १८५६ में यहां वनाया गया। इसके पांच ग्वंगाओं के चार कत्तारों के ऊपर अजब तरह से एक के ऊपर दुसरे, चारो तरफ से कम से छोटे होते हुए ८ छप्पर हैं। 236 तक हिन्दुस्तान के गवर्नर जनरल थे । इनकी धातु की प्रतिमा एडेनगार्डन के बत्तर फाटक के सामने खडी है।</p>
+<p>सर विलियम को प्रतिमा-यह जंगी जहाज की फौज के कपांडर थे; ईनकी सफेद मार्वु क की प्रतिमा एडेनगार्डन के दक्षिण हुगली नती के किनारे पर खडी है।</p>
+<p>वार्ळटियरों की इमारत-हाईकोर्ट से दक्षिण स्वीमिंगवाथ (तैरने का हम्पाम) और एडेन गार्डन के बीच में गंगा की तरफ मुख करके कलकर्त के वालंटियरों की इमारत खड़ी है । हिन्दुस्तान के गवर्नर जनरल और वाइसराय लार्ड लैंसडौन ने सन् १८८९ ई० की पहली अप्रेल को इसकी नेव का पत्थर रक्ला। सन् १८९० की फरवरी में चन्वे के खर्च में इमारत तय्यार हुई । इमारत और इसके सामान में करीव ८०००० रुपया लगा है । इसमें ५०००० हथियार आदि सामान रह सकते हैं और एक बहुत वड़ा कगरा है, जिसमें पांच छ: सौ मेम्बर, जिनका नाम लिखा है, बैठते हैं'।</p>
+<p>तैरने का हम्माम-इसकों सन् १८८७ में छेफ्टिनॅट गवर्नर ने खोला। रेजिप्टर में ४०० से अधिक नहानेवालें आदमियों का नाम लिखा है। इपारत का काम बहुत अच्छा है । इसकी छत लोहे की है। इम्माम १०० फीट लम्बा और ३४ फीट चौड़ा है। इसके पानी की गहड़ाई द फीट से ९१ फीट तक बदछा करती है। महीने में एक दफे पानी जिकाछ कर हम्माम साफ कर दिया जाता है। असवाव पहनने के कमरे टीक की छकड़ी के वनें हैं। इर दरने और हर कोम के लोगों को इस इम्माम में नहाने का समान अधिकार है।</p>
+<p>छोटो अदालत-हेयर प्ट्रीट के उत्तर बगल पर पोष्ट-आफिस से दक्षिण पुराने पोष्ट-आफिस की जगह पर छोटी अदाखत की तीन मंजिली इमारत है। सन् १८७२ ई॰ में इसका काम आरंभ हुआ; १८७४ में यह खूछी। यह ३३० फीट लम्बी और औसत में ६० फीट चौड़ी है। इसके हर</p>
+<p>२३९ एक मंजिल में उत्तर और दक्षिण बरंडे हैं'। नीचे के मंजिल १८ फीट और दूसरे और तीसरे मंजिल पचीस पचीस फीट ऊंचे हैं। आम लोगों के जाने का दरवाजा वंकहाल-प्ट्रीट में पूर्व तरफ है। ऊपर के मंनिलों की कचहरि- यों में जाने के लिये ३ चौड़ी सीढ़ियां वनी हैं। इस समय छोटी अदालत गें ५ जज रहते हैं। देशी जज को छोड़ कर दूसरे संपूर्ण जज और रजिप्ट्रार वारिप्टर हैं। इस अदाखत में २००० रुपये तक करजे के मोकदमें देखे जाते हैं। छाई मेटकाफ के यादगार में हेयर प्ट्रीट और प्ट्रेण्डरोड के मेळ के पास छोटी अदालत से पश्चिम दरिया के किनारे पर सन् १८४४ ई० में चन्दे के खर्च से तैयार हुआ। हाल दो मंजिला है, जिसके चारी तरफ गोल्कार वड़े वड़े २८ खंभे लगे हैं। प्रधान द्रवाजा पूर्व है। नीचे के मंजिल खेती और वागवानी की सोसाइटी ( मजलिस ) के द्खल में हैं और ऊपर वाले में कलकत्ता-पव- लिक लाइवेरी ( आम पुस्तकालय) है । दरवाने के सामने लाई मेटकाफ की आघी मतिमा देखने में आती है।</p>
+<p>डलहौसी स्केयर और लालदीगी-टेलीप्राफ आफिस के जत्तर और करेंसी बंक से पश्चिम ढलहोसी स्केयर हैं। इसके मध्य में एक वड़ा तालाव हैं, जिसके चारोतरफ सड़क वनी है और उत्तम वाग लगा है। स्केयर के चारो ओर छोहे के जंगळे का घेरा ; चारो कोनों पर टीन के पायलाने और दक्षिण चगल पर मध्य में इमांरत के वरंडे में लाई डेप्टिङ्ग की मात्रु ल की मतिमा खड़ी है। यह सन् १७७४ से १७८५ ई० तक हिन्दुस्तान के गवर्नर जनरछ थे।</p>
+<p>पोष्ट आफिस--डल्हौंसी स्केयर के पश्चिम किनारे के निकट कोयला- घाट प्ट्रीट के कोने के पास पुराने किले की जगह पर खुवसूरत वनावट का पो- ष्ट-आफिस है,जो ६३०५१० रुपये के खर्च से तय्यार होकर सन् १८६८ई० में खुछा। इसमें ऊंचे ऊंचे २ मंजिल हैं। पूर्व और दक्षिण खुवसूरत खंमें लगे हैं। द्विण-पूर्व का कोन अर्थ गोलाकार है। वहां उत्तम खंमे लगे हैं और उससे होकर एक ऊंचे गोलेकार हाक में जाना होता है, जिस में लेटर-वक्स है।</p>
+<p>टेलोग्राफ आफिस-इसका काम सन् १८७३ ई० में आरंभ हुआ। यह शहर के उत्तम और वड़ी इमारतों में से एक हैं। इसके प्रधान हिस्से का चेहरा उत्तर ओर डलहौसी स्केयर की तरफ है। इसके तीन वाजू हैं। पूर्व ओर १२० फीट ऊंचा एक टावर बना है। पूर्व के वाजू का रोख पुराना कोर्ट- होस प्ट्रीट की तरफ है। दूसरा वाजू पश्चिम और तीसरा वीच में है। इनमें इमारत का मधान हिस्सा और पूर्व का वाजू तीन मंजिला है और दूसरे दोनों वाजू दो पंजिले हैं। यह इमारत इंटे से बनीहुई ७० फीट ऊंची है। इसमें उत्तर तरफ मध्य में आमलोगों के आमादरफत का दारवाजा वना है।</p>
+<p>इस इमारत में वंगाल डिविजन का सुपरिंटॅंडेंट डाइरेक्टर जनरल, डिपोटी हाइरेक्टर जनरल, ऐसिंस्टेंट सुपरिंटेंडेंट, टेलीग्राफ के पाएरें, आदि वहुत अफसर रहते हैं और यह टेलीग्राफ का मधान आफिस है।</p>
+<p>करेंसी आफिस-यह डलहीसी स्केपर के पूर्व, पश्चिम मुख की फ'ची इमारत है। इसके नीचे के मंजिल में करेंसीनोट की खरीद विक्री और छोटे वड़े नोटों की परस्पर वदली होती है । कोई आदमी हो चोरी गये हुए नोंटों के नम्वरों से मिलाकर उसको नोट के वदछे में रुपये या रुपये के वदछे में नोट मिलजाता है।</p>
+<p>दरवाजे पर लोहे का खुवसूरत फाटक लगा है । मध्य का हाल वहुत वड़ा है। प्रवेश करने वाळे के वाएँ नये नोटों के फारमों के सन्दूकों का कत्तार हैं, जिनमें लाखौं किरोड़ों रुपये के नोट रहते हैं । चांदी किले के तहखाने में रहती है, किन्तु जरूरी काम के लिये यहां के तहलाने में रक्ली जाती है। अपर वाळे कमरे खुवसूरत हैं, जिनमें इटेलियन मार्बुज के फर्च लगे हैं।</p>
+<p>यह इमारत पहले आगरा और माएरमैन के वंक के लिये वनी थी। उसके काम वंद होजाने पर सरकार ने इसको खरीद ऌिया।</p>
+<p>अगारा चंक-करॅसी आफिस के पूर्व उसमें लगा हुआ आगरा वंक की तीन मंजिली खुवसूरत इमारत हैं। इसके नीचे के मंजिल में दक्षिण-पूर्व के कोने के पास बंक का आफिस है। तीन मंजिळे पर वंक का अफसर रहता है। मैं इसी व'क में टिका या 1</p>
+<p>288</p>
+<p>इस वंक का हेड आफिस लन्दन में है, जिसकी शाखा मद्रांसं; वम्बे; आगरा, करांची, लाहौर, रंगून, संगाई और एडिम्वरा में हैं।</p>
+<p>पशु क्लेश निवारिनी सभा-इसका आफिस राषावाजार ष्ट्रीट पर १११ नंवर का है। यह सभा सन् १८६२ में कायम हुई; तवसे सन १८९० ई० तक इसके एजेंटों द्वारा पशुओं को कुंश देने वाळे ८३६९३ आदमी को सजा हो चुकी हैं। पशु क्रेंश निवारन के लिये पहले सन् १८६९ में एकट १ और सवसे पीछे सन् १७८० में एकट ११ पास हुए । इस समय इसका सभापति आनरेवू मिष्टर जष्टिस नरीश हैं। सभा का खर्च चन्दे और जुमाने से चलता है। सभा की तरफ से जानवरों के पानी पीने के छिये ३ ताळाव और सड़कों पर जगह जगह ४९ चरन वने हैं। यर के उत्तर सड़क के वगल पर तीन मंजिली इमारतों का सिल सिला है, जिसके दक्षिण का अगवास ६६० फीट लम्वा है। इमारतों के वढ़ाव और त्तवदील करने में १० लाख रूपये खर्च पड़े हैं । इसमें वंगाल सेकेटरीयट, जुडिसियल, पोलिटिकल, रेवीन्यू एजूकेशनल, पवलिक वर्क, इरगिगेशन, आदि आफिसे वने हैं।</p>
+<p>कष्टम हौस-डलहौसी स्केयर के पश्चिमोत्तर के कोने के पास घुंड रोड पर सन् १८२० ई॰ का वना हुआ कृष्टम होस है, जिसमें आमदनी और रफतनी माल का महमूल लिया जाता है। इसमें लगे हुए वहुत गोदाम हैं।</p>
+<p>सन् १८९०-९१ ई० में यहां के वन्द्रगाह में ३३९६१३७२२ रुपये का माल आया और वन्दरगाह से ४३७०९०६६१ रुपये का माल गया और हर किसिम की रफतनी से १८६८००६ रुपया और आमदनी से २६३८९१६ रुपया और निमक से २१९६८१५४ रुपया महसूल आया।</p>
+<p>पोर्ट ऐंड शिपिंग आफिस-गवनींट ने सन् १८९० ई० में कप्टम हौंस और पोर्ट कपिश्नर के आफिस के वीच में इसको वनवाया। सन् १८९१ की पहली जनवरी से इसमे पोर्ट अफसर का काम आरंभ हुआ और शिपिंग माहर और पोर्ट का हेल्य अफसर रहने लगे। यन्दरगाह सम्वन्धी काम के योग्य यह उत्तम आफिस हैं।</p>
+<p>वंगाल वराडेड वेयर होस-यह केनिङ्ग-प्रीटसे पश्चिम क्लेंव प्रीट में हैं, जों सन् १८३८ ई० में कायम हुआ। यह आफिसों का कत्तार हैं औरकर्मासेयल विल्डिंग कहलता हैं। जो चीजे वाहर से आती हैं और जिन पर महसूल लगता है वे इसके जिन्सखाने और गोदामों में जमे होती हैं। वाहर जाने वाली चीजों के रहने का यहां कम काम पड़ता है ।</p>
+<p>निऊ सिनेगग--यह केनिंग-प्ट्रीट पर यहूदी लोंगों की मजहवी पूजा की इमारत है, जो सब् १८८४ ई० में खुली । यह १४० फीट लम्बी और ८२ फीट चौड़ी हैं। इसके खंभे और दरवाजे इत्यादि में मार्चुल के तख्ते छगे हैं और सोनहुळे काम हैं ! गुम्वज की शकल की छत में नीले रंग पर स्मेने की सितारें वनी हैं। इसका खास हिस्सा ९२ फीट छंवा, ३३ फीट चौड़ा और ५२ फीट ऊंचा है। फर्श मार्चुल का लगा है। एक वुर्ज १४० फीट ऊंचा है, जिसके ऊपर चढ़ने के लिये भीतर सीढ़ियां हैं । इसमें एक घड़ी लगी है, जिसके चारो तरफ ४ डायल हैं।</p>
+<p>ईप्ट इण्डियन रेलवे कम्पनो का आफिस—यह कप्टम होस से उत्तर, फेयली छेस में दक्षिण तरफ ४०० फीट लम्वा और १८० फीट चौड़ा है। इसके वनाने में लगभग ३५०००० रूपया खर्च पड़ा था। इसमें पत्यर का काम बहुत है। प्रधान आफिस का फर्श मार्वुल में वना है।</p>
+<p>टकसाल घर--- यह हवड़ा के पुल से २०० गज उत्तर प्ट्रेण्डरोंड पर सड़क के पूर्व वगल की वड़ी जमीन पर है। यहां चान्दी और ताम्वे की दो टकसाल हैं। चान्दी की टकसाल की उत्तम इमारत सन् १८३१ ई० में खुली। खास इमारत से दक्षिण टकसाल के अंजन के लिये पानी का तालाव वना है। ताम्वे की टकसाळ सन् १८६५ ई॰ में खुली। चान्दी की टक- साल के मध्य के चौंगान में सोना चान्दी के तहावाने हैं। ताम्वे और चान्दी की टकसाल के वीच की वड़ी जमीन पर लोहा और पीतल गलाने का घर और वढ़ई और छोहारों का कारखाना है।</p>
+<p>583</p>
+<p>सिको वनाने के लिये, चान्दी और सोना जिस में ११ या इस से अधिक निराला हो, वंक और सौदागरों से लिया जाता है। सोना एक महीने में १ हजार तोळे से अधिक नहीं लिया जाता । सोना चांदी आदि धातु ३ घंटे आग पर गलने पर सांचे में ढाले जाते हैं; पीछे जांच होकर उसके सिकके त्तय्यार होते हैं।</p>
+<p>टनसाल में नीचे लिखे हुए सिकके बनाए जाते हैं,--हिन्दुस्तान नवर्नमें ट के लिये सोने के मोहर, चान्दी के रुपये, अठनी, चौअनी, दोअनी और ताम्चे के पैसे, आधे पैसे और पाई !</p>
+<p>अलयर राज्य के लिये चान्दी के रुपये।</p>
+<p>चीकानैर-राज्य के लिये चान्दी के रूपये।</p>
+<p>धार-राज्य के किये तान्वे के पैसे, आधे पैसे और पाई।</p>
+<p>देवास-राज्य के ळिये ताम्वे के पैसे और पाई।</p>
+<p>सिलोन-गवर्नमेंट के लिये ताम्चे के किंट, सेंट, आभा सेंट और चौथाई सेंट।</p>
+<p>प्टे दस-गवर्नमॅट के लिये ताम्चे के सेंट, आधा सेंट और चौथाई सेंट।</p>
+<p>इम्पीरियल ब्रिटिश ईप्र एफिका के लिये ताम्वे के पैसे।</p>
+<p>उन के अतिरिक्त फौजी अफसर और सिपाहियों तथा कालिज और स्कूल के विद्यार्थियों को इनाम देने के लिये तगमा भी यहां वनते हैं।</p>
+<p>जान पड़ता है कि कलकत्ते की टकसाल दुनियां के सब टकसालों से बड़ी है। ताम्वे और चान्दी के करीव १० लाख सिक्के इसमें एक दिन में तय्यार हुए हैं।</p>
+<p>जो आदमी टकसाल देखना चाहे उस को गुरुवार को टकसाल देखने के छिये पहिछेही मंगल के दिन मिंट के माएर के पास दरखास्त करना चाहिये। ५ आदमी से अधिक को एक साय जाने की इजानत नहीं मिलती और १० पास तक मिलता है। वीफे के सिवा दूसरे दिन के लिये भी मिंट के पाष्टर खास पास देते हैं। मिंट देखने का उत्तम समय ११ वजे से १ वजे तक है। उस समय गली हुई चान्दी ढाली जाती है।</p>
+<p>जैन मन्दिर-मानिकतल्ले-के बाग में राय वदरीदास मुकीम वहादुर का जैन मन्दिर है; यह कलकत्ते के सब मन्दिर और मसजिदों से बहुत मुन्दर है। मन्दिर एक सून्दर वाग में वना है। वाग में तालाव, सड़क, चवूतरा और मकान वने हुए हैं। जैनों की सालाना याता वड़े खर्च और धूमधाम से कल- कत्ते की सड़कों से निकलती है।</p>
+<p>सदनमोहन जी का सन्दिर-यह प्रसिद्ध मन्दिर वाग वाजार में है। इजारहां आदमी इस में दर्शन को आते हैं। जन्माष्ट्रमी और रथयाता के दिनों में यहां बड़ी भीड़ होती है।</p>
+<p>सत्यनारायण जी का मन्दिर-बड़ी वाजार की तूळापट्टी में सत्य- नारायण का विशाल मन्दिर हैं। यहां नित्य कलकत्ते के बहुत लोग दर्शन को आते है।</p>
+<p>कलकत्ते की शहर तलियां-चौवीसपरगने जिले के मजिष्टर और कल्लवटर के आधीन कलकत्ते की बहरतलियां २३ वर्ग मील में फैलती हैं, जिनमें नीचे लिखी हुई प्रधान हैं—</p>
+<p>काशीपुर-शहर से उत्तर काशीपुर एक गांव है, जहां सरकारी तोप वनने की कल, चीनी के कारखाने और अमीरों के कई विले ( मुफसिल के मकान ) वने हैं। काशीपुर के पास एक कुषीशाला है, जिसमें अमेरिका इत्यादि कई देशों के हर तरह के फूछ, कन्द, फछ, साग को बीज और पेड़ - विकते हैं और विद्यार्थियों को ऊषी विद्या सिखलाई जाती है।</p>
+<p>साततालाज-काशीपुर से उत्तर वाबू स्यामाचरण मलिक का प्रसिद्ध विछा ( मुफसिल का मकान ) है, जिस में अच्छी चित्रकारी हुई है और खोद कर मूर्तियां वनाई गई हैं। विछे के चारो तरफ की छोटी नहर तालावों से मिली है। नहर पर जगह जगह पुल वने हैं। साततालाब के पास सील घराने वाळे का एक उत्तम विछा है।</p>
+<p>.चितपुर-काञीपुर से दक्षिण चितपुर गांव ३०० वर्ष से अधिक का पुराना है। यहां पूर्व समय में चित्रूकाली को आदमी वलि दिये जाते थे। 🔧</p>
+<p>.૨૪૯</p>
+<p>नकु लिडंगा-चितपुर के पुल लांधने पर एक वस्ती से आगे दक्षिण तरफ नर्भुलडंगा मिलता हैं, जहां गैस कम्पनी का वड़ा कारखाना है।</p>
+<p>सियालट्ह-लास कलकत्ते शहर के पूर्व हेरिसन रोड के पूर्वी छोर के पास सियालदह हैं, जहां से 'कलकत्ता ओर सौथ इप्टर्न रेखवे' ३८ मील दक्षिण-पूर्व डायमंड हारवर तक और 'इएर्न वंगाल रेलवे' २०८ मील उत्तर सीलीगोड़ी तक गई है।</p>
+<p>ए टाली-यह सियालदह मे दक्षिण एक वड़ी वस्ती है, जहां यूरो- पियन लोगों के वहुत मकान हैं और म्युनिस्पेल्टी का कारखाना वना है।</p>
+<p>वालीगंज-यहां खुला हुआ मैदान हैं, जिसके पास अनेक वारक अर्थात् मैनिकगृइ और गवनँर जनरल के अंगरसक फौज की कवायद की जगह हैं। मैदान के चारो तरफ और सड़कों के पास फैली हुई जमीन पर यूरोपियन लोगों के रहने के लिये उत्तम मकान वने हैं।</p>
+<p>भवानीपुर-कलकत्ते से दक्षिण भवानीपुर में देसी लोगों की घनी चस्ती है । इसमें धातु के वरतन वनाने वाछे वहुत से हिन्दू कारीगर रहते हैं और एक पागल खाना और जलकल के पंपका नया स्टेशन हैं।</p>
+<p>कालीजी-भवानीपुर से दक्षिण हाईकोर्ट से छगभग ४ मीछ दूर भागीरयी गंगा की छोड़ी हुई नाळे के निकट कालीघाट नामक वस्ती में काली जी का मन्दिर हैं। वस्ती में पंढे लोगों ही का अधिक मकान देखने में आते हैं। यह नाला हेष्टिंग्स पुल के निकट भागीरथी में मिला है। काली के वर्तमान मन्दिर को सन् १८०९ई० में वेहाला के चौधरियों ने वनवाया। मन्दिर से नाले तक पत्थर की सड़क बनी है। मन्दिर के पास महादेवजी का भंदिर है। दर्शक लोग नाले में स्नान करके कालीजी की पूजा करते हैं। दर्शकों से यैमे मांगनेवाली वहुत गरीव लड़की और स्नियां मन्दिर के पास रहती हैं'। चैत और आश्विन को नवंरातों में दर्शन और पूजा की अधिक भीड़ होती हैं।</p>
+<p>कोई कोई कहता है कि जब जिवजी सती के मृत शरीर लेकर फिरते थे त्तव सती के चरण की अंगुळियां यहां गिरी थी; तभी से यह स्थाव हुआ। 288 यहां पहछे भागीरथी गंगा की प्रधान धारा थी, जिस के स्थान पर वर्तमान नाला है। इसी काली के नाम से पूर्वकाल में कलकत्ता का नाम कालीकोटा था। पहले समय में यहां देवीजी को मनुत्य वली दिए जाते थे।</p>
+<p>टालीगंज-कालीवाट से दक्षिण टालीगंज में चर्चमिशनरी सोसाइटी का स्टेशन है, जिस के पास रामनाधमंडल के (सन् १७९६ ई॰ के) बन- वाये हुए वहुत देवमन्दिर स्थित हैं।</p>
+<p>रसापुगला-यहां मैंशूर के टीपूसुलसान के खान्दान के लोगों के मकान हैं।</p>
+<p>अलोपुर-भवानीपुर से दक्षिण-पश्चिम अबीपुर वस्ती हैं। यहां बंगाल के छिफिनेंट गवर्नर की कोठी, देसी पल्टन के मकाम, जिले का जेलखाना, २४ परगना जिले का सदर मकाम, साधारण और लड़ाई सम्वन्धी आफिस, टेलीग्राफ की सामग्री तय्यार करने का कारत्वाना और सरकारी चिडि़या खाना है।</p>
+<p>लेफ्टिनेंट गवर्नर की कोठी-अलीपुर की फैकी हुई भूमि पर वंगाल के लेफिन ट गवर्नर की उत्तम कोठी वनी हैं। इस के ऊपर के मंजिल में लेफिनेन्ट गवर्नर के रहने का सलतनत और दरवार हाल इत्यादि हैं। कोठी के आसपास बहुत दरख्त लगे हैं और एक तालाव बना है। पश्चिम के फाटक के आगे अलीपुर की सड़क हैं।</p>
+<p>चिड़ियाखाना-छेफिनेन्ट गंवर्नर की कोठी के पास टोझीज नाला के दक्षिण किनारे पर अलीपुर का सरकारी चिड़ियाग्वाना अर्थात् पशुशाला है। यहां वड़े घेरे के भीतर एक वड़ा वाग है, जिस में जगह जगह पत्तु, पक्षी, कीड़े और दरियाई जानवरों के रहने के लिये योग्य-स्यानवने हैं, जिन में हाल की गिनती के अनुसार ५०० मेमल ( अर्यात् दूध पीने वाले जानवर ), ४०० चिड़िये और १३४ कीड़े हैं। मैमलों में वहुतेरे किस्म के वाघ, हरिन, वन्दरः कई एक गॅड़े, भालू, भेड़िया, भृगाळ, नीलगाय, साहिल, खरगोस, मूसा, भुसूँडी और एक सिंह, एक जुराफ ( जंगली ऊंट ); पक्षियों में बहुतेरे तरह के सुनुरपुर्ग, विलायती पुर्गी, चील्ह, वतक, सूगे, मोर, कयूतर; और कीड़ों और जन्नजन्तुओं में वहुतेरे किसिम के सांप, मछली और घड़ियाल गामिल हैं। जुराफ ऊंट के समान होता है; पर इस का मुख बैल के समान है; इस की पीठ पर कूवड़ नही होता; यह दौड़ने में बहुत तेज होता है।</p>
+<p>सन् १८७५ ई॰ में इस चाग् का काम आरंभ हुआ। सन् १८७६ की पहली जनवरी को महारानी विक्टोरिया के पुत्र मिंस आफ वेल्स ने इसको जङूस किया। उसी साल की मई में सर्व साधारण छोगों के लिये यह खुल गया। तीन चार वर्ष में इसके सब काम पूरे हो गये। नुमाइस के साल १८ लाख ८ इजार ५३२ आदमियों ने इसको देखा। देखनेवाछे को एक आना महमूक जगता है।</p>
+<p>अलीपुर का वांग--- यह वाग हिन्दुस्तान की खेती और वागवानी की सोसाइटों का है, जिसके कमरे मेटकाफ हाल में है। यहां मेम्वरों को चांटने के लिये दरख्तू लगाये जाते हैं और सालाना फूल की नुमायश होती हैं । बाग के एक हिस्से में गुलावों की वड़ी कियारियां और दरख्तों के उत्तम नमूने हैं।</p>
+<p>खिदिरपुर-अलीपुर मे पश्चिमोत्तर कलकत्ते शहर के दक्षिण की सीमा पर खिदिरपुर में देसी लोग फैल से वसे हैं। वहां एक गिरजा, मिलीटरी आर्फन स्कूल, और सरकारी डकयाद स हैं।</p>
+<p>खिदिरपुर का डक-इसका काम् सन् १८८६ ई॰ में आरंभ होकर अब तय्यार हुआँ है । ४३ एकड़ जमीन पर डक का पानी है । इसके वनाने मॅ २ करोड़ ५० लाख रुपया खर्च पड़ा है। इसमें सव से बड़े १४ प्रीमर रह सकती हैं। जहाज और प्रीमरों को इसमें रहने से तूफान का डर नहीं रहता।</p>
+<p>गार्डनरीच-यह हेटिंग्स पुल के दक्षिण वहुत पुरानी और मसिद्ध जगह है। हुगछी नदी के किनारे २ मीछ तक खूवमूरत मकान वने हुए हैं, जो सन् १७६८ से १७८० ई० तक वने थे । यहां अवध के नवाव वाजिद- अछी शाह सन् १८५७ से सरकारी पंशन पाकर रहते थे। सन् १८८७ ई० में उनके मरने पर सरकार ने उनकी जायदाद नीकाम कर दी।</p>
+<p>कम्पनी वाग-इस शाही नवातीवाग को सन् १७८६ में ईष्ट ईंडिया कम्पनी ने कायम किया । यह गार्डनरीच के मटियाबुर्ज के सामनें गवर्तगेंट एनजिनियरी ग काळेन के पास हवड़ा जिछे में भागीरयी के पश्चिमी किनारे पर एक मील फैला है। वाग का फाटक भागीरयी के पुल से ३ भील दक्षिण है। इवड़ा और शिवपुर गांव होकर एक अच्छी सड़क वहां गई है, जिसमे आदमी आसानी से वाग में पहुंचते हैं और भागीरयी की नावद्वारा भी आदमी वाग में जाते हैं। वाग दिन भर खुला रहता।</p>
+<p>यह वाग २७२ एकड़ जमीन पर है। वाग में वहुतेरी सड़कें वनी हैं। गाड़ी पर चढ़ कर सव जगह आदमी जा सकता है। वाग के पश्चिमोत्तर के कोने के पास इवड़ा फाटक से मवेश करने पर पहिछे एक वट के बुझ झे दोनों तरफ दो पीपल के वृक्ष मिलते हैं। फाटक के दोनों तरफ दो पतली सड़क और सामने एक चौड़ी सड़क गई है। देखने वालों को चौड़ी सड़क से आगे जाना चाहिये।</p>
+<p>थोड़े आगे जाने पर सड़क के दोनों तरफ पानी की दी चादर मिलती हैं। उससे आगे कज़ुआरिन के दरख्तों के कुंज से वाहर निकल कर एक भूमि के वड़े हुकड़े पर सड़क जाती है, जहां सड़क के दोनों तरफ खजूर लगे हैं। उससे आगे एक नहर पर ३ पुछ हैं। नहर पार होने पर दहिने फूछ-वाग मिछता है, जहां कियारियों में खनूर, फूल और फलों के हुझ लगे हैं।</p>
+<p>फूल और पौधे का एक वंगला हैं, जिसके फूलों की सोमा गरमी की ऋतुओं में जाहिर होती है और दूसरी ऋतुओं में उन पौंधों को डांटी और पत्तियों की खूबस्रती फूलों से भी अधिक देख पड़ती है। वंगले के खंभे और सस्तीर लोह के हैं । वंगले के सामने वाग के कायम करने वाले जनरळ कीडका मनूमेंट हैं । उससे आगे जाने पर एक सड़क मिलती है, जिसमे चन्द सौँ गज आगे जाने पर एक चौड़ी सीघी सड़क दहिने देख पड़ती है, जो चटके हक्ष के पास गई है।</p>
+<p>यह वट रहस करीव १२५ वर्ष का है। जमीन से ५१ फीट जपर इस की जड़ का घेरा ५१ फीट और इसके सिरका घेरा लगभग ९०० फीट है। इसकी</p>
+<p>૨૪૬ भारतो' से करीव ३०० वरोह निकल कर नीचे जमीन पकड़ गये हैं । वहुतेरे लटके हुए बरोह गांठ फोड़े हुए वांसों को खड़े करके उन के पोरों में कर दिये गये हैं। उसमे वे वांसो के अन्दर होकर जल्दी ज़मीन पकड़ लेते हैं। षट वृक्ष से आगे जाने पर एक मनुपेंट मिछता है, जिस से आगे देवदार के दोहरे कत्तार होकर सड़क दहिने झुकती है।</p>
+<p>बहुत आगे जाकर दहिने घूमने पर पौंधों से पूर्ण अठपहले वनावट का एक गंगला मिलता हैं। उसका ढांचा लोहे का है, जिस पर लोहे के जाल लगाये गये हैं; ऊपर घास का पतला छप्पर और मध्य में गुम्वज हैं। वंगले का ब्यास २१० फोट हैं, उसका हर एक पहल ८५ फीट लंबा है। उसके मध्य के गुम्बज की ऊंचाई ५० फीट है। बंगले में बहुतेरे घूमाव के रास्ते घने हैं और भूमि पर तथा बहुतेरे गमलों में अनेक भांतिके पौंधे लगाए गए ईं । उसको अंगरेजी में पामहौस कहते हैं।</p>
+<p>पागदौस के पश्चिम तरफ आगे जाने पर झील के किनारे आदमी पहुंचते ईं, जिसमें थोड़े पानी के चिड़ियें हैं। झील के पास फूल और पौधे का एक ती- सरा वंगला है, जिसकी ऊंचाई पामहोस और अचिडहोस के वीच वीच है।</p>
+<p>कम्यनीवाग में प्रायः सब देशों के दरख्त लगाये गये हैं। लोहे के पत्तरों पर वहुतेरे वृक्षों का वृत्तांत लिख कर के उनके पास खड़े कर दिये गए हैं।</p>
+<p>हुगलो गंगा के पास के कल कारखाने-किवपुर और राम- कुछोपुर के पास जूट दवाने और इसकी दस्तकारी के लिये वहुत वड़ी इमारते हैं।</p>
+<p>हवड़ा के उत्तर गुसरी गांव में रुई का पिछ ( कछ कारग्याना ) हैं।</p>
+<p>इवड़ा से ६ मील उत्तर रेलवे-स्टेशन के पास वाली नामक वस्ती है, जिसमें सन् १८९१ में १६७०० मनुष्य थे। वह पवित्र स्थान समझा जाता है और उसमें इनारों घर ब्राह्मण रहते हैं। उसके पास गंगा को किनारे पर एक जत्तम मकान में एक वड़ा पुस्तकालय और पढ़ने और लेक्चर टेने के कमरे हेँ और वाली में कागज का एक मिल है।</p>
+<p>वाली के सामने 'वड़ानगर' वस्ती में वोरा वनाने का एक मिल है । उससे योड़े उत्तर एक वस्ती में सन् १८५२ के वने हुए वहुतेरे देव मन्दिर हैं।</p>
+<p>રૂર 240</p>
+<p>रिमेरा नामक एक छोटे गांव के पास जूट का मिछ हैं। वहां रिमेरा हौस नामक एक उत्तम पुराना मकान हैं।</p>
+<p>रिसेरा के सामने नदी के वांए किनारे पर अगरपाड़ा में एक गिरजा और एक स्कूल हैं। उससे र पील आगे एकही जगह शिव के २४ मन्दिर हैं, जिससे १ मील आगे वारकपुर हैं।</p>
+<p>सोद्पूर--सियालद्इ के रेलवे स्टेशन से १० मील उत्तर सोद्पुर का रेळवे स्टेशन हैं। सोदपुर में पिंजरापोल नामक प्रसिद्ध पशुशाला हैं। मति वर्षं गोपाष्टमी ( कार्तिक शुक्तु अष्टभी ) को पिंजरापोल का मेला होता है। आर्थ्य-सन्तान वहां गौवों को पूजा करते हैं। मेळे के समय कलकत्ते मे स्पेशल गाड़ी खुलती हैं।</p>
+<p>सात वर्ष हुएँ कलकत्ते बड़ेवाजार के अनेक मारवाड़ी, खत्री, भाटिये और बंगाली इत्यादि धार्मिक पुरुषों ने गौवंश की रक्षा को निमित्त पिंजरा- पोछ स्थापित किया। उसमें सन् १८९० इं० में ७०९ गौ, वेछ और वछड़े, १३० घोड़े इत्पादि वीमार तथा छंगड़े चार पाये; और ३५५ चिड़िये थे।</p>
+<p>इतिहास-काली को नाम से कलकत्तां नाम की स्टाए हैं। अठार- इवी' शदी की कितावों में कडकचा का नाम कालीकोटा लिखा है।</p>
+<p>सन् १६३६ में मुगल वादशाह शाहलहां ने इष्ट्रंडियन कम्पनी को वंगाले के साथ तिजारत करने की आज्ञा दी । सन् १६४० में अंगरेजी कोठी हुगछी में कायम हुई।</p>
+<p>सन् १६८६ ई॰ में अंगरेजी एजेंट हुगली की कोठी छोड़कर सतानती को चले गये, जो हुगलो अयति भागीरथी नदी को किनारे पर एक गांव था। अब वह जगह टकसाल से सोभावाजार तक कलकत्ते का हिस्सा वनी है। पीछे बादशाह औरंगनेव के फीजदार ने अंगरेजी एजेंट पर इमला किया, जिससे अखीर में एजेंट को सतानती छोड़ कर मद्रास जाना पड़ा। उसके प- आत् वादशाह ने अंगरेजी तिजारत से अपना फायदा समझ कर लूटो हुई चीजों का ६० हजार रुपया हरजा देकर अंगरेजी एजेंट मिष्टर चार्नक-को मद्रास से चोछा छिया। चार्नक ने सन् १६९० ई० के २४ अगस्त को वर्तमान कलकत्ता शहर की मेच दी।</p>
+<p>248</p>
+<p>सन् १६९८ में यादशाह की तरफ से कम्पनी को अपनी हिफाजत के लिये किला वनाने का हुकुम मिला । जिस जगह पर अब कष्टमहौस और जनरल पोष्ट-आफिस है उसी जगह किछा वना और उस समय के इङ्गलैंड के वाद- शाह विलियम के नाम से किले का नाम फोर्ट विलियम पड़ा।</p>
+<p>सन् १७०० इं॰ में औरंगजेव के पुत पिस आजीम ने कीमती नजर छेकर कम्पनी को सतानती, कलकत्ता और गोविन्दपुर इन ३ गावों को खरीदने का हुकूम दिया, जो हुगळी गंगा के किनारे पर चितपुर से कूळीवाजार तक थे और कलकत्ता क्लाइव प्ट्रीट के उत्तर वाव्याट तक करीव १०० गत्र की लंबाई में था।</p>
+<p>सन् १७१६ में फर्ह खशियर की तरफ से कम्पनी को कलकत्ते के दक्षिण हुगलीनदी के दोनों किनारे ३७ गांव खरीदने का हुकुम मिला; पर वंगाल के नवाव मुर्श्विदकुल्लीखां ने जमीन खरीदने से उसको गुप्त भाव से रोका; परन्तु उस हुकुम से कम्पनी को सौंदागरी में पहुत मदद मिली; इस से कलकत्ते की जन्नति होने लगी।</p>
+<p>सन् १७२० में कलकत्ते में जमीन्दारी आफिस कायम हुआ। वह कल- कत्तेके छोगों के दीवानी और फौजदारी मुकदमों को देखता था। सन् १७२४ में यूरोपियन लोगों के मुकदमें देखने के लिये एक महकमा कायम हुआ। सन् १७२६ में मदरास, बम्बे और वंगाल जुवे जुवे ३ हाते बनाए गए।</p>
+<p>सन् १७४२ में महाराष्ट्रों ने बंगाल पर आक्रमण करके वालासोर से राजमहल तक मुल्क को वरवाद करके अन्त में हुगली को दखल करलिया। वहां के वासिन्दे कलकत्ते में भाग गये। उस समय अंगरेजी मेसीडेंट को हुकुम मिछा कि सतानती के उत्तर हिस्से से गोविन्दपुर के दक्षिण हिस्से तक कम्पनी की जगह खाइसे घेर दी जाय। ६ मास में ३ मील खाई तय्पार हुई, जो मरहठों की खाई कही-जाती थी; वह पीछे भर दी गई । सन् १७४८ में महाराष्ट्रों के इमले से बचने के लिये एक कमीटी नियत हुई ।</p>
+<p>सन् १७५६ ई० में बंगाल के नवाव अलीवदींलां के मरने पर उसका पोता सिराजुद्दीला नवाब वना। सन् १७५७ में उसने कलकत्ते पर आक्रमण करके अंगरेजों को निकाल दिया, पर थोड़ेही दिन नाद अंगरेजों ने सिरानुहीला को जीत कर कलकत्ते को दखल करके अलिवर्दीलां के दमाद मीरजाफर को वंगाल का नवाव वनाया ( मुर्शिदावाद के वृतान्तों में देखो )।</p>
+<p>सन् १७५७ में दर्तगान फोर्टविलियम किले का काम आरंभ हुआ । नया किला तथ्यार होने पर पुराना किला धीरे धीरे वरवाद होगया।</p>
+<p>सन् १७७३ में पार्लियामेंट की तरफ से कम्पनी को नया अहदनामा हुआ, जिसके अनुमार यह नियम वना कि कलकत्ते के गवर्नर को गवर्नर जनरल बनाया जाय, जनको २५ इजार पाउण्ड तनखाइ मिळै, मदद के लिये कौंसल कायम हो और तमाम अंगरेजी हिन्दुस्तान इनके मातइत रहे और एक सुप्रिमकोर्ट ( वड़ी कचहरी ), जिसमें एक चीफ जष्टित और ३ जज रहें. कल- कत्ते में कायम हो। सन् १७७४ में २५०००० रूपये सालाने तनखाइ पर वारेन हेप्रिंग पहले पहल हिन्दुस्तान के गवर्तरजनरल हुए ।</p>
+<p>हिन्द के गवर्मर और गवर्मरजनरलों की फिइरिस्त, जो ‘इष्ट इण्डिया कम्पनी' के राज्य में हुए; नीचे है,--- नम्बर नाम और हिन्द में आने का समय।</p>
+<p>नम्बर नाम और आने का समय। (१) पहला गवनेर लाईकूँव सन्</p>
+<p>(८) सरजार्जवाछी सन् १८०५।</p>
+<p>(९) अर्छ आफ मिन्टो सन् १८०६।</p>
+<p>102 3 204</p>
+<p>(१०) अर्छ आफ माइरा ( मार्किस (२) हारीवरिलस्ट सन् १७६७। (३) जानकारटिएर सन् १७६९।</p>
+<p>आफ हेस्टिंग) सन् १८१५।</p>
+<p>गवर्नरजनरछ वारेन (१) पहला</p>
+<p>(११) जान एडम सन् १८२३।</p>
+<p>हेण्टिंग सन् १७७४।</p>
+<p>(१२) अर्ल एम्हरेष्ट सन् १८२३। (२) सरजान मेकफर्सन सन् १७८५</p>
+<p>(१३) लाई विलियम केवेंडिस वें- (३) मार्किस आफ कार्नवालिस-सन्</p>
+<p>टिक सन् १८२८।</p>
+<p>1 7508</p>
+<p>(१४) सर चार्ल्स मेटकाफ सन् १८३५, (४) सरजान शोर ( लार्ड टेनमथ)</p>
+<p>(१५) लाई आकलेंड सन् १८३६।</p>
+<p>सन् १७९३।</p>
+<p>(१६) अर्छ आफ एळेनवरा सन् १८४२, (५) सर एलूरेड क्रार्क सन् १७९८।</p>
+<p>(१७) वैकौन्ट हाहिंग सन् १८४४। (६) लाई मारिंगटन ( मार्किसआफ</p>
+<p>(१८) अर्छ आफ डेलहौसी ( पीछे मे</p>
+<p>वेलस्ली ) १७९८ (७) मार्किसआफ कर्नवाळिस दूसरी</p>
+<p>मार्किस) सन् १८४८।</p>
+<p>(१९) अर्छ केनिंग सन् १८५६ ।</p>
+<p>वार सन् १८०५।</p>
+<p>हिन्द के याइसराय, जो वादशाही राज्य में हुए, नीचे लिखे जाते है; मम्पर नाम और आने का समय।</p>
+<p>नम्बर नाम और गाने का समय। (?) अर्ल केनिंग सन् १८५८।</p>
+<p>(६) अर्लेआफ लिटन सन् १८७६। (२) अळँ आफ एलजिन सन् १८६२</p>
+<p>(७) मार्किस आफरिपन सन् १८८०। (३) सरजान लारॅंस ( लाई लारेंस)</p>
+<p>(८) लाडँ डफरिन सन् १८८४।</p>
+<p>सन् १८६४।</p>
+<p>(९) लाई लैंसडौन १८८८। (४) अर्ल आफ मेनो सन् १८६९। (५) अर्ल आफनार्य ज़ूक सन् १८७२ (१०) छार्ड एछगिन सन् १८९२।</p>
+<p>चौवीस परगना जिला---यह प्रेसीडँसी विभाग के दक्षिण-पश्चिम का जिला है। इसके उत्तर नदिया जिला, पूर्वोत्तर जशर जिला; पूर्व खुलना जिला और मुन्दर वन; दक्षिण समुद्र तक फैला हुआ सुन्दर वन और पश्चिम हुगळी नदी अर्थात् भागीरथी है । इस जिले का क्षेत्रफल ( सुन्दर वन की विना नापी हुई भूमि और कलकत्ते का ३१ वर्ग मील क्षेत्नफल को छोड़ कर ) २०९७ वर्ग मील हैं। कलकत्ते की दक्षिणी शहरतली अलीपुर जिले का सदर स्थान है। एक खास अफसर सुन्दरवन की मालगुजारी का म्वंध करता है। इस जिले के उत्तर का भाग वड़ा उपजाऊ है और पूर्वोत्तर का भाग ऊंचा है। इसमें जगह जगह ताड़ के कुंज लगे हैं। मत्येक वस्तियों के आस पास वाग लगे हुए हैं। जिले के दक्षिण के भाग में ३ जंगल हैं; इनके अतिरिक्त सुन्द्रवन से उत्तर इस जिले में परती जमीन नहीं है। जिले में हुगली. विद्याधरी, पियाली, कालिंदी और इच्छामती ये ५ प्रधान नदियां और कई एक नहर हैं।</p>
+<p>.सन् १८८१ की मनुष्य-गणना के समय चौँवीस परगना जिळे में १६१८४२० मनुष्य थे; अर्थात् १००३११० हिंदू, ६०४७२३ मुसलमान, ९९२८ क्रस्तान, ४१४ पहाड़ी और जंगली, २३० वौद्ध, १० पारसी और ५ ब्राह्म। जातियों के खाने में २१७१८७ मळाह, मछुहा, इत्यादिः १४५४९६ कैवरत, ७८६५४ षागड़ी, ६२६७० झाह्यण, ५६६८२ ग्वास्ता, ३७१७१ तियर, ३६५८६ 268 चमार, ३००१३ कायस्थ, ६०५४ बनियां, ४०७२ राजपूत और झेप में दूसरी जातियों के लोग थे।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय शहर कलकत्ते को छोड़ कर चौवीस परगना जिले के कसवों में इस भांति मनुष्य थे;--कलकत्तें की दक्षिणी शहरतली में ६९६४२, दो शहरतलियों में ५९५८४, दक्षिणी वारकपुर में ३५६४७, वड़ानगर अर्थात् उत्तरी शहरतली में ३४२७८, नइहाटी में २९७२४, उत्तरीय वारक्णुर में २०९८०, वसीरहाट में १५१०९, वदुरिया में १२७४४, दक्षिणी दमदम में ११०३७, राजपुर में १०९४०, उत्तरी दमदम और छावनी में १०३९६ और घारासत, जयनगर, गोवरडंगा, इटंडा में दस हजार से कम मनुष्य थे। सरकार का एक हिस्सा था। सातगांव, जो अव हुगली जिले में हुगली नदी के पश्चिम किनारे पर एक साधारण बस्ती है. एक समय वंगाल का प्रधान सन्दरगाह था।</p>
+<p>सन् १७५७ ई० के २० सितम्बर की संधि के अनुसार वंगाल के नवान मीरजाफर ने इस जिळे की जमीन्दानी इक इष्ट इंडियन कंपनी को दे दिया। उस समय यह कलकत्ते की जमीन्दारी या चौबीसपरगना की जमीन्दारी करके प्रसिद्ध या और इसका क्षेत्नफल केवल ८८३ वर्ग मील था। सन् १७५९ में दिल्ली के बादशाह ने लाई क्वाइव को चौबिसपरगना में जागीर की सनद दी, जिसके अनुसार पुरा माछिकाना इक जिन्दगीभर के लिये क्राइव को और उसके वाद सर्वदा के लिये इष्ट्रंडियन कम्पनी को मिल गया। कलकत्ते शहर और वंदरगाह पर पहिलेही से कंपनी का अधिकार हो गया था।</p>
+<p>चौगीसपरगना जिले के हाकियों का अखतियार कलकत्ते शहर पर नहीं है। सन् १८६१ में चौवीसपरगना जिले में ८ सवडिवीजन नियत हुए;--डा- यमंड हारवर, अलीपुर, वरुईपुर, दमदम, वारकपुर, वारासत, वसरहाट और सतखीरा । सन् १८८२ में खुलना जिला बनने पर सतखीरा सबदिवीजन</p>
+<p>उसमें कर दिया गया।</p>
+<p>वैंगाल प्रदेश-इसमें ४ सूबे हैं;-वंगाल, विहार, उड़ीसा और छोटा नागपुर । बंगाल प्रदेश के पूर्व आसाम; दक्षिण बंगाले की खाड़ी; पश्चिम मदरास हाता, मध्यदेश, रीवां का राज और पश्चिमोत्तर देश; और उत्तर नैंपाल, शिकम और भूटान के राज्य हैं। यह लेफ्टिनेंटी सन् १८५९ ई० में नियत हुई; इसके लेफ्टिनेंट गवर्नर कलकत्ते के पास अलीपुर में रहते हैं। सन् १८९१ के अनुसार इस मदेश के अङ्गरेजी राज्य का क्षेत्रफल १५१५४३ बर्ग मील और देशी राज्यों का क्षेत्रफल ३५८३४ तया दोनों का १८७३७७ वर्ग मील है । यह देश भारतवर्ष के संपूर्ण देशों से अधिक आवाद और चपनाऊ हैं, इसमें धान बहुत उत्पन्न होता है।</p>
+<p>वंगाल प्रदेश में ९ भाग और ४७ जिले इस भांति हैं; -( सूबेवंगाल में ) (१) वर्दवान विभाग में हुगली, इवड़ा, वर्दवान, वीरभूमि, वांकुड़ा और मेदनीपुर; (२) मेसीडेंसी विभाग में चौवीसपरगना ( और कलकत्ता ), नदिया, जशर, मुर्शिदाबाद और खुलना; ( ३ ) राजशाही विभाग में पवना, राजशाही, बुगड़ा, रंगपुर, दीनाजपुर, दार्जिलिंग, जल्पाईगोंडी और वाकरगंजः (४) ढाका विभाग में फरीदपुर, ढाका और मैमनसिंह; (५) चटगांव विभाग में नोआखाली, चटगांव, पहाड़ी चटगांव और टिपरा; ( सूचेविधार में ) ( ६ ) भागलपुर विभाग में मालद्ह, पुनिया, भागलपुर, मुंगेर और संथाल परगना; (७) पटना विभाग में गया, पटना, शाहावाद, सारन, चंपारन, मुजफ्फरपुर और दरभंगाः ( सूचे उड़ीसे में ) ( ८ ) उड़ीसा विभाग में वालासोर, कटक, पुरी, वांकी और अंगोल. (सूवे छोटा नागपुर में) (९) छोटा नाग्पुर विभाग में इजारीवाग, लोहारढागा, मानभूमि और सिंहभूमि जिला।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय वंगाल के अङ्गरेजी राज्य में ७१३४६९८७ मनुष्य थे; अर्थात् ३५५६३२९९ पुरुष और ३५७८३६८८ स्नियां। इनमें ४५२२०१२४ हिंदू, २३४३७५९१ मुसलमान, २२९४५०६ जंगछी जातियां इत्यादि, १९०८२९ क्रस्तान, १८११२२ वौद्ध, ७०४२ जैन,</p>
+<p>भारत-भ्रमण, तींसरा खण्ड, तेरहवां अध्याय । રહદ १४४७ पहूदी, ४१२ सिनल, १७९ पारसी, ५७१८ जिनका कोई मजहव नहीं लिला गया और १७ छोटे छोटे मजहचवाले थे। इनमें सैकड़े पीछे ५३ यंगला भाषा वाले, ३६१ हिन्दी भाषा वाले, ६१ उड़िया भाषा वाले, २ संथाली भाषा बाले और २ अन्य भाषा वोलने वाले मनुष्य थे।</p>
+<p>गंगाल प्रदेश में अर्थात् वंगाल के लेफिटनंट गवर्तर के आधीन के शहर और कसने, जिन में सन् १८९१ इं० की मनुष्य-गणना के समय १० हजार मे अधिक मनुष्य थे;---</p>
+<p>जन-संख्या नं० शहर या जिला</p>
+<p>अन-संच्या मं० शहर या जिला</p>
+<p>कलमा</p>
+<p>कसवा १ कलकत्ता २४परगना ६८१५६० १७ दक्षिण-</p>
+<p>२४परगना ३५६४७</p>
+<p>69468</p>
+<p>वारकपुर दो शहर-</p>
+<p>तथा...</p>
+<p>मुर्शिदावाद... ३५५७६</p>
+<p>१८ मुशिदा- तलियां</p>
+<p>169803 २ पटना और पटना</p>
+<p>वाद</p>
+<p>वांकीपुर</p>
+<p>१९, वर्दवान</p>
+<p>वर्दवान ... ३४४७७</p>
+<p>हचड़ा ... ११६६०६ २० वड़ानगर २४परगना ३ हवड़ा</p>
+<p>385AC</p>
+<p>हांका ... ८२३२१ २१ हुगली और हुगली ... ३३०६० ४ ढांका</p>
+<p>चिसुरा</p>
+<p>गया ... ८०३८३ ५ गया</p>
+<p>७३५६१ २२ मेदनीपुर मेदनीपुर ... ३२२६४ ६ दरभंगा दरभंगा…</p>
+<p>६९६४२ २३ संतीपुर</p>
+<p>.नदिया ... ३०४३७ ७ कलकत्ते २४परगना</p>
+<p>की दक्षिणी</p>
+<p>२४ नड्हाटी</p>
+<p>२४परगना २१७२४</p>
+<p>शहर-तली</p>
+<p>२५ पुरी</p>
+<p>पुरी... ... २८७९४ ८ मागलपुर</p>
+<p>भागलपुर...</p>
+<p>६९१०६ २६ इत्लागढ़</p>
+<p>चदिया ··· २५५००</p>
+<p>सोरन ... ५७३५२ २७ चटगांच ९ छपरा</p>
+<p>चटगांव ... २४०६९ १० मंगेर्</p>
+<p>मुशिदावाद २३५१५</p>
+<p>गंगेर्</p>
+<p>... ६७०७७ २८ वरहमपर ११ मूजफ्फरपुर मुजफ्फरपुर ४९१९ः २९ सिराजगंज पवना ... २३२६७</p>
+<p>पटना ... ४७७२३ ३० वेतिया</p>
+<p>चंपारन ... २२७८० १२ विहार</p>
+<p>शाहावाद... २२७१३</p>
+<p>कटक ... ४७१८६ ३१ सहसराम १३ कटक</p>
+<p>भाहाबाद... ४६९०५ ३२ हाजीपुर</p>
+<p>मजफ्फरपुर २१४८७ १४ आरा १५ दानापुर पटना .... ४४४१९ ३३ रामपुर वी- राजशाही... २१४०७ १६ श्रीरामपुर हुगली ... ३५९५२ लीया नंध शहर या</p>
+<p>र्जिला</p>
+<p>जन-संरंधा ने० शहर यां</p>
+<p>जिंतां</p>
+<p>जन-संख्या</p>
+<p>कंसवा</p>
+<p>कसवा</p>
+<p>२४ परगना २०९८० ६३ मदारीपुर</p>
+<p>फरीदपरंग १३७७२ ३४ उत्तरीय</p>
+<p>६४ रिविलगंज</p>
+<p>सारन ... १३४७३</p>
+<p>वारकपरं</p>
+<p>वालांसोर... २०७७५ ६५ सोनामुली</p>
+<p>वर्षिड्रां ··· १३४६२ ३५ वालासोर</p>
+<p>२०३०६ ६६ नवद्वीप ३६ रांची</p>
+<p>लोहारडागां</p>
+<p>नदिया ··· १३३३४</p>
+<p>... १८७४३ ६७ मोतीहारी</p>
+<p>षस्तिंङ्ग ২৩ বার্ম্রা</p>
+<p>चंपारन ··· १३१०८</p>
+<p>शांहावाद ... १८३८४ ६८ वदुंरिया ३८ डुमरात्र</p>
+<p>र्थ परगना १२७४४</p>
+<p>••• १८३८० ६९ ठालगंज</p>
+<p>पुंजपंफरपुर १२४९३ ३९ वैद्यवटी</p>
+<p>हुगली</p>
+<p>... १८१९० ७० जगदीवापुर</p>
+<p>शाहाबाद १२४७५ ४० विष्णुपुर</p>
+<p>वांकुड़ा</p>
+<p>१८०८९ं ७१ वाढ़</p>
+<p>पेटना ··· १२३६३</p>
+<p>मंगर ४१ जमालंपरं</p>
+<p>१८००६ ७२ फीरोजपुर</p>
+<p>वाकरगंज १२२४६</p>
+<p>टिपरा ४२ झाह्मण वै-</p>
+<p>७३ दीनाजपुर</p>
+<p>दीनाज्पूर १२२०४</p>
+<p>रिया</p>
+<p>१७९७६ ७४ पुरुलिंगा</p>
+<p>मानभूमि</p>
+<p>122826 ४३ टंगैल</p>
+<p>मैमनसिंह</p>
+<p>... १७७१५ ७५ जाजपुर</p>
+<p>कटक ··· ११९९२ ४४ नांरायणगंज</p>
+<p>दार्ता</p>
+<p>सारन ... १७७०९ ७६ मैमनसिंह</p>
+<p>मैमनर्सिंह हु१५५५ ४५ सिर्चान</p>
+<p>कंटक ... १७६४७ ७७ टेकारीं ४६ केंद्रपाड़ा</p>
+<p>गयां ··· ११५३२</p>
+<p>१७६४४ ७८ चंद्रकोनां</p>
+<p>मेदनीपुर ११.३०९.</p>
+<p>दरभंगा ४७ मधुवनी</p>
+<p>हंवड़ा ... १६७०० ७९ साहवंगंज</p>
+<p>संयाल- ४८ वाली</p>
+<p>परगंनां गर ११२९७ ४९ हजारीवाग</p>
+<p>हजारीवाग १६६७२</p>
+<p>पर्वना ··· १६४८६ ८० कुष्टिया</p>
+<p>नंदिया ··· १११९९ ५० पचना</p>
+<p>१५५०६ ८१ कांडी</p>
+<p>मुर्शिदावाद १११३१ ५१ वक्सर</p>
+<p>शाहाबाद</p>
+<p>वाकरगंज १५४८२ ५२ वरिशालं</p>
+<p>८२ दक्षिणं-</p>
+<p>रं४परगंना ११०३७</p>
+<p>मैमनसिंह १५३८८ ५३ जंमालपुर</p>
+<p>दंमदम</p>
+<p>२४ परगनां १५१०९ ५४ वंसरहार</p>
+<p>रेंध परगंनी १०९४०</p>
+<p>८३ं राजपूर ५५ कुमिला</p>
+<p>टिपरा … १४६८०</p>
+<p>८४ रोसरा</p>
+<p>दंरभंगा… १००टि७ ५६ पुनियां</p>
+<p>पुनिया ... १४५५५</p>
+<p>हजारीवांगे १०७८३</p>
+<p>८ं५ चत्तरां</p>
+<p>रंगपुर … १४२१६ ८६ फ्रीदपुर ५७ रंगपर</p>
+<p>फरींदर्पुरं १०७७४</p>
+<p>मैम्नसिंहं १०७४४ ५८ दाजिलिंग</p>
+<p>दार्जिलिंग १४१४५ ८७ वोरपुर</p>
+<p>१३९८४ ८८ उत्तरीय</p>
+<p>२४ पर्गना १०३९६</p>
+<p>मैमनसिंह ५९ किशोरगंज</p>
+<p>मेदनीपुर... १३९७२</p>
+<p>दंमदमं ६० घटाल ६१ इंगलिसवाजार मालदह... १३८१८ ८९ भनुआं</p>
+<p>शाहीवादं १०२१६</p>
+<p>मेदनीपुर</p>
+<p>20603</p>
+<p>'वर्वचानं... १३७७२ ९० खरवार ६२ रानीगंज</p>
+<p>सन् १८९१ की मनुष्य गणना के समय बंगाल के डेशी राज्यों के ३५८३४ वर्ग मील क्षेत्रफल में ३२९६३७९ मनुष्य थे; अर्थात् १६७३१८६ पुरुष और १६२३१९३ स्तियां। इसमें २६०३८९० हिन्दू. ४५८५५५ जंगली जातियां, २२०७५६ मुसलमान, ५६७९ जिनका कोई मजहव नहीं लिखा गया, ५५९५ वोद्ध, १६५५ क्रस्तान, २२८ जैन, १६ अन्य, और ५ सिनलं ये। इनमं सैकड़े पीछे ४५% उड़िया भाषा वाळे १९% वंगला वोळने वाले, १५% हिन्दी वाले, ८१ संथाली भाषावाले,३१ टिपरा भाषा के, ३१ मुण्डा आदि और ५ अन्य भाषा वाळे मतुष्य थे। वंगाल के देशी राज्यों के केवल २ कसवे में ५ हजार मे अधिक मनुष्य थे;-कूचविहार राज्य के कूचविहार में ११४९१ और उड़ीसा महाल के खांडपाड़ा में ५०५१।</p>
+<p>सन् १८९१ की मतुष्य-गणना के समय वंगाल प्रवेश की जातियों में से नीचे लिखी हुई जातियों के लोग इस भांति पढ़े हुए थे।</p>
+<p>मति १००० में</p>
+<p>जाति</p>
+<p>स्ती</p>
+<p>पुरुष</p>
+<p>बैद्य</p>
+<p>959</p>
+<p>626</p>
+<p>803</p>
+<p>करन</p>
+<p>444</p>
+<p>कायस्थ eieig</p>
+<p>वनियां</p>
+<p>260</p>
+<p>सूबे वंगाल-मूबे वंगाल अर्थात् खास वंगाल के, जिसके निवासी गंगाली कहे जाते हैं, पूर्व आसाम, द्क्षिण वंगाले की खाड़ी; द्क्षिण-पश्चिम</p>
+<p>1=19 n h v h</p>
+<p>FF pr Wind D re 12 日本西日 The report of mo TR O MAD IE IE ~ ~<sup id="fnref:p273-1"><a class="footnote-ref" href="#fn:p273-1">8</a></sup> धंगाल प्रदेश में उड़ीसा, पश्चिम बंगाल प्रदेश में सूबे विहार और छोटा नागपुर; और उत्तर स्वतंत राज्य भूटान है। खास वंगाल में वर्दवान, प्रे सीडेंसी, राजशाही, ढाका और चटगांव इन ५ किस्मतों में २६ जिछे हैं। सूवे वंगाल में गंगा, व्रह्मपुल, तिष्टा, दामोदर, रूपनारायण इत्यादि नदियां वहती है; वर्टवान जिले में कोयले की प्रसिद्ध खानें हैं; कइ एक जिलों में कपड़े और रेशम की दस्तकारी होती है और खजूर की चीनी वनती है।</p>
+<p>महाभारत और पुराणों में बंगाल का नाम बंग लिखा है; किन्तु ठीक नहीं जान पड़ता है कि वंगदेश की सीमा किस स्थान से किस स्थान तक थी। महाभारत-आदिपर्व के १०४ वें अध्याय में लिखा है कि वली नामक एक राजा की सुदेध्णा स्ती थी। उसने एक अन्धे ऋषि से संभोग किया, जिससे अंग, वंग, कलिंग, पुंडू और सुध ५ पुत उत्पन्न हुए। उनके नाम से एक एक देश प्रख्यात हुआ; अयीत् अंग के नाम से अंग देश, बंग के के नाम से बंगदेश, कलिंग के नाम से कलिंगदेश, पुंडू के नाम से पुंडुदेश और मुहा के नाम से सुहावेश।</p>
+<p>मूवे बंगाल के दिहाती मकानों की दीवारें टटियों को और छपर फूस के होते हैं। वस्तियों के मकानों के झूँड अलग अलग रहते हैं'। वंहुतेरे मकानों के आस पास केले, खजूर, नारियल इत्यादि के वृक्ष लगाये जाते हैं। बहुतेरे हिंदू अपने अपने गृह के पास देवता के अर्थ एक कोठरी रखते हैं।</p>
+<p>खास चंगाळे में अधिक धान उत्पन्न होता है और लाखों आदमी दूंसरे देशों से आकर इस सूवे में व्यापार या नौकरी कंरते हैं। इस देश के बहुतेरे लोग रेशम के किड़ो को पालते हैं और रेशम मंबंधी काम करते हैं। वंगालियों की भाषा बंगला है, जिसमें संस्कृत शब्द बहुत मिटे हुए हैं। इनके शरीर निर्वल हैं; किन्तु इनकी वुद्धि पवल होती हैं; वे इस समय अंगरेजी शिंशा में निपुण हो कर बड़े बड़े ओहदे पाते हैं। बंगाले की अनेक स्तियां भी प्रतिवर्ष वीं ए. एम. ए. पास करती हैं।</p>
+<p>सर्वसाधारण बंगाली धोती के ऊपर कुर्ता या कोट पहन कर कंधे पर वादर रखंते हैं। इनका सिर प्रायः संवदा उँघार रहता है। भारंतवर्ष के</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय । २ह० अन्य हिंदूओं के समान इनमें शिखा रखने की रीति नहीं है। इनमें स्नान करने की चाल बहुत है। वे हिंदू-धर्म में बड़े दृढ़ होते हैं और अपने धर्म क्रे लिये बड़ा आन्दोलन करते हैं। वंगाल की स्तियों में पदे में रहने की वाल वहुत कम है; वे माय: झीने कपड़े पहनती हैं; कुर्ते या चोली पहनने की रोति इनमें नहीं है।</p>
+<p>वंगालियों का साधारण भोजन साक, भात और मछली है। वहुतेरे धनी लोग मछली के वास्ते अपने मुकान के पास दीगगी वना रखते हैं।</p>
+<p>आझ्विन के नवराल में बंगाळे के स्थान स्थान पर कालीजी की पूजा का छत्सव बड़े घूम धाम से होता है। कालीजी और जिन आदि देवताओं को मुणमय विचित्त मतिमा वनाई जाती हैं। वंगाली छोग वड़े उत्साह से कालीनी की पूजा करते हैं और अंत में दशहरे के दिन प्रतिमाओं को नदी के जल में विसर्जन कर देते हैं।</p>
+<p>वंगुछि में ब्राह्म समाज नाम की एक नई गंप्रदाय नियत हुई है। सन् १८९१ को मनुष्य-गणना के समय भारतवर्ष में इस संमदाय के ३४०० मनुष्य थे, जिनमें ७०८ कलकत्ते शहर में थे। राजा राममोहन राय नैं इंस समाज के मत की नेव दी; जिनके ज खोग से भारत-गवर्नमंट ने सन् १८२९ ई, में आइन द्वारा सती होने की रीति वंद करदी । सन् १८३० में कलकत्ते में इस मत की नेव पड़ी। उसी सन् से ब्राह्म सम्वत् आरंभ हुआ। राजा राममोइन राय के १० वर्ष हिंदूस्तान छोड़ देते से झाझ समाज निर्वल होगया था । सन् १८४२ में देवेंद्रनाथ देगोर इस समाज में मिल कर लोगों को धीरे धीरे एक ईश्वरकी पूजा में चिश्वास दिछाने लगे। “ एकपेवाझितीयंब्रह्म- नेइनानास्तिकिंचन” इत्यादि अति उन छोगों का मूछ है। ब्रह्मैवएकमिदमग्र- आसीत्नान्यत्किश्चनासीत्तदिवंसर्वमस्टनत् ) तदेवनित्यंज्ञातमनन्तंश्चिवं स्व तंत्रंनिरवथवंएकमेवाद्वितीयम्सर्वव्यापिसर्वनियन्त्रृसर्वाअयंसर्ववित् सर्वशक्तिम- द्धुवंपूर्णमगतिममिति । एकस्यतस्यैचोपासनयापारतिक्मौहिकंचशुभम्भवति । तस्मिन्भीतिस्तस्यपियकार्यसाधनञ्चतदुपासन्मैव ॥ अर्थात्-पूर्व में एक झस्रही था और कुछ न था। उसने संपूर्ण पदार्ध उत्पन्न किये। वही. झहा नित्य, ज्ञानस्वरूप, अनन्त, कच्याणकारी, स्वतन्त्र. निरवयंव, एकंही, अद्वितीय, सर्वव्यापी,सर्वनियन्ता,सर्वीधार, सर्वंड, सर्वशक्तिमान्, अचल, पूर्ण और अनूपम है। एकही उसकी उपासना से परलोक और इसलोक में शुभ होता हैं। ब्रह्म में मीति करना और उसके प्रिय काम करना उसकी उपासना ही है। यही व्राह्म समाजियों का मत है। वे छोग जाति विभाग की रीति को नहो मानते हैं। सन् १८४५ में चारों वेदों से वातें निकाल कर एक ग्रन्थ वनाया गया और इस मत के लोग उसको शिक्षा के कामों में लाने लगे। सन् १८४७ तक इस समाज के मत में ७६७ मनुष्य शामिल हुएं। सन् १८५८ में २० वर्ष की अवस्था के वाबू केवावचन्द्रमेन इस समाज में आमिले; उस समय १० वर्ष के वीच समाज वहुत उन्नति कर चुका था; वंगाल के भिन्न भिन्न देशों में उसकी शाखा नियत हो चुकी थी। देवेंन्द्रनाथ टेंगोर और केशवचंद्रसेन के मिला हुआ असर से चन्द इस्तमाली सुधार हो गये। केशवचन्द्रसेन की वक्तूता वड़ी हृदय ग्राहक थी। वह वास समाज में वड़े प्रसिद्ध हुए। उनकी पुली का व्याह कूचविहार के वर्चमान महाराज मे हुआ। वह सन् १८८४ ई० में मर गए। कलकत्ते से बाह्य समाज वालों की ‘‘तत्वचोधिनी प्रतिका” नामक एक अखवार निकलता है।</p>
+<p>सन् १८८१ की मनुष्य-गणना के समय सुन्दरवन छोड़ करके मूवे बंगाल का क्षेत्रफल ७०४३० वर्ग मील था । जातियों के खाने में २००६३४० कैवरत, १५६४००० चंडाल, १०७६८५४ ज्ञासण, १०५६०९३ कायस्य, ७२०३०२ वा- गड़ी, ६१३१३२ ग्वाला, ५४७७३२ सदगोप, ५१५०४२ तेली और कालू, ४३८५४५ वैष्णव, ४०९६६२ चमार और मोची, ३८२५०६ सूण्डी,३७४६५५ जाल्लिया, ३२४५६८ पोड़, ३१७७८९ वनिया, २८५६२० लोहार, २५२४१८ वाजरी, २५२२९६ कुम्हार, २२८६७५ तियर, ११०५३९ राजपूत, ८७५३६ वैदिया और वाकी में दूसरी जातियों के छोग थे।</p>
+<p>इतिहास-सन् ईस्वी की वारहवीं शदी के अन्त तक वंगाल में गंगा के नीचे की घाटी में वहुतेरे छोटे छोटे राजा राज्य करते थे। सन् १२०० से वंगाल में मुसलमानों का विजय आरंभ हुआ। लगभग सन् १२१० से</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय। २६२ १३३६ तक बंगाल की हुकूमत करने वाले गवर्नरों को मुसलमान बादशाह लोग कायम करते थे। सन् १३३६ से १५३९ तक मुसलमान गवर्नर स्वाधीन रहे। सन् १५३९ में पठानों ने वंगाल को अपने अधिकार में कर लिया। सन् १५७६ में दिल्ली के वादशाह अकवर नें पठानों का विनाश करके बंगाल को मुगलों के राज्य में मिला लिया। सन् १७६५ में इष्ट्रंडिया कंपनी ने विहार और डड़ीसे के साथ वंगाल को लेलिया । प्रथम मुसलमानों ने समय समय पर हिंदुओं के तीर्थों को नष्ट भूष्ट करते थे, मन्दिरों को तोड़ते थे, इनकी धर्म पुस्तकों को जलाते थे और इनके धर्म कर्म में अनेक भांति की नाधा डालते थे; अंग- रेजों के राज्य होने से यह सब विपत्ति जाती रही; हिंदू इत्यादि सब मत के लोग स्वतंत्र भाव सें अपने अपने मत का पालन करने लगे ।</p>
+<p>हवड़ा ।</p>
+<p>कलकत्ते के सामने पश्चिम भागीरथी गंगा के दूसरे पार अर्थात् दहिने किनारे पर सूबे बंगाळ के बर्दवान विभाग में जिले का सदर स्थान हवड़ा एक शहर है, जिसको कलकत्ते की शहरतली कहना चाहिएं। जो लोग पश्चिंम से कलकत्ता जाते हैं, वे इवड़े में रेलंगाड़ी से उत्तर भांगीरयी को पुल द्वारा पार होकर कलकत्ते में पहुँचते हैं । वहां भागीरथी पर नावों का पुल वना है। मंगल और भुक्रवार को पुल का एक भाग २ घंटें तक खोल दिया जाता है; उस मार्ग से संपूर्ण नाव और जहाज पुछ से निकल जाते हैं। पुछ पर विजुली की रोशनी होती है। पुल से दक्षिण वहुतेरी नाव तैयार रहती हैं, जो एक पैसे छेकर आदमी को पार उतार देती हैं।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय हवड़ा में ११६६०६ मनुष्य ये; अ- र्थात् ७०४७७ पुरुष और ४६१२९ स्तियां । इनमें ८६२४७ हिंदू, २८३६६ मुसलमान, १८६७ क्रस्तान. ५६ एनिमिष्टिक, २९ वौद्ध, १० यहूदी, ७ जैन और २४ दूसरे थे। मनुष्य-गणना के अनुसार यह भारत वर्ष में २४ नां और मूबे बंगाल में दूसरा शहर है।</p>
+<p>रेळवे स्टेशन से लगभग र् मील उत्तर चुक वाळे राजा शिववक्स बागवा घहारुर की दुमंजिली धर्मशाला बनी हुई है, जिसमें मुसाफिर लोग ३ दिन तक टिक सकते हैं । स्टेशन से. दक्षिण गंगा के किनारे पर वर्नकम्पनी का बड़ा कल कारखाना है, जिसमें रेल, पुल,मकान इत्यादि के काम के लिये लोहे और पीतल के सरंजाम तैयार होते हैं । इनके अतिरिक्त हवड़े में इए इण्डिया रेलवे का वड़ा स्टेशन, अनेक प्रकार के मिळ अर्थात् कल कारखाने, बहुतेरे स्कूल और कलकत्ते के सीदागरों के दिहाती मकान वने हुए हैं और एक मजिष्टर रहता है । शिवपुर के दक्षिण मसिद्ध कंपनीवाग और इंजिनियरिंग कालिज है।</p>
+<p>हवड़ा जिला---यह जिला वर्धवान विभाग में हुगली जिले के दक्षिण ४७३ वर्ग मील में त्रिभुजाकार फैला हुआ है। इसके उत्तर वालीखाल और हुगली जिळे की दक्षिणी सीमा; पूर्व भागीरथी नदी; दक्षिण भागीरथी और रूपनारायण नदी और पश्चिम रुपनारायणनदी है । जिले में वहुतेरी छोटी नदियां, उलवड़िया और मिदनीपुर नहर और अनेक झील हैं । इस जिले में हवड़ा और उल्लबडिया २ सवडिवीजन हैं।</p>
+<p>सन् १८८१ की मतुष्य-गणना के समय हवड़ा जिले में ६३५३८१ मनुष्य घे; अर्थात् ५००८७० हिंदू, १३२११८ मुसलमोन, २०९१ झुस्तान, २४२ एनि- मिष्टिक, ३७ यौद्ध, १३ यहूदी, ६ ब्राह्म, ३ जैन और १ पारसी । जातियों के खाने में १५५६५३ कैंवरत, ५४९४३ वागड़ी,३९१४१ ब्राह्मण,१७३७० ग्वाला, १५८४९ कायस्य, १५६२३ तियर, १४२५० तांती, १४१३८ पोड़, १२६९२ सद्गोंप और शेष में दूंसरी जातियों के लोग थे। राजपूत केवल १०३९ थे। सन् १८९१ की मनुष्य-गणना के समय इस जिले के हवड़ा कसवे. में ११६६०६ और वाली में १६७०० मनुष्य थे। जिले में शामपुर भी एक छोटा कसवा है।</p>
+<p>61000</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0272.jpg" alt="Page 272 of the scan: a picture, a plate or a page with little text." loading="lazy" width="594" height="1015">
+<figcaption><strong>Scan page 272.</strong> Page 272 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0273.jpg" alt="Page 273 of the scan: a picture, a plate or a page with little text." loading="lazy" width="594" height="1015">
+<figcaption><strong>Scan page 273.</strong> Page 273 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 225–278 of the <a href="https://archive.org/details/wg180">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p227-1">
+<p>मील मैमनसिंह।</p>
+<p>दमदम जंक्शन से पूर्वोत्तर</p>
+<p>चान्दपुर से'आसाम बंगाल&#160;<a class="footnote-backref" href="#fnref:p227-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-2">
+<p>मील दमदम छावनी, १०</p>
+<p>मील वारासत, और इद् मील</p>
+<p>रेखवे' द्वारा ं ३१ मील पूर्व ल-</p>
+<p>क्सम जंक्शन ।</p>
+<p>वनगांव जंक्शन ।&#160;<a class="footnote-backref" href="#fnref:p227-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-1">
+<p>श्रीरामपुर ।&#160;<a class="footnote-backref" href="#fnref:p228-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-2">
+<p>सेंबड़ाफुली जंक्शन।</p>
+<p>सराय जंक्शन।</p>
+<p>खास करके कूड़ा फैंकने और घाटों से माल छेजाने के लिये कलकत्ते न्द्र के वगलों पर, नदी के किनारे और सर्कुलररोड़ पर रेलवे वनी हैं।</p>
+<p>रेलवे सबसे पहले सन् १८१८ ई० में विलायत में जारी हुई और सन्&#160;<a class="footnote-backref" href="#fnref:p228-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>चतुर्थो .. पंचमी .... षष्टी</p>
+<p>2. 48 सप्तमी अष्टमी</p>
+<p>219 नवमो ...&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-2">
+<p>Ro</p>
+<p>રલ્</p>
+<p>मति दिन ज्वार के समय पानी की छंचाई एकही समान अधिक होती है । समुद्र अपने हद्द मे अधिक (विना भारी तूफान के ) नहीं बढ़ता;&#160;<a class="footnote-backref" href="#fnref:p231-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-1">
+<p>होता है। वरामदे के सामने ब्राह्मण सम्बन्धी संगतराशी है, जिनमें से बहुतेरे कालिंजर, विहार, गौड़, कटक, इत्यादि मे और चन्द जावा टापू से आये हैं।&#160;<a class="footnote-backref" href="#fnref:p243-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-1">
+<p>· 何 15 号 10 年 10 名</p>
+<p>লে, হা</p>
+<p>छ के राम खेल इ</p>
+<p>王之王又王王王</p>
+<p>的的医肠肠的</p>
+<p>m 19</p>
+<p>के लो रो म स स म</p>
+<p>m Ar</p>
+<p>45010</p>
+<p>下下日を</p>
+<p>些些」之 全生 近 生&#160;<a class="footnote-backref" href="#fnref:p273-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-14.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. भारत-भ्रमण, तीसरा खण्ड, बारहवां अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. भारत-भ्रमण, तीसरा खण्ड, बारहवां अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-16.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. भारत-भ्रमण, तीसरा खण्ड, चौदहवां अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. भारत-भ्रमण, तीसरा खण्ड, चौदहवां अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

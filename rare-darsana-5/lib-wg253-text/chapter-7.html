@@ -1,0 +1,608 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg253-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>मङ्गळाचरण - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+मङ्गळाचरण
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1921 -Vedant Pushpanjali (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वेदान्तपुष्पांजलि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्रन्थकर्त्तुंवरिचय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+ओम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+संज्ञाप्र०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अविद्यापर्व
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+मङ्गळाचरण
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+मङ्गळाचरण
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+मङ्गळाचरण
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुबन्धचतुष्टय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. तृतीयप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. आत्मविवेक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. जीवेश्वरविवेक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. प्रतिविम्बवाद खण्डन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भास्तिवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अंशांशिवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आभासवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. प्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. विक्रक्षणत्वाधिकरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. स्वप्नविवेक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. जगद्वैलक्षण्य
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. प्राप्यविवेक
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+मङ्गळाचरण
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">मङ्गळाचरण<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">मङ्गळाचरण<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>और सर्वादस्था में सत्यप्रहणी सत्यवृतिनी, सत्यदेवा, सत्यवरायण और सत्यनिमग्नाहों । ,उस वत के पाठन के लिये शक्ति दे। महंश में कदापि तुमान छोडू तु मुमा न छोड़। मुमा में वन, अध्ययन, श्रद्धा, विष्डास, अक्ति प्रेम और अनुराग स्थापित कर । महादेव ! यद्यपि ठू में ही और मैं तू हूं । तथापि तेरा में हूं तू मेरा नहीं । समुद्र का तरंग है तरङ्ग का समुद्र नहीं । तुभे भूरि २ नम- स्कार हो। तूधन्य २ है। तेरी आज्ञाप प्रचलित हों। तेरी ही फीर्ति तेरे सब सन्तान गावें। तेरे मार्ग पर चलें। तुभ से झण मात्र सी पृथक् न होवें ।</p>
+<p>तदनन्तरं बेद प्रवर्तकं ब्रह्मचादी ब्रह्मपरायणं महर्षि अंगरूख गृत्समद, विश्वामिन, वास्देव, अत्रि, भरहाज, चसिष्ठ, करव, दीधे- तमा कक्षीचान् अर्थात् ऋग्वेदके प्रथम नधुछन्दा ऋषिसे लेकर वनन झुपि तक, यजुर्वेद के परमेग्रीप्रजापति ले लेकर दीर्घतमा अरुपि तफ । लामचेद के भरहाज झापि से लेकर अप्रतिरथ झापि तक पर्व वंग्वचंद्र के जितने जधवां और अङ्गिरा आदि ऋषि हुए उन सवके। नमस्कार करती हूं । तथा बहावादिनी, छोपामुद्रा, घोपा, अपाला, रें।मशा, राची, इन्द्रामी प्रमृति ऋषिकाओं की वन्दना हो ।</p>
+<p>तत्पश्चान् अद्वैतवादी प्रहास्वदा निदर्शनभूत महपि (२)</p>
+<p>(२,-टि॰-वेदों उपनिपदी और सल्कृत शास्त्री में महर्षि और ब्रह्मवादी याम रेव की चर्चा और आख्यायिका अद्भुत रूपसे वर्णित है। उन के सम्बन्ध में दो चार वातें इस. प्रकार हैं। ये ऋग्वेद के सम्पूर्ण चतुर्य मग्डल के द्या ऋषि हैं। २-इसी मर्डल के सक्त २६: के तीन मन्दों में ऋषि खयम् कहते हैं कि--</p>
+<p>आहं मनुरमवं सूर्यप्रचाहं कक्षीवां ऋषि- रस्मि विमः । इत्यादि । १।</p>
+<p>अहं भूमिमद्दामार्याय । ...२। सन्दसानः । ३।</p>
+<p>(देखें। पेज नंस्बर ३) घामरेव (३) कठ । पुरडक, मारेड्वन, महीवांस, ऐतरेव, तित्तिरि, ताएडर, और पाज्ञचरुक्य एवं अदाहरणीय।</p>
+<p>अर्थ-में मनु हूँ में सूर्य्य हूँ मैं मेघावी आदि कक्षीवाद हूँ। मैं भर्जुनी के पुत्र फुत्स को अहवि बनाता हूँ। मैं उशना कवि हूं। हैं मंतुब्यो ! मुझकों सर्वाटमक देव समफी । १ । में आर्थ्य को सूमि देता हूं। में दानी मर्त्य को वृष्टि देता हूँ। मैं जब चाहता तब जल छाता हूं। मेरी आजा को सब देव मानतेहैं। २ । अतिथि सत्काररत ऋषि दिचोदास को जय बचाता हूं तब उनके लिये-प्रथम शम्बर के ६६ नगरां की विध्वस्त करता हूं और शततम नगर उन के रहने के लिये छोड़ता हूं 1 ३ । इत्यादि पुनः-गर्भनसंज्ञन्वेषाम् ।इत्यादि । ४ । २७ । १ में वर्णन आता है कि ऋषि वामदेव मातृगर्भ हों में बोल ने लगे। बोर पद्धात योग हारा श्येनरूपमें गर्मले निकलं पंडें। इंस्पादि । पुनः 8 इनकी विपत्ति की । कथा भी ऋग्वेद में करी गईहे देक आपत्तिनमें वित्र ामके तक्षासे बहुतसी गीवाँका छेकरनिर्वाह कियां। द्वितीयं आपसिमें स्त्रों संहित कुक्रूंरके मांस खानेके लिये मी मस्तुत हुए । ४। १८ । १३ या चर्चा मंजुल्झति में भी आई है-शाल्व ह्रण्टयात् ग्देशोवामदेववंत् । वेदान्त स्० ३० । इसं 'स्त्रं में पूर्वोक्त' विषयं की ं चर्ची है पुनः वृह् ०१। छ। १० । मैं भी ।देखिये । ५-यज्ञों में वामदेव्यगान अति प्रसिद्ध है यह परम सिद्ध ब्रह्णहप ऋषि हुए हैं। प्रतीत होता है इन से ही अद्वत सिद्धान्त का आरम्भ हुआ है। वामदेव के चरित्र का अनुकरण वहुंधा खुद्रमहाराज के जीवन में दिखलाया गया है।</p>
+<p>(३) टिं०-कठोपगिषद, मुरडकीपनिषद, मारडूक्योपतिषद, चेत- रेयोपनिवद, ते तिरी यापनिवद् इत्यादि कठ आदिकों के नामपर एक एक उपनिपद प्रसिद्ध है। छान्द्रोग्योपनि० कर्ता ताएड्य और बृहदारएय केापनिशद कर्ता याइवल्क्स कहे जाते हैं। ये ही उपनिषदे वेदान्त है इन ही उगनिपदों का छेकर बादरायण व्यास ते वेदान्त संव रचा है। इनकी हो छाया पर वेदान्त के शतशः प्रन्थ रचे गये हैं।</p>
+<p>महाराज (४) जनक, अजातरात्रु, कौपीतकि। शालायत्य, शिलक, दाल्न्यचकितान, प्रवाहण, जैवळि,उपस्ति, चाकायण, ग्ळाव,मैत्रेय । शाखिडल्य, (५) घोराङ्गिरस (६) पौत्रायण जान श्रुति, ( ७) सयुग्वारेक (८) सत्य काम जावाल (१) कामलायन उपकोशल (१०) आरुणेय श्वेतकेतु (११) कैंकेय अर्छपति (१२) भगवान् सनत्कुमार और नारद इत्यादिकों के। बहुशः प्रणतितति त्रिल्सित होने जो प्रातः स्प्ररणीय हैं और जिनके आत्मचरित्र पढ़ कर, अंधतन पुरुष ब्रह्ममाघ का प्राप्त होते हैं।</p>
+<p>(४.) टि॰ जनक और अजातशूत्र आदिकों का पक्ष उपनिषदों में चर्णित हैं।</p>
+<p>( ५ ) टि०-छान्द्रो० ३ । १० में ब्रह्मोपदेशक घोर ने देवकी पुत्र णूण्ण को ऐसी शिक्षा दी है जिससे वे अपिपास हो ब्रह्मरूप छुए ।</p>
+<p>(६) टि०-छान्देा ४। १ ये बहुदायी और अद्रापूर्वक दाता. राजा थे जिन्हों ने कन्या देकर अरूपि रेक से व्रक्षविद्या का अभ्यास- फर " सब से ज्ञान ही श्रेष्ठ हे " यह जाना ।</p>
+<p>(.9) दि० छान्द्रा. ४। १। ये जान थुति के ब्रह्मोपदेशक थे।</p>
+<p>(८) टि॰ छा॰ ४। ४। ये जावाला के पुत्र अज्ञात कुलगोत्र के थे पञ्चात ब्रह्मवादी हुए। ( १ ) दि० जा० ४। १० ये सत्य काम जावाल के शिष्य और महावित् हुए हैं। (१०) दि० छान्द्रा० के सम्पूर्ण पष्ठ प्रपाठक में श्वेतकेतु और उनके पिता का संवाद है जो समस्त वेदान्त शास्त्र का बीज है।</p>
+<p>(११) दि० ये महाराज और ब्रह्मवेत्ता थे। छान्दो० के पञ्चम प्रराठक में इन का रोचक संवाद है।</p>
+<p>(१२) दि॰ छान्दी। के सम्पूर्ण खतम प्रपाठक में इन दोनों का परंमपवित्र संवाद है।</p>
+<p>मङ्गळाखरण</p>
+<p>पुनः वेदान्तसूत्ररचयितां वादरायणं (१३) व्यासं तदुपरि शारीरक भाष्यकर्ता शङ्कराचार्य । भाष्य के ऊपर टिप्पणी कारक और भाष्यविस्तारक भामतीकार वाचस्पतिमिश्र, भाष्यरत्न प्रभाकृत गोविन्द्स्वामी और न्यायनिणयव्याख्याकर्ता आनन्द्गिरि, तथा रामानुज, बल्लभ, मध्व. इत्यादि २ महापुरुष मेरे प्रणम्य और सम्माननीयहैं। इस पृथिवी पर पक्षपात रहित छलं कपट हीन स्त्या- न्वेपो ज्ञान विज्ञानानुरागी मनुष्य हितचिन्तक जितने महापुरुष हुए हैं। वे सवही सवके आदरणीय होने चाहिये। जातिभेद शौर देशमेद को दरकर समस्त पृथिवी पर के विद्वान आचार्य्य धर्म के नाना शाखाओं के प्रवर्तक और शुभपथ प्रदर्शक महोदय वर्ग मेरे अर्चनीय और इन्हें निज उपदेण्टा मानती हूं। पट् शास्त्र के प्रणेता कपिल पतञ्चलि, कणाद, गौतम, जैमिनि और वादरायण व्यास की, भारत के गुरु, आचार्य्य और तकों के प्रतिष्ठापक अधिष्यत् सन्तानों का मार्गविधायक जान इनके पवित्र नामों का प्रांतः स्मरणीय समफती हूँ।</p>
+<p>इसी प्रकार जो जो महात्मा किसी कारण वंश धर्म की किसी एक शाखा के भो स्थापक अथवा प्रचारक हुए हैं। वे भी अन्तः करण में वन्दनीय हैं।</p>
+<p>जैसे युद्ध,जिन, शङ्कर,रामानुज,रामानन्द, कवीर,गौराङ्ग, नानक, दादू, सममोहन, दयानन्द और केशव आदि । मैं जिस आदर दृष्टि से भारतीय आचार्यों का देखती मानती और उनके यशोगान करती</p>
+<p>(१३) टि॰ वादरायण, जैमिनि, बादरि, औडुलोभ आत्रेय, कार्ष्णाजिनि, आश्मरथ्य, काशकृत्त्न इत्यादि वेदान्ताचार्य्यों के नाम वेदा० सूत्र में पाप जाते हैं। इन में घादरायण यह नाम व्यास का ही है यह बहुतों की सम्मति हे । पूर्वमीमांसाकर्ता जैमिनि है यह प्रसिद्ध ही है अन्यान्य आचार्यों के प्रन्ध प्रायः सस्प्रति नहीं पापजाते हैं।</p>
+<p>•सङ्गळाचरण डसी द्रुष्टिसे विदेशीय महापुरुपों के। भी अपना पृज्य समझती हूं। मूसा, दाऊर, ईसा, मैथ्यू, जुरदस्त, साकटोज, गेलेलिये।, स्प्टन, डाविन, स्वेन्सर, मुहम्मद, अदूवकर प्रमृति भी सेरे श्लावनीय और हृद्य के श्रद्वास्पद हैं। घन्य वे हैं जिन के प्रवित्र सरित्र से और अमृत उगदेशों से परभव सन्तान सुबी होते हैं और इस भूमि को .शोभा बढती है।</p>
+<p>में पृथिवीपर के अखिल मनुष्यों की स्वकीय साता समफतीहूं। समुद्रकृत अथवा पर्वतादिकृत देश मेद मेरे निकट घृणित है। का भारतीय आर्य्य क्या चीन जापानीय वीद्य क्या मुसलमान क्या किस्तान और क्या पारसी आदि मेरे समीप समान हैं उसी प्रोति और अदा से भूमि पर की समस्त भाषाएँ पहलवी, हिन्, ग्रीक, लाटित, अरविक, इङ्गलिश आदिकोंका देखती हू जैसे संस्कृत भाषा की। विष्णु आदिनों के मन्दिर हों या कित्तानों के गिरिजाघर हों अथवा मुहम्मदीय मसजित हो अथवा बीदादिकों के विहार हो सब</p>
+<p>ही मेरे खदास्पर हैं। भेद से अमेद की और आओ। यही चेदान्त</p>
+<p>की शिक्षा है। तब ही सुख है। मेरे हृद्यमें यह सदा नियास करता</p>
+<p>है कि समस्त मनुष्य नाम मेद की ल्यांग एक ही मन्दिर में बैठ</p>
+<p>उस ब्रह्म की उपासना करें। विद्वानी ! उस परमपिता से डरते हुए</p>
+<p>स्वजाति के भी ते। हित की चिल्ता करे। । मेद जमा है । यह माने।</p>
+<p>महामारी एछेग है। इसी मेद ने ही ते। दिन्दुओं के असंख्य मन्दिरों</p>
+<p>को तुड्वाया। इन को लज्जा का हरण करवाया। इसी ने मुसल-</p>
+<p>्मानों और किस्तानों में रामहर्पण महासमर करवाया। इसी ने वुद्ध</p>
+<p>देव की यहां से निकाल वाहर किया। एवमस्तु । मेद से 'अमेद की</p>
+<p>ओर आइए, यही निवेदन हैं। 📜</p>
+<p>यह परमातमा स्थावर जङ्गम का आत्मा है। इसी का शैव शिव</p>
+<p>नामसे, वेप्एव विष्णु लंबासे, सौर स्टर्याभिधान से, गाणपत्यं गण-</p>
+<p>धति नानधेय से, बोद बुद पद से, जैन जिन शब्द से, इसलामी</p>
+<p>अस्लाह कहकर, कस्तान गौड पुकार कर, कोई रामजान, कोई मृष्य मान पूऊते हैं। इसो के नाम मित्र,वरुण,इन्द्र, अग्नि, वायु, सविता, च्र्य्य, मनु, यम, प्राण, आत्मा, परमात्मा, ब्रह्म, विष्णु, शिव,अल्लाह अहर, जिहोबा, गोड, युद्ध, जिन आदि २ अनन्त हैं। इसी के अंश अ शांश कोट से छेकर सूर्य्य तक है । इसी की कणिका का विवर्त्त या परिणाम यह सम्पूर्ण विश्व है। तब क्या इस के अन्तर्गत वुद्ध, जिन, ऋषमदेव, मुद्रमाद, सूसा,ईला आदिक नहीं हैं। सब ही इसी फे अ'शांश हैं। विद्यानी ! पेसा ही संमफों। मेदसे अमेद ! की ओर थाओ, यदी वेदान्त की शिक्षा है। -</p>
+<p>यदि जाली, दुर्गा, सुवनेश्वरी, तारा, वादि मूलामाया के नाम- मात्र हैं। यदि यह स्ट्रिं की कर्जी पात्री जीर सहर्जी हैं ते। त्रक से और इस से भेद का ? जो नाम रूप का भेद मानते हो सो केवल कदिपत है। नागस्त्रोपाधि को खाग इसी झी उपालना से प्रथम अन्तः करण के मलादि दोयों का प्रसालन-करे।। मानव सन्तानो ! एक ही,देव सब में गृह नानावण, नानाकप और नानानाम से िक्यात और प्रकाशित होरहा है। क्या इसे नहीं देखते छलकपट एवं रागहेप पक्षपातावि दोषों की छोड़ इसी की शरण में आओ। में मजुष्यताति की उन्नति तव हो जममांगी जय सब कोई प्रस्पर जाति देश सम्प्रदाय कुल वर्णादि भेदों का तिरस्कार कर मानवमात्र को अपने परिवार के खमान लमफ गे।</p>
+<p>प्रग्न-आपका उपदेश कार्थ्य शेष्य नहीं, जैसे खछन्द्-पारी अहानी घाउक अनगंळ भाषण करता है तत्समान ही आप की उक्ति है। ब्या अग्विकी जल जलकी अग्वि मानना भी कोई चात है ? परमार्थ में जो कुछ हो व्यवहार में भेद ही भेद देखते हैं तय कैसे भेद की त्याग अभेदी वनें ? क्या रुवी की पुरुष समझहें? भारत का रङ्खिएड मान वडा को संप्रस्त नुदियों में पवित्र भागोंच्यी वृद्धि करले' और सङ्घ. रेजों केा आज से ब्राह्मण कहा करें ? यदि ऐसा हो तें। अमेरिका के किली कोठ्य. घपति की निजलकेप सममलेता हूं। ज्या इस दे में भी बैला ही धन क्रुवेर बनजाऊंगा । मुहम्मद, मुहम्मद ही है राम राम ही है। इस मेद का कीन मिटा सकेगा ? पुनः आप कहते हैं किविष्णु, शिव आदि उली के नाम हैं। यह में कैंसेः मानू, मान लोजियें कि किसी पुरुष के बीस नाम हैं ता क्या इस के प्रत्ये क नाम के साथ भिन्न २ एक २ स्त्री एक २ परिवार आहिक होंगे। कहाति नहीं। यहां तेा देखते हैं कि शिव की अधाङ्गिनी पार्चती, पुत्रगणेश, कार्तिकेप, बाहन वृषम और भूषण चन्द्र, नाग, भस्म आदि । विष्ण कों पत्नी लक्ष्मी, बाहन गरुड़ आदि । इस प्रकार प्रत्येक देवता की सिंतता है। तब सय का समान कैसे सममूं। व्यवहार में यदि लाटसाहबकी अमेदद्रांए से और प्रारीरोपांध का दूर कर चपरामी मान उन्हे जूता लाने का आहा देवें ते। क्वा द्वा होगी । अतः इंद्रत् उपदेश स्वाज्य के अतिरिक्त और क्या है ? ' समाधान-यहां उपासना विषय प्रकृत हैं। इस का लेकर आ- क्षेपों का समाधान किया जाता है। अन्यान्य अभेद सम्यन्धी प्रश्नों का उत्तर आगे विस्तार से रहेगा। जब सर्ववादी १०। २० सृष्टि- कंतां नहीं मानते । इस हृश्याहृश्य जगत् का एक ही केाई छुए, पाता, और संहर्ता है यह सर्व राझ न्त है। तय इस से क्या सार निकलता है इल की मीमांसा कोजिये। निःसन्देह, इस से स्वतः सिद होता है कि सृष्टिकर्ठा अवश्य एक ही है किन्तु अपनी अपनी भाषा में उस के भिन्न २ नाम स २ विचार अनुकुछ उस में नाना गुण और विशेषण लगा दिये हैं। जैसे एक ही सदापुरुष के गुण नाना भाषाओं में नाना रोति से गाए जाने से वे दी चार न हो जायंगे। इस हेर्धु जय सब देशवासियों का सृष्टा पिता वही एक है तव मेद मान कर कल्लह करना कितना अनुचिंत और उन्मत्त का काम है, सेचिये उन्न के पत्नी वाहन आदिक जो भिन्न २ कहे जाते हैं वे सब ही भक्तजनों को कल्पना है क्योंकि उस का शुद्ध पवित्र क्रप है। वह निरुपाधि है। श्रुतियां और सर्वज्ञानी कहते हैं कि वह अदृश्य, अग्राह्य, अपाणि, अपाद, अकार्य, अञ्चण, पूर्ण, अखएड, नित्यतृप्त, निष्काम, असहाय, सर्वगत, सुसूक्ष्म, अन्तर्या- भी, सर्चद्रण इत्यादि २ प्रकार है। ज्ञान ग्रहण करने से ही विदित होने लगेगा कि उस के साथ कलत्रादि कल्पना सर्वथा हेय है। अनः पृथिवी पर के मनुष्य परस्पर साई होने से उन के धर्म, कर्म षेठना उठना सभा समिति, विवार न्यान आदि समान ही होने से खुख है। पारस्परिक भेर से केवल क्लेशों को ही वृद्धि है। यहि कई कि जय सहोदर भो ते। छड़ ही रहे हैं। एक देश वासी भो अन्योन्य एक दूतरे का मांस तक खारहे हैं। जितना ही सम्वन्ध निकटस्थ है उतन हो अधिक समर है। इसो का सूचक संस्कृत में सातृज्य शब्द शत्रुका पर्या है । इस से सिंद है भगड़ा प्रथम निज माई से ही आरम्भ हुआ है। देवासुरसंग्राम इसका निद्रशन है। महःभारंत भी घैसा ही है। तब उपासना एक होने से क्लेशों का प्रदार होगा यह कैसे । इस पर कथन है: कि के सब ही निन्दा हैं जो मनुष्य होकर मनुष्य को हानि करते हैं । इस में सन्देह नहीं कि अपने २ स्वार्थ को हो पिता पुत्र पति पत्नी भी देखती है। किन्तु शास्त्र इन ही देखों केा दूर करने के लिये प्रकृत होता है। जो इस के निकट आते हैं वे बचते हैं अम्यान्य पुरुष सिन्पूर्ण जीवन दुरखालय धने रहते हैं । अद्यपि परस्पर भाई भी होष करते हैं तथापि इन में प्रेम की मात्रा अधिक हैं । उदाहरण देखिये। यहां ही देखते हैं कि दिन्दू से हिन्दू मुसलमान से मुसलमान और किल्तानसे किस्तान जितना प्रेम रखते हैं उसके शतांश भी किस्तान को हिन्दू से नहीं । प्रत्युत किस्तान और मुसलमान हिन्दू की निज शत्रु समझते हैं। जब मुहम्मदियों ने किस्तान की पांचन स्थान जेवजेलम की लेलिया था तब सम्पूर्ण यूरोप निज्ञासी क्योंकर काल्कप धारण कर अनेक वर्षतक घोर संश्राम करते रहे । इसलामियों ने सारत घर आकमणकर हिन्दुओं के रुक्षों मन्दिरों के। भूमिसात् करदिया। इसका एक ही कारण है। यह यह है कि इसारी उत्तसना मिस २ है और जैसे भारत- वासी यहां के वेदों पुराणों शीर महाभारतादिकों के समकते हैं। तद्वत् कुराण वायवल थादिकों के। नहीं । इसी प्रकार जिल्ला । आदिकों में भी ऐसाही द्वेप का विचार है। विद्यांना ! यह सब अज्ञानकृत् हैं। इन्द्रे दूर करें। उहां तक हो अभेद से भेद की शर आओ। श्रुति कहती है कि " तत्र की मोहा-का शोकएकत्वमनु- पश्यतः " " मृत्योः समृत्युमाप्नेति य इहनानेव पश्यति इत्यादि । इस में सन्देह नहीं किमानव लीला सार्थमयी धीर धजात परिपूणो है । वर्ञमानकालिक ननत २ आविष्णृत विद्याए. सुप्रवन्धराज्य और ये सहरूत्र पाठशालाए इस उन्नतिशो क्रजात को हु:खों से वंचा नहीं सकती। चारों तरफ मनुष्यों का प्रह राद- नाळय वन रहे हैं। प्रियहितचिन्तकज्ञानियों ! जिन उपायों से मानव दुः च कुछ न्यून हों वे अनवरत विद्रज्ञनों का कर्तव्य है। में समभाती हूं वह यह कि'सब कोई छल कपट छोड उस की शरण में आओ । समुद्रपर्यतज्ञातिचर्णादिकृत मेदों की त्याग परस्पर आत्माव की स्थापना करे। ! इति ॥</p>
+<p>नामस्मरण-परमात्मा के नामों का स्मरण फरना भी जीवन को पवित्रता को ओर लेजाता है। चे नाम चिपत्ति में महान् आधार हैं। सुख में आमन्द्रपद हैं। हृद्य के उल्लास और सन्ताप हैं। विश्वास का पुझ हैं। मनुष्यों की जितनां दान पुग्यादिकों से सन्ताप नहीं होता उतना नामस्मरण से होता है मरण काल में केवल नाम ही आधार है। बंदावस्या में चिन्नेगों के रो हने चाला नाम है। किन्तु यदि नामके अनुसार आचरण नहीं हो ते। परमात्मा के नाम कदापि रक्षक नहीं होते । उस पुरुप केा मिध्याचारी, आडम्बरो समभ ईश्वर खांग देता है। सहरूवी नाम जगो, प्रतिक्षण जपते रहो परन्तु यदि तुम्हारा भाव दुष्ट हे तो कदापि रक्षा नहीं ।</p>
+<p>गुणोपासना</p>
+<p>नाम कल्पित है। यह चेदान्त की शिक्षा है। परीक्षा से भी यही प्रतीत होता है। क्योंकि जितनी भाषाएँ उतने नाम हैं मनुष्य के ही भिन्न २ भाषाओं में भिन्न २ नाम हैं। अतः किसी एक हीं नाम की सुख्य मानना भी यौक्तिक नहीं । किसी नाम से उसे पुकारों यदि तुम्हारा माव और प्रेम सत्य है ते। 'वह प्रसन्न होगा। अन्यथा नाम ही से क्या। मुख्य गुण ही है। गुण एक ही है। अग्नि के जो गुण यहां हैं वे ही समस्त पृथिवी पर हैं। किन्तु नाम भिन्न २ हैं। केवल नाम और रूप जानने से कुछ भो प्रयाजन सिद्ध नहीं होता, किन्तु गुणों के जानने से कार्य्य की सिदि होती है। निम्ब के गुणों को जानकर ही विविध प्रयोगों में ठा सकते हैं। वैद्वानिक पुरुष इन वायु, अग्नि, जल, विद्युत् और धातु आदिकों के गुणों के। जान इनसे कैसा :२ अदुमुत काम छे रहे हैं (यहां भी भारतवासी इन नामों से परिचित होने पर भी इनसे उतना काम न ले सके । अतः संक्षेप से यह कहना है कि इंध्वर के गुणों का पूर्णरीति अध्ययन करो । अुति कहती है:-</p>
+<p>यदेव विद्यया करेाति प्रदुयोपंषनिदा तदेव वोर्थवत्तरं भवति । छान्देा० । १। १। १०</p>
+<p>ज्ञान, श्रद्धा और उपनिषदु से जो कर्म किया जाता है वही ब ग्वत्रर होता है। खर्य ऋग्वेद कहता है कि " तमेव विदित्वाऽति सृत्युमेति नान्यः पन्धा विंद्यतेऽयनायं ”। “ किम्चाकरिष्यति च उ तदिदुस्त इमे समासते " " नतं विदाथय इमाजजान॰ इत्यादि । उसी की जान मृत्यु का पार जाता है दूसरा मार्ग नहीं ऋग्वेद से वह क्या करेगा यदि उसको न जान सका। जो उसे जानते हैं चे ही उसे पाते हैं। हे मनुब्धेा! तुम उसे नहीं जानते हो जिसने इनकी वन या तिुम्हारा अन्तः करण अविद्या से आछन्न आउम्बर युक्त और विद्याभिमानी वन कल्याण से दूर २ जा रहा है। इत्यादि शतशः वाक्य ज्ञान की ही प्रशंसा करते हैं।</p>
+<p>मङ्गृहाचरण</p>
+<p>वेदान्त के ग्रन्य</p>
+<p>वास्तव में उपनिषदों का ही नाम चेदान्न है। अथवा उन के ही आधार पर बेदान्त शास्त्र की रचना हुई है। घेद का जा अन्त वह वेंदान्त अथवा चेद का अन्त (निर्णय ) हो जिस में वह वेदान्त कदाता हैं। ये दोनों अर्थ इस के हे। सकते हैं। प्रतीत होता है कि यजुर्वेद के अन्तिम अध्याय " ईशावास्यप्रिइं- सर्वम " इस्यादि में बीज रूप से उद्देत सिझान्त का उपदेश है। अतः इसका नामःविदान्त रक्खागया । यही अध्याय उपनिषदों में प्रधम ईशोपनिपहु माम से लिखा आठा है। अथवा मूल चागी झरग, यजु, साम और अधर्व चेद और इनके ऐतरेय, शतपग, नारच्य और गोयथ और अन्यान्य प्राह्मण नाइ से प्रसिद्ध प्रन्थ ' थे दानों (धेद और ब्राह्मण ) भी चेद के नाम ही से पुकारे गए हैं। यद्यदि ब्राह्मण प्रन्थ चेदके ऊपर टीका, टिप्पणी, चिन्यिग, कल्प, आदि करते हैं। वास्तव में वेदों के मूलमन्त्रों की ले लेकर यहों में विनियेग दिखराते हैं। तथापि ये वेद नाम से 'ही पुकारे गए हैं। इन ही द्राक्षण ग्रन्थों के अस्तिम भाग प्रायः उपनिषद हैं। अतः यह वैदान्त कहाता है। ईशोपनि० को छोड़ कर झगादि वेदों ; के अन्त में उपनिषदें नहीं पाई लाहीं । १०८ उपनिषदें आजवल मुद्रित हुई हैं । इनमें ईश, केन, कड, प्रश्न, मुएडक्य, माएडूवय,</p>
+<p>तैत्तिरीय, ऐतरेय, छान्देग्ध स्रोइ मृहदारएयक, ये १० उपांतपर्दे ही</p>
+<p>परम प्रसिद्ध हैं। इनके समान ब्वेताश्वतर, कोंवीतकी और मैंत्री</p>
+<p>से तोग उपनिषदें भी हैं। इनकाे ही सूत्रकार और भाष्यकार आदि</p>
+<p>अूति और वेद नाम से पुकारते आए हैं। इन पर ही पूर्वाचायों के</p>
+<p>बड़े२ सूत्र,कारिका और भाष्यबादि हैं.। गौडपादकारिका, सर्वोगनिय</p>
+<p>त्सार, वतु भूतिप्रकाश और वात्मपुराण भी उपनिषहों, के तत्वों का</p>
+<p>अपनी २ बुद्धि के अनुसार वर्णन करते हैं। अतः ये भी वेदान्न</p>
+<p>नाम से प्रख्यात हैं। आंजकाल जितनी उपनिषदें पाई जाती हैं</p>
+<p>और जिस २ वेद की कहलातीहें रन सयोंके। वर्णतक्रमसे लिकतेहें। (१) सामवेद की पोडश १६ उपनिषदोंकेनाम १ अव्यक्त उपनिषद् ७ जावाळीउपनिषदु</p>
+<p>१३ यजुसूचिक उपनि० ২ আচ্চি 🌸</p>
+<p>१४ बासुदेव *</p>
+<p>८ महत्त 💥</p>
+<p>ह मैत्रायणी ३ कुरिडका</p>
+<p>१५ सन्यास ४ केन 🗰</p>
+<p>१० मैत्रयी</p>
+<p>१६ सावित्री! ५ छान्द ग्य 🗰</p>
+<p>११ येगगचूड़ामणि ६ जावाल दर्शन</p>
+<p>१२- स्ट्रा क्ष</p>
+<p>( २ ) ऋंग्वेदीय १० उपनिषदों का नाम १ अक्षमाळिका उपनिषदु</p>
+<p>५ त्रिपुरा</p>
+<p>८ मुद्रगला প্র আন্দ্যর্ঘাঘ</p>
+<p>६ नादविन्दु *</p>
+<p>६ चञ्हच ३ पेतरेय.</p>
+<p>७ निर्चाण</p>
+<p>१० सींग्य ४ कौपीतको</p>
+<p>- ( ३ ) अथवंवेदीय उपनिषदों के नाम १ शंधर्च शिखा उप०</p>
+<p>१ दत्तात्रय</p>
+<p>গ্ও গ্রহন * २ अधर्च शिर</p>
+<p>१८ भएम</p>
+<p>१० देवी ३ मृत्ण</p>
+<p>११ नारदपरिवाजक १६ भावना</p>
+<p>१२ नृसिंहतापिनी* २० महानारायण * ४ गणपति * ५ गार्डड</p>
+<p>२१ महावायग</p>
+<p>१३ परवस</p>
+<p>१४ परिव्राजकाञ्चपूर्णा २२ आएडूकंन ६ गाेपालतापन ७ जावाल</p>
+<p>१५ परमहंस</p>
+<p>२३ मुराडक</p>
+<p>े २४ रामतापिन ८ त्रिपुरा</p>
+<p>१९ তাহ্যবন</p>
+<p>३० सूर्य्यातम</p>
+<p>২८ શা.एडल्य २५ रामरहस्य</p>
+<p>३१ हयग्रीव</p>
+<p>रेश् सीता २६ वहउजावाल ২৩ হাৰ্ম</p>
+<p>१ टि०-नृसिंह पूर्वताविनी. नृसिंहोत्तरताविनी पृथक् २ येदी उपनिषदें हैं और मिलती भी हैं।</p>
+<p>र दि०-रामपूर्वतापिनी रामोत्तरतापिनी ये भी दो उपनिषद्व हैं।</p>
+<p>मङ्ख्छाचरण ( ४ ) शुक्लयजुर्वेदीप १९ उपनिषदौंके नाम</p>
+<p>१४ मुक्तिका * १ अतीताध्यात्म उप।</p>
+<p>८ परमहंस</p>
+<p>१ पेङ्गल २ ईशावस्य *</p>
+<p>१५ यादवल्यक</p>
+<p>१९ वृह्दारएयक • ३ जावाल 🖗</p>
+<p>१० हाहाण मएडल</p>
+<p>१३ शाख्यावनी ' ४ तेग्रसार '</p>
+<p>११ ब्राह्मद्वय तारक ५ तुरीय</p>
+<p>१२ भिक्षु</p>
+<p>१८ सुवालय ६ शिखो</p>
+<p>* 79 33</p>
+<p>१३ मन्त्रिका ७ निरालम्घ ( ५ ) कृष्ण यजुर्वेदीय ३२ उपनिपदों के नाम १ अशिं उप०</p>
+<p>१३ तेजोविन्दु उप० *</p>
+<p>५३ योगतत्व *</p>
+<p>१४ तेचिरीय * २ वम्हतनाद्</p>
+<p>२४ येगगशिखा * ३ अन्ट्रतचिन्दु *</p>
+<p>१५ वशिणामूर्त्ति</p>
+<p>२५ वगह ৪ ধৰঘুর</p>
+<p>१६ ध्यानविन्दु °</p>
+<p>२६्शारीरक ५ एकाझर</p>
+<p>नारायण</p>
+<p>२९ शुकरहस्य ২ জতযন্ন</p>
+<p>पञ्चनस</p>
+<p>२८ श्वेताश्वतर ७ मउचरहो</p>
+<p>प्राणाग्निहोझ *</p>
+<p>२६ सर्वसार ८ फलिसन्तारण२०</p>
+<p>ध्रह्य</p>
+<p>३० स्कल्द * १ सालाग्निव्द * २१ व्रह्यविद्या *</p>
+<p>३१ सरसतीरहरूय १० केवह्य *</p>
+<p>२२ - थागकुएडलिनी</p>
+<p>३२ हह्य ११ झुरिका * १२ गर्भ</p>
+<p>टि॰ * इस चिन्हवाली उपनिपदु मुड्रित और मापाटीका प्रभृति. सहित मिलती द्वि इस के अतिरिक्त बाधम (१) ग्रह्मविन्दु (२) चूलिका (३) ध्यानविन्दु (४) गोपीचन्टन (५) कठधुनि (६) मंत्री ( ७ ) नीलरुद्र ( पिएंड ) ( १ ) ये नी उपनिपर्दे भी मुद्रितऔर टीका सहित मिछती हैं॥</p>
+<p>मङ्खाचरण</p>
+<p>उपनिषत्तत्वनिणयिक वेदान्तग्रन्थ</p>
+<p>जैसे तैत्तिरीय और ऐतरेय धादि ब्राह्मण प्रन्यां पर जब छेगा आक्षेप करने छगे तय जैमिनि ने पूर्वमीमांसा रच कर उनका समा- भान किया । इसी प्रकार उपनिषदों पर भी विविध सन्देह जय उत्पन्न होने लगे तव वाद्रायण व्यास ने उत्तर मीमांसा रची। इसी मा नाम आजकाल चेदान्तशास्त्र और ब्रह्मसूत्र भी है। प्रतीत तो पेसा होता है कि इस के समान अनेक वेदान्तसूत्र बनाए होंगे फ्नोंकि च्यास चेदान्तसूत्रों में अनेक आचार्य्यों के नाम पाए जाते हैं किन्तु इस समय कैवल यही प्राप्त हे और इसी का प्रचार है॥</p>
+<p>१-वेदान्तस्त्र पर शङ्कराचार्यं कृत शारीरकभाष्य, रामानुत्तं मृत श्रीभाष्य, वच्ळभमृत अणुभाष्य, मध्वकृत पूर्णप्रज्ञ भाष्य और सुदर्शनकृत श्रुतप्रकाशिका इत्यादि अनेक भाष्य हैं !। शङ्कर:चार्व्य फूत भाष्य के ऊपर भी तीन व्याख्याएं विख्यात हैं। गाविन्दानन्द फुत रत्नप्रभा, वाल्रस्पतिकृत भामिनी और आनन्दगिरिकृत न्याय- निर्णय । शङ्कराचार्थ्य के शिष्य सुरेक्वराचार्थ्य ( मएडनमिश्र ) भृतं धार्तिक भी है। वर्णानुक्रम से प्रसिद्ध ये प्रन्थ हैं। १-अहे त ब्रहा- सिदि २-अद्वेतसाम्राज्य ३-अद्वेतसिदि ४-अद्वेतानुभूति ५-अद्वे- तामृत ६-अध्यात्मप्रदीपिका ७-अनुमृतिप्रकारा :८-अनुमृतिलेश १- अपरीक्षानुभूति १०-अवधूतगीता ११-आत्मज्ञाननिर्णय ११२-आत्म- पुराण १३-उपदेशसहस्रो १४-चित्सुका १५-जीवन्मुकविवेक १६- तत्वविन्डु १७-तत्ववीध १८-तत्वीप्रदेश १६-नैप्कर्मसिदि२०-पञ्च- दशी २१-पञ्चपादिका २२-पञ्चशतो २३-व्रह्मसूत्र २४-चेदान्तकल्पतक २५ महावाक्यविवेक २६-योगवासिष्ठ २७-विवेकचूड्रामणि २८-वेदा- न्तप्रन्थपञ्चक-२१-वेदान्तपरिभाषा ३०-वेदान्ततत्वसार ३१-वेदा- न्तत्रयी ३२-वेदान्तडिएडम ३३-वेदान्तसंहा ३४-चेदान्तसार ३५+ वेदान्तसिद्धान्तमुक्तावलि ३६-वेदान्तसिद्धान्तादर्श ३७-वेदाग्तसं- प्रह ३८-वैयासकिन्यायमालाविस्तग्र ३१-गास्त्रसिद्धान्तलेश ४०- शास्त्रसिद्धान्तलेशसंत्रह् ४१-सिद्धान्तविन्दु ४२-सिद्धान्तविन्दुसारं ४३-खराज्यसिद्धिं। इत्यादि२ अनेक प्रन्थ इस समय मुद्रित हुए हैं। गोता भा वेदान्त में गिगो जाती है। किन्तु ज्ञकार और भाष्यकार थादि इसके। स्मृति नाम से पुकारते हैं। विचारसागर और वृत्ति- प्रभाकर आदि भाषा में भी अनेक ग्रन्थ विद्यमान हें ॥</p>
+<p>यद्यपि चेदान्त के शतशः ग्रन्थ :विद्यमान हैं और वे इस देश के मनर्घ रत्न के समान आदरणीय, पाठ्य और जाप्य हो रहे हैं उन से जिबास लाम भी उठां रहे हैं। तव ,जो मेरा यह प्रन्थ प्रणयन का उद्योग है वह कदाचित् विद्रदुवृन्दमें येग्य न समफाजाय । तथापि, आशा है कि गुणप्राही इसपर अनुप्रह अवश्य करेंगे । पद्यपि इस में न तेा उतने गुण हैं न संस्कृत के पद लालित्य हे न तकों की श्टङ्खला हे सथापि इस में चहुविध विशेपताए' हैं वे ये हैं। इस में व्य च. हारिक सत्ता का तिरस्कार नहीं किया गया है । घेदान्त से. ज्यवदार में कौनसा प्रयाजन सिद्ध होता है। प्रत्येक मानवजीवन में इसकी उपयोगिता हो सकती है वा नहीं। यह केवल शुष्कनर्क. जटित परोक्षवाद ही है वा पृथिची पर के सर्वमानवप्राह्य सत्य और धर्म भी है। यह फेवल संन्यासियों का ही सर्वख है वा इतराश्रमी भी इस के अधिकारी हैं। यदि जय ही अधिकारी हैं तेा किस इप से ? सांख्य और न्याय आदिकीं का केवल दूपण ही चेदान्त दिख. लाता हे या उर्वसारप्राही है। एवं 'किसी प्रकार का इसमें पक्षपात हैं या नहीं, इत्यादि बहुशाः अनुक विषयों, की चर्चा इसमें है । तथापि विद्वान् जय तक इस से प्रसन्न न होंगे तय तक अन्तःकरण अपने प्रस्थ का विश्वासी केंसे हो सकता है? सब का मनेारथ उच्च रहता है किन्तु जिसकी शुमेच्छा के। परमात्मा बढ़ाता है वही घन्य मोता है। यह ग्रन्थ विशेषकर अपने बात्मवोध के लिये प्रणीत होता है। इस में उन प्रन्थों के सार के साथ स्वानुभव की वातें भी दिख काई गई है इसे नवीन समझ. विचल्रण सज्जन इस से उदासीन न होवें किन्तु इस की परीक्षा और समीक्षाकर संग्रह करें। यह वेदान्तपुण्पाक्षलि सबके। सुगन्धि दे प्रमुद्ति करेगा यद आशा है ॥</p>
+<p><em>Scan pages 76–90 of the <a href="https://archive.org/details/wg253">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. अविद्यापर्व">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. अविद्यापर्व
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: अनुबन्धचतुष्टय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+अनुबन्धचतुष्टय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

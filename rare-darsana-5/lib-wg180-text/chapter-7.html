@@ -1,0 +1,572 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg180-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1902 -Bharat Bhraman (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण के तीसरे खंड का सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण, तीसरा खण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारत-भ्रमण, तीसरा खण्ड, पहला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारत-भ्रमण, तीसरा खण्ड, दूसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारत-भ्रमण, तीसरा खण्ड, तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारत-भ्रमण, तीसरा खण्ड, चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारत-भ्रमण, तीसरा खण्ड, नवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारत-भ्रमण, तीसरा खण्ड, ग्यारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारत-भ्रमण, तीसरा खण्ड, बारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत-भ्रमण, तीसरा खण्ड, चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारत-भ्रमण, तीसरा खण्ड, सत्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारत-भ्रमण, तीसरा खण्ड, अठारहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-">Chapter 5: भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय<a class="headerlink" href="#chapter-5-" title="Permanent link">&para;</a></h1>
+<h2 id="51-">5.1 भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय<a class="headerlink" href="#51-" title="Permanent link">&para;</a></h2>
+<p>पांचवा ग्रध्याय । ( सूबे बिहार में ) दरभंगा, गौतमकुण्ड, ( नैपाल-राज्य</p>
+<p>में ) जनकपुर, ( सूवेविहार में ) सोतामढ़ी, सीगें-</p>
+<p>इवरनाथ और (नैपाल-राज्य में) वाराहक्षेत्र।</p>
+<p>दरभंगा।</p>
+<p>काठकांडू से ९० मीळ उत्तर पहाड़ी मार्ग से सुगौली, और सुगौली से दक्षिण-पूर्व रेलवे द्वारा ९४ मील समरतीपुर जंक्शन को लौट आना चाहिए। समस्तीपुर जंक्शन से २३ मीछ ( और मोकामा जंक्शन मे ८३ मीछ ) उत्तर दरमंगा का रेलवे स्टेशन है। सूवेविहार के पटना विभाग में तिरहुत देश के पूर्वी भाग में छोटी वागमती नदी के वाए, अर्थात् पूर्व किनारें पर जिले का सदर स्थान और प्रधान कसवा दरभंगा है।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय दरभंगा सहर में ७३५६१ मनुष्य थे; अर्थात् ३८२६७ पुरुष और ३५२९४ स्तियां। इनमें ५३९८७ हिन्दू, १९१८१ मुसलमान, १३२ क्रस्तान और २६१ दूसरे थे । मनुष्य-संख्या के अनुसार यह भारतवर्ष में ४५ वां, वंगाल में ६ वां और विदार में ३ रा शहर है । वहुतेरों का मत है कि दरभंगीखां ने दरभंगा को वसाया, इससे इसका यह नाम पड़ा । और बहुतेरे लोग कहते हैं कि द्वारवंग अर्थांत् वंगाल के दर- वाजे का अपभूं श दरभंगा शब्द है।</p>
+<p>दरभंगा में सिविछ कचहरियां, अनेक स्कूल और अस्पताल; शिवसागर तालाव के किनारे पर माधवेश्वर महादेव का मंदिर, अनेक वड़े वाजार, अस्पताल और महाराज के वाग के वीच में हाल की वनी हुई नई पेठिया और बहुतेरे सरोवर हैं। महाराज का पुराना महल और हाल का वनाहुआ नया राजमहल, वाग, अश्वशाला, और जंतुशाला वेखने योग्य है । दरभंगा में तिजारत बहुत होती है। अनेक भांति के तेल के वीज घी और मकान वनाने की लकड़ी वहां से बूसरे स्थानों में भेजी जाती हैं और गल्ला, नमक, चूना छोहा इत्यादि वस्तु दूसरे शहरों से वहां आती है'।</p>
+<p>दरभंगा से रेलवे लाइन तीन ओर गई हैं - पश्चिमीत्तर की लाइन पर २६ मील पर जनकपुर रोड, ४२ मील सीतामढ़ी और ६१ मील वैरागिनिया; पूर्व की लाइन पर १२ मील सकरी. ४३ मील निर्मली, ६७ मील प्रतापगंज और ७५ मील कनवा घाट; और दक्षिण २३ मील समस्तीपुर जंक्शन और ८३ मील मोकामा जंक्शन है।</p>
+<p>दरभंगा के महाराज-सन् १७६२ ई० से दरभंगा शहर यहां के महाराज की राजधानी हुआ है। महाराज के पूर्व पुरुपे तिरहुत के राजाओं के पुरोहित ये । मुसलमानों ने तिरहुत को जोत लिया और वहां के राजा नष्ट होगये, तव उनके पुरोहित मैंथिल व्राह्मण महेंश ठाकुर ने दिल्ली में जाकर वादशाइ अक्तवर में राज्य प्राप्त किया; किन्तु सन् १७०० ई० में महेश ठाकुर के वंशज राघोसिंह के राज्य के समय में राजा की पदवी दृढ़ हुई। सन् १७७६ में माधोसिंह राज्य के उत्तराधिकारी हुए। सन् १८०८ में माधोसिंह के देहांत होने पर उनके पुत छत्तरसिंह दरभंगा के राज्य सिंहासन पर वैठे। इन्ही ने महाराज की पुस्तेनी पद्वी प्राप्त की थी। सन १८३९ ई० में महाराज छत्तर- सिंह की मृत्यु होने पर उनके पुल महाराज रुद्रसिंह उत्तराधिकारी हुए । सन् १८५० में महाराज रुद्रसिंह के वेहांत होने पर उनके पुत्न महाराज महेक्वर सिंह राजगदी पर चैठे। सन १८६० ई० में महाराज महेज्वरसिंह अपने दो वच्चे मूत लङ्मोक्वरसिंह और रामेक्वरसिंह को छोड़कर मृत्यु को प्राप्त हुए । राज्य कोर्ट आफ वार्डस के अधिकार में हुआ । सन १८७९ में वर्तमान महाराज ल्रह्मी श्वरसिंह वहादुर के॰ सी॰ आई॰ ई॰ राज्याधिकारी हुए, जिनकी अवस्था ३६ वर्ष की है।</p>
+<p>महाराज की जिमीदारी दरभंगा, मुजफ्फरपुर, मुंगेर, पुर्निया और भागलपुर इन पांच जिलों में फैली हुई, है, जिससे २४००००० रुपया माल गुजारी आती है, जिसमें से छगभग ४००००० रुपया अंगरेजी गवर्नमेंट को बेना पड़ता है। महाराज की ओर से १५० मील लम्बी नई सड़क वनाई गई है, नदियों पर बहुतेरे पुल बनाए गए हैं और ७००००० रुपये सिचाई के काम में खर्च किए गए हैं। सन् १७७५ ई॰ में तिरहुत जिलें में मुजफ्फरपुर और दरभंगा दो जिले वनाए गए । इसके उत्तर स्वाधीन नैपाल राज्य, पूर्व भागलपुर जिला; दक्षिण गंगा नदो और मुँगेर जिल्ला और पश्चिम मुजफ्फरपुर जिला है। यह जिला पश्चिम दक्षिण से पूर्वोत्तर तक ९६ मील छंवा ३६६५ वर्गमील क्षेत्रफल में फैला है। जिले की मधान नदियां वागमा, गंडक, छोटी वागमती, कराई और कमला हैं। तिरहुत में विवाहादि उत्सवों में चिडड़ा दही का भोजन सव भोजन सेउत्तम समझा जाता है।</p>
+<p>सन् १८९१ ई० की मनुष्य-गणना के समय दरमंगा जिले मे २७७००५३ और सन् १८८१ में २६३३४४७ मनुष्य थे, अर्थात् २३२३९८५ हिन्दू, ३०८९८५ मुसलमान, ३८५ क्रस्तान और १५२ दूसरे, जो मायः सव कोल है। जातियों के खाने में ३४१११२ ग्वाला, १८९५३४ दुसाध, १७९२६३ झासण, १३००७९ धानुक, १२९०२७ कोइरी, ११८५५६ भूमिहार, ११४८९१ मलाह, ९००८३ राजपूत, ८८६४१ चमार, ७९४४९ तली, ६७०९८ कुमी, ६६७९३ पुसहर, ६१३१५ ततवा, ४५१२४ कायस्य, शेष इनसे कम संख्या की जातियां थीं । सन् १८९१ की मनुष्यगणना के समय दरभंगा जिले के कसवे दरभंगा में ७३५६१, मधुवनी में १७५४४, रोसरा में १०८८० मनुष्य थे। इनके अलावे जिळे में विसुनपुरा, सुछतानपुर और माधोपुर छोटे कसवे हैं।दरभंगा जिळे के मधुवनी कसवे से चार पांच मीछ पश्चिम सौराठ वस्ती के पास साल में पैथिल बाह्मणों का एक मेला होता है। वे लोग उसमें अपने लड़का लड़की के विवाह का लेनवेन पका करते हैं। लड़को अपने पिता के घर रहेगी या ससुर के घर, बहुतेरों में इस बात का दस्तावेज लिखा जाता है। जो लड़की विवाह होजाने पर अपने पिता के घर रहती है, उसके पुत्र अपने नाना के धन में भाग पाते हैं। वहुतेरे कुळोन बाझणों में एक के कई विवाह होते हैं। जो सियां अपने पिता के घर रहती हैं, उनके पति अपने समूर के घर जाकर उनसे कुछ रुपया छेकर कई एक दिन वहां रहते हैं।</p>
+<p>तौल का</p>
+<p>मंदिर में</p>
+<p>हे और</p>
+<p>मैदान में</p>
+<p>5 में गच</p>
+<p>नदी है.</p>
+<p>एक रक्ष</p>
+<p>। कुंड</p>
+<p>भहिल्या</p>
+<p>मण का</p>
+<p>ध्याय )</p>
+<p>उत्ती है।</p>
+<p>ां तीनों</p>
+<p>का फल</p>
+<p>से वि-</p>
+<p>मेथिला</p>
+<p>से पूछा</p>
+<p>का थाः</p>
+<p>いちょうの</p>
+<p>द्र ने मु-</p>
+<p>कि मै<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">1</a></sup></p>
+<p>गौतमकुण्ड ।</p>
+<p>दरभंगा जंक्शन से १४ मील पश्चिमोत्तर सीतामढ़ी ब्रैंच पर कमतौल का स्टेशन है, जिसमे २ मील पश्चिमोत्तर छोटी नदी के पास एक छोटे गंदिर में अहिल्पा की पूर्ति है, जहां चैल नौमी को एक छोटा मेला होता है और स्टेशन में करीब १० मील पश्चिम की ओर विना हुक्षों के घान के मैदान में गौतगर्कुंड एक सरोवर है । उसके चारो वगलों पर घाट वना है, तल में गच किया हुआ है, पानी में छोटे छोटे ५ कुंड हैं और पासमें एक छोटी नदी है,जिसका जल गौतमकुंड में रहता है । गौतमर्कुड के पास बाकड़ का एक दृक्ष और एक कोठरी में नृसिंहजी की मूर्ति है। वस्ती उससे वहुत दूर है। कुंड के पास एक साध है।</p>
+<p>गोतमकुंड से ३ मील पूर्व अहिल्याकुंड तीर्थ और वट हसके नीचे अहिल्या का चौरा है, जिसके पास दरभंगा के राजा का वनवाया हुआ रामलक्ष्मण का सुन्दर मन्दिर स्थित है।</p>
+<p>संक्षिप्त प्राचीन कथा---महाभारत-( वनपर्व्व--८४ वां अध्याय ) गौतम के प्यारे वन में जाकर अहिल्यार्कुंड में स्नान करने से मोक्ष मिलती है। गौतम के आश्रम में जाने से पूरुप शोभा को प्राप्त करता है । वहां तीनों छोकों में विख्यात एक तड़ाग है। उसमें स्नान करने से अञ्चमेध का फल होता है। उसमे आगे राजर्पि जनक का कूँआ है, जिसमें स्नान करने से वि- प्णुलोक माप्त होता है।</p>
+<p>वाल्मीकिरामायण—( वालकांड—४८ वां अध्याय ) रामचन्द्र ने मिथिला के उपबन में पाचीन और निर्जन आश्रम को देख महर्षि विश्वामित से पूछा कि यह आश्रम किसका है । मूनि वोछे कि यह आश्रम गौतम मुनि का था; इस में वर अपनी स्ती अहल्या के साथ रहतें थे। किसी समय में इन्द्र ने पु- नि रहित आश्रम को देख गौतम का वेष धारण कर अहल्या से कहा कि मैं तुम्हारे संग प्रसंग करु गा । अहिल्या ने इन्द्र को पहचान करके भी उसका मनोरथ पूर्ण किया, पश्चात मुनि के डर से शीघ्रता मे ज्योंहो वह कुटी मे निक- ला, त्योंही पर्णशाला में पैठते हुए ऋषि देख पड़े । गौंतम ने इन्द्र को मुनी वेष धारी और दुष्ट कर्म करनेवाला देख कर शाप दिया कि तू अंड कोप रहित हो जायगा । मुनि के ऐसे कहने पर इन्द्र के दोनों अंडकोप गिर पड़े । फिर मूनि ने अपनी स्त्री को यह शाप दिया कि तू इसी स्थान में अनेक सहस्र वर्ष पर्यन्त वास करेगी, तेरा भोजन केवल वायु होगा और तू किसी माणी को नहीं देख पड़ेगों; जब दशरथ के पुत रामचन्द्र इस वन में आवेंगे तव तू उनका सत्कार करके इस शाप से मुक्त हो अपने पूर्व शरीर को धारण कर मेरे पास आवेगी । ऐसा कइ मुनि हिमाचल के शिखर पर जाकर तपस्या करने लगे। ( ४९ वां अध्याय ) पितृगणों ने मेप का अंडकोप काट कर इन्द्रको लगा दिया। रामचन्द्र ने विक्वामित्र के ऐसे वचन सुन उनके संग उस आश्रप में प्रवेश किया और उस तपस्विनी को, जिसको सुर असूर कोई नहीं देख सकते थे, देखा। उसी क्षण अहिल्या के पाप का अंत हुआ। तव इन को वह देख पड़ी। राम और लक्ष्मण ने हर्ष से उसके चरणों को ग्रहण किया। अहिल्या ने भी गौतम के वचन को स्मरण कर राम के चरणों का स्पर्श किया और अतिथि सत्कार से इनकी पूजा की । इसके पश्चात अहिल्या शुद्ध होकर गौतम ऋषि में जामिली । रामचन्द्र मिथिला को चले ।</p>
+<p>जनकपुर । दरभंगा जंक्यन से २६ मीछ पश्चिमोत्तर जनकपुर रोड का, जिस को पुपुड़ी भी कहते हैं, रेखवे स्टेशन हैं। स्टेशन में २४ मीछ पूर्वोत्तर नेपाछ राज्य के अंतर्गत तिरहुत में जनकपुर एक वड़ी यस्ती है। जनकपुर जाने का दूसरा मार्ग सकरी के रैंखने स्टेशन से हैं। दरभंगा से १२ मीछ पूर्व कोसी लाइन पर सकरी रेखवे का स्टेशन है, उससे ३८ मील उत्तर जनकपुर है। दोनों स्टेशनों पर सवारी के लिये बैलगाड़ी पिलती हैं।</p>
+<p>जनकपुर में साधारण लोगों के मकान टही और छप्पर से वने हुए हैं। महत का मकान पक्का दो मंजिला है। उसके पासही दक्षिण एक विशाल मंदिर में स्रोतागणों के सहित रामचन्द्र का दर्शन होता है। . उसके पास एक कोठरी में महावीर को मूर्ति है। राममन्दिर से पूर्व गंगासागर और धनुषसागर, जिन में साधारण घाट वने हैं. दो तड़ाग; तड़ागों के निक्तट शिवजी, जानकीजी, रामचन्द्र और जनकर्नों के एक २ मन्दिर वने हैं। ्झिव, जानकी, और राम- चन्द्र के मन्दिर से दक्षिण रामसागर और एक वूसरा तालाव है। महंत के मकान के पास वाले राममन्दिर में पश्चिम रतनसागर, दशरयतालाव, और अग्निकुण्ड है। जनकपुर के आस पास वहुतेरे कच्चे तड़ाग हैं। छोग कहते हैं कि यहां ७२ तड़ाग और ५२ कुटियां हैं। कुटियों में साधु लोग रहते हैं, चनके पास देवस्थान या देवमंदिर वने हुए हैं।</p>
+<p>चैत सुदी नवमी को जनकपुर का प्रधान मेला होता है। नैपाली और भो- टिए और भारतवर्ष के अन्य भदेशों के बहुतेरे याली मेळे में आते हैं। माल खूव विकताहै । अगहन सुदी पंचमी को सीताराम के व्याह का उत्सव होता है । हाथी घोड़े आदि ठाटों में सज्जित होकर रामपंदिर से वारात निकलती है और कई सौ गज पश्चिमोत्तर जानकी के मंदिर को जाती है । वहां सवको भोजन मिळता है। उस समय भी वहुत याती आते हैं।</p>
+<p>जनक्पुर से लगभग ६ मील दक्षिण-पूर्व एक तड़ाग के पास विश्वांमित वाा मन्दिर है। जनकपुर से १४ मील दूर जंगल में घनुपा वस्ती के पास एक सरोवर के निकट पत्थर का वड़ा धनुप पढ़ा है। यात्री लोग वहां जाकर धनुप का दर्शन करते हैं।</p>
+<p>संक्षिप्त प्राचीन कथा-महाभारत-(आदिपर्च-११३वां अध्याय) राजा पांहु ने मिथिला में जाकर विदेह नगर को पगस्त किया । (सभापर्व-३० वां अध्याय ) भीम ने विदेहपति राजा जनक को अति अल्प युद्ध में जीत ळिया।</p>
+<p>वाल्मीकिरामायण -- (वालकांड---७१ वां सर्ग) जनक के बंग के राजा ;--- (१) राजा निमि, (२) मीथि, (३) जनक, (४) उदावसु, (५) नन्दीवर्धन, (६) मुकेतु (७) देवरात, (८) वृहदरय, (९) महावीर, (१०) सुघृति, (११) धृष्टकेतु. (१२) हर्यइव, (१३) मह, (१४) पातीं धक, (१५) कोत्तिरथ, (१६) देवमोढ़, (१७) विवृध, (१८) महीधक, (१९) कीर्तिरात, (२०) महारोमा, (२१) स्वर्णरोमा और (२२) हस्वरोमा हुए। हस्वरोमा के सीरध्वज और कुशध्वज दो पुत हैं। सीरध्वज की पुली सीता है। 200</p>
+<p>उत्तरकांड—(१७ वां सर्ग) एक समय लंकापति रावण ने हिमालय के वन में बुहस्पति के पुल कुशध्वज की पुली वेदवती को तप करती हुई देखा तय उसने विमान से उतर कामातुर हो उसके गाथे के केकों पर हाथ लगाया । तब वेदवती ने हाथ से अपने केशों को काटडाला और रावण को शाप दिया कि हे नीच ! मैं तेरे वध के लिये फिर जन्म लेऊंगी। ऐसा कह वह अग्नि में प्रवेश कर गई और पीछे जनकराज के घर में अयोनिजा सीता रूप उत्पन्न हुई।</p>
+<p>(वालकाण्ड—५० वां सर्ग) विक्वामित राम और लक्ष्मण के सहित राजा जनक की यज्ञञाला में पहुँ चे। राजा ने विक्वामित का आगमन सुन सरकार पूर्वक उनको टिकाया । (६६ वां सर्ग) दूसरे दिन मातःकाल विक्वामितने राजा जनक से कहा कि ये दोनों राजा दशरथ के पुल आपका श्रेष्ठ धनुप देखना चाहते हैं । (६७ वां सर्ग) राजा जनक की आज्ञा से ५ सहस मनुष्य उस धनुष की संदूक को खींच लाए । विश्वामित की आहा से रामचन्द्र न सन्दूक के भीतर में धनुप निकाल कर उसे वीच में थांभा और लोला से उठा- कर प्रत्यंचा से पूर्ण कर उसको दो खंड कर ढाला। उसके उपरान्त राजा जनक ने अपनें पंहियों को राजा दशरथ को वुलाने के लिए अयोध्या में भेजा। (६८ वां सर्ग ) जनक के दूत तीन राति मार्ग में टीक कर चौथे दिन अयोध्या में पहुं चे। उन्होंने जनकपुर का सय वृत्तान्त राजा दशरथ से कह सुनाया। ( ६९ वां सर्ग ) राजा दश्वरय चतुरंगिणी सेना और ऋषियों के संग अयोध्या से प्रस्थान कर चार दिन में विदेहनगर पहुंचे । (७३ वां सर्ग) रामचन्द्र का विवाह सीता से, लक्ष्मण का उमिला से, भरत का मांडवी से, और शत्रुझ का अतिकीर्ति से हुआ। उस समय रामचन्द्र का वय १५ वर्ष का और सीता जी का ६ वर्ष का था। ( ७७ वां सर्ग) राजा दशरथ सम्पूर्ण मेना और पुलगणों के साथ जनकपुर से प्रस्थान करके अयोध्या पहुंचे। (विशेष कथा. मारत-भ्रमण दूसरे खंड को तीसरे अध्याय में देखो )</p>
+<p>विष्णुपुराण-( चौथा अंश-पांचवां अध्याय ) कम से जनकपुर के राजाओं का नाम-(१) निमि, (२) विटेंह, (३) उदावसु, (४) नंदिबर्धन, (५) सुकेतु, (६) वेवरात, (७) वृहद्रथ, (८) धृति, (९) विवुध, (१०) महाधृति, ( ?? ) क्रतिरात्. ( १२ ) महारोमा, ( १३ ) सुवर्णरोमा. ( १४ ) हरूवरोमा, ( १५ ) सीरध्वज अर्थात् जानको के पिता हुए; यह पुत्र माप्ति के लिये सोने के हल से यहभूमि को जोतते थे, उसी समय हल के अग्र भाग मे सीता कन्या उत्पन्न हुई। सीरध्वज के भाई कुशध्वज सांकाश्य नगर के राजा हुए। (१६) भानुमान, ( १७ ) शतग्रुम्न, ( १८ ) शुचि, ( १९ ) उर्जवह, ( २० ) सत्यध्वज, (२१) कुणि, (२२) अंजन, (२३) ( ऋतुजित, (२४) अरिष्टनेमी, (२५) अतायु. ( २६ ) सुपार्क्व, ( २७ ) संजय, (२८ ) क्षेमारी, ( २९ ) अनेना, (३०) मीनरथ, (३१) सत्यरथ, (३२) सत्यरथी, (३३) उपंगु, (३४) अत, ( ३५ ) शाश्वत, ( ३६ ) सुधन्वा, ( ३७ ) सुभास, ( ३८ ) सुश्रुत, (३९) जय, ( ४० ) विजय, ( ४१ ) ऋतु. ( ४२ ) सुनय, ( ४३ ) वीतहन्य, ( ४४ ) धति, ( ४५ ) बहुलाक्व और ( ४६ ) कृति, यहां तक विवेहवंश चला।</p>
+<p>भादिन्नह्मपुराण—( १७ वां अध्याय ) श्रीकृष्ण ने मिथिलापुरी के पास झारिका के शतधन्वा को मारा, तव वलदेवजी मियिलापुरी में चले गये। वहां क राजा ने वलवेवजी को सन्मान पूर्वक रक्खा। जब वलवेवजी मिथिलापुरी में रहते थे, तव हस्तिनापुर के राजा दुयोंधन ने उनसे गदा विद्या सीखी था।</p>
+<p>सीतामद्री ।</p>
+<p>जनकपूर रोड अर्थात पुपुड़ी के रेळवे स्टेशन से १६ मीछ (दरभंगा जंक्शन से ४२ मील ) पश्चिमोत्तर सीतामढ़ी का रेलवे स्टेशन है । स्टेशन से १ मील पर छपनदेई नदी के पश्चिम किनारे पर सूवे विहार के मुजफ्फरपुर जिले में सवडिवीजन का सदर स्थान सोतामड़ी एक छोटा कसवा और तीर्थ स्थान है। सन् १८८१ ई० की मनुष्य-गणना के समय सोतामढ़ी में ६१२५ मनुष्य थे।</p>
+<p>सीतामदी में मुन्सफी कचहरी, वाजार, स्कूल और एक अस्पताल है। चावल, सखुआ की लकड़ी, तेल के बीज, चमड़ा और नैपाल के पैदावार को तिज्ञारत होती है। ज़ोरा और जनेऊ बहुत तैयार होते हैं। छखनदेई नदी पर लकड़ी का पुल बना है। चैत की रामनवमी के समय एक वड़ा मेला होता १०२ हैं और २ सप्ताइ तक रहता हैं। मेले के समय दूर दूर के यात्री लोग आते हैं। यह मेला बैल की खरीद विक्री के लिये प्रसिद्ध है। इसमें पीतल के वर्तन, मसाला, कपड़ा और हाथों की भी तिजारत होती है। सीतामदी में एक घेरे के भीतर सीता का मन्दिर और चार पांच दूसरे मन्दिर और घेरे के आस पास में तीन चार देवपन्दिर हैं।इनमें सीता, रामचन्द्र, लक्ष्मण, झिव, इनुमान, गणेश, इत्यादि टेवताओं की पूर्तियां स्थापित हैं और सीतामदी के महतको समाधिस्थान भी है। सीतामढ़ी कसचे मे १ मील पश्चिम पुनउड़ा वस्ती के निकट एक पका सरोवर है। लोग कहते हैं कि इसी स्थान पर अयोनिजा सीताजी उत्पन्न हुई थीं। सरोवर के पूर्व एक वड़ी ठाकुरवाड़ी है। यात्री- गण सरोवर में स्नान करते हैं।</p>
+<p>संक्षिप्त प्राचीन कथा-विष्णुपुराण-( बोथा अंश-पांचत्रां अध्या- य ) जनक्पुर के राजा हूस्त्ररोमा के सीरध्वज और कुशध्वज दो पुत्र थे, उनमें ‘सीरध्वज मिथिला के राजा हुए। वह एक समय पुत्न कामना के निमित्त सोने के हल से यज्ञभूमि को जोतते थे, उसी समय हल के अग्र भाग मे सीता कन्या उत्पन्न होगई ।</p>
+<p>सींगेश्वरनाथ ।</p>
+<p>दरमंगा से ६० मीळ पूर्व राघोपुर का रेलवे स्टेशन है। स्टेशन से २५ मील दक्षिण भागलपुर जिले में एक छोटी नदी के किनारे पर सीं गेइवर स्थान नामक वस्ती है, वहां नदी के किनारे पर एक घेरे के भीतर सी गेरवरनाथ महादेव का, जिनका शुद्ध नाम शुद्ध व्वरनाय है, वड़ा मन्दिर स्थित हैं।</p>
+<p>फाल्गुन की शिवराति के समय सी गेश्वरनाथ का वड़ा मेला होता है, और दो सप्ताह तक रहता है । मेळे में विकने के लिये हाथी बहुत आते हैं और घोड़ें, अङ्गरेजी कपड़ा, जूता नैपालियों की लम्वीं छूरी, जिसको वे लोग खुखुड़ी कहते हैं और वर्तन इत्यादि की तिजरात होती है । पुर्निया, गुँगेर, तिरहुत और नैपाल के वहुत सौदागर आते हैं । वैशाख की शिवराति को फाल्गून के मेळे से छोटा मेळा होता है।</p>
+<p>संक्षिप्त प्राचीन कथा-वाराहपुराण (उत्तराद्ध २०७-वां अध्याय) एक समय ज्ञिवजी मन्द्राचल के उत्तर किनारे के पुछवान पर्वत से इलेप्पा- तक वन में चलेगए और नंदीक्वर से कह गए कि तुम किसी के पूछने पर हमारे जाने का स्थान मत कहो । (२०८ वां अध्याय) उसके पश्वात् इन्द्र ने ब्रह्मा और विष्णु को साथ ले मुंजवान पर्वत पर आकर नंदीक्वर से पूछा कि भगवान जंकर कहां हैं'। ( २०९ वां अध्याय ) जव नंदीव्वर ने शिवजी का पता नहीं वतलाया, तव धेवता गण शिवजी को दूँढ़ते दूँढ़ते इटेप्पातक चन में पहुंचे। वहां झिवजी ने मृग रूप धारण किया था। देवता गण उनको पइचान कर पकड़ने के लिय चारोओर से दौड़े । इन्द्र ने पृग के झुङ्ग का अग्रभाग जा पकड़ा, व्रह्माने विचला भाग पकड़ लिया और शुङ्ग का मूल भाग विष्णु के हाथ में आया। जब वह शूंग तीन टुकड़े होकर तीनों के हाथों में रह गया और मृग अन्तर्व्हान होगया, तव आकांशवाणी हुई कि हे देवताओं ! तूम लोग इमको नहीं पासकोगे; अब शुंगपात्र के लाभ मे संतुष्ट हो जाओं ।</p>
+<p>( २१० वाँ अध्याय ) इन्द्र ने शृद्धको; निज खंड को स्वर्ग में स्था- पित किया और च्रह्मा ने अपने हाय के शुङ्ग खंड को उसी स्थान में स्थापित करदिया । दोनों खंडों का गोकर्ण नाम प्रसिद्ध हुआ । बिप्णु ने अपने हाथ के इंग्रुङ्ग खंड को लोक के हित के लिएं स्थापित किया, उसका नाम शुङ्गे व्वर</p>
+<p>जिन स्थानों पर शृङ्ग के खंड स्थापित हुए, उन स्थानों में शिवजी ्रनिज अँश कला से स्थित होग़ए कुछ काल के पश्चात् रावण इन्द्र को जीत कर गोकणेंइवर को उखाड़ कर अपरावती पुरी से लंका को ले चला और कुछ दूर जाकर शिवलिंग को भूमि में रख संध्योपासन करने लगा। चलने के समय रावण के उठाने पर वह जिन्लिंग नहीं उठा, तव रावण उसको वहांही छोड़कर लंका चला गया । उसी लिंग का नाम दक्षिण गोकर्ण प्रसिद्ध हुआ और झसा के स्थापित शुङ्ग के खंड का नाम उत्तर गोकर्ण है। ( उत्तर गोकर्ण की कथा दूसरे खंड के गोला गोकर्णनाथ के इत्तान्त में और दक्षिण गोकर्ण की कथा चौथे खंड के गोकर्ण में देखों)।...</p>
+<p>बाराहक्षेत्र ।</p>
+<p>सकरी केस्टेंग्रन से ६३ मील और दरभंगा से ७५ मील पूर्व थोड़ा उत्तर वंगाल नर्धवेष्टर्न रेलवे का खतमी स्टेशन कोशी नदी के दहिने किनारे पर कनवा- घाट है, जिसके उस पार इष्टर्नवंगाल स्टेटरेलवे का अंचराघाट स्टेशन है। वहां से १० कोस उत्तर पैदल या वैल गाड़ी की राह से कोशी नदी के किनारे हिपालय के पादमूल पर चतरागदी स्थान में पहुंचना होता है । चतरागदी से ३ कोस उत्तर बनवंडीनाय की धूनी है, जहां अनेक साधु रहते हें। घूनी सर्वदा जलती रहती हैं। वाराहसेत के यात्री उस घूनी में कुछ लकड़ी फेंक वेते हैं। उससे आगे १० कोस उत्तर घवलागिरि का कठिन चढ़ाव है। पहाड़ का रास्ता एक दो हाथ चौड़ा है। कहीं कहीं समथल भूमि मिलती है, जहां पहाड़ियों के दो चार घर वने हुए हैं। वहां कमला नी वू वहुत होता है । पहाड़ पर खाने के लिये यही मिछते हैं। चतरागदी से मन्दिर तक पैदल अथवा कूली की पीठ पर छीं के या झूळे में वैठा कर, या नाव में वैठ कोशी नदी के मार्ग से जाना चाहिए। नाव का भाड़ा एक आदमी का ८ आना लगता है। कोशी नदी में नाव को उपर चढ़ना पड़ता है। नदी में अनेक चट्टान हैं। जल का बेग श्वल है। कोशी नदी हिमालय से निकल कर करीव २२५ मील दक्षिण वइने के उपरांत भागलपुर के नीचे गंगा में मिलगई है।</p>
+<p>कोशीनदी के किनारे नैपाछ राज्य में धवछागिरि शिखर पर वाराहकेल है, जिस को कोकामुख भी कहते हैं । एक साधारण कद के मन्दिर में छोटी चतुर्भुज वाराह जी की मूर्ति है। मन्दिर के चारो ओर दीवार बना है और आस पास एक विगहा समतल भूमि है। उत्तर ओर कोवरा नदी वहती है, जिस में स्नान करके यात्री छोग उस का जल वाराह जी पर चढ़ाते हैं। कार्तिक पूर्णिमा के दिन स्नान और जल चढ़ाने को वड़ी भीड़ होती है। नैपाल सरकार की ओर से शान्ति रखने की पुलिस रहती हैं। कमछा निम्नू सस्ता मिलते हैं और चिउड़ा भी मिल जाता है। लाने की सामग्री साथ लेजाना चाहिए। वाराह- क्षेत्र का मेळा कार्तिकी पूर्णिमा क़े ४ रोज पहळे से ४ दिन पीछे तक रहता है । मन्दिर से दो तीन मीळ दूर पहाड़ी के ऊपर सूर्य्यकुण्ड नामक पुराना ताळाव है। नाव कोशीनदी के मार्ग से वाराइक्षेत्र से चतरागदी शीघ पहुंचती है क्योंकि पानी का उतार है।</p>
+<p>संक्षिप्त प्राचीन कथा-वाल्मीकिरामायण-( वाळकांड ३४ वां सर्ग) विश्वामिल ने रामचन्द्र से कहा कि सत्यवती नामक मेरी जेठी यहन महर्षि अुचीक से व्याही गई थी, वह अपने पति के संग स्वर्ग में गई और पीछे लोक के हित के निमित्त पवित्र जलवाली कौशिकी नदी होकर हिमवान पर्वत से निकछी, इसी लिये में अपनी वहन के स्तेह से हिमवान के पास निवास करता हूँ।</p>
+<p>महाभारत-(वन पर्व्च-८७ वां अध्याय ) गया की ओर कौशिकी नामक नदी है। विञ्वामित्र वहीं ज्ञाहाण वने थे। (अनुशासन पन्ने २५ वां अध्याय) कौशिकी नदी में वायुभक्षी होकर तिराति जपवास करने से गंधव्वनगर में वास होता है। (वनपर्न्च ८३ वां अध्याय) वाराह तीर्थ में वाराहरूपधारी विष्णु ने निवास किया था, वहां स्नान करने से अग्निस्टोम यज्ञ का फछ मिछता है।</p>
+<p>वाराहपुराण---( उत्तराई-पहला अध्याय ) कोकामुखलेत्र, जिसको शूकर- क्षेत भी कहते हैं, भागीरयी गंगा के निकड है। (२४ वां अध्याय) कोकामुख नामक क्षेत्र को महात्माजन वदरी भी कहते हैं। इस क्षेत्र में जल- विन्दु नामक तीर्थ है, अर्थात् ऊंचे पर्चत से जलघारा पड़ती है और एक विष्णुघारा नामक तीर्थ है, अर्थात् ऊंचे पर्व्वत से मूसल के समान धारा पृथ्वी में गिरती है। उसी कोकामुख में विष्णुपद नामक स्थान है, जिसे वाराहशिळा भो कहते हैं; सोम तीर्थ नामक स्थान है, जिसमें विष्णुनामांकित पंचशिला नामक भूमि प्रसिद्ध है, अग्निसर नामक तीर्थ है, जहां पांच धारा पव्वंत की कन्दरा से निकलती हैं; ब्रह्मसर नामक गुप्त तीर्थ है, जहां ऊंचे से एक धारा शिला के ऊपर गिरती है; सूच्यंप्रभ नाम अति पवित्र तीर्थ है, जिस में अग्नि समान अति जलती हुई जलकी धारा गिरती है, और कौशकी नामक पुण्य डेने वाली नदी है। कोकामुख के समीप मत्स्यशिला नाम एक पवित तीर्थ है, जिस में</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, पांचनां अध्याय । 308 पर्व्वत के ऊपर से एक जल की धारा गिरती है। वाराइ जी वोटे कि कोका- मूख हमारा क्षेत्र पांच योजन विस्तार का है।</p>
+<p>मत्स्यपुराण - (१९२ वां अध्याय) जहां जनार्दन भगवान बाराहरूप धारण कर सिद्ध होकर पूजित हुये हैं, वह वाराह तीर्थ है। वहां विधेप करके द्वादशी को जाकर स्नान करनेवाळा पुरुप विप्णुलोक में पाप्त होता है।</p>
+<p>पद्मपुराण---( सृष्टिखण्ड--११ वां अध्याय ) कोकामुख नाम परमोत्तम तीर्थ है। इस तीर्थ मे होकर इन्द्रपुरी जाने का रास्ता दिखाई वेता है। पूप्कर के समान व्रह्माजी की मूर्ति यहां भी निरन्तर रहती है।</p>
+<p>आदिव्रह्मपूराण-(१०५ वां अध्याय) तेता और द्वापर की सन्धि में पितर- गण दिव्य मनुष्यरूप होकर मेरुपर्वत की पीठ पर विश्वेदेवों सहित स्थित हुए । चन्द्रमा से उत्पन्न हुई कान्तियुक्त एक दिव्य कन्या उन के आगे हाथ जोड़ कर खड़ी हुई और पितरों से वोली कि मैं चन्द्रमा की कला हूं; तुम से बरू'गी। में पहिले जजी नाम वाली थी; पश्चात स्वधा हुई और तुम ने मेरा कोका नाम किया है। पितरदेव उसके वचन को सुन कर मोहित होकर उस का मुख देखने लगे। तव विक्वेदेवा पितरों को योग से अष्ट देख उन को त्याग कर स्वर्ग को चळे गए। चन्द्रमा ने अपनी आत्मजा ऊर्जी को उस स्थान में न देख मन में ध्यान कर के जाना कि काम से पीड़ित हुई ऊर्जा पितरों को प्राप्त हो रही है। तव उन्हों ने पितरों को शाप दिया कि तुम योग से अष्ट हो जाओ और इस ने जो तुम पर मोहित हो पतिभाव से तुम को वरा है, इस कारण से यह नदी होकर लोक में कोका नाम से प्रसिद्ध हो इस पर्वत के शिखर पर स्थित रहे।</p>
+<p>निदान चन्द्रमा के शाप से पितर योगभ्रष्ट हो हिमवान पर्वत के नीचे जा पड़े और ऊर्जा भी कोका नाम से विख्यात नदी होकर वहां पर वेग से बहने लगो। पितर भी योंग से हीन हो उस नदी को देखने लगे, तब वह एक उत्तम तीर्थ हो गया। उस पर्वत ने क्षुघा से पीड़ित पितरों को देख कर उनके 'भोजन के छिये घदरीवन तथा अपृत देने वाली गौं को आज्ञा दी और उस कोका क्यों नदी का जल दुग्ध होगया। इसी तरह पाप युक्त होकर पितर १०००० वर्ष वास करते रहे। सव लोक स्वधाकार और पितरों से रहित और बैत्य आदि वली हो गए, तव वे सब विक्वेदेवों से रहित पितरों को देख कर चारो तरफ में आए। उन्हें आते देख कोका ने कोध से युक्त हो अपने वेग मे हिमांचल को डुवा कर पितरों को घेर लिया। पितरों को अन्तर हुए देख राष्ठस आदिक भय देने के ळिये वहांही स्थित हो गए, पितर जल में दुःखित होकर हरिकी शरण में गए, और उनकी बहुत स्तुतिकी । तव विष्णु ने दिव्य मूर्ति मूकर ऋष धारण कर जरु में डूबे हुए पिंहगणों का उद्धार किया। शूकर रूप धारण करके पितरों का उच्छार करने से वहां विष्णुतीर्ध स्यापित हुआ । सूक्तरभगदान ने विष्णु से जल और अपने रोमों से उत्पन्न हूई कुशा को छेकर अपने पसीने से उत्पन्न हुए तिछों सहित उस उत्तम तीर्थ में पितरों का तर्पण किया। वाराइजी ने कहा कि कोंका के जल का पान पापों का नाश करता है, उस तीर्ध में स्नान करनेवाठा धन्य है। माध मास के शुकू पक्ष में पातःकाल कोका में स्नान करे और ५ दिन वहां ठहरे। एकादशी और द्वादशी को वहां रहना योड है।</p>
+<p>नरसिंहपुराण-( ३९ वां अध्याय ) वाराइजी ने कोका नामक तीर्य में वाराहरूप छोड़ कर बैष्णवी' के हित के लिये उसको उत्तम तीर्थ बना दिया।</p>
+<p>गहड़पुराण-( पूर्वीद्धे ८१ वां अध्याय ) कोकामुल तीर्य संपूर्ण काम का देने वाळा है।</p>
+<p>कूर्मपुराण--( उपरिभाग, ३४ वां अध्याय ) कोकामुख नामक विष्णु का तीय है, उसके द्र्शन करने से सम्पूर्ण पातकों का विनास होजाता है और विष्णुलोक मिलता है। (४० वां अध्याय) वाराह तीर्य में जनार्दन भगवान रहते हें। वहां स्नानादिक कर्ष करने से मनुष्य को विष्णुकोंक में निवास होता है।</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0108.jpg" alt="Page 108 of the scan: a picture, a plate or a page with little text." loading="lazy" width="594" height="1015">
+<figcaption><strong>Scan page 108.</strong> Page 108 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0109.jpg" alt="Page 109 of the scan: a picture, a plate or a page with little text." loading="lazy" width="594" height="1015">
+<figcaption><strong>Scan page 109.</strong> Page 109 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 105–120 of the <a href="https://archive.org/details/wg180">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p108-1">
+<p>उसका</p>
+<p>रे निक-&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. भारत-भ्रमण, तीसरा खण्ड, चौथा अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. भारत-भ्रमण, तीसरा खण्ड, चौथा अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

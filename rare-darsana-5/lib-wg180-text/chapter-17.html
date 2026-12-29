@@ -1,0 +1,821 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg180-text/chapter-17.html">
+<link rel="prev" href="chapter-16.html">
+<link rel="next" href="chapter-18.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1902 -Bharat Bhraman (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण के तीसरे खंड का सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण, तीसरा खण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारत-भ्रमण, तीसरा खण्ड, पहला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारत-भ्रमण, तीसरा खण्ड, दूसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारत-भ्रमण, तीसरा खण्ड, तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारत-भ्रमण, तीसरा खण्ड, चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारत-भ्रमण, तीसरा खण्ड, नवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारत-भ्रमण, तीसरा खण्ड, ग्यारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारत-भ्रमण, तीसरा खण्ड, बारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत-भ्रमण, तीसरा खण्ड, चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-17.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारत-भ्रमण, तीसरा खण्ड, सत्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारत-भ्रमण, तीसरा खण्ड, अठारहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-">Chapter 15: भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय<a class="headerlink" href="#chapter-15-" title="Permanent link">&para;</a></h1>
+<h2 id="151-">15.1 भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय<a class="headerlink" href="#151-" title="Permanent link">&para;</a></h2>
+<p>200 अपने पिताके आश्रम ( सिद्धपुर ) से माता की आज्ञा लेकर ईशाण कोण की ओर ( गंगासागर में ) गये। . वहां समुद्र ने उनका पूजन कर उनके रहने का स्थान दिया । अव तक कपिछदेवजी त्रिलोक की शान्ति के निमित्त योग धारण करके उसी स्थान पर विराजमान हैं।</p>
+<p>-65/19.01-03-</p>
+<p>पंदुहवां ग्रध्याय ।</p>
+<p>(सूबे उड़ीसे में) कटक, तप्तकुंड, भुवनेश्वर,</p>
+<p>और खंडगिरि।</p>
+<p>कटक ।</p>
+<p>कलकत्ते के कोयलेघाट से सप्ताह में कई बार कई कंपनी के आगवोट यात्रियों को छेकर के खूछते हैं । एक आदमी का भाड़ा दो रुपया छंगता है और आगवोट पर चढ़ानेवाली डोंगी का महमूल प्रति आदमी को दो आना अलग हेना पड़ता है। चांदवाली में आगवोट से उतरना होता है। वहां से छोटे छोटे आगवोट नदी और नहर के मार्ग से यालियों को कटक पहुंचाते हैं। कटक से ५३ मील जगन्नाथपुरी तक सुन्दर सड़क बनी है। मकर की संक्रांति के समय कलकत्ते से एक कंपनी का आगवोट समुद्र के मार्ग से पुरी तक जाता है। वह यालियों को मकर की संक्रांति से एक दिन पहले गंगासागर में पहुंचाता है; संकांति के दूसरे दिन वहां से चल कर तीसरे दिन कलकत्ते से २७७ मीळ दूर पुरी में पहुंच जाता है; ३ रात पुरी में रह कर वहां से लौटता है और याहियों को लेकर उसके दूसरे दिन कलकत्ता पहुंच जाता है। एक आदमी के जाने आने का भाड़ा पहछे दरने का ५०७, दूसरे दरने का ३०) दरमियानी दरने का १८) और तीसरे दरने का १२) रूपया छगवा है। समुद्र साधारण तरहसे कार्त्तिक से फागुन तक हरुकी हवे के साथ शांत</p>
+<p>रहता है, इसके भीतर की यात्रा अच्छी है।</p>
+<p>में एक वड़े आगवोट में, जिसपर रात्रि में विजली की रोशनी होती है, कोयछेघाट पर चढ़ा। आगवोट सवेरे ५ वने खुला और १० वने रात को चां- दबाली में पहुंच कर वैतरनी नदी में लग गया। वहां वाजार है और यात्रियों के टिकने के लिये मोदियों के मकान वने हैं। कलकत्ते से जल के मार्ग से ३ मील कंपनीवाग, ६ मील रायगंज, २९ मील फल्टाहौस, ३६ मील लोवर फल्टा, ४८ मील डायमंड हारवर, ६८ मील कजरी और लगभग २०० मील चांदवाली है। चांदवाली से १२ कोस पश्चिम वैतरनी नदी के किनारे पर जाजपुर है, जिसका बृत्तान्त आगे मिलेगा। वांदवाली से छोटे छोटे आगवोट कटक जाते हैं। मैं दूसरे दिन दस वजे दिन में आगवोट पर चढ़ा। आगवोट वैतरनी नदी, ब्राह्मनी नदी और एक नहर में क्रम क्रम से चल कर २३ घंटे में कटक के जोवरा घाट पर ( महानदी के दहिने तीर पर ) पहुंच गया। मार्ग में स्थान २ पर नहर के फाटको के पास मुसाफिर आगवोट पर चढ़ते उतरते थे।</p>
+<p>कटक कसवे से कई एक सड़कें निकली हैं; —एक सड़क दक्षिण पूरी को; दूसरी पूर्वोत्तर जाजपुर, वाळेक्वर और मेदनीपुर को तथा मेदनीपुर से पूर्व कलकत्ते को और उत्तर वांकुड़ा हो कर रानीगंज को; तीसरी पश्चिमोत्तर अंगोल हो कर संभलपुर को और चौथी सड़क दक्षिण-पश्चिम रंभा, गंजाम, व्रसपुर, राजपहेंद्री और बैलोर होकर विजवाड़े को गई है।</p>
+<p>सूबे उड़ीसे में (२० अंश, २९ कला, ४ बिकला उत्तर अक्षांश और ८५ अंश, ५४ कला, ९ विकला, पूर्व देशांतर में ) महानदी के दहिने किनारे पर महानदी और उसकी शाखा काठजूड़ी के मेल के निकट सूवे उड़ीसे की राज- धानी, कटक जिल्ले का सदर स्थान और जिल्ले में प्रधान शहर कटक है।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय कटक में ४७१८६ मनुष्य थे; अर्थात् २५२३५ पुरुष और २१९५१ स्नियां। इनमें ३६५०८ हिंदू, ८३९२ मुसलमान, २२४० छरतान, ४१ जैन, ३ वौद्ध और २ दूसरे थे। ्मनुष्य-गणना के अनु- सार यह भारतवर्ष में ८१ वां और सूवे उड़ीसे में पहिला शहर है।</p>
+<p>कटक शहर के उत्तर और पूर्व महानदी और पश्चिम काठजूड़ी नदी वहती है। वरसात में महानदी वहुत वढ़ जाती है। शहर को वाढ़ से 202 वंचाने के लिये काठनूडी के एक किनारे पर नीचे से ऊपर तक पत्थर के ढोकों से बांध बनाया गया है ! नदियों की धाराओं को काबू में छाने के लिये कटक के पास मशहूर वांध वनाये गये हैं; जिनमें से विरुपा नदी का वांघ लगभग दो इजार फीट लंवा और ९ फीट ऊंचा, जिसमे उड़ीसे के खेतों को पटाने के लिये २ नंहर निकली हैं और महानदी का वांध ६४०० फीट लंगा और १२ई फीट ऊंचा है । महानदी का यांध सन् १८६९-१८७० ई० में तैयार हुआ, उसके वनाने में लगभग १३ लाख रुपया खर्च पड़ा।</p>
+<p>कटक के जोवरा नदी के पास जोवरा घाट पर महानदी में आगवोट लगते हैं और उसी घाट के पास आगवोट वनाने का कारखाना हैं। जोवरा- घाट मे १ मील कटक शहर का वक्सी वाजार और २ मील वालू वाजार और चौधरी वाजार है। वालू वाजार में प्रधान टुक्ताने हैं। कटक शहर सोने और चांदी के गइने के लिये प्रसिद्ध है। इसके समान साफ और सुन्दर चान्दी के गहनें हिन्दूस्तान में दूसरी किसी जगह भी नहीं वनते हैं। कटक सूवे उड़ीसे में प्रधान तिजारती जगह है। वीमारी फैलने के डर से सर्वसाधारण यात्री शहर के भीतर जाने नहीं पाते हैं।</p>
+<p>छावनियों के वीच में और किले को जाती हुई सड़क के दहिने ढाक वंगाला है। उसमे करीव ४०० गज वाद परेडकी जमीन है। शहर से लगभग १ मील दूर काठजूड़ी नदी के दक्षिण किनारे पर १४ वीं शदी के राजा अनंग- भीमदेव का वनवाया हुआ "वारह वटी" नामक एक पुराना किला हैं, जो अव मही के टीलों का सिलसिला हो गया है। उसकी खाई के पत्यर सन् १८७३ में एक अस्पाताल वनाने के लिये और किले के पत्यर ‘‘फल्सपाइन्ट” के पास ‘‘छाइटहौस” बनाने के लिये ले लियेगये थे। किले के पूर्व की दोवार में एक फाटक और फतेदखां की मसजिद हैं। नहर के पुछ के आगे दहिने ओर कमिञ्नर की कचहरी एक बड़ी इमारत है। इनके अलावे कटक में दीवानी और फौजदारी की कचहरियां, पुलिस-स्टेशन, अस्पाताल और स्कूल हैं।</p>
+<p>कटक से बुध के दिन तीन कस्पनियों के छोटे छोटे कई आगवोट खुलकर चान्दबाली जाते हैं, जिनके यात्रो बड़े आगवोटों पर चढ़कर चान्दवाली से समुद्र की राइसे कलकत्ते पहुँचते हैं । इर शनीचर को एक छोटा आगवोट कटक से खुल कर आवा के पास सपुद्र में जानेवाले आगवोट पर मोसाफिरों को चड़ाता है; वह वड़ा आगवोट कलकत्ते जाने के लिये आवा से सोमवार को खूळता है। एक गवर्नमेंट आगवोट कटक से नहर होकर सप्ताह में दो वार भद्रक को जाता है। वी, आई, एस, एन, कम्पनी का आगवोट मदरास ओर दूसरे वन्दरगाहों के लिये ‘‘फरस पाइंट’’ के पास मोसाफिरों को चढ़ाता है। एक छोटा आगवोट कटक और फल्तपाइंट के वीच में आता जाता है और कलकत्ते और वस्वे और किनारों के दूसरे वन्दरगाहों के मोसाफिरों को जतारता चढ़ाता है । कटक से ६४१ मील फल्सपाइंट हैं; इसमें से ५४ मील नहर की राह है। आप तवर से पार्ग में २४ घंटे लगते हैं। कटक छोड़ने के आधे घंटे वाद वोट फाटक से निकलता है और केन्द्रपारा नहर में प्रवेश करता है। नहर के दो हिस्सों में हो जाने की जगह पर वह ६ घंटे में पहुंचता है । नहर की दहिनी शाखा मरमूघाट को और वाएँ दाली चान्दवाली के लिये आवा को गई है।</p>
+<p>महानदी मध्य देश के राम्पुर जिछे में नवगढ़ के पास से निकल कर संभल- पुर होकर ५३० मील पूर्व-दक्षिण वहने के उपरान्त कटक में पचास साठ मील पूर्व ‘‘फल्सपाइंट” के पास समुद्र में मिली है । फल्सपाइंट छाइट हाउस से पुक तरफ कलकत्ता २१७ मील और दूसरी तरफ जगनायपुरी ६० मील है।</p>
+<p>रेलवे लाईन दक्षिण-पश्चिम से वेजवाड़ा, ब्रह्मपुर और भुवनेश्वर होकर कटक के पास तक तैयार हो चुकी हैं और पूर्वोत्तर में मेदनीपुर तथा वाळेक्वर होकर कटक तक कई एक वर्षों में तैयार हो जायगी।</p>
+<p>कटक से दक्षिण-पश्चिम ‘‘सद्सें मरइटा रेळवे” के वेजवाड़े के स्टेशन तक । इंग्र कोष्ट रेलवे” की लाइन यनगई है। पर अभी गाड़ी नहीं चलती। (१) वटक से दलिण-पश्चिम “ईष्ट कोष्ट</p>
+<p>मील मसिद्ध स्टेशनों के फासिले;</p>
+<p>शहर मे ६ मीछ कटक</p>
+<p>रेलवे," जिसका महसूल फी</p>
+<p>रोड से-</p>
+<p>१२. भूबनेम्बर।</p>
+<p>मील २ पाई होगा-</p>
+<p>રૂષ 298 २२ खुरदा रोड ( जटनी )।</p>
+<p>२७९ चेजवाडा</p>
+<p>गुँटकल</p>
+<p>जंकजन । ८४ रंभा।</p>
+<p>१९२ गुंटकल से रेनिगुंटा ११४ ब्रह्मपुर ।</p>
+<p>जंक्झन । १२९ इच्छापर।</p>
+<p>४१ रेनिगुंटा से आरकोनम् २०५ चीकाकोळ रोड । २४८ विजयानगरम् ।</p>
+<p>লंक्शन।</p>
+<p>१८ आरकोनम् मे कांचीवरम् । २८४ विजगापटन ।</p>
+<p>२२ कांचीवरम्.से चिंगलपटम् ३६९ कोकानद वन्दर।</p>
+<p>?१६ चिंगलपटम् से चिदंवरम्। ३७८ समालकोट जंक्शन। ४१० राजमहेन्द्री ।</p>
+<p>४२ चिवंबरम् से फुंभकोनम्।</p>
+<p>२५ कुंभकोनम् से तंजोर ५०८ वेजवाड़ा जंक्शन।</p>
+<p>खुरदा रोड़ से एक</p>
+<p>জঁক্যান।</p>
+<p>ळाइन जगनायपुरी को</p>
+<p>३४ तंजोर से तिचनापली</p>
+<p>जायगी।</p>
+<p>फोर्ट । (२) वेजवाड़ें से पश्चिम-दक्षिण "सदर्न</p>
+<p>९३ तिचनापली फोर्ट से मरहटा रेळवे," जिसके तीसरे दर्जे</p>
+<p>मदुरा । का महमूल फी मील २ पाई है.</p>
+<p>१३७० जोड़। मील मसिद्ध स्टेशन-</p>
+<p>१०१ सड़क द्वारा मदुरा से</p>
+<p>७ मंगुलगिरि ।</p>
+<p>रामेश्वर ।</p>
+<p>१९१ गंतूर।</p>
+<p>१४७१ कटक से रामेश्वर। १८८१ नदियाल।</p>
+<p>रेनिगुंटा जंक्शन से ६ २३६ कर्नूल रोड।</p>
+<p>मील तिपती (वालाजी),</p>
+<p>आरकोनम् जंक्शन से २७९ गंटकल जंक्शन। (३) कटक से रामेम्वर का फासिला<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">1</a></sup></p>
+<p>जो आदमी एकही याता में जगन्नाथजी, रामेक्वर, द्वारिका और वदरी- नारायण जाना चाहे उनको नीचे लिखे हुए रास्ते से जाना चाहिए । ਸੀਲ</p>
+<p>नाम स्थान---</p>
+<p>कटक से महुरा; वेजवाड़ा गुंटकल जंक्झन, आरकोनम् जंक्झन, कांची 93190</p>
+<p>और चित्रनापल्ली होकर। ११०२ मदुरा से वम्बई, गुन्टकल और पूना होकर। १००९ पोरवन्दर मे हरिद्वार; महसाना जंक्सन अजमेर, गाजियावाद और</p>
+<p>सहारनपुर होकर।</p>
+<p>मील काठगोदाम से कलकत्ता; सीतापुर, लखनऊ, वनारस, 999</p>
+<p>मुगलसराय, पटना और वैद्यनाथ होकर।</p>
+<p>मिजान रेल के रास्ते का कटक से कलकत्ते तक। 8800</p>
+<p>कटक से जगन्नायपुरी और जगन्नाथपुरी से कटकतक; बैछगाड़ी 305</p>
+<p>की सड़क।</p>
+<p>ं महुरा से राग्वेक्वर और राग्वेक्वर से महुरा तक; वैट गाड़ी की सड़क। २०२</p>
+<p>वम्बई से द्वारिका; आगवोट द्वारा। 3195</p>
+<p>द्वारिका में पोरपन्दर, आगवोट द्वारा।</p>
+<p>हरिद्वार से काठगोदाम, केदारनाथ, वदरीनाथ और मीलचौरी ers</p>
+<p>होकर पहाड़ी राह।</p>
+<p>कलकत्ता से कटक आगवोट दारा। २६०</p>
+<p>जोड़ खुसकी और जन्न के मार्ग का। 2888</p>
+<p>जोड़ रेलवे, खुसकी और जल के मार्ग से; कटक से, पुरी, रामेश्वर, 4628</p>
+<p>द्वारिका और वदरीनाथ होकर कटक तक।</p>
+<p>कुछ कोग रागेश्वर जाने के लिये कटक से जल और थल (अर्थात् सड़क) के मार्ग से पायः समुद्र के किनारे किनारे रंभा, गंजाम, ब्रह्मपुर, चिकाकोल, विजयानगरम्, सावलकोटा, राजमहेंद्री, धवलेखर, वेलौर, वेजवाड़ा, नैलोर, ब्यंकटगिरि आदि प्रसिद्ध स्थानों को होकर रैनिगुन्टा लंक्शन में जाकर रेळ- गाड़ी में चढ़ते हैं। कोई कोई आदमी वेजवाड़े के स्टेशन पर रेलगाड़ी में</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय । ନ୍ତନ सवार हो गुन्टकल जंक्शन होकर रैनिगुन्टा जाते हैं। राजमहेंद्री के समीप गोदावरी नदी और वेजवाड़े के निकट कृष्णा नदी पार उतरना पड़ता है। वेजवाड़े से ३ कोस मंगलगिरि पर पत्रानृसिंह हैं । यह पैदल का मार्ग क्लेश दायक है; किन्तु अव इस मार्ग में रेल वन गई। मील में फैलता है। इसके उत्तर वैतरनी नदी और ढमरा कोल, जो वालेक्वर जिले मे इसको अलग करते हैं; पूर्व वंगाल की खाड़ी; दक्षिण पुरी जिला और पश्चिम जड़ीसा का मालगुजार राज्य है। जिले का सदर-स्थान कटक है। इस जिले की अनेक पहाड़ियों पर देव-स्थान और छोटे छोटे पुराने किले देखने में आते हैं। उदयगिरि पहाड़ी पर पविल तालाव और हीन दशा में पड़े हुए अनेक मंदिर और गुफाएँ हैं। जिले की सब से ऊंची पहाड़ी २५०० फीट ऊंची है। देशी राज्य में एक पहाड़ी की मदाविद्या चोटी पर एक मसिद्ध जिव मंदिर है। जिले के उतरी सीमा पर वैतरनी नदी, दक्षिण भाग में महानदी और मध्य में ज्ञाहाणी नदी वहती है। ये तीनों नदियां ढमरा, महानदी और देवी इन तीन सपुद्र के कोलों द्वारा सपुद्र में मिली हैं। वालेक्वर जिळे में ढुमरा गांव के निकट वंदरगाह है। कटक जिले में ४ नहर भी वनी हैं।</p>
+<p>सन् १८८१ की मनुष्य-गणना के समय कटक जिले में १७३८१६५ मनुष्य थे; अर्थात् १६८७६०८ हिंदू, ३७२५९ मुसलमान; २३३१ कृस्तान, ८५७ आदि निवासी इत्यादि, १०४ सिवल, ३ वौद्ध, और ३ ज्ञाहा। जातियों के खाने में ३३९४२५ खंडाइत, १७७१९३ जाहाण, १४०८७० ग्वाला, १०३३१४ चासा, ७८९६७ पान, ७३८८२ कंघारा,</p>
+<p>42448 तेली, ६६८१९ वास्ती, ५३४३६ जूद्र, ४६८९८ कॅवट, ४१७७७ तांती, ४१७६१ कान, ३२७०९ वनियां, २४७९२ गोंड़, १०७८२ राजपूत और घेष में भूइया, खरवार, खांद, सवर इत्यादि थे।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय कटक जिले के कसवे कटक में ४७१८६, केन्द्रपाड़ा में १७६४७ और जानपुर में ११९९२ मनुष्य थे। जिछे में खुदी एक प्रसिद्ध चस्तीं है।</p>
+<p>कटक, १८९३।</p>
+<p>2005</p>
+<p>इतिहास-कटक जिले का इतिहास उड़ीमें के इतिहास में सामिल है। केशरी वंश के एक मतापी राजा नृपति केशरी ने, जिसका राज्य सन् ९४१ से ९५३ ईं ) तक था. कटक शहर को बसाया और केशरीवंश की राजधानी भुवनेञ्वर को छोड़ कर कडक में रहने छगा। अंगरेजों ने सन् १८०३ ई॰ में उड़ीसा देश के यिजय करने के समय कटक के प्राने किछे को छे लिया। वह किला हीन दशा में अवतक विद्यमान है।</p>
+<p>सूवे उड़ीसा-गंगाल के लेफिटनॅट-गवर्नर के आधीन विहार, वंगाल, छोटानागपुर और उड़ीसा ये ४ सूबे हैं, - इनमें मे सूबे उड़ीसे का मधान शहर और उसकी राजधानी कटक है। सूबे उड़ीसे के उत्तर और पूर्वीचर सूवे छोटा नागपुर और सूबे बंगाल, पूर्व और दसिण-पूर्व बंगाल की खाड़ी; दलिण मदरास हाता और परिचम मध्यदेश है। इस मुवे का छेतफल २४२४० वर्ग मोल है, जिनमें से भीतर की ओर १५१८७ वर्ग मील उड़ोसे के माळगूजार राज्य और समुद्र के किनारे की ओर ९०५३ वर्ग मील अंगरेजी राज्य हैं। उड़ीसे की नदियों में महानदी, ब्राह्मनी, वैतरनी, सुवर्णरेखा और मिंलदी नदी और पंदिरों में भुवनेश्वर, जगन्नाय जी और कोनार्क के मंदिर मधान हैं। उस सूचे की पहाड़ियों में कई वौद्ध गुफाए बनी हुई हैं।</p>
+<p>उड़ीसे के अंगरेजी राज्य में कटक, पुरी, वाळेक्वर, वांकी और अंगोल ये ५ जिले हैं। सन् १८८१ की मनुष्य-गणना के समय अंगरेजी राज्य में ३७३०७३५ मनुत्य घे, अयति् ३६३४०४९ हिंदू, ८५६११ मुसलमान, ६९३० लंगळी और पहाड़ी इत्यादि, ३९८२ कृस्तान, १५२ सिक्ख, ७ वौद्ध, ३ व्राह्म, और १ यहूदी । सन् १८९१ की मनुष्य-गणना के समय कटक जिछे के कसवे कटक में ४७७७४६, केंद्रपाड़ा में १७६४७ और जाजपुर में ११९९२; पुरी जिले के पुरी कसवे में २८७९४ और वालेक्वर जिले के वालेक्वर कसवे में २०७७५ मनुप्य थे ।सूचे उड़ीसे के अंगरेजी राज्य के ५ जिल्लों में से वांकी और अंगोल ये दोंनों पहिळे देशी पालगुजार राज्य थे। सन् १८४० में वांकी और सन् १८४७ में अंगोल का राज्य अंगरेजी सरकार ने छीन लिया। अब ये अंगरेजी मिल-</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, पंद्रहवां अध्याय । 205 कियत हैं। सन् १८८१ की मनुष्य-गणना के समय वांकी जिले के ११६ वर्गमीळ क्षेत्रफल में ५६९०० मनुष्य थे, अयरित् ५६६१९ हिंदू, २७० मुसलमान और '११ बृस्तान और अंगोल जिले के ८८१ वर्ग मील सेलफल में १०१९०३ मनुष्य थे; अर्थात् १००३६६ हिंदू, २७५ मुसलमान, ६ क्रस्तान और १२५६ आदि निवासी इत्यादि।</p>
+<p>सूवे उड़ीसे के पायः सव छोग काळे और सांवळे रंग के होते हैं। वे अपने सिर पर वड़े घेरे का शिखा रखते हैं। पायः सन हिंदू सर्वदा अपनी दादी और मूछ मुड़वाते हैं। जड़ीसे में वहुतेरे लोगों को हाथीपांव की चीमारी होती है। वंगाल के अपेक्षा वहां के लोग गंवार होते हैं। सूबे वंगाल के समान वहां के लोगों का भी साधारण भोजन मछली और भात है। वे लोग पान वहुत खाते हैं।</p>
+<p>उड़ीमें में उड़िया अक्षर प्रचलित हैं। सरकारी कचहरियों में भी उड़ियें अक्षर में काम होता है। वहुतेरें ग्रन्थ ताड़-पत्नों पर उड़िये असर में लिखे हुए हें और छिखे जाते हैं । ताड़के पत्नों पर एक तरह के कांटे से चिना स्याही के अक्षरों की छकीरें छिखी जाती हैं।</p>
+<p>वहां के लोग २१ या ३ मील को एक कोस कहते हैं। वहां आटा कम होता है, वर्तन काले रंग के होते हैं; परन्तुं पुरी में नहीं। समुद्र के निकट नमक बनता है । डड़ीसे में १०५ रुपये के वजन का सेर चलता है । चावल आदि कची रसोई की सामग्री सर्वल पिलती हैं। वहुतेरे तालावों और पोखरियों के जल गंदे होते हैं। उड़िये लोग उसी का जल पीते हें और जसी के किनारे मल पूल त्याग करते हैं। उड़ीसे का जल वायु वड़ा रोगकारक है। सरकार वीमारी फैलने के भय से कटक आदि शहरों में सर्व साधारण परवेशी मुसाफिरों को जाने नहीं देती है । शहर और बड़ी चटियों के मकानों ये आइन के नियम के मोताविक मुसाफिर टिक सकते हैं; अधिक मुसाफिरों को टिकाने से मकान के माळिक की सजा होती है। वहां के लोग चैतन्य महाप्रभु को विष्णु का अवतार मान कर उनकी पूजा करते हैं और अपने अपने मकान के पास उनकी पूजा के लिए एक छोटा गृह खाली रखते हैं। चैतन्य ने वैष्णव के मत की शिक्षा संपूर्ण बंगाल और उड़ीसे में फैलाई।</p>
+<p>२७९</p>
+<p>देया के</p>
+<p>मेदनीपुर<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">2</a></sup></p>
+<p>सटन, १८९३</p>
+<p>295 चैतन्य महाप्रभू का जीवन चरित भारत भ्रमण के इसी खंड के नदिया के इत्तांत में हैं। उड़ीसे में १७ मालगूजार राज्य हैं। उनके उत्तर सिंहभूमि और मेदनीपुर जिला; पूर्व उड़ीसे का अंगरेजी राज्य; दक्षिण मद्रास हाते का गंजाम जिला और पश्चिम मध्य देश में पटना, सोनपुर, वामड़ा इत्यादि देशी राज्य और छोटे नागपुर में कई छोटे देशी राज्य हैं। उडीसे के मालगुजार राज्यों का तिज नीचे है-</p>
+<p>तसखोसी</p>
+<p>गवर्तमेन्ट</p>
+<p>मनुष्य-संख्या</p>
+<p>संवर्फल</p>
+<p>मालगुजारी नंबर</p>
+<p>का 'कर'</p>
+<p>मालगुजार राज्य</p>
+<p>वर्ग मोल</p>
+<p>सन् १८८१ई०</p>
+<p>रूपया</p>
+<p>रुपया</p>
+<p>मोरभंज</p>
+<p>85.83</p>
+<p>366,030</p>
+<p>332090</p>
+<p>2080</p>
+<p>धंकेल.</p>
+<p>6900</p>
+<p>206396</p>
+<p>208800</p>
+<p>5385</p>
+<p>चोड्.</p>
+<p>502056</p>
+<p>2088</p>
+<p>20000</p>
+<p>क्योंझोर</p>
+<p>3098</p>
+<p>२१५६१२</p>
+<p>20000</p>
+<p>99,90</p>
+<p>શ્રક્ષ્ટ્રેટર</p>
+<p>५५२०.</p>
+<p>नयागढ</p>
+<p>666</p>
+<p>60000</p>
+<p>२९७७२</p>
+<p>२८३६०</p>
+<p>वर्षा</p>
+<p>2800</p>
+<p>838</p>
+<p>हह२९ह</p>
+<p>288</p>
+<p>28840</p>
+<p>8850</p>
+<p>खांडपाडा ...</p>
+<p>486</p>
+<p>89806</p>
+<p>20000</p>
+<p>650</p>
+<p>दसपछा .....</p>
+<p>205</p>
+<p>60802</p>
+<p>29860</p>
+<p>नीछगिरि...</p>
+<p>39,00</p>
+<p>203</p>
+<p>38439</p>
+<p>26,000</p>
+<p>9800</p>
+<p>रानापर ....</p>
+<p>90095</p>
+<p>239</p>
+<p>286,80</p>
+<p>2820</p>
+<p>298</p>
+<p>52623</p>
+<p>नरसिंहपुर....</p>
+<p>22000</p>
+<p>9860</p>
+<p>36690</p>
+<p>398</p>
+<p>92000</p>
+<p>9030</p>
+<p>ताल्चर .....</p>
+<p>80035</p>
+<p>92000</p>
+<p>OEU</p>
+<p>अटमलिक</p>
+<p>860</p>
+<p>20255</p>
+<p>20.00</p>
+<p>३१२</p>
+<p>640</p>
+<p>हिन्डोला ..... ୨୍ତ୍</p>
+<p>99660</p>
+<p>6000</p>
+<p>640</p>
+<p>टिगरिया ..</p>
+<p>03388</p>
+<p>842</p>
+<p>6,000</p>
+<p>पछडरा.</p>
+<p>0993-c 33770</p>
+<p>1826385</p>
+<p>96969</p>
+<p>জীৰু। 260</p>
+<p>इन राजाओं में मोरभंज, धंकेल, वोड़, क्योंझोर, नयागढ़ इत्यादि के बहु- तेरे राजा राजपूत हैं। पलहरा राज्य के गवर्नपंट का कर क्योंझोर में सामि- छ है । सन् १८९१ की मनुष्य-गणना के समय इन राज्यों में से केवळ खांड- पाड़ा वस्ती में ५ इजार से अधिक याने ५०५१ मनुष्य थे।</p>
+<p>उडी़से के मालगुजार राज्यों में बहुत फ्हाडी सिल सिल्टे हैं। भीतर की ऊंची भूमि पर महानदी, ब्राह्मणी और बैतरनी ये ३ वडी नदियां बहती हैं। जंगलों का दृझ्य मनोरम है । समतल भूमि पर हिन्दू उड़िया लोग, जो आवादी के तीन चोथाई हैं, वसते हैं और पहाड़ियों पर आदि निवासी अर्थात् पहादी और लंगली लोंग निवास करते हैं । उनमें खांद अधिक प्रसिद्ध हैं, जो केवल खेती और लड़ाई का काम करते हैं। उनके देवते वहुत हैं, जिनको बे लोग रुधिर चढ़ाते हैं। उनमें पृथ्वी देवी प्रधान हैं, जिसको वर्ष में दो वार खेत वोने और काटने के समय मनुष्य वलि दिए जाते थे; उस मनुष्य को खंभे में वांध कर उसको दुकड़े टुकड़े करके पत्येक खेत में एक हुकडा गाड़ा जाता था। जब सन् १८३५ ई॰ में वहां अङ्गनेजी राज्य हुआ, तव नर वछिदान रोका गया और उस काम के लिये अंगरेजी अफसर नियत किये गये।</p>
+<p>एक जाति जुआंग या पटुआ कहलाती है, उस जाति के लोग पहले नंगे रहते थे। उनकी स्नियां अपने आगे पीछे पतों के गुच्छे लटकाती थीं। सन् १८७१ ई० में वहां के अङ्गरेली अफसर ने उनको पहनने के लिए कपड़े के टुकड़े दिये, तवसे वे कपड़े पहनने छगीं।</p>
+<p>इतिहास-- जड़ीसे के पूर्व काल का इतिहास तार के पत्तोंपर लोहें के कलम से विना रोशनाई के लिखा हुआ है। उसमें महाभारत के समय से वर्तमान समय तक के १०७ राजाओं के नाम हैं और लिखा है कि पहले के १२ राजाओं ने ३ हजार वर्ष से अधिक राज्य किया था, जिनमें से पहळे के ३ राजाओं ने, जिनका नाम महाभारत में है, लगभग १३०० वर्ष राज्य किया ।</p>
+<p>उड़ीसे का ठीक इतिहास सन् ईस्वी के पहिछे १४०७ और १०३६ वर्ष के वीच से या राजा र्यकरदेव के उत्तराधिकारी गीतमदेव के समय से आरंभ</p>
+<p>कटक, १८९३।</p>
+<p>269 होता है। उस बंश के छठवें राजा महेंद्रदेव के राज्य के समय में शहर राज- महेंद्री बसाई गई और राजधानी वनी । वह राजा सन ईस्वी के पहिले १०३७ और ८२२ के वीच में था । सन् ईस्वी के चार पांच सौ वर्ष पहिछे से उसके आरंभ तक उड़ीसे में वौद्ध लौगों का राज्य था। सन् ईस्वी के ५० वर्ष पहिछे से ३१९ वर्ष पीछे तक का इतिहास ताड़ के पत्तों के छेख में नहीं है। यह जान पड़ता है कि उसी समय मं उड़ीसे की पहाड़ियों और चट्टानों में काट कर गुफा और मठ वनाये गये। उड़ीसे के चट्टानों पर के राजा अशोक के समय के शिला लेखों से और वौद्ध गुफाओं से निश्चय होता है कि इशा के ४०० वर्ष पहिले से और लगभग ३०० वर्ष पीछे तक उड़ीसे में लास करके वोद्धों की मधानता थी।</p>
+<p>सन् ४७४ ई० में केशरी बंश के राज्य के नियत करने वाला राजा ययातिकेशरी उड़ीसे पर आक्रमण करने बाळे यावानों को खदेर कर उड़ीसे का राजा वना। उसकी राजधानी भुवनेक्वर कलवा था। उसी समय भुवने- क्वर का वड़ा मंदिर बनाया गया। केशरी वंश के राजाओं के पहिछे के उस देश के राजा वौद्धमत के थे। केशरी वंश के एक प्रतापी राजा ने, जिसका राज्य सन् ९४१ से ९५३ ई० तक था, कटक शहर कों वसाया । सन् ११३२ में केशरी वंश के राज्य का अंत होगया; गंगा वंश का एक राजा दक्षिण से आकर उड़ीसे में राज्य करने लगा । केशरी वंश के राजा जैव थे; किंत गंगा वंश के राजा वैष्णव हुए । इस वंश के पांचवें राजा अनंगभीमदेव ने, जिसने सन् ११७५ से १२०२ तक राज्य किया था, जगन्नाथजी के वर्वमान मंदिर को वनवाया। यह उड़ीसे के सव से वड़े राजाओं में से एक था। कवीरजी ने सन् १३८० और १४२० के वीच में उड़ीसे में धर्म उपदेश किया था और चैतन्य महाप्रभु ने, जो सन् १४८५ से १५२७ तक ये, उड़ीमे के छोगों को शिक्षा दी थी। उड़ीसे में घर घर चैतन्य महाममु की पूजा होती है। सन् १५३२ में गंगा वंश का अंतिम राजा मर गया, उसके दीवान ने सन् १५३४ में उस वंश के सव लोगों को मारकर उस राज्य को ले लिया।</p>
+<p>सन् ५६७-६८ में बंगाल के अफगान पुसकमान सुलेमान ने उड़ीसे के</p>
+<p>भारत-भूमण; तीसरा खण्ड, पंद्रहवां अध्याय ! २८२ स्वाधीन हिंदू राजा को जाजपुर की दीवार के भीतर परास्त किया। उसने पुरी को भी छेलिया। हिंदू राज्य का अंत हो गया। सुटेमान का पुत्र दाउदखां दिल्ली के वादशाह की आधिनता छोड़ कर स्वाधीन पन गया, इस लिये पुगळ और अफगानों की लड़ाई हुई। सन् १५७४ में अफगान छोग परास्त हुए। सन् १५७८ में वूसरी वार अफगानों के परास्त होने पर उड़ीसा वेश अकवर के राज्य का एक भाग वना। सन् १७५१ में महाराष्ट्रों ने मुगलों से उसको जीत लिया। सन् १८०३ में अंगरेंजों ने उड़ीसे पर आक्रमण करके उसको अपने अधिकार में कर लिया।</p>
+<p>डड़ीमें के मालगुजार राजाओं में से अंगोल के राजा ने सन् १८४७ में वगावत किया, इसलिये उसका राज्य अंगरेजी सरकार ने छीन लिया और वांकी के राजा पर सन् १८४० में खून का मुकदमा सावित हुआ, इस कारण से उसका राज्य अंगरेजी राज्य में मिला लिया गया।</p>
+<p>संक्षिप्त प्राचीन कथा—महामारत—(आदिपर्व, १०४ वॉ अध्याय) यली नामक राजा की सुबेष्णा स्त्री से एक अँघे अर्पा ने संभोग किया. जिससे अंग, धंग. कलिंग, पुंड और सुध ये ५ पुत उत्पन्न हुए, जिनके नाम से एक एक देश हो गए। उनमें से कलिंग के नामसे कलिंग देश हुआ। (वनंपर्व ११४ वां अध्याय ) युधिष्ठिर आदि पांडवगण वनवास के समय पर्य्यटन करते हुए गंगासागर तीर्थ में स्नान करके समुद्र के तीर तीर चले । उन्होने कलिंग देश में वैतरनी नदी पार उत्तर कर वहां पितरों का तर्पण किया । पीछे वे लोग उसस्थान से दक्षिण को चलते चलते महेंद्राचल पर्वन पर पहुंचे । कूर्मपुराण-- ( वासीसंहिता, उत्तराई, ३८ वां अध्याय ) कलिंग देश के पश्चिमाई में अपरर्कटक पर्वत से नर्मदा नदी निकली है ( ऊपर के लेखों से ज्ञात होबा है कि मूवे उड़ीमें और मध्यदेश इन दोनों में कलिंग देश है )।</p>
+<p>हिंगपुराण-( ६५ वां अध्याय ) सूर्य्य का पुत्र मनु और मनु का पुत सुधुम्न हुआ। मुधुम्न के उत्कल, गंय और विनताइव ये ३ एत जन्मे, जिनके नामसे एक एक देश हो गये। उनमें से उत्कल के नाम से उत्कल देश हुआ। आदि ब्रह्मपुराण-(४१ वां अध्याय) समुद्र के उत्तर भागमें विरज छेल</p>
+<p>तसकुण्ड, भुवतेववर, १८९३।</p>
+<p>263 (माजपुर) में वैतरनी नदी है, इस तीर्थ के अतिरिक्त जल्कल देश में अन्य भी अनेक पवित तीर्थ हैं और पुरुपोत्तम भगवान निवास करते हैं ( ऊपर के ळेखों से जान पड़ता है कि कळिंग देश का एक भाग उत्कल देश है)।</p>
+<p>आदि वसपुराण-(२७ वां अध्याय) दक्षिण के समद्र के समीप में ओडू देश विख्यात है, जिसमें कोंणादित्य सूर्य (अर्यात् कोंणाकें) रहते हैं (ओड़ वेश का अपश्च श उड़ीसा देश है; उड़ीसे का नाम उत्कल और ओड प्राणों से सिख होता है )।</p>
+<p>तम्रकुण्ड ।</p>
+<p>कटक शहर से २५ मील पश्चिम पुरी जिले का एक सब डिवीजन का सदर-स्थान ग्वुरदा एक वड़ी वस्ती हैं, जिसमें जगनाथपुरी के राजा के पूर्वज लोग रहते थे। वहां पुराने किले की निशानी अब तक विद्यमान है; एक मजीप्टर रहता है और वाजार लगता है। सन् १८१८ ई० से १८२८ तक जिछेका सदर स्थान खुरदा था। एक सड़क कटक से खुरदा हो कर गंजाम को गई है।</p>
+<p>खुरदा से ६ मील परिचम वायपारी गांव के समीप तप्तकुंड नामक एक कूप है, जिसका उष्ण जल सर्वदा खौलता रहता है। कूप में योड़ी दूर पर एक पोखरे के निकट हाटकेश्वर महादेव का मंदिर है। वहां मकर की संक्रांति के समय एक पेछा होता है। पेछा एक मास रहता है। उसमें कपड़े, वर्तन आदि की वकानें जाती हैं।</p>
+<p>भुवनेश्वर ।</p>
+<p>कटक से दक्षिण जगन्नाय-पुरी तक ५३ मीछ बैलगाड़ी की सड़क है। सड़क के किनारों पर मील के पत्यर लगे हैं। दो ढाई रुपये के किराये पर एक वैकगाड़ी कटक से पुरी तक जाती है।</p>
+<p>कटक से १९ मील दक्षिण भुवनेक्वर वस्ती है। कटक से चलने पर २ मीछ आगे एक चृही, ( उससे आमे ? मीछ तक नदी का वाळू ) ३१ ४५ ७; और १३; मीक पर एक एक चही मिलती है। पिछली चही से आगे नदी</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, पंद्रहवां अध्याय । 268 के बालू का मैदान है, जिसमें आगे पुरी की सड़क और दहिने ओर भूवनेक्वर की राह गई है। पिछली चट्टी से लगभग ५१ मील भुवनेक्वर है।</p>
+<p>सूबे उड़ीसे के पुरी जिले में ( २० अंश, १४ कला, ४५ विकला उत्तर अक्षांश और ८५ अंश, ५२ कला, २६ विकला पूर्व देशांतर में ) भुवनेव्यर, रामेक्वर, कपिलेक्वर और भास्करेक्वर के मंदिरों के मध्य में भुवनेक्वर नायक यस्ती है, जिसमें लगभग ४००० आदमी वसते हैं, जिनमें में आधे पंहे तथा पुजारी हैं। भुवनेक्वर क्षेत्र का नाम पूराणों में एकाम्र क्षेत्र लिखा है। यह एक समय उन्नति करता हुआ राख्य की राजधानी था । इसके आस पास दूर दूर तक पयरी की भूमि और जंगल है, जिसमें पहिले ७००० शिव-मंदिर धे, जिनमें से पांच छः सौ अवतक विद्यमान हैं। इन मंदिरों का सुधार कभी नधी' हुआ। सब मंदिर प्रायः एकही प्रकार के हैं और सब में एकही दंग का पत्थर लगा है। पत्थरों पर फूल और वेल मों के अतिरिक्त पत्थर खोदकर असंख्य मुर्तियां वनाई गई हैं। इनमें से अनेक मंदिर वड़े वड़े और सुन्दर हैं, किंतु मुबनेक्वर का मंदिर सबसे विशाल है। यहां के मंदिर जर्जर होगये हैं; इनके सुधार की वड़ी आवरुपकता है।</p>
+<p>मंदिर-भुवनेक्वर बस्ती के पास पुरी के जगन्नायजी के मंदिर से पहिछे का बना हुआ भुवनेक्वर का विशाल मंदिर है। यह मंदिर कारीगरी और बनावट में जगन्नायजी के पंदिर से भी अच्छा है। मधान पंदिर १८० फीट ऊंचा है। इसके प्रत्येक इंच खास करके खड़े हिस्मे नकाशी के काम मे पूर्ण हैं। मंदिर के शिखर पर तिशूल लगा है। इसके भीतर ८ फीट व्यास के अर्धे पर ई हाथ ऊंचे मुबनेक्वर शिवलिंग हैं, जिनको वहां के पंडे लोग इंरिहरात्मक कहते हैं। पंदिर में अंधियारा रहता है इस लिये दिन में भी भीतर दीप जलाया जाता है।</p>
+<p>भूवनेश्वर का मन्दिर पूर्व मुख का है । यन्दिर के आगे लगमोहन, जग- मोहन के आगे नृत्यमंडप और उसके आगे भोगमन्दिर ( एक षूसरे से लगा हुआ ) है। मन्दिर के चारो तरफ वड़े वड़े पत्थरों से वनी हुई ७ फीट मोटी फंची दीवार है, जिसके भीतर देवताओं के बहुतेरे छोटे मन्दिर बने हैं। उड़ीसा देशका प्रसिद्य सुवनेफ़्ररका मन्दिर। भोग मन्दिर के पूर्व सिंह दरवाजे पर सिंह की २ मूर्तियां हैं। घेरे के भीतर क्रिंटुओं के सियाय बूसरा कोई नहीं जाने पाता है । भूवनेक्वर क्षिव की पूजा नीचे लिखे हुए कम से नित्य होती है;-- ? भोर को घंटी बजा कर वह जगाये १२ मिठाई का भोग लगाया जाता है।</p>
+<p>१३ दोपहर के बाद स्नान कराया जाताहे</p>
+<p>जाते हैं।</p>
+<p>१४ चस्त्र पहनाये जाते हैं। २ आरती की जाती है।</p>
+<p>१५ दूसरा भोग लगाया जाता है। ३ पुल घोलाया जाता है।</p>
+<p>१६ बूसरा स्नान कराया जाता है। ४ स्नान कराया आता है।</p>
+<p>१७ वहुपूरय बस्न पहना कर पुष्प और ५ कपड़ा पहनाया जाता है। इ दाना, मिठाई, दही और नारियल</p>
+<p>इतर चढाया जाता है।</p>
+<p>१८ भोग लगाया जाता है।</p>
+<p>का जलपान कराया जाता है।</p>
+<p>१९ एक घंटे वाद रात को भोग ७ पूरी आदि में प्रधान भोग</p>
+<p>लगाया जाता है।</p>
+<p>लगाया जाता है।</p>
+<p>२० डमक लिए और नृत्य करते हुए ८ छोटा जलपान कराया जाता है।</p>
+<p>पंचपूली महावेव की पूर्ति रक्ली ९ मामूली जलपान कराया जाता है।</p>
+<p>जाती है। १० कची और पकी भोग लगाया</p>
+<p>२१ सोने के समय आरती होती है।</p>
+<p>जाता है।</p>
+<p>२२ सोने के लिये सय्या विछाई<sup id="fnref:p304-1"><a class="footnote-ref" href="#fn:p304-1">3</a></sup> केशरी का महल इसी जगइ था। प्रत्येक जगह नेव और पाटनों की निशा- नियां वेख पड़ती हैं।</p>
+<p>बड़े मन्दिर के उत्तर विन्दुसरोवर नामक वड़ा तालाव है। तालाय के जल के मध्य में एक मन्दिर और स्थान बना है, जहां उत्सवों के समय में देवतों की चल पूर्तियां बैठाई जाती हैं। तालाव के किनारे के पास वामुढेव अर्थात् कृष्णजी और अनन्त अर्थात् वल्लदेवजी का मन्दिर है। मंदिर के आगे जगमोइन, नृत्यमंडप और भोगमन्दिर क्रम से वने हैं । तालाव के पूर्व बगल में भुवनेश्वर के मन्दिर की शकल के (पर उस में छोटे) कई एक मन्दिर देख पड़ते हैं।</p>
+<p>वासुदेव के मन्दिर से ¦ुमील पूर्वोत्तर ४० फीट ऊँचा कोटितीर्थेक्वर का मन्दिर है। कोटितीर्थेश्वर के मन्दिर से ! मील पूर्व एक टीले पर नवीं जदी के अंतका बना हुआ झहीश्वर शिव का मन्दिर है। इसमें भीतर और वाहर बहुत नकासी का काम है । मन्दिर के पश्चिम ब्रह्मकुण्ड नामक एक ताळाब है ।</p>
+<p>वड़े मन्दिर के पूत्रोंत्तर छटवी' शदी के आरंभ का बनाहुआ हीन दशा में भास्तरेश्वर शिव का मन्दिर है । भास्करेश्वर से धुमील पश्चिम राजरानी का मन्दिर है, जो एक समय खुवसूरत था। मन्दिर के ताकों में ३ फीट ऊंची मूर्तियां हैं। राज रानी के मन्दिर से ३०० गज पश्चिम आम के बृक्षों का एक कुंज है, जहां बहुतेरे मन्दिर बने हैं, जिनमें २० से अधिक अभी तक पूरे हैं; इनमें मुक्तेश्वर, केदारेश्वर, सिद्धेश्वर और परशुरामेश्वर प्रसिद्ध हैं। मुक्तेश्वर का मन्दिर ३५ फीट ऊंचा बहुत खुवसूरत है; इसमें बहुत कारीगरी की मूर्तियां बनी हुई हैं। मन्दिर के पीछे एक तालाव और उस से ३० फोट दक्षिण मछलियों से भरा हुआ गौरीकुण्ड नामक छोटा तालाब है। पहिला तालाब का पानी इसमें आता है; परन्तु बहुत पानी बाहर निकलता है। गौरी मुण्ड के पास ४१ फीट ऊंचा केदारेश्वर का मन्दिर है, जिसके पास एक कोठरी में ८ फीट ऊची इनुमान की और सिंहासन पर खड़ी एक दुर्गा की मूर्ति है। यह मन्दिर बहुत पुराना है। मुक्तेश्वर के पश्चिमोत्तर एक मुन्दर जगमोइन के साथ ४७ फीट ऊँचा सिद्धेश्वर का पुराना मन्दिर है । गौरी</p>
+<p>भूवतेक्वर, १८९३।</p>
+<p>220 तासाव के २०० गज पश्चिम सब मल्दिरों में अधिक पुराना परशुरामेववर, का मन्दिर है। परशुरामेश्वर से पूर्वोत्तर सुर्ख पत्थर मे वना हुआ अलम्बू- केश्वर का मन्दिर है. जिसको केशरी वंश के राजा अलम्बूकेशरी ने सन् ६७७ ई० में बनवाया था।</p>
+<p>विन्दूसर तालाव के पश्चिम, सड़क के बगल पर नवी वदी का बना हुआ चैताल-देवल है। बैताल-देवल के दक्षिण ३३ फीट ऊंचा और २७ फीट छंवा और इतनाही चोड़ा उत्तम नकाशी किया हुआ सोमेक्वर का मन्दिर है।</p>
+<p>इतिहास-एक समय भूवनेक्वर कसवा बहुत समय तक उड़ीमे की राजधानी था। केशरी वंश के नियत करने वाळा राजा ययातिकेशरी ने, जिसने सन् ४७४ से ५२६ ई० तक उड़ीसे में राज्य किया था, उडी़मे पर आक्रमण करने वाळे को खदेर कर राजा वना। उसने भूवनेक्वर कसवे को षसा कर उसको राजधानी वनाया और लगभग सन् ५०० ई० में भुवनेक्वर के वर्तमान वड़े मन्दिर (और जगमोहन) का काम आरंभ किया । उसके पीछे के २ राजा मन्दिर को वनवाते रहे; तीसरे राजा ललितकेशरी ने सन् ६५६ इं० में उसको तैयार किया। सन् ६७७ ई० में राजा अलंबुकेवरी ने अलंबु- केश्वर का मन्दिर बनवाया। केशरी बंश के राजा नृपतिकेशरी ने, जिसका राख्य सन् ९४१ से ९५३ ई० तक था, कटक शहर को वसाया और भुवनेक्वर को छोड़ कर कटक को अपनी राजधानी बनाया। केशरी वंश के एक राजा ने सन् १०९० और ११०४ ई० के बीच में मन्दिर के जगमोहन के आगे का नृत्यमंडप और भोगमन्दिर वनवाया । सन् ११३२ ई० में केज्ञरी वंज्ञ के झैंवराजा के राज्य का अन्त होगया; गंगा वंश का एक राजा दक्षिण से आकर उड़ीसे का राजा वन गया।</p>
+<p>संक्षिप्त प्राचीन कथा-आदि ब्रह्मपुराण-(४० वां अध्याय)<sup id="fnref:p306-1"><a class="footnote-ref" href="#fn:p306-1">4</a></sup> संकीर्ण, श्रेष्ट राजाओं के गृहों से सुशोमित और शलों से पूरित है । श्रीय- हादेवजी सब छोकों के हित के लिये वहां विराजपान हैं। उन्हों ने पृथ्वी के समस्त तीर्थ, नदी, सरोवर, तालाव, वावली, कूप ओर समुद्रों से एक एक बून्द इकट्ठे करके लोक के हित के अर्थ सब देवताओं सहित उस केत में विन्दुसर नामक तीर्थ रचा। जो मनुष्य अगइन मास के शुकुपक्ष की अष्टमी को जितेंद्रिय हो उस क्षेत्र में जाकर विन्दूसर में स्नान करके भक्तिपूर्वक वेवता, अद्र्षि, मनुष्य और पितरों को तिछ और जल से विधान पूर्वक तर्पण करेगा उसको अञ्चनेध यह का फल पाप्त होगा। वहां ग्रहण और संक्रांति के दिन तथा सम राति दिवकाल और युगादि तिथि अथवा अन्य शुभ तिथियों में वासणों को दान देने से अन्य तीथौं के अपेक्षा सौगुना फल मिलता है। उस तीर्थ में पिंडदान देने से पितरों की अक्षय तृप्ति होती है। वहां शिवजी के विधि पूर्वक पूजन और उनकी मद्क्षिणा करने में मनुष्यको शिवळोक मिलता है और उसके २१ पुक्त का उद्धार होजाता है। वह क्षेत्र महावेवजी के चारो दिशाओं में ढाई योजन में विस्तृत है। उस क्षेत में भास्तरेझ्नर महावेव हैं, जिनको पूर्व काल में सूर्य ने पूजा था। जो मनुष्य कुन्द में स्नान करके जिव की पूजा करता है वह शिवलोक में जाता है।</p>
+<p>जो पुरुष पुक्तेक्वर, सिद्धेक्वर, स्वर्णजाळेक्वर, परमेक्वर, विख्यातीक्वर, सु- क्ष्मआमूतिकेक्वर नामों से बिख्यात इन शिव लिंगों का दर्शन और बिंदुसर तीर्थ में स्नान करता है वह सब पापों से विमुक्त हो कर विमान में बैठ शिव छोक में प्राप्त होता है। उस क्षेत्र में जिस जिस स्थानों में शिव लिंग स्थापित 🕈 सब की पूजा करना उचित है। जो मनुष्य बैशाख आदिक महीनों में उस क्षेत्र के विंदुसर तीर्थ में स्नान करके महावेच तथा पार्वती, कार्तिकेय, गणेशजी. और साबिली का दर्शन करता है उसको शिवलोक मिलता है। कपिछ तीर्थ में स्नान करने वाळा मनुष्य अपने सब मनोरय प्राप्त करके शिव छोक में निवास करता है। एकामूक नामक शिव क्षेत्र काशीजी के तुल्य है। वहां शरीर त्यागने वाळे को मोक्ष हो जाती है।</p>
+<p>रकंधपुराण-(उत्कलखंड) नीलगिरि ( अर्थात् पुरुषोत्तमपुर के (नीळावल)</p>
+<p>269 से ३ योजन दूर श्रीमहादेवजी का छेत एकामूक वन है। पूर्वकाल में महादेवजी पार्वती के सहित अपने ससुर हिमाचल के गृह में निवास करते थे। एक दिन उस नगर की कई एक स्लियों ने उपहास के साथ पार्वती से कहा कि हे देवी ! तुम्हारे पति अपने ससुर के गृह में अनेक भांति के सुख भोग करते हैं; तुम कहो वह अपने घर को कव जायेंगे? । पार्वती की माता ने पूछा कि पुती ! तुम्हारे पति में कौन ऐसा अपूर्व गुण है कि तुम जनको इतना मिय</p>
+<p>पार्वती ने लज्जित हो कर महादेवजी के पास जाकर समझती हो। कहा कि हे स्वामिन् ! आप को ससुराछ में रहना उचित नहीं है; आप दूसरे स्वान में चलें। शिवजी पार्वती की वात का कारण समझ कर उनके साथ वैळ पर सवार हो ससुराल से चल दिये और भागीरथी के उत्तर तट पर वाराणसी नगरी वसा कर उसमें रहने छगे। द्वापर युग में वाराणसी के काशिराज नामक राजा ने घोर तपस्या करके महा- देव जी को प्रसन्न किया। महादेवजी ने राजा को ऐसा वरदान दिया कि में आवश्यकता होने पर युद्ध में तुह्तारी सहायता कर्छगा। एक समय विष्णु भग- वान ने क्रोघ करके काशिराज पर अपना सुदर्शन चक्र चलाया। महादेवजी राजा की रक्षा के ळिये अपने गणों के साथ रणभूमि में उपस्थित हुए। उन्हों- ने क्रोघ करके पाशुपत अस्न छोड़ा; पर विष्णु के मभाव से वह व्यर्थ हो गया। उस पाज्यपत अस से काजीपुरी ही दग्ध होने लगी। तव महावेवजी घवड़ा कर विष्णु भगवान की स्तुति करने लगे। उस समय भगवान ने कहा कि हे घूर्जटे ! तुम्हारा पाशुपतास्न अजेय हैं; किंतु पेरे चक्र के सामने उसकी शक्ति नहीं चट्टेंगी। यदि वाराणसी को स्थिर रखने की तुम्हारी इच्छा है तो तुम पुरुपोत्तम क्षेत्न के नीलगिरि के उत्तर कोण में जाकर पार्वती के साथ निवास करो। ऐसां सुन महादेवजी नंदी, भूंगी आदि अपने गणों और पार्वतीजी को स'ग में छेकर एकाम्कानन में चछे गये; तबसे वह स्थान मूक्ति देने में काशी के समान प्रसिद्ध हुआ ।</p>
+<p>कूर्षपुराण—( उपरिभाग, ३४ वां अध्याय) पूर्व देश में एकामू नामक शिव तीर्थ है । जो मन्ष्य उस तीर्थ में महादेवजी की पूजा करता है वह गणों का स्वामी होता हैं। वहां के शिवभक्त ब्राह्मणों को पोड़ी सी भूमि दान देने से सार्वभौम राज्य मिछता है। मुक्ति चाहने वाले मनुष्य को वहां जाने से मक्ति मिलती है।</p>
+<p>दूसरा शिवपुराण-( उर्दू अनुवाट, ८ वां खंड, पहिला अध्याय ) पुरु- पोत्तम क्षेत्र में जगन्नाथजी के गुरु स्वरूप भुवनेक्वर महादेव विराजते हैं, जिनके दर्शन करने से सम्पूर्ण पाप विनए हो जाता है।</p>
+<p>उदयगिरि और खंडगिरि के सुफा मन्दिर।</p>
+<p>भुवनेक्वर से ५ मील पश्चिम पुरी जिले में उदयगिरि और खंडगिरि दो पहाड़ी हैं। छोटे इक्षों के जंगल हो कर भुवनेब्वर से मार्ग गया है। दोनों पहाड़ियो के वीच में एक तंग घाटी हैं। दोनों पर पत्यर काट कर अनेक भांति की बहुतेरी चौद्ध गुफा और मंदिर वनाये गये हैं, जो इंशा से छगभग ५० वर्ष पहछे से ५०० वर्ष पीछे तक के वने हुए हैं। सबसे पहछे की गुफाएं उदयगिरि पर और उनमे पीछे की खंडगिरि पर हैं। वैशाख में खंडगिरि का मेळा होता है।</p>
+<p>उदयगिरि--- यह पहाड़ी ११० फीट ऊंची है। इस के कटि स्थान में भीतर् से पत्यर निकाल कर जगइ जगह गुफा मन्दिर वने हैं;---</p>
+<p>रानीनूर (याने रानी का महल )- सव गुफाओं से नीचे एक दूसरे के जपर छोटी कोटरियों के २ कतार हैं, जिनके आगे पायेदार वरंडे और ४९ फीट ढंवी तथा ४३ फीट चौड़ी पहाड़ी काटकर वनी हुई अंगनई हैं । ऊपर के मंजिल में, जो पूर्व मुख का है, ८ दरवाजे हैं, जहां २ द्वारपाल खड़े हें। वरंडा होकर (जो ६३ फीट लम्वा है) ४ छोटी कोठरियों में जाना होता है। वरंडे के दोनों वगलों में २ सिंह हैं। वहां हाथी और मनुष्यों की बहुत सी मूर्तियां देखने में आती हैं। निचले मंजिल में भी ८ द्रवाजे हैं। आगे जमीन के सतह पर ४४ फीट लम्बा सतूनदार वरंडा है, जिससे ३ कोठरियों में जाना होता है।</p>
+<p>गणेश्वगुफा---रानीनूर गुफा के मायः सीघा उत्तर उससे वहुत ऊंचाई</p>
+<p>उदयगिरि, और खंडगिरि के गुफा मन्दिर १८९३।</p>
+<p>२९१ पर २ कमरे हैं. जिनके आगे ५% फीट ऊंचा १ वरंडा है । वरंडे की सीढ़ी के दोनों तरफ २ हाथी हैं।</p>
+<p>स्वर्गद्वारी गुफा-रानीनूर गुफा से ५० गज पश्चिम एक सीढ़ी स्वर्ग- द्वार नायक दो मंजिली गुफा को गई है। उसके दोनों मंजिलों में दो कमरे और आगे एक वरंडा है। वरंडे के पाये अब टूट गये हैं'।</p>
+<p>जयविजय या हंसपुर की गुफा--यह ऊपर लिखे हुए गुफाओं के जत्तर है। इसमें छोटी वड़ी वहुत सी मूर्तियां देखने में आती हैं।</p>
+<p>गोपालपुरा--पूर्वेत्तिर में गोपालपुरा और मंचपुरा नामक गुफाओं के २ झुण्ड है। कमरे के पायों पर खोद कर वने हुए छाट अक्षरों में २ छेख हैं, जो अब पड़े नहीं जाते।</p>
+<p>वैकुंठ --- यह गुफा और पाटलपुरा तथा जामपुरा दूसरी दो गुफाएं, जो थोड़ा पश्चिमोत्तर हैं, अब वहुत विगड़ गये हैं'।</p>
+<p>हाथीगुफा-७५ गज पश्चिमोत्तर हाथीगुफा है। वहां पत्थर के भीतर ५ फीट च्वा और इतनाही चौड़ा खोंखला है। उसके दरवाने के ऊपर लाट अक्षर में १ लग्वा शिला लेख है, जिसमें कलंगा के एरा राजाके यश का वर्णन हुआ है। वह राजा सन् ई० से करीव ४०० वर्ष पहळे था। इसके अलावे उस गुफा में गुप्त अक्षर और फुटिला अक्षर में कई छोटे शिला लेख हैं। हाथी गुफा के चन्द गज उत्तर पवनगुफा है।</p>
+<p>सर्वगुफा-पवनगुफा से ७५ फीट दक्षिण-पश्चिम सर्पगुफा है। दरवाने के सिर पर मोटे नकाशी का ३ सिरवाला एक सॉप है, जिसके नीचे बैठकर भीतर जाने योग्य द्वार है। उसमे होकर ४ फीट ळंवी, इतनी ही चौंड़ी और इतनीही' ऊंची गुफा में आदमी मवेश करता है। वहां १ शिला ळेख है, जिसका हिन्दी अनुवाद “चूलाकर्म की कोठरी और कर्ष ऋषि का मन्दिर” होता है। उसके समीप भजनगुफा और थोड़ा जत्तर अलक्पुरां गुफा है। इन दोनों में से कोई मशहूर नहीं है।</p>
+<p>ब्याधूगुफा--वह ५० फीट उत्तर पहाड़ी से वाहर निकली हुई नाक और आंखियों के साथ वाघ के सिर के शकल की है । उसके दरवाजे पर दांत 292 छटके हुए हैं' और सिरके ऊपर का हिस्सा ८ है फीट पहांड़ी से लगा हुआ ह। वह गुफा भीतरी ९ फीट चौड़ी है, जिसका छोटा दरवाजा वाघ के इलक की जगह पर बना है। दरवाजे के दहिने छाट अक्षर में ससेविन का गुफा छिखा है। वह गुफा ईशा से ३०० वर्ष पहले की होगी। वाधगुफा के उत्तर १२ फीट लम्बी और ६ फीट चौड़ी 'उर्धवांह' नामक कोठरी हैं, जिसके आगे एक वरंडा बना है।</p>
+<p>खंडगिरि-यह पहाड़ी घने दरख्तों से छिपी हुई १३३ फीट ऊंची है। खड़ी राह से ऊपर जाना होता है। करीय ५० फीट ऊपर २ रास्ते होगये हैं, एक वाए' पहाड़ी के पूर्व भगल में काटे हुए गुफाओं को और दूसरा दहिने 'अनन्ता गुफा को' गया है।</p>
+<p>अनन्तागुफा-जस गुफा के आगे ४ द्वार और एक पायादार वर्रडा है। गुफा में पीछे की दीवार के पास बुद्ध की मूर्ति है। दीवार में मनुष्य, पशु और पक्षी की बहुत सी मूर्तियां वनी हैं, जहां छाट अक्षर में और कुटिछा असर में २ ज़िला छेख हैं।</p>
+<p>चाए की गुफाए -अनन्तागुफा से दो मुहानी रास्ते के पास छोटकर वाए के रास्ते से जाना चाहिये। आगे की गुफाओं के पास १२ वीं शदी का संस्कृत टेखं। है, जिसमें लिखा है कि आचार्य्य कलाचन्द्र और उसका विचार्थी वालाचन्द्र का यह गुफा है । उसमे आगे दो हिस्सों में पूर्व पुल की गुफाओं का एक सिलसिला है'।'गुफाओं के भीतर पीछे की दीवार में अनेक बुख की पूर्तियां और चन्द नई जैन देवताओं की नई मूर्तियां हैं। पूर्व छोर ' के पोस एक चबूतरे पर बहुत जैन मूर्तियां हैं। दूसरी कोठरी भी ऐसीही है। पीछे की दीवार में एक फीट ऊंची ध्यान करती हुई वुद्ध की मूर्तियों का एक कत्तार है और नीचे वैठी हुई ख़ियों की अनेक मूर्तियां हैं, जिनमें चन्द चतुर्भुंजी और दूसरी सव ८ वाँह वाली हैं।</p>
+<p>चहां से पहाड़ी के सिरे तक कड़ा चढ़ाव है। सिरो-भाग पर १८ वी चादी का चना हुआ पारसनाथ का एक मन्दिर है। मन्दिर के दक्षिण-पश्चिम १५० फीट व्यास का 'टेवसभा' नामक एक स्थान है, जिसके १०० गज पूर्व</p>
+<p>जगन्नाथपुरी, १८९३।</p>
+<p>२९३ पत्थर खोद के वनाया हुआ आकाश गंगा नामक ताळाव है । ताळाव के नीचे एक गुफा है । ऐसा मसिद्ध है कि यहां उड़ीसे के राजा ललित इन्द्र केशरी का रिमेन्स रक्खा है।</p>
+<p>EN BAR</p>
+<p>सोलहवां ऋध्याय।</p>
+<p>( सूवे उड़ीसे में ) जगन्नाथपुरो और कोणार्क ।</p>
+<p>जगन्नाथपुरी ।</p>
+<p>कटक कसवे से ५३ मील दक्षिण जगन्नाधपुरी की सरकारी कचहरी है। जगन्नाथजी की सड़क, जो कटक से १३१ मीळ आगे भुवनेक्वर के यात्री को छूट जाती है, भुवनेक्वर से २ मील आगे छूटने की जगह से ८ मील पर फिर मिळजाती है। उस ८ मील के भीतर २ चट्टी और एक मूखी नदी मिलती है। सड़क से ५ मील तक भुवनेक्वर के मन्दिर देख पड़ते हैं। कटक से आगे २६१, ३०१, ३०१, ३४ ३५१, ३८%, और ४०% मील पर एक एक चही है। पिछली चही से करीब ई मील दूर साक्षीगोपाल का सुन्दर शिखरदार मन्दिर है । मन्दिर के आगे जगमोहन वना है । नियत समय पर मन्दिर का पट खुलता है। वहां के पंडे याता के साक्षी के लिये ताड़ के पत पर यालियों के नाम जिखते है और पुआ का मसाद देते हैं। मन्दिर के पास मोदियों की कई दुकानें हैं। कटक से ४२% मील पर तालाव और वस्ती के पास चट्टी, ४५ मील पर सूखी नदी के दोनों किनारों पर वस्ती और चट्टी और ४८ मील पर एक छोटी चट्टी है। उसके २९ मील पहले से जगल्ना- यजी का मन्दिर देख पड़ता है। उस चही से आगे कोसों तक एक वड़ी झील है, इस लिये पूरी की सड़क वाएं घूम कर गई है ।</p>
+<p>छोटो चट्टी से १ मील आगे कई मन्दिर, २३ मील पर 'अठारह नाला' का पुछ और ३१मील पर अर्थात् कटक से ५११ मील दूर चन्दन तालाव है, जहां से</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0295.jpg" alt="Page 295 of the scan: a picture, a plate or a page with little text." loading="lazy" width="594" height="1015">
+<figcaption><strong>Scan page 295.</strong> Page 295 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0302.jpg" alt="Page 302 of the scan: a picture, a plate or a page with little text." loading="lazy" width="594" height="1015">
+<figcaption><strong>Scan page 302.</strong> Page 302 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0303.jpg" alt="Page 303 of the scan: a picture, a plate or a page with little text." loading="lazy" width="594" height="1015">
+<figcaption><strong>Scan page 303.</strong> Page 303 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 285–312 of the <a href="https://archive.org/details/wg180">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p289-1">
+<p>मील मदरास और</p>
+<p>रेलवे द्वारा-</p>
+<p>त्रिचनापली फोर्ट में सड़-</p>
+<p>मील एकजगहसेदूसरी जगह</p>
+<p>क द्वारा ३ मील श्रीरंग-</p>
+<p>५०८ कटक से वेजवाड़ा जंक्शन।</p>
+<p>जीहें।&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>ন जिला</p>
+<p>गेर छोटे</p>
+<p>नीचे है-</p>
+<p>ਸਬਜੰਸੇਜ਼ਟ</p>
+<p>का ‘कर’</p>
+<p>रूपया</p>
+<p>१०६० Ductor to a the second the second the second the second the second the second the second the second the second the second the second the second the second the second the second the second the second the second the second t</p>
+<p>6900</p>
+<p>20099</p>
+<p>६५२०</p>
+<p>2800</p>
+<p>8850</p>
+<p>660</p>
+<p>3900</p>
+<p>B B T O T O T [Skt.] R</p>
+<p>8800</p>
+<p>2620</p>
+<p>فكلأه</p>
+<p>we we we we we we we we we we we we we w</p>
+<p>2030</p>
+<p>860</p>
+<p>La Ca By</p>
+<p>६५०</p>
+<p>660</p>
+<p>332,20</p>
+<p>र्जे झ छिलरी भ हि अ&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-1">
+<p>दोपहर के बाद वाजा पना कर</p>
+<p>जाती है।</p>
+<p>शिव जगाए जाते हैं।</p>
+<p>यहतेरे यात्नी नृत्यमंडप के भीतर जगनाथपुरी के समान सब वर्ण एकही यंक्ती में बैठकर भोग लगी हुई कची रसोई खातें हैं; पर पंडप से वाहर कोई नहीं खाता और बहुतेरे लोग पकी प्रसाद छेते हैं। पंढे लोग कहते हैं कि जमीन की आपदनी से भोग राग में नित्य २५ रुपया खर्च होता है । पुरी के यात्नी पुरी जाने के समय या पुरी में लौटने पर भुवनेक्वर में जाते हैं।</p>
+<p>घेरे के वाहर वहुतेरे छोटे पन्दिर और पूर्वोत्तर के कोने के पास चवूतरा है। उसके वाद पूर्व १०८ छोटे मन्दिरों से घेरा हुआ एक तालाव है। वड़े मन्दिर के दक्षिण २० एकड़ का जंगल है। कोग कहते हैं कि कलित इन्द्र-&#160;<a class="footnote-backref" href="#fnref:p304-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-1">
+<p>संपूर्ण पापों को हरने वाला कोटि लिंग में युक्त कांशी के समान शुभ एवाम्र छेत है। पूर्व काल में वहां एक आम्र का दृक्ष था इस लिये वह तीर्थ एकाम्र क्षेत्न के नाम से विख्यात होगया। वह तीर्थ विद्वान गणों से पूर्ण, धन धान्य मे सपन्वित, अनेक प्रकार के वलियों से आंकीर्ण, गृहों के अटारियों से&#160;<a class="footnote-backref" href="#fnref:p306-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-16.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. भारत-भ्रमण, तीसरा खण्ड, चौदहवां अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. भारत-भ्रमण, तीसरा खण्ड, चौदहवां अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-18.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

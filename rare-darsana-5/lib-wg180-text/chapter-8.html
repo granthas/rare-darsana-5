@@ -1,0 +1,665 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg180-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1902 -Bharat Bhraman (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण के तीसरे खंड का सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण, तीसरा खण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारत-भ्रमण, तीसरा खण्ड, पहला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारत-भ्रमण, तीसरा खण्ड, दूसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारत-भ्रमण, तीसरा खण्ड, तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारत-भ्रमण, तीसरा खण्ड, चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारत-भ्रमण, तीसरा खण्ड, नवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारत-भ्रमण, तीसरा खण्ड, ग्यारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारत-भ्रमण, तीसरा खण्ड, बारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत-भ्रमण, तीसरा खण्ड, चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारत-भ्रमण, तीसरा खण्ड, सत्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारत-भ्रमण, तीसरा खण्ड, अठारहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-">Chapter 6: भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय<a class="headerlink" href="#chapter-6-" title="Permanent link">&para;</a></h1>
+<h2 id="61-">6.1 भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय<a class="headerlink" href="#61-" title="Permanent link">&para;</a></h2>
+<p>कृठवा ग्राध्याय ।</p>
+<p>Caroland. ( सूबे विहार में ) लक्षीराय जंक्शन, जमालपुर, मुंगेर,</p>
+<p>अजगयवीनाथ, भागलपुर, साहवगंज, राजमहल,</p>
+<p>मालदह और इङ्गलिसवाजार, गौड़, पांडुआ,</p>
+<p>मुंज्ञिंदावाद और वरहमपुर।</p>
+<p>रक्षीसराय जंक्शन ।</p>
+<p>इष्टइण्डियन रेलवे के मोकामा जंक्शन से २० मील पूर्व-दक्षिण सूचे विद्वार के पुँगेर जिले के कक्षीसराय में रेलवे का जंक्शन है, जहां से काईलाइन या ळूपछाइन से खाना जंक्शन जाकर कलकत्त के निकट हवड़ा पहुँचना होता है। वैद्यनायः आसनसोल, रानीगंज, वर्दवान, हवड़ा, कळकत्ता इत्यादि के जाने- षाळे को कार्डलाइन से जाना चाहिए । इष्ट इण्डिन रेलवे का · महसूल पति मीळ २१ पाई हैं। (१) लक्षीसराय से पूर्व-दक्षिण</p>
+<p>कार्ड-</p>
+<p>१४६ अंडाल जंक्शांन।</p>
+<p>१८७ खाना जंक्शन। लाइन पर;--- मीछ---प्रसिद्ध स्टेशन ।</p>
+<p>वैद्यनाथ जंक्शन से ४ मील. १८ जर्मुई ।</p>
+<p>.पूर्व-द्क्षिण देवघर या बैचनायजी। २७ गिद्धौर ।</p>
+<p>मधुपुर जंक्शन सें २३ मीक ६१ वैद्यनाथ जंक्शन।</p>
+<p>पश्चिम-दक्षिण गिरिडी। ७९ मधुपुर लंक्शन ।</p>
+<p>सीतारामपुर जंक्शन मे प्- १२४ सीतारामपुर जंक्शन।</p>
+<p>विचम ५ मील बराकर और ३९ १३० ऑसनसोल जंक्शन ।</p>
+<p>मील कटरसगढ़ ।</p>
+<p>आसनसोल, जंक्शन से प- १४१ रानीगंज।</p>
+<p>रिचम-दक्षिण बंगाल नागपुर</p>
+<p>७८ कहलगांव।</p>
+<p>रेलवे पर ४७ मील पुरलिया,</p>
+<p>१०४ साहवर्गज ।</p>
+<p>२२१ मील वामरा और २४४</p>
+<p>१२८ तीम पहाड़ जंक्शन ।</p>
+<p>मील झारमगढ़ जंक्शन।</p>
+<p>१५४ पक्तउड़ सवहिवीजन।</p>
+<p>१६८ मुराडोई ।</p>
+<p>अंडाल जंक्शन से २४ मील</p>
+<p>पश्चिमोत्तर गौरागही।</p>
+<p>१७८ नलहाटी जंक्शन।</p>
+<p>खाना जंक्शन से पूर्व दक्षिण</p>
+<p>१८७ रामपुरहाट सवडिवीजन।</p>
+<p>८ मील वर्दवान, ४६ मील</p>
+<p>२०४ साइन्थिया ।</p>
+<p>मगरा, ५१ मील हुगली नंक्शन,</p>
+<p>२४८ खाना जंक्शन।</p>
+<p>५४ मील चंदरनगर, ६१ मील</p>
+<p>जमालपुर नंक्शन से ५ मील</p>
+<p>सेवड़ाफूली जंक्शन, ६३ मील</p>
+<p>पश्चिमोत्तर मुंगेर ।</p>
+<p>श्रीराम्पुर और७५मील हवड़ा।</p>
+<p>साहवगंज के मनिहारीघाट से (२) लक्षीसराय से लुपलाइन पर पूर्व</p>
+<p>इएर्न वंगाळ स्टेट रेलवे के स्टे- साहवगंज और साहवगंज से द-</p>
+<p>शनों की तफसीक साहवगंज सिण खाना जंकरान,-</p>
+<p>में देखो । मील-प्रसिद्ध स्टेशन।</p>
+<p>तीनपहाड़ जंक्शन में अमील</p>
+<p>पूर्वो९त्तर राजमहल । ७ कजरा।</p>
+<p>नलहाटी जंक्शन से २७ २५ जमाळपुर जंक्शन।</p>
+<p>मील पूर्व मुर्शिदावाद के पास ४३ सुलतानगंज।</p>
+<p>अजीमगंज। ५८ भागलपुर।</p>
+<p>जमालपुर । छक्षीसराय से ७ मीळ पूर्व कजरा का रेळवें स्टेशन है, जहां मे ११ मील उत्तर रेखवे लाइन और ओरियन गांव के पास एक पहाड़ी है। कहा जाता है कि इस पहाड़ी पर कुछ समय तक वुद्धदेव रहे थे और यहां एक मसिद्ध जल्सा</p>
+<p>पुराने समय में यह याता के लिए विख्यात था। यहां बुद्ध की हुआ या। निशानियां पाई जाती है।</p>
+<p>लक्षीसराय जंक्शन से २५ मील पूर्व जमालपुर में रेलवे का जंक्शन है। मूर्वे विहार के मुंगेर जिछे में जमालपुर एक कसवा है।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय जमालपुर में १८०८९ मन्ष्य थे; अर्थात् १४११२ हिंरू, ३२९० पुसलमान और ६८७ क्रस्तान।</p>
+<p>रेलवे का काम और एंजन वनने का यह हिन्दूस्तान में प्रधान स्थान है। यहां ५५ एकड़ में कारखाने का काम होता है, जिसमें करीव १७ एकड़ जमोन छाई हुई है। यहां ३००० से अधिक हिंदूस्तानी आदमी और सैकड़ों यूरोपियन काम करते हैं। यूरोपियन छोगों के रहने के छिए कारखाने के पास मकान वने हैं। देशी कसवे और यूरोपियन वस्ती के बीच में रेल की लाइन है। युरोपियन वस्ती के पास गिर्जी, हम्माम और कई एक स्कूल वनेहुए हैं।</p>
+<p>यह कारखाना सन १८६२ ई० में कायम हुआ। सन १८९१ में जो काम त्तैय्यार हुए उसकी कीमत १० लाख थी। कारखाने का काम बहुत तरकी पर है। यहां छोहे के असवाव हरतरह के ढांळे जाते हें। सबसे वड़े ३० टन तक होते हैं। यहां के रोलिंग मिले में हर महीने में ४००टन छर वनते हैं। हिन्दुस्तान में रौलिंगमिळे दूसरी जगह नहीं हैं। यहां ३१ टन का एक कल का हथउरा है। हिन्दुस्तान के कुळ हिस्सों के सम्पूर्ण ळाइनों के लिये ळोडे के रेळवे असवाब यहां से जाते हैं।</p>
+<p>जमाळपुर के पास पहाड़ फोड़कर रेल की सड़क निकाली गई है। नामक गरम पानी का कुण्ड हैं। पांच छ कुण्ड होकर पानी निकलता है। यहां मलमांस में मेका होता है।</p>
+<p>मुंगेर्।</p>
+<p>जमाछपुर जंक्शन से ५ मीच उत्तर थोड़ा पश्चिम और उक्षीसराय लंक्शन से रेखवे द्वारा ३० मीछ पूर्व मुँगेर का रेखवे स्टेशन है । सूबे विहार के भागक्पुर किस्मत में गंगा के दहिने किनारे पर ( २५ अंश २२ कला ३२ विकला उत्तर अक्षांश और ८६ अंश ३० कला २१ विकला पूर्व देशांतर में ) जिळे का मधान कसवा और सदरस्थान मुंगेर हैं।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय मुंगेर में ५७०७७ मनुष्य घे; अयौत् २७१८८ पुरुष और २९८८९ स्नियां। इनमें ४४१२१ हिन्दू, १२५७८ मुसल- मान, ३२२ इस्तान, ५२ जैन और ४ वौद्ध थे। मनुष्य मंख्या के अनुसार यह भारतवर्ष में ६६ वां, वंगाल में ९ वां और सूधेविहार में ६ वां शहर है।</p>
+<p>यहां के पड़े वाजार में अच्छी अच्छी धुकाने हैं । इसमें वन्दूक, छुरी, पिस्तौल, आदि अच्छे वनते हें । मुंगेर के पास छोटी छोटी कई पहाड़ी हें। मधान सड़क दी बड़े तालावों के बीच में उत्तर से दक्षिण गई है। एक तालाव के पास पहाड़ी पर विजयानगर के महाराज का कर्णचौरा नामक मकान और षुसरे तालाव के निकट की पहाड़ी पर साहव-महल करके प्रसिद्ध एक सुन्दर मकान है। उसके पीछे शाहजुजा के रहने की इमारत है, जो अब जेळखाने के काम में आती है । भागळपुर के जज पुंगेर में आकर दौरे के पुकदमों का वि- चार करते हैं।</p>
+<p>किला -- गंगा के दक्षिण किनारे पर एक पहाड़ी के अखीर के पास करीव ४००० फीट लम्वा और ३५०० फीट चोड़ा एक पुराना किला है। किले का ढोछ दुरुस्त नहीं हैं । किले की दीवार में भीतर से मही और वाहर से ई'टे दिए गए हैं । वहुत्तेरी जगहों में अब ई'टे नहीं हैं । उत्तर ओर गंगा और जमीन की ओर खाई है। किछे में उत्तर एक टीला है। लोग कहते हैं कि इस पर राजा कर्ण का गढ़ था, अब गढ़ की कुछ निशानी नहीं है, टीळे पर किसी राजा का वंगला वना है। किले में एक तरफ जिले की कवहरियां और गंगा की तरफ जगह जगहं अंगरेजों के बंगले हैं। किले से पूर्व और दं- सिण शहर बसा है।</p>
+<p>घाट---- किले के पास गंगाजी का कष्टहरनीघाट है । सीढ़ियां पकी वनी हैं। घाट पर देवताओं के कई मन्दिर वने हैं। माधी पुर्णिमा के दिन इस घाट पर स्नान का मेळा होता है । घाट से पश्चिम की ओर गंगा की वीचधार में एक पत्थर का चट्टान देख पड़ता है।</p>
+<p>सीताकुण्ड—शहरं से ५ मील दूर सीताकुण्ड है; वहां दीवार से घेरी हुई श्रु बीघा जमीन है। घेरे के भीतर राम, लक्ष्मण, भरत, और झलूझ चारो भाइयों के नाम से अलग अलग ४ कुण्ड अर्थात् वहुत छोटे छोटे पोखरे बने हे, जिनका जल ठंढा है और सीताकुण्ड नामक एक पांचवां कृण्ट है, जिसका पानी वहुत गरम है; उसमें कोई स्नान नहीं कर सक्ता है। वहां के बाह्मण कुंड का पानी छोटे से निकालकर यातियों के ऊपर छिड़कते हैं। फुण्ड के चारो तरफ लोहे का जंगला लगा है। कुण्ड से सर्वदा धुंआ निकलता है। कुण्ड का पा- नी एक नाला होकर वरावर वाहर गिरता है । घेरे के भीतर दो एक छोटे मन्दिर और एक छोटा मकान है । वहां माघ की पूर्णिमा को मेला होता है । इसके अतिरिक्त वैशाप और कार्विक की पूर्णिमा और चैंत की रामनवमी को भी वहां वहुत गाली जाते हैं। वहां के पंडे गरीव हैं।</p>
+<p>चण्डी का मन्दिर-सीताफुण्ड मे ५ मीछ और गंगा मे १ मीछ दूर चण्डी का स्थान है। वहां एकही पत्यर का अर्द्धगोलाकार गुम्त्रज के समान चण्डी का मन्दिर है। उसमें एक तरफ छोटा द्वार हैं, भीतर माथा टेकता है,दीवार में चण्डी का आकार है, जिसको पूजा लोग करते हैं। मन्दिर के ऊपर गच किया हुआ है। लोग कहते थे कि यह मंदिर चंडी का उलटा हुआ कड़ाह है। राजा कर्ण इसी कड़ाइ में कूद कर नित्य चंडी से सवामन सोना पाकर कष्टहरनीघाट पर दान देते थे।</p>
+<p>सुंगेर जिला-इस जिले का क्षेत्रफल ३९२१ वर्ग मील है। इसके उत्तर भागवपुर और दरभंगा जिला, पूर्व भागलपुर जिला; दक्षिण संथाल परगना और इनारीवाग जिला और पश्चिम गया, पटना और दरभंगा जिले हैं। गंगानदी जिले के मध्य होकर जिले में ७० मील वहती है। गंगा के उत्तर जिले का छोटा भाग और दक्षिण वड़ा भाग है। उत्तर के भाग में गंडकी और तिच्जुगा नदियां और उपजाऊ भूमि और दक्षिण भाग में पहाड़ियों का सिळ- सिला और कम उपजनेवाली भूमि हैं। गंगा में दक्षिण खानो से लोहा, सीसा, कंकड़ और कोयला निकलते हैं; पत्यर और स्लेट की भी खान हैं। जिले के दक्षिणी भाग में जंगल बहुत है, जंगली पैदावारों में महुआ अधिक होता है। हसों से गोंद इकटा किया जाता है। जंगली वंबर और घास से रस्सियां वनाई जाती हैं। संथाठ लोग वाघ और भालुओं को मार कर सरकार से इनाम लेते हैं।</p>
+<p>इस जिले में सन् १८९१ की मनुष्य गणना के समय २०२५२१८ और सन् १८८१ में १९६९७७४ मनुष्य थे; अर्थात् १७७४०१३ हिंदू, १८७५१७ मुसलमान, १०९१ झुस्तान, और ७१५३ संयाल और कोल । जातियों के खाने में २१७६१६ ग्वाला, १७५९९५ भूमिहार, १२३३३७ मुसहर, ११८९४० धानुक, १०८४३३ दुसाघ, ९२६५२ कोइरी, ५९८६४ कानू, ५७२९१ वासण. ५६०६७ राजपूत, ५६६३२ तेली, ५४०११ तांती, ५२६३४ चमार, ४८६३१ वनियां शेष में दुसरी जातियां धीं । सन् १८९१ में इस जिले के कसवे मुँगेर में ५७०७७, जमालपुर में १८०८९ और सेख्पुरा, दधिया, वरवीघा, खुटिया, और मयुरापुर में दूस हजार में कम मनुष्य थे।</p>
+<p>इतिहास----ऐसा प्रसिद्ध है कि पुंगेर कसवा पूर्वकाल में मुद्शर मुनी के नाम में मुद्ररपुर या मुब्राराश्रम नाम से प्रसिद्ध या। क्योंकि मुद्रार पुनि यहां निवास करते थे। मुद्रगर का अपभंश युंगेर है। कुछ लोगों का मत है कि विश्वामित के पुत राजा मुद्रार के नाम से इसका नाम मुँगेर हुआ था। छोग मुंगेर को राजा कर्ण की राजयानी कहते हैं, किंतु महाभारत या पुराणों में मुझको इसका कोई प्रमाण नहीं मिला। जान पड़ता है कि सन् ११९५ ई० में महम्मद वलतियार खिलजी ने मुंगेर को छेलिया था। गौर के अफगान वादशाह हुसेनशाह के पुल दनआल ने सन् १४९७ ई० में मुंगेर के किले को सुधारा था।</p>
+<p>वंगाले के नवाव मीरकासिम ने, जो पुर्शिदावाद में रहता था, अंगरेजों की हुकूपत से छुट जाने का मनसूवा वांधा और मुंगेर में आकर फौंज दुरुस्त करके अंगरेजों की भांति उसे कवाइद सिखाई। उसने सन् १७६३ में अवध के नवाय को मिलाकर लड़ाई आरंभ की, घेरिया और उधानाला की लड़ाइयों में जसकी सेना परास्त हुई। वह भाग कर अवध के नवाव के पास चळा गया इत्यादि । अंगरेजी अधिकार होने पर मुँगेर मसिद्ध हुआ । सन् १८१२ ई० में मु गेर में सिविछ स्टेशन बना । एक समय मु गेर के मुसचमानो के पुराने किळे में इएइंडियन कंपनी की एक फौंज रहती थी।</p>
+<p>अजगयबीनाथ ।</p>
+<p>जमाछपुर से १८ मील ( लक्षोसराय जंक्शन से ४३ मील ) पूर्व भागलपुर जिळे में सुलतानगंज का रेलवे स्टेंशन है। स्टेशन में योड़ी दूर उत्तर जहांगीरा गांव के पास गंगा के वीच धारा में एक चट्टाच पर अजगयवीनाथ महादेव का मन्दिर है। यात्रीगण नाव में सवार हो चट्टान पर जाते हैं। ऐसा प्रसिद्ध हैं कि वहां जहू मुनि का आश्रम या और वैंजू नामक ग्वाला उसी स्थान से गंगाजल छे जाकर वैचनाथ जी पर चढ़ाता था। वहुतेरे लोग वहां से जल ले जाकर वैच- नाय जी पर चढ़ाते हैं। अजगयवीनाय लिंगस्वरुप हैं। उन के पास जहुमुनि का स्थान और उनके मन्दिर के आस पास कई जीर्ण पुराने मन्दिर हैं। चटान के बगल में चट्टान काट कर गणेश, सूर्य, विष्णु, भगवती, महावीर आदि देवताओं की मूर्तियां वनी हुई हैं। माघ की पूर्णमासी से फागुन की शिवराति वक चटान पर मेळा होता है।</p>
+<p>भागलपुर ।</p>
+<p>सुछतानगंज से १५ मीछ ( छक्षीसराय जंक्शन से ५८ मीछ ) पूर्व भायलः पुर का रॅंळवे स्टेशन है। सूबे विहार में किस्मत और जिले का सदर स्थान, ( २५ अंग १५ कला १६ विकला उत्तरअक्षांश और ८७ अंग २ कला २९ विकला पूर्व देशांतर में ) गंगा के दहिने अर्थात् दक्षिण किनारे पर २ मील लम्वा और लगभग १ मील चौड़ा भागलपुर शहर है।</p>
+<p>सन् १८९१ की मनुष्य गणना के समय थागलपुर शहर और इसकी फौजी छावनी में ६९१०६ मनुष्य थे; अर्थात् ३४७०८ पुरुष और ३४३९८ स्नियां। इन में से ४८९१० हिन्दू, १९६६६ मुसलमान, ३०३ इस्तान, १४४ जैन, ४३ एनि- मिष्टिक अर्थात् पहाड़ी; २५ वौद्ध और १५ यहूदी थे। मनुष्य-गणना के अनुसार यह भारतवर्ष में ४९ वां, वंगाल में ७ वां और विहार में ४ या शहर है।</p>
+<p>शुजागंज, नायनगर, चंपानगर, मसूरगंज, आदि नामो से कई खंड होकर भागलपुर शहर वसा है। शुजागंज में रेळवे स्टेशन है। और यह सब महल्लों से अधिक रवनकदार है। स्टेशन के निक्तट टोडरमल की उत्तम धर्मशाला वनी हुई है उसी में में टिका था। गंगा के तीर पर वूढ़ानाथ महादेव का सुन्दर मन्दिर बना है। भागलपुर में बूढ़ानाथ बड़े प्रसिद्ध देवता हैं। एक महंत के आधीन मन्दिर की वड़ी जायदाद है।</p>
+<p>चंपानगर, जो पूर्व समय में वौद्ध राजाओं की राजधानी था। शुजागंज से ४ मीछ पश्चिम है। उसमें रामेश्वरदत्त ठाकुर का सदावर्त जारी है। स्टेशन से करीय २ मीछ एक पहाड़ी पर अङ्गरेजों की एक पुरानी कोठी है। स्टेशन से २ मील कमिश्नरी और जिले की कचहरियां हैं । स्टेशन से ३ मील एक जैन मन्दिर है, जहां जैन यात्री उत्साह से जाते हैं । मन्दिर के पास एक वड़ी सराय है । शहर में अङ्गरेजों के २ स्मरण स्तंभ और शहर में तथा इसके आस पास मुसलमानों के कई दरगाह हैं । करनगढ़ पहाड़ी पर देशी पल्टन रहती है ।</p>
+<p>भागलपुर तिजारत का स्थान है। वहां रेशम का वड़ा कार वार होता है और २५ र्गडे के मेर से जिनिस विकते हैं ! शहर में जल कल लगी है। भागलपुर का संदूलजेल, दरी, कम्वल और पदी वनने के लिये मझहूर है। भागलपुर में एक देशी कालिज, सिविल अस्पताल, दवाई खाना, और कई मान्य जमिन्दार हैं।</p>
+<p>भागलपुर जिला-जिले का क्षेत्रफल ४२६८ वर्गमील है । यह जिला गंगा के दोनों ओर है। इसके उत्तर नैपाल का राज्य; पूर्व ओर गंगा के उत्तर का पूर्निया जिला; पूर्व और दक्षिण गंगा के दक्षिण ओर संथाल परगना जिला और पश्चिम दरभंगा और मुँगेर जिला है।</p>
+<p>जिले के पूर्वी तर भाग में लंगल है, जिसमें वाघ, भेंसे, और गेंहें रहते हैं। जिले में आम और ताड़ के वाग वहुत हैं। भागलपुर शहर के २० मील दक्षिण से पहाड़ी देस आर्रभ होता है। पानी जमीन की सतह से थोड़ेही नीचे है। इस वड़े वड़े होते हैं। इस जिखे में गंगा के दक्षिण चंदन नदी और उत्तर कोशी, तिळजुगा, डिमरा इत्यादि वहुत नदियां वहती हैं और रेशम<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">1</a></sup></p>
+<p>भारत-भ्रमण, तीसरा खण्ड, छटवां अध्याय। ११द</p>
+<p>जिछे में सन् १८९१ की मनुष्य-गणना के रामय २०२३३८८ और सन् १८४१ में १९६६१५८म्मुल्य थे; अर्थात् १७६४३०४ हिंदू,१८५५३३ मुललमान, १५७३२ पहाड़ी जाति, ५७८ इस्तान और ११ यहूदी । जातियों के खाने में ३४३८३० ग्वाला, १०१६६५ धानुक, ८२६०९ ततवा, ८२३०२ कोइरी, ७९५८४ गुसहर, ७६४०७ चमार, ७१४२० झाहाण, ७०८६३ वुसाथ, ६६९४६ तेली, ६०४९१ राजपूत, ४२३५१ भूमिहार, ३८३६३ मूमी, ३६३१९ ईभार. ३५५१६ केवट, ३५१७४ वनियां, ३४७२४ कांटु, ३३९२७ नाई और शेप में षुसरी जातियां थीं। पहाड़ी जातियों में १७९०४ रुड्यां, १३३८४ मंथाल, ८९७७ भूंमिज और २३२२ कोल थे। भागलपुर जिले में केवल मागउपुर एक शहर है, कोलगंग और सोनवरसा छोटे कसवे हैं।</p>
+<p>मंदरगिरि---भागलपुर जिले के बांका सवडिवी जन में लगभग ७०० फीट ऊंची मंद्रगिरि नामक एक छोटी पहाड़ी है। उसके निकट दी तीन अन्य छोटी पहाड़ियों हैं । मंदरगिरि के उत्पर सीताकुण्ड और रामकुण्ड नामक सीतल जल के कृण्ड; शिखर पर मंदिर में भगवान का चरणचिन्ह और देवी का मंस्तक, और पहाड़ी के पादमूल पर पापहरणी नामक पुर्करणी है। उससे दो मील पश्चिम बौलीगांव में मधुसूदन भगवान का मंदिर है। मंदिर से कुछ दूर पर एक वड़ा सरोवर हैं। पौंप की संक्राति के समय मेळा लगता है और ३ दिनों तक रहता है । याती गण पापहरणी पुष्करणी में स्नान करके मंदरगिरी पर एकल होते हैं और वहां से उतर कर मधुसूदन का दर्शन करते हैं। अधिकारी गण मधुसूदन भगवान को पापहरणी पुष्करणी में स्नान कराकर मंदर पहांड़ी के एक छोटे मंदिर में उहराते हैं और संध्या के संमय उनको फिर ळेजाते हैं लोग कहते थे कि मंदरगिरि के नीचे एक दैत्य दवा हुआ है। विष्णु ने उसका सिर काटडाला और उसके धड़ को दवाने के लिये उस गिरि पर अपना चरण-चिन्ह रखते हैं। इसी से सब लोग पहाड़ी को पॅवित संगझते हैं।</p>
+<p>साहबगंज ।</p>
+<p>भागरुपुर में ४६ मींक ( लंधीसराय जेक्शन में १०४ मीठ ) पूर्व साह- धर्गंज का रेलवे स्टेशन है । सूवेविद्दार के संथालपरगना नामक जिले में गंगा के दहिने किनारे पर साहवगंज उन्नती करता हुआ तिजारती कसवा है।</p>
+<p>सन् १८९१ को मनुष्य गणना के समय साहवगंज में ११२९७ मनुष्य थे; अर्थात् ९०८९ हिंदू, २०६४ मुसलमान, १२२ क्रस्तान और २२ जैन ।</p>
+<p>गंगा के किनारे पर एक धर्मशाला वनी है; कसवे से सवईघास, जिसका कागज वनता है, दूसरी जगहों में वहुत भेजे जाते हैं।</p>
+<p>साइवगंज के उसपार मनिहारीघाट से इष्टर्नबंगाल स्टेट रेलवे उत्तर और पूर्वोत्तर गई है। पूर्निया, दिनाजपुर, दार्जिलिंग, रंगपुर, ग्वालपाड़ा, गौहाटी इत्यादि के जानेवाळे लोग उसकी गाड़ी में सवार होकर जाते हैं।</p>
+<p>साइवगंज से ७ मील पश्चिम वेलियागढ़ी नामक उजड़ा हुआ पुराना किला है, एक समय गंगा उसके पास वहरी थी।</p>
+<p>साइवगंज से रेखवे लाइन ३ ओर गई है, तीसरे दर्जे का महसूल पति मील २१ पाई लगता है।</p>
+<p>खाना जंक्शनसे पूर्व-दक्षिण (१) साहवगंज से दक्षिण इप्रइंडियन रेलवे।</p>
+<p>८ मील चर्दवान, ४६ मील म- मील-प्रसिद्ध स्टेशन-</p>
+<p>गरा, ५१ मील हुगली जंक्शन, २४ तीनपहाड़ जंक्शन।</p>
+<p>५४ मील चंदरनगर, ६१ मील ५० पकाउड़ ।</p>
+<p>सेवड़ाफुली जंक्शन, ६३ मील ६४ मुड़ाडोई ।</p>
+<p>श्रीरामपूर, और ७५ मीछ ह- ७४ नलहाटी जॅक्शन ।</p>
+<p>वड़ा और खाना जंक्शन से ८२ रामपुरहाट ।</p>
+<p>पूर्वोत्तर ४६ मील रानीगंज, १०० संइथिया ।</p>
+<p>५७ मीळ आसनसोल जंक्शन, १४४ खाना लंक्शन।</p>
+<p>१०८ मील मघूपुर जंक्शन,</p>
+<p>तीनपहाड़ लंक्शन से ७</p>
+<p>१२६ मील चैद्यनाथ जंक्शन,</p>
+<p>मील:पूर्वा त्तर राजमहल।</p>
+<p>और १८७ मीछ ल्क्षीसराय</p>
+<p>नलहाटी नंक्शन से २७</p>
+<p>मील पूर्व मुर्शिदावाद के पास</p>
+<p>संक्शन।</p>
+<p>(२) साइवगंज से उत्तर कुछ पश्चिम</p>
+<p>अजीमगंज।</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, उठगं अध्याय। 328</p>
+<p>और ८९ मील पार्वतीपुर जंक्- इप्टर्नवंगाल स्टेट रेलवे, मनीहारी</p>
+<p>शन। और वरसूई जंक्शन से घाट से फासिला।</p>
+<p>३५ मील उत्तर किसनगंज। मील-मसिद्ध स्टेशन-</p>
+<p>(३) साह्यगंज से पश्चिम इष्ट्रंडियन रेलवे।</p>
+<p>७ मनीहारी।</p>
+<p>मील-प्रसिद्ध स्टेशन- २३ कठिहर जंक्शन। ४० पुनियां।</p>
+<p>२६ कहलगांव । ४५ कसवा ।</p>
+<p>४६ भागलपर। ८२ फविंसगंज।</p>
+<p>६१ सलतानगंज । ९६ अचराघाट(कोसी के किनारेपर)</p>
+<p>७९ जमालपर जंक्शन।</p>
+<p>१०४ लझीसराय जंक्शन ।</p>
+<p>कठिहर जंक्शन से पूर्व २४</p>
+<p>मील वरमूई जंक्शन, ३७ मील</p>
+<p>जमाळपुर मंक्शन से ५</p>
+<p>मील पश्चिमोत्तर पुंगेर।</p>
+<p>रायगंज, ७० मील दीनाजपुर</p>
+<p>राजमहल ।</p>
+<p>साहवगंज से २४ मील दक्षिण कुछ पूर्व तीनपहाड़ का रेलने जंक्शन हैं। तीनपहाड़ से ७ मीछ पूर्वा तर राजमहरू तक रेलवे की झाखा गई है । सूवे विहार के संयाल परगना जिले में (२५ अंश, २ कला, ५१ विकला, उत्तर अक्षांश और ८७ अंश ५२ कला ५१ विकला पूर्व देशांतर में ) गंगा के दहिने स्य डिवीजन का सदर स्थान राजमहल एक छोटा कसवा है।</p>
+<p>राजमहल एक समय वंगाल की राजधानी या; अव मट्टी के छोटे मकानों · का, जिन में चंद अच्छे मकान हैं, एक छोटा कसवा है, जिसमें सन १८८१ की मनुष्य-गणना के समय केवल ३८३९ मनुष्य थे। वर्तमान कसवे के पश्चिम मुसलमानों के पुराने शहर के खंडहर जंगल में ४ मील फैले हुए हैं। रेलवे स्टेंशन से कई सौ गज दूर उत्तर से दक्षिण को १०० फीट ळंवी संगीदालान नामक एक इमारत हीन दशा में खड़ी है । उसके मध्य में काले पत्थर के ३ दरवाने हैं। लोग कहते हैं कि दिल्ली के वादशाह जहांगीर के पुत विहार के गवर्नर सल्तान भूला के महक का यह हिस्सा है। कचहरी से ३ मीछ पश्चिम मैनातालाव के दक्षिण एक इंटे की इमारत और १०० गज दक्षिण मैनामस- जिद है। इनके अलावे राजमहल में वहुतेरी पुरानी मर्साजदें और मुसलमानों के स्पारक चिन्ह हैं। स्टेशन के पास सरकारी इमारतें वनी हुई हैं। गल्ला, तसर, पहाड़ी वांस, छोटी लकड़िपां इत्यादि वस्तु राजमहल से दूसरे स्थानों में भेजी जाती हैं।</p>
+<p>इतिहास-मथम राजमहल का नाम आगमहल था। वादशाह अक- चर का प्रसिद्ध जनरल राजा मानसिंह ने उड़ीसा को जीत कर लौटने पर सन् १५९२ ई० में आगमहल को सूबे बंगाल का सदर स्थान वनाया और उस का नाम राजमहल रख दिया। सन् १६०७ में इसलामखां ने राजमहल को छोड़ कर ढाके को सूबे का सदर स्थान वनाया, किंतु सन १६३९ में वादशाह जहांगीर के पुल सुल्तान शुजा ने फिर राजमहल को वंगाले का सदर स्थान नियत किया। अठारहवी बदी के आरंभ में जव मुर्शिदकुलीखां ने मुर्शिटावाद को सूबे का सदर मुकाम वनाया, तव से राजमहरू की घटती होने लगी। सन १८६३ में गंगाजी की मधान धारा राजमहल से ३ मील दूर हो गई।</p>
+<p>मालदह और इंगलिस बाजार ।</p>
+<p>राजमहल से २४ मील दूर ( २५ अंश १४ विकला उत्तर अक्षांश और ८८ अ'श, ११ कला, २० विकला पूर्व वेशांतर में ) महानन्दा के दहिने किनारे पर पुराने मालदह से ४ मील दक्षिण सूवेविहार में भागलपुर विभाग के माल- दह जिले का सदर स्थान इंगलिसवाजार कसवा है, जिस को अंगरेजी वाजार भी कहते हैं। राजमहल के समीप आगवोट गंगा के आर पार चलता है आगे चेहाती सड़क है।</p>
+<p>सन १८९१ की मनुष्य-गणना के समय इंगलिसवाजार में १३८१८ मनुष्य थे; अर्थात् ८०५७ हिन्दू, ५७४६ मुसलमान, ८ क्रस्तान, ४ जैन और इ एनिमिष्टिक ।</p>
+<p>कसबे को वाढ़ से वचाने के लिये एक छोटा वांध वना है। इष्टइंडियन कंपनी की पुरानी कोठी में जिछे की कचहरियां और मंपूर्ण सरकारी आफिस हैं। कसवे में गल्ले की वड़ी तिजारत होती है।</p>
+<p>इंगलिसवाजार से लग भग ४ मोल दूर महानन्दा और काल्टिंदी के संगं- म के निकट पुराना मालद्ह, जिसको मालदा भी कहते हैं, एक छोटा कसवा है। सन् १८८१ की मनुष्य गणना के समय मालद्द में ४६९४ मतुष्य थे। माल- दह में बहुतेरे लोग रेशम के कीड़ों को पाल कर रेशम का काम करते हैं। वहां रेशमी कपड़ा अच्छा चुना जाता है और वहां के आम बहुत मसिद्र हैं। मालदह अठारहयी शदी में हई और रेशम के काम के लिये वड़ा प्रख्यात था। वहां डच और फरासिसियों की कोटियां थीं । इंगलिसवाजार में सन १६५६ की नियत की हुई अंगरेजों की कोठी थी। मालदृइ से २५ मीछ दक्षिण महा- नन्दा और खाड़ीनदो के संगम के पास रहमपुर तिजारती कसवा है।</p>
+<p>मालदह जिला-इस जिले का क्षेत्र फल १८९१ वर्ग मोल है। इस के पश्चिम और पश्चिम-दक्षिण गंगा नदी बहती है। यह जिला सन १८७६ ई० में राजशाही विभाग से भागळपुर विभाग में कर दिया गया। महानन्दा नदी जिले के मध्य होकर उत्तर से दक्षिण वहती है। जिले के पूर्व का आधा भाग ऊंचा है। जिले में महानन्दा के अतिरिक्त कालिंद्री, पूर्णभावा इत्यादि कई नदियां वहती हैं और बंगाल की प्रसिद्ध पुरानी राजधानी गौड़ और ंपांडुआ की दिलचस्म तवाहियां हें।</p>
+<p>जिले में सन १८९१ कि मतुष्य-गणना के समय ८१२८५५ और सन् १८८१ में ७१०४४८ मनुष्य घे; अर्थात् ३७९१५३ हिन्दू, ३२९५२५ मुसलमान, १७३४ पहाड़ी संयाल जो अपने पुराने मत में हैं, २६ कृस्तान, ७ यहूदी और ३ झाह्य। पहाड़ी कोमों में से ७००४४ हिन्दू में लिखे गए थे, जिन में से ६०७०० कोचवाली और राजवंशी, ७५७८ वीन, ४१८२ खरवार, ८९७ कोल, ८३३ मंथाछ और २५९ भूंइयों थे । खास हिन्दुओं में २३७५६ कैवरत, १६८७५ ग्वाला, १५७३६ तियर, १२००१ ज्ञासण और घेष में दूसरी जातियां थी, राजपूत केवल ५१०४ ये।</p>
+<p>इतिहास—मालद्द जिळे का पाचीन इतिहास गौड़ और पांडुआ के इतिहास में देखों। सन् १६५६ में इग्रइंडियन कंपनी की कोठी माक्रदह में नियत हुई। सन १८१३ में राजशाही, दीनाजपुर और पुर्नियां इन ३ जिल्ले से निकाल कर मालदह जिला वना ।</p>
+<p>गौड ।</p>
+<p>इंगलिसवाजार से ८ मील दक्षिण पश्चिम मालदह जिले में (२४ अंज्ञ ५२ कला उत्तर अक्षांश और ८८ अंश, १० कला पूर्व देशांतर में) वंगाल की पाचीन राजधानी गौड़ अति हीन अवस्था में विद्यमान है, जिसको छखनवती भी कहते ष्ट। पुरानी वस्तुओं के प्रेमियों के लिये यह वड़ा हृदयग्राही है । इस के किले और महलों में वड़ा जंगल होगया था; किंतु निवासीगण जंगल को साफ करके खेती वढ़ाते जाते हैं। शहरतलियों के साथ गौड़ का क्षेत्र फल २० से ३० वर्गमील तक था। खास शहर उत्तर से दक्षिण तक ७१ मील लंवा और १ से २ मीछ तक चौड़ा अर्थात् छगभग १३ वर्गमीछ क्षेत्रफल को छिपाता था। महानंदा और गंगा के वीच में गौड़ को तवाहियां फैली हुई हैं। गौड़ के पश्चिम भागीरयों के वर्तमान छोटी नाले में पहले गंगा की मधान घारा थी। अब गंगा की धारा चार पांच कोस इट गई है। छगभग ६ मीछ छंवी किछावंदियों की एक छाइन भागीरयी के पुराने नाळे से भोछाहाट के पास महानंदा के नि- कट तक टेढ़ी शकल में फैली हुई है। किले की भीति खास कर इंटे से वनी हई लगभग १०० फीट चौड़ी हैं। घुपाव के पुर्वोत्तर भाग के समीप एक फाटक है। उसके आस पास अनेक ताछाव और एक मुसछमानी फकीर का स्मारक चिन्ह हैं। उसमे पूर्वा त्तर ७१ फीट ऊँचा एक पुराना मीनार खड़ा है। किळे की भीति के उत्तर आदिशूर और वलालसेन दो हिंदू राजाओं के महलों की निशानियां हैं और पीछे गौड़ की उत्तरीय शहरतली है । उसके पश्चिमी भाग में भागीरथी के निकट हिंदुओं का वनाया हुआ उत्तर से दक्षिण प्रायः १६०० गज लंवा, और पूर्व से पश्चिम तक ८०० गज से अधिक चौड़ा सागर-<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">2</a></sup></p>
+<p>भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय । १२२ का एक मधान घाट हैं। उस जगह दूर दूर से पुर्वे जलाने के लिये लाग जाते हैं। गौड़ में छोटे तालाव पत्येक स्थानों में देखे जाते हैं। स्थान स्थान में मकानों की नेव और पूजा के छोटे स्थानों की निशानियां देख पड़नी हैं। भागीरयी के किनारे पर उत्तर से द्क्षिण तक लगभग १ मील लंबा और ६०० से ८०० गज तक चौड़ा मुसलमानो का किला फैला हुआ है। किले की दीवार इंटे से बनी हुई हैं। मत्येक कोनों के पास पाए और दक्षिण के कोने के निकट ४० फीट कुंची और ८ फीट मोटी इंटे की दीवार से घेरा हुआ महल उजाड़ पड़ा है। महल से थोड़ा उत्तर शाही कवर स्थान है जिसमें हुसेनशाह ओर वंगाल के षुसरे स्वाधीन वादशाह दफन किए गए थे। यह स्थान निहायत उजड़ गया है। किले के भीतर एक उनड़ी हुई पसजिद और धूसरी कदमरस्ल नामक छोटी मसजिइ है। किले के पूर्व की दीवार से वाहर इंटे के एक ऊंचे टावर पर एक कमरा है, जिस पर जाने के लिये गोलाकार सीढ़ियां वनी हैं। किले से छगभग ११ मील उत्तर खाई में घेरा हुआ फुलयाग नाम से मसिद्ध एक स्थान है। उसके दक्षिण-पूर्व 'प्यास वारी' नामक खारा जल का एक वहुन वड़ा तालाव है। गौड़ शहर की दीवार के भीतर वहुतेरे दूसरे वड़े तालाव हैं। उनमें मे कई एक में घड़ियाल रहते हैं। वहां के तालायों में छोटी सागरदीघी उत्तम है। 'प्यास वारी' और किळे के वीच में गौड़ में सब से वड़ी इमारत सुनइली मसजिद खड़ी हैं । इसकी ढंवाई उत्तर से दक्षिण तक १८० फीट, चौड़ाई पूर्व से पश्चिम तक ६० फीट और ऊंचाई कारनिस के सिरो भाग तक २० फीट है। पहले इसके ऊपर ३३ गुंवज थे। गौड़ शहर के दक्षिण की दीवार में कोतवाली दर्याजा नामक सुन्दर वनावट का पुराना फाटक खड़ा है।</p>
+<p>इतिहास-गौड़ के नियत होने का समय जान नहीं पड़ता है। ऐसा निश्चय है कि यह पूर्वकाल में हिन्दू राजाओं के आधीन वंगाल की राज- धानी थी। इसी गौड़ से पंचगौड़ वासण प्रसिद्ध हुए थे । कथा ऐसी है कि गोड़ के राजा आदिशूर ने कन्नौज के राजा से ५ चैंदिक व्राह्मण मांगा। क- की,मियिला देश के वाहाण को मैथिल की, कन्नीज के वाहाण को कानकुव्जकी, सरस्वती के निकट के ब्राह्मण को सारस्वत की, और उत्कच देश के ब्राह्मण को उत्कल की पदची दी । देशी लोग गौड़ के उजड़े पुजड़े महलों में से चंद को आदिशूर यल्लालसेन और लक्ष्मणसेन के कहते हैं । जान पड़ता है कि शहर का पुराना नाम लक्ष्मनावती या, जिसका अपभ्रन्श लखनवती है। गौड़ नाम भी वहुंत पुराना है किन्तु यह राज्य का नाम झात होता है।</p>
+<p>गौड़ का ठीक इतिहास मुसल्यानों के विजय के समय सन् १२०४ ई० मे आरंभं होता है। लगभग ३०० वर्ष तक यह मुसलमानों के वंगाल का प्रधान मैंठक था। उस समय के अन्त के भाग में वहुतेरी मसजिबें और पुसलमानों की दूसरी इमारत वनी थीं, जो अवतक देखने में आती हैं। वंगाल के अफ- गान वादशाहों ने स्वाधीन वन जाने के पश्चात् गौड़ को छोड़ कर पांडुआ को राजधानी वनाया; किन्तू पीछे पांडुआ छोड़ दियागया और फिर गौड़ मुसल- मानों की राजधानी हुआ । अफगान वंश के पीछे गौड़ से चंद मील दक्षिण-प- श्विम गंगा के किनारे पर गवर्नमेंट का सदर स्थान वनांयां गया। सन् १५३७ में शेरकांह अफगान ने गौड़ को लूटा। उस समय से गौड़ की घटती आरंभ हुई ह सन् १५७५ में दिल्ली के मुगल वादशाह अक्तवर ने गौड़ के सब से पिछलें अफगान वादशाह दाउदखां को परास्त किया। शहर वरवाद हुआ।</p>
+<p>पांडुआ ।</p>
+<p>मालद्ह से ८ मील, और इंगलिसवाजार से लगभग १२ मील ( गौड़ से २० मीन्छ) पूर्वोत्तर मालदह जिले में पांडुआ का अदीना मसजिद हैं। पांडुआ को परुआ भी कहते हैं। एक पक्की ६ मील खंबी सड़क पांडुआ होकर गई हैं। मुसेलमानों के पायः संपूर्ण स्मारकचिन्ह और लगातार शहर की निशानियां उसी सड़क के किनारों पर हैं। सिर्कदरशाह ने सन् १३६० ई० में अदीना मसजिद को वनवाया। मसज़िद उत्तर से दक्षिण को लगभग ५०० फीट और पूर्व से पश्चिम को ३०० फीट फैंछी हुई है। यह ऐसे ढव से बनी है कि इसकी दीवारों और खंभो- से १२७ पुरब्वे भाग वन गए हैं। प्रत्येक भाग के ऊपर एक गुम्वज है; वाहरी १२४ ओर वहुतैरी छोटी खिड़कियां बनी हुई हैं। खास मसजिद के मध्य का गुम्बज सतह से ६० फीट ऊंचा है। पांडुआ की संपूर्ण इपारतें पत्थर की हें। गौड़ के समान पांडुआ में भी अव पहळे के समान जंगल नहीं हैं। चहां के निवासी हल से जोत कर खेत वढ़ाते जाते हैं। किले की निज्ञानी भी वूर तक देखने में आती हैं। यखदुमशाह जलाल और उसके पोते कुनवशाह के स्पारक चिन्ह वने हैं। वहां कार्तिक या अगहन में मेला होता है और ५ दिन रहता है। मेळे में पांच छः इजार मनुष्य आते हैं।</p>
+<p>इतिहास--पांढुवा आरंभ में गौड़ के वाहरी का एक पड़ाव था। पीछे दीहाती लोगों के रहने का प्रिय स्थान हुआ। वंगाल के अफगान वादशाह ने स्वाधीन होजाने के पञ्चात् सन् १३५३ ई० में गौंड़ को छोड़कर पांडुआ को राजधानी वनाया। जान पड़ता है कि तिजारती और कारीगर लोगों ने गौड़ को नहीं छोड़ा, केवल सरकारी कचहरियां पांडुआ में वनाई गई । पीछे पांहुआ को कोड़ कर फिर गौड़ राजधानी वना। किन्तु कुछ दिनों तक पांडुआ वादशाहों का दीहाती महल था। पांडुआ में सुनहली मसजिद, १० गुम्वजवाली लनखीयसजिद, अदीना गसजिद, जो इस देश में सब से अधिक प्रसिद्ध इमा- रत है और वादशाहों का महल मधान इमारते हैं।</p>
+<p>सुर्शिदावाद ।</p>
+<p>तीनपदाड़ जंक्शन से ५० मीछ (साहवगंज से ७४ मील) दक्षिण मूर्शिदावाद जिले के नलहाटी में रेलवे जंक्शन हैं। लोग कहते हैं कि राजा नल के नाम से इसका नाम नलहाटी है। नलहाटी वस्तीं से कई एक सौ गज दूर पहाड़ी के नीचे पत्थर पर सीताजी का चरण चिन्ह और १ मीछ दूर पार्वतीजी का वड़ा मंदिर है।</p>
+<p>नछहाटी से पूर्व२७ मील की रेलवे शाखा भागीरयी गंगा के दहिने किनारे पर अजीमगंज केा गई है। अजीमगंज मुर्शिदावाद जिले में एक वस्ती है, जिसमें कई एक धनी सौदागर रहते हैं और कई एक सुन्दर जैन मन्दिर वने हुए हैं। वाजार होकर एक पकी सड़क गई है। अजीमगंज और मुर्शिदावाद के बीच में नाव चळती है।</p>
+<p>अजीमगंज के सामने उस पार अर्थात् भागीरथी के बांए किनारे पर (२४ अंश ११ कला ५ विकला उत्तर अक्षांश और ८८ अंश, १८ कला, ५० विकला पूर्व देशांतर में ) सूवे बंगाल के नदिया विभाग में मुर्शिदावाद जिले में प्रधान कसवा मुर्शिदावाद है।</p>
+<p>सन् १८९१ की मनुष्य गणना के समय गुर्शिदावाद में ३५५७६ मनुष्य थे; अर्थात् १८०४६ पुरुप और १७५३० सियां। इनमें २०७८९ हिंदू, १२६१५ पुस- लगान, २१३२ जैन और ४० क्रस्तान थे।</p>
+<p>मुर्शिद्।वाद एक समय वहुत वड़ा शहरं था। यद्यपि इसकी मनुष्य-संख्या घट रही है, फिंतू अब तक इसमें बहुतेरे धनी जैन सीदागर विद्यमान हें और चंद वस्तु वेखने योग्य हैं; सूर तक इंटे के बहुतेरे मकान वने हुए हैं; मकानो के पास बांस का झाड़ और वृक्ष लगे हुए हैं और कई महलों में सुन्दर देवमन्दिर वने हुए हैं।</p>
+<p>निजापत किले से अलग मुवारक मंजिल के निकट मनीवेगम की वनवाई हुरं मसजिदः किले के वाहर वरहमपुर जानेवाली सड़क के पास घोड़े गाड़ी के मकान और घोड़े और हाथियों का बड़ा अस्तवल; और सामने कुछ दूर पर निजामत कालिज, जो नवाव के रिस्तेदारों की शिक्षा के लिये ७८००० रुपये के खर्च से बना है, देखने में आते हैं । कसवे के वाहर दक्षिण-पूर्व और मोती झील के पूर्वा चर के कटरे में मको की गड़ी मसजिद के ढांचे की वनी हुई नवाव मुर्शिदकलीखां का मकवरा है। इसके ७० फीट ऊंचे दो मीनार हीन- द्राा में खड़े हैं। इस अभिपाय से सीढ़ी के नीचे नवाव की कवर बनी है कि सव लोगों के पांव उस पर पड़ेगें। उसके पड़ोस में तोपखाना था। सड़क से ६० गज दूर १७ फीट ळंबी, जिसकी नल ६ इंच चौड़ी है, एक वड़ी तोप पड़ी हैं, उसपर सन् १६३७ का पारसी ळेख है ।</p>
+<p>कसवे से २ मील दक्षिण एक मनोरम स्थान में मोतीझील है । झील में चहुतेरे घड़ियाल रहते हैं । पहले झील के वगलों में शिराजुद्दौला का वनवाया हुआ उत्तम महल था, उसकी चंद मेहरावियां अव तक देखने में आती हैं।</p>
+<p>भागीरथी के दहिने क़िनारे पर मोतीझील के सामने मुर्झिदावाद के नवावों</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय । १२६ का खुसवाग नामक पुराना कवरगाह है, वहां बहुतेरे मकवरों के अतिरिक्त एक मसजिर और अन्य दो इमारते हैं। एक मकवरे में सिराजुदीळा और उसकी-सी-की कवर है।</p>
+<p>मुर्शिदावाद में धनी जैन सौदागर वहुत हैं । वहुत लोग रेशम के की दे पालते हैं और कोए को कातनेवालों के पास भेजते हैं। रेशमी कपड़ा और रुपाल बहुत तैयार होते हैं। सोने चांदी के कारचोवी और हाथीदांत का उत्तम काम चनता है।</p>
+<p>कासिमवाजार में एक बंगाली राजा का मुन्दर महल बना है। राजवाड़ी के पास देवमंदिर के चारों वगलों के मकानों में अनेक देवमूर्तियां स्थापित हैं भोर वहां सदावर्त लगा हुआ है।</p>
+<p>नवाव का महल-मुर्शिदावाद में दिलचस्पी की मधान वस्तु नवाव का महल है। वह भागीरयी के किनारे पर बहुत बड़ी इमारत इटेलियन ढांचे का वना हुआ है, जो सन् १८३७ ईस्वी में छगभग १७००००० रुपये के खर्च मे १० वर्ष में तैयार हुआ था। वह महल ४१५ फीट लंवा, २०० फीट चौड़ा और ८० फीट ऊंचा है । अग्र भाग उत्तर है, मार्बुल का चमकीला फर्श वना है। जैवनार का मकान २९० फीट ळेवा, जिसमें आइने जड़े हुए महुतेरे दरवाजे हैं, वना हुआ है। इमारत के मध्य में गुँवज के नोचे १५० शाखाओं का एक वड़ा झांड़ लटका है और फर्श पर हायीदांत का मनोहर सख्त है। दीवार में नवाव और उनके वंश के वहुतेरे छोगों की तस्वीरें टंगी हुई हैं। प्रधान दर्वाजे के दहिने जनाना किता है।</p>
+<p>हाते के भीतर उत्तर के मधान फाटक के सामने सन् १२६४ हिजरी ( सन् १८४७ इस्वी ) का वना हुआ-एक सुन्दर इमामवाडा खडा है।-</p>
+<p>खास महल को लोग आइनामहल कहते हैं। एकही घेरे के भीतर नवाव का महल, इमामवादा और दूसरी इमारतें हैं। सब मिलाकर निजामत किला कहकाता है।</p>
+<p>· सुर्शिदाबाद जिला-जिलेके उत्तर में दक्षिण-पूर्व के कोन तक् सीमा पर गंगा की मधान धारा पदमा, जो इस जिछे को मार्छ्दह और राज- बाही जिले से अलग करती है; दक्षिण चीरभूमि जिला और पश्चिम संधाल परगना जिला है। जिले का मधान कसवा मुर्कीदावाद और सदर स्थान वरहम- पुर है। गंगा की यूसरी धारा भागीरथी जिले के मध्य होकर वहती है। भागीरथी के दाहिने अर्थात् पश्चिम का वेश सरद और अंकड़ीला है और उपनाऊ नहीं है, किन्तु पूर्व का देश जो पदमा, भागीरथी और जलांगी नदियों से घेरा हुआ है; बंगाल के सबसे अधिक उपजाऊं वेशों में से एक है। गंगा के वाएं के हिस्से में भगवानगोला और धुलियान प्रधान वाजार और वाएं किनारे पर जंगीपुर, जियागंज, पुर्शिदावाद, कासीमवाजार और वरहमपुर मधान स्थान है। इस जिले के मालिमापुर में प्रसिद्ध जगतमेठ का घर है। वह सरकार से कुछ पेंशन पाकर अब उसी से गुजारा करते हैं। कई छोटी धारा गंगा की धारा से निकली हैं और कई एक आगीरयी में गिरती हैं। जंगलों से मधुमविखयों का मोम और लाही वनाई जाती है। जंगली जात संयाल और धांगड़, जूट और वूटी के इसों पर लाह के कींड़े को पालते हैं। गांव वाले अपने घर पर रेशम के कीड़े को पालते हैं और कोवे को कातने वालों के पास भेजते हैं। साल में लांखों रूपये के रेशमी कपड़े तैयार होते हैं। जल वायू अच्छा नहीं है । जिले में नील की कई वड़ी कोठी हैं । मुशिँदावाद के कासिम वाजार से २५ मील दक्षिण सन् १७५७ की लड़ाई का मसिख मैदान पलासी है।</p>
+<p>सन् १८८१ में जिले का क्षेत्रफल २१४४ वर्ग मील और मनुष्यसंख्या १२२६७९० थी, अर्थात् ६३४७९६ हिन्दू, ५८९९५७ मुसलमान, ८७७ आदि निवासी, ६७५ जैन, ४७० क्रस्तान, १४ ब्राह्म, और १ वौद्ध। जातियों के खाने में १००३५५ कैंवरत, ३६९२७ सदगोप, ३५४११ ग्वाला, ३३९३५ वाह्मण, ३०५६८ वागड़ी, २२५५० चमार, शेप में तांती, चंडाल, कोच, का- यस्थ, वनियां, नापित, सूड़ी, कालू, हाड़ी, डोम, मदक इत्यादि थे। राजपूत केवल ८९५५ थे। सन १८९१ की मनुष्य-गणना के समय जिले के कसवे मुर्शिदावाद में ३५५,७६, वरहमपुर में २३५१५, यमखंड़ी में १११३१ और जंगीपुर में १०००० से कुछ कम मनुष्य थे । १२८</p>
+<p>इतिहास-चंगाल के वड़े नवाव मुर्शिदकुलीखां ने सन १७०४ ई॰ में ढाका को छोड़ कर मकसुदावाद को सूबे का सदर स्थान वनाया और मकसुदावाद का नाम वदछ कर अपने नाम के अनुसार मुर्गिदावाद रक्खा i उस समय वह गंगा की सौदागरी का वन्दरगाह था, वहां उसने एक महल वनवाया । मुर्शिदकुलीलां ने इकवाल के साथ तमाम मुल्क वंगाळे पर २१ वर्ष राज्य किया और अपने दामाद और पोते को अपना राज्य छोड़ कर मरा; परन्तु सन् १७४० में अछीवदी खां इकदार वारिसों को निकाल कर खुद नवाव बन बैठा।</p>
+<p>अलीवदी खां सन् १७२६ में पर गया और उसकी जगह उसका पोता सिराजुदौला, जब उसकी उपर १८ वर्ष की थी. गद्दी पर बैठा।</p>
+<p>वह दोही महीने के अन्दर अङ्गरेजा से विगड कर एक भारी फौज के साथ कलकत्ते पर चढ़ गया। वहुत से अङ्गरेज नदी की राह से समुद्र की तरफ उतर गए और वाकी को उसने पकड़ लिया और काली कोठरी नामक किले के जेलखाने में रात होने पर वन्द करवा दिया। कोठरी वहुत तंग थी, इस छिये जव दूसरे दिन सुवद को दरवाजा खोला गया तो १४६ आदमियों में से २३ आदमी जीते निकछे। जितनी फौज जमा होसकी. उसको लेकर अंगरेजी अफसर हु व और वाटशन ने मंदरास से आकर कुछ ऐसाही साग्हना करने के पश्चात् कलकत्ते पर फिर अपना अधिकार करलिया।</p>
+<p>छैव ने अळीवदी खां के दामाद मीरजाफर को मूवे बंगाल की गदी के दावा के लिए तैंय्यार किया और आप १००० गोरे २००० तिलंगे और ८ तोपें लेकर पछासी की, जो मुर्शिदावाद से छगभग २५ मीछ दक्षिण हैं, राहछी । सिराजु- दौंछा ३५०००, पैंदछ, १५००० सवार और ५० तोंपें छेकर सामना करने को निकला। सन् १७५७ की तारीख २३ जून को. जव नवाव की फौज वे फिकरी से खाने पकाने में छगी थी, छैंब ने दुइपन के एक आगे के मोर्चे पर हमला किया । जस समय जव नवाव के बहुत से अफसर मारे गए तब मी- रजाफर ने, जो अङ्गरेजों से मिला था, सिराजुद्दौला को यही सलाह दी कि आज फौज पीछे हटालीजिये कल लड़ेंगें । उसी समय नवाव सिराजुदौला</p>
+<p>१२९ की तमाम फौन छितर वितर होगईं, वह धवड़ा कर एक सांडिनी पर सवार हो भागा; किंतु राजमहल के पास से पकड़ कर मुर्शिदावाद में लाया गया। मीरजाफर के लड्का मीरन ने उसको कवल करवाडाला।</p>
+<p>अङ्गरेजा ने भीरजाफर को पुशिंदावाद में नायव की गब्दी पर वैटाया; परन्तु सन् १७६१ में उन्हों ने मीरजाफर को गद्दी से उतार कर उसकी जगह उसके दामाद मीरकासिम को नवाव वनाया।</p>
+<p>मीरकासिम को नवाव हुये वहुत अरसा न हुआ या कि उसने अङ्गरेजों की हुकूपत से छूटजाने का मनसूवा वांधा। इस नियत से उसने सन् १७६३ में अपने रहने की जगह मूँगेर में मुकरर की और अवध के नवाव शुजाउददीला को मिलाकर अङ्गरेजों के साथ लडुने का इरादा किया। झगडा वहुत वढ़गया, तपाम सूत्रे में फसाद फैल गया, अङ्गरेजों के २००० हिन्दुस्तानी सिपाही पटने में टुकड़े करडाङे गए और २०० अङ्गरेन नो वहां और मूबे की दूसरी जगहों में मुसलमानों के हाय पड़े काट डाले गए । येरिया और ज्यानाला की २ वडी लडाइयों में मीरकासिम की फौन ने शिकस्त खाई, वह भाग कर अवध के नवाव के पास चला गया।</p>
+<p>मीरकासिम की जगह पर मीरजाफर फिर नवाव बनाया गया । सन् १७६५ में मीरजाफार के मरने पर उसके भाई नजमुद्दीला को अङ्गरेजों ने गद्दी पर चैठाया, जा ५००००० रुपया सालाना पेशन पाता था। सन् १७६६ में नजपूरीला मरगया और उसका भाई सैफुर्द्रोला उसकी जगह बैठा । सन् १७७० में सैफुद्दौला के मरने पर उसका भाई मुवारकुद्दौला वंगाले का सूवे- दार हुआ। वह नावालिंग था, कम्पनी ने उसके लिये केवल १६ लोल रुपया सालाना कवूल किया। सन् १७७२ में अंगरेजी गवर्नमेंट ने दीवानी और फौजदारी कचहरियों को मुर्शिदावाद से उठाकर कलकत्ते में नियत किया। सन् १७९९ में टक्काल मुर्शिदावाद से उठा दिया गया। लगभग इसी समय जिले का सदरस्यान वरहमपुर हुआ, जहां पहलेही से छावनी यी। मुर्गिदावाद के नवाव सन् १८८२ ई० तक १६००००० रूपया साछाना पेंशन पाते थे; चिल्तु अव पेंशन घटा दी गई है।</p>
+<p><em>Scan pages 121–142 of the <a href="https://archive.org/details/wg180">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p128-1">
+<p>के कीड़े वहुत पाळे जाते हैं। अमरपुर, खदवली, वलुआ और सुलतानगंज तिजा- . रती गांव है। गंगा से उत्तर सींगेश्वर स्थान गांव में हाथी का मेछा होता है।&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>दीघी नामक मीठे जल का वड़ा तालाव है। उसके किनारे इंटे से बंधे हुए हैं। किनारों पर मुसळमानी इमारतें हैं, जिनमें मखदुमशाह जलाल का मकवरा प्रसि- द्ध है। उस शहरतली के सामने शाहदुलापुर वाजार के पास गंगा के पुराने वेड़ न्नौंज में देश देश के विद्वान ब्राह्मण रहते थे। राजा ने ५ वैदिक ब्राह्मणों को गौड़ में भेज दिया। राजा आदिशूर ने अवध प्रवेश के गोंड़ा के ब्राह्मण को गौड़&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

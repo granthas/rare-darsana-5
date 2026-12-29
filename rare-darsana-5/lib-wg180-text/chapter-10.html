@@ -1,0 +1,584 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg180-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1902 -Bharat Bhraman (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण के तीसरे खंड का सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण, तीसरा खण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारत-भ्रमण, तीसरा खण्ड, पहला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारत-भ्रमण, तीसरा खण्ड, दूसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारत-भ्रमण, तीसरा खण्ड, तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारत-भ्रमण, तीसरा खण्ड, चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारत-भ्रमण, तीसरा खण्ड, नवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारत-भ्रमण, तीसरा खण्ड, ग्यारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारत-भ्रमण, तीसरा खण्ड, बारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत-भ्रमण, तीसरा खण्ड, चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारत-भ्रमण, तीसरा खण्ड, सत्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारत-भ्रमण, तीसरा खण्ड, अठारहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-">Chapter 8: भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय<a class="headerlink" href="#chapter-8-" title="Permanent link">&para;</a></h1>
+<h2 id="81-">8.1 भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय<a class="headerlink" href="#81-" title="Permanent link">&para;</a></h2>
+<p>888 से ९६ मीछ पूर्वीत्तर बुगनी नदी के वाएं किनारे पर है। अंगरेजी राजदूत ने सन १८६४ में भूटान की फौंज की संख्या ६००० अनुमान किया था।</p>
+<p>इतिहास---भूटान पहले टेफूजातियों के अधिकार में था। टेफू कुच विहार के कोच खियाळ किये जाते हैं। करीव २०० वर्ष हुए कि तिब्वत के सिपाहियों के एक जमायत ने टेफुओं को जीत कर उस टेश को अपने अधिकार में कर लिया।</p>
+<p>सन् १७७२ ई० में जब भूटियों ने कूचविहार पर चढ़ाई की, तब अंगरेजों के साथ उनका पहळा सरोकार हुआ। कूचविहार के राजा के दरखास्त करने पर जब एक अंगरेजी फौंज भंजी गई तब भूटिए लोग भाग गए। सन् १८२६ में जब अंगरेजों ने आसाम को ळेलिया तब भूटिये लोग पहाड़ के पांव के पास की जमीन, जो द्वारें कहलाती है, ले चुके थे । उस के पश्चात् भोटियों ने अंगरेजी राज्य पर आक्रमण करके वासिन्दों को लूटा और उनको कैदी बना छिया। वे छोग वहुतेरों को जब कैंदी बना कर छे गये तब अ'गरेजी सरकार ने द्वारें को भूटियों से छीन लिया। पर भोटिये लोग द्वारों में अंगरेजी मजा- ओं पर अत्याचार करतेही रहे । सन् १८६५ में भूटान गवर्तमेन्ट ने एक लड़ाई के पीछे अंगरेनों को दूसरे देश के साथ वंगाळ और आसाम के १८ द्वारों को वेदिया और अंगरेजी प्रजाओं को, जिनको भोटिए लोग चोराले गए थे, छोड़ दिया।</p>
+<p>ग्राठवां त्राध्याय ।</p>
+<p>(सूबे वंगाल में) रंगपुर, (देशीराज्य में) कूचविहार,</p>
+<p>ब्रह्मपुत्र तोर्थ; ( आसाम देश में ) त्युरा,</p>
+<p>ग्वालपाड़ा, गौहाटो और कामाख्या।</p>
+<p>रंगपुर ।</p>
+<p>पार्वतीपुर जंक्शन से २२ मीछ पूर्वो तर (मनिहारी घाट से १३४ मीछ) रंगपुर का रेळवे स्टेशन है। सूवे वंगाल के राजशाही विभाग में घाषाट नदी के उत्तर किनारे पर ( २५ अंश ४४ कला ५५ विकला उत्तर अर्क्षांश और ८९ अंश, १७ कला, ४० विकला, पूर्व देशांतर में) जिले का सदर स्थान रंगपुर एक कसवा है, जिस में माहीगंज, धाप और नवावगंज शामिल हैं।</p>
+<p>सन् १८९१ की मनुष्य गणना के समय रंगपुर में १४२१६ मनुष्य थे; अर्थात् ७४३७ हिन्दू, ६६६७ मुसलमान, ७६ जैन, ३३ छस्तान, २ वोद्ध और १ दूसरे । रंगपुर में सिविल कचहरियां, पुलिसस्टेशन, जेलखाना और अस्पताल है ।</p>
+<p>रंगपुर जिल्लो-यह राजशाही विभाग के मध्य का जिला ३४८६ वर्ग मील क्षेत्र फल.में फैला हैं । इसके उत्तर जलपाईगोड़ी जिला और कूच- विहार का राज्य; पूर्व व्रह्मपुत नदी वाद ग्वालपाड़ा और मैमनसिंह जिला; दक्षिण वुगड़ा जिला और पश्चिम दीनाजपुर और जलपाईगोड़ी जिला है।</p>
+<p>इस जिले में कोई पहाड़ नहीं है। जिले के क्षेत्र फल के है भाग की भूमि जोती जाती है। धान, तंवाकू, आलू,ऊख,अदरख और अनेक भांति के तेल के वीज जत्पन्न होते हैं। विना जोती हुई भूमि पर नरकट और वेत वहुत होते हैं। जिळे के पूर्वी९ सीमा पर ब्रह्मपुल नदी वहती है। उस की सहायक नदियों में तिष्टा, ढइला, संकोस, करतोया, गंगाधर और दुधकुमार नदियां प्रधान हैं। इनमें तिष्टा अधिक प्रसिद्ध है, जिस का नाम पुराणों में तृष्णा और लिसोता भी लिखा है। यह सन ई॰ की १८ वी' शदी में गंगा में गिरती थी; किंतु सन १७८७ में अधिक वर्षी होने के कारण ब्रह्मपुत में गिरने लगी । तिष्टा के सहा- यक नदियों में करतोया, घाघी, मनास और गुजरिया प्रसिद्ध हैं। जिले में गवर्नमेंट को मालगुजारी देने के योग्य कोई जंगल नहीं है। पंगा गांव के पास ८ मील के घेरे में एक जंगल है, जिस में मोटा चेंत, जो छड़ी के लिये विकते हैं, वहुत उत्पन्न होते हैं। जिले में वेंत और नरकट वहुत होते हैं। व्रह्मपूत नदी के वालूदार टापुओं में वाघ और तेंदुए वहुत रहते हैं। साधारण मकार से वनैळे भैंसे और सूअर और कई भांति की इरिन देख पड़ती हैं।</p>
+<p>जिले में सन १८८१ की मनुष्य-गणना के समय २०९७९६४ मनुष्य थे; अर्थात् १२७९६०५ मुसलमान, ८१६५३२ हिन्दू, १३९९ पहाड़ी और जंगली जो अपने पुराने मत पर चळते हैं, २७४ जैन, ८६ कुस्तान, ६० वौद्ध और ८ 98g बाह्मो। जातियों के खाने में ४३२४९८ कोच, पाली और राजवंशी, जो अव हिन्दू के मत पर चलते हैं, ९२७९० तियर, ३६७९५ चंडाल, ३०६१२ केवरत, २५१८० मदक, १३०४१ नाई, १२०७५ ब्राह्मण, जो मैथिल और कामकृपी दो प्रकार के हैं, ११४४९ कायस्थ, ८३८७ जलिया. शेष में दूसरी जातियां थीं, जिनमें २६९७४ बैब्णव और केवल २३२५ राजपूत थे। रंगपुर जिले के कसबे रंगपुर में १३३२०, वरखता में ११३९३, बोगदावाड़ी में १०८९२, ढीमला में १०५०३, गुरग्राम में ९६१६ और छतनाई में ९५०१ मनुष्य थे।</p>
+<p>इतिहास-ऐसा प्रसिद्ध है कि रंगपुर पूर्व काल में राजा भगदत्त का, जिसकी राजधानी कामरूप जिळे के गौहाटी थी, वेहाती महल था। भगदत्त महाभारत के युद्ध में अर्जुन के हाथ से मारा गया। सन १५०० ई॰ से पहले ३ घराने के राजाओं ने इस वेश में राज्य किया था। इन में पहळा पृथुराजा था, जिस की राजधानी की फैली हुई निशानियां जल्पाईगोड़ी जिले में देख पड़ती हैं। दूसरे घराने में ४ राजा हुए, जिन को चंगाल और आसाम के लोग पाल घराने के राजा कहते हैं। पहला राजा धर्मपाल के शहर की निशानी जल्पाईंगोड़ी जिले में अब तक बिचमान है। पाल घराने के तीसरा राजा भावचंद्र का नाम बंगाळ में प्रसिद्ध है। तीसरे घराने में नीलध्वज, चक्रध्वज और नीळांवर ३ राजा हुए । नीछध्वज ने कामतापुर को वसाया । फूचबिहार के राज्य में उसकी तवाहियां १९ मीछ के घेरे में देख पड़ती हैं। कहा जाता है कि गौड़ के अफगान वादशाह हुसेनशाह ने, जिसने सन १४९७ से १५२१ तक गौड़ में राज्य किया था. राजा नीळांबर को छल से पकड़ कर रंगपुर को ळे लिया; किंतु मुसलमानों ने इस देश में अपना अधिकार नहीं रक्खा। आसाम की पहाड़ियों से जंगळी जातियों में से कोच लोग आकर बस गए, जो कूचविहार में अब तक विद्यमान हैं। उनमें से राजा वीसू ने पूर्व ओर आसाम की खाड़ी में और दक्षिण रंगपुर तक अपना अधिकार फैलाया । उस की मृत्यु होने पर राख्य कई भागों में वॅंट गया ! सन १६८७ ई० में औरंगजेव ने खास रंगपुर को अपने राज्य में मिछा छिया। पीछे यह अंगरेजी सरकार के आधीन हुआ ।</p>
+<p>286</p>
+<p>कृचविहार ।</p>
+<p>रंगपुर में ३१ मीछ ( पार्वतीपुर जंक्शन में ५३ मीछ ) पूर्वो त्तर मगछहाट में रेलवे जंक्शन हैं। उससे २८ मील उत्तर कुछ पश्चिम कूचविहार स्टेट रेलने कूचविहार कसवे के निकट तोरसा नामक स्टेशन तक गई है।</p>
+<p>वंगाक में मधान देशी राज्य की राजधानी (२६ अन्ध, १९ कला, ३६ वि- कन्ना उत्तर असांश और ८९ अन्श, २८ कला, ५३ विकला, पूर्व देशांचर में) तोरसा नदी के निकट कूचविद्दार एक कसवा है।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय कूचविहार राजधानी में ११४९१ मनुष्य ये; अर्थात् ७५९१ हिंदू, ३७१६ पुसलमान, ११० जैन, ६७ क्रस्तान, ४ सिनल, २ वोन्द्र और एक वूसरे।</p>
+<p>हाळ तक कसवे में इंटें के राजभवन के पारो ओर चटाई और फूस की सोपड़ियां थो; किन्तु चंद वरसों में कसबे की वड़ी उन्नति हुई है। कसबे के प्रधान स्केयर के उत्तर वगल में दो पंजिली इमारत, महाराज की कचहरी के मकान और आफिस। पूर्व अंगरेजी और वर्नेकुल्र स्कूल, छापाखाना और राज्य का दफतंरखाना; और दक्षिण १ उत्तम इमारत, जिसमें ४ वड़े कमरे और दूसरे छोटे आफिस हैं, और मातहत दीवानी और फौजदारी कचहरियां हें। स्केयर के मध्य में सागरदीयी नामक वड़ा तालाव है। कसवे के मायः सव लोग इसी तालाव का पानी पीते हैं। पुराने वाजार के स्थान पर नया चौकोना वाजार वना है । वाजार के मकानों की छत्त कोहे की चादर में पार्टी गई है। प्रधान सड़क वाजार होकर गई हैं। हाल में १२००००० रूपये के खर्च से एक उत्तम राजमहल वनाया गया है । इनके अलावे वहां पोष्टआफिस, जेल- खाना, पुळिस-स्टेशन, कारीगरी का स्कूल और झाझसमाज की एक सभा है।</p>
+<p>सौदागरी बहुत नहीं है। २ छोटी नदियां, जो तुरसा कहलाती हैं, क- सवे को ३ ओर में घेरती हैं। इनमें केवल वरसात में नाव चलती हैं। एक सड़क रंगपुर से कूचविहार कसवे होकर जल्पाईंगोडी को गई है।</p>
+<p>कूचविहार-राज्य-यह देशी राज्य, अंगरेजी राज्य में घेरा हुआ है। ંશ્પ્ર૮ इसके उत्तर जल्पाईगोड़ी के पश्चिमी द्वार और दक्षिण रंगपुर जिला है । इसके अलावे रंगपुर और जल्पाईगोड़ी जिले में कूचविहार राज्य के कई टुकड़े हैं। संपूर्ण राज्य का क्षेत्रफल १३०७ वर्गमील हैं। राज्य से महाराज को १३३३००० रूपये मालगुजारी आती है।</p>
+<p>यह राज्य समतल मैदान में है । इसमें तिष्टा, सी गमारी, तोरसा, काल- जानी, राधक, गदाधर इत्यादि लगभग २५ नदियां वहती हें। इनमें वहुतेरी वहुत छोटी हैं। तिष्टा और राभक को छोड़ कर संपूर्ण नदियां गर्भी की फ़तुओं में स्थान स्थान पर विना नाव के पार होजाने योग्य रहती हैं। संपूर्ण नदियां उत्तर से ब्रह्मपुत में गिरती हैं । राज्य के अधिक भाग में खेती अच्छी तरह होती है। पूर्वो तर के कोनें में कुछ जंगली देश हैं। वोने वाली भूमि में से डु भूमि पर धान उत्पन्न होता है। मैदान में किसानों के वयान के आंस पास वांस के झुँड और फलदार वृक्षों के घाग वेख पड़ते हैं। जूट, तवाकू, तेल और ळकड़ी राज्य से दूसरे स्थानों में भेजी जाती हैं। सैकड़ों मीछ सड़क वनी हैं। पहळे दस वीस गाड़ी चळती थी, अव इजारहां चलती हैं । हाल में विद्या की वड़ी उन्नति हुई है । इस राज्य के छोग वस्ती वना कर इकठा नहीं रहते हैं । धनवान लोग अपना अपना मकान अलग अलग वनाए हैं।</p>
+<p>इस राज्य में सन् १८८१ की मनुष्य-गणना के समय ६०२६२४ मनुष्य थे; अर्थात् ४२७४७८ हिन्दू, १७४५३९ मुसलमान, १४४ जैन, ४८ क्रस्तान और ४१५ दूसरे। जातियों के लाने में २९९४५८ राजवंसी, जो पहळे के कोच जाति हैं, ५४१५२ तियर और मछुहा, १४१९२ वागड़ी, ५२०८ चंडाल, ४४३१ जोगी, ३५८६ कुर्पी, ३५३० वाह्मण, ३१९७ राजपूत, ३०५२ नाई, २६७८ कैवरत, २६४० जलिया, २५२२ कायस्थ थे; कोप में दूसरी जातियां थी'। कुंचविहार राज्य में कूचविहार के अतिरिक्त कोई दूसरा कलवा नहीं है।</p>
+<p>, इतिहास---पूर्व काल में इस राज्य में कामरूप के पुरानें हिंदू राजा की राजधानी थी, जिसको १५ वीं शदी के अन्त के भाग में गौड़ के अफगान बादशाहों ने विनाश करदिया। उनकी राजधानियों में से कई एक की निशा- नियां अव तक देख पड़ती हैं। उसके पीछे अंधेर का समय आया। जंगली</p>
+<p>कूचविहार, १८९२।</p>
+<p>988 लोग पूर्वोत्तर से आकर लूट पाट करने लगे, जिनमें कोच लोग, जो अव राज- वंसी कहलाते हैं, अगहर थे। उन्हों ने कूचविद्वार राज्य नियत किया। कोच वंश में वीमूसिंह पहला राजा था, जिसका पुत नरनारायण सबसे वड़ा राजा हुआ, जिसका रोज्य सन् १५५० ई० से आरम्भ हुआ था। उसने सम्पूर्ण काम- रूप देश को जीता और आसाम में अनेक मंदिर बनवाये। उजड़े पुजड़े मंदिरों के ळेखों में अव तक उस राजा का नाम देख पड़ता है। उसने भूटान के राजा को कर देने के लिये मजबूर किया और दक्षिण-पश्चिम में, जो अब रंगपुर और पुनिया जिले का भाग वना है, अपने राज्य को वढ़ाया। इसी के राज्य के समय नारायणी सिका चलाए गए थे, जो अभी तक कुछ २ चलते हैं। कोच राज्य की स्वाधीनता वहुत दिनों तक नहीं रही। ँनरनारायण ने अपने ·आधीन की आसाम की भूमि अपने भाइयों को वांट दी। अव तक वहां उनके वंशधर धनी जमीदार विद्यमान हैं। नरनारायण का पुत्न छक्ष्मीनारायण, जो कूचविहार मॅराज्य का उत्तराधिकारी था, कैदी वनाकर दिल्ली में भेजा गया। उसके पीछे राजघराना तीन भागों में वट गया। सन १७७२ ई० में भूटियों ने कूचविद्दार के राजा नाजिरदेव को निकाल दिया । तव अंगरेजी गवर्नमंट ने नाजिरदेव के दरखास्त करने पर कूचविहार में अपनी सेना भेज कर भूटियों को खदेरा और सन १७७३ ई० में एक संधि की ।</p>
+<p>सन १८६३ ई० में कूचविहार के राजा अपने १० महीने के शिंशु पुत वर्तमान कूचविद्दार नरेश को छोड़ कर मरगए। उस समय राज्य के मर्वध के किये अंगरेजी कमिश्नर नियत किया गया । पीछे राज्य की पैमाइंश होकर मालगुजारी नियत की गई, पुलिस का सुधार हुआ, सड़कें वनाई गई, डांक- घर और टेलीग्राम आफिस कायम हुए, और नावालिग राजा पटने में एक यूरोपियन अफसर से पड़ा और पीछे उसने कलकत्ते के प्रेसीडेन्सी कालिन में आइन की शिक्षा प्राप्त की। सन् १८७८ में राजा ने सुप्रसिद्ध वावू केशव- चन्द्र सेन की पुत्री से अपना विवाह किया और उसी साल वह इंगलैंण्ड गए । सन् १८८३ में महाराज, सर एन, नारायणभूप वहादुर जी, सी आई ई, जिनकी अवस्था इस समय ३० वर्ष की है, सवालिंग होने पर राज्य के अधि- कारी हुए; तव से उनको महाराज की पदवी मिली। 240</p>
+<p>ब्रह्मपुत्र तीर्थ ।</p>
+<p>रंगपुर से ११ मीछ ( पार्वतीपुर जंक्शन से ३३ मीछ ) पूर्व कुछ उत्तर तिएा नदी के किनारे कौनिया तक रेख है। कौनिया से ६ मील तिएा के पूर्व किनारे के तिष्टा गांव तक आगवोट चलता है। तिष्टा से पूर्व १६ मील कुरीग्राम और २६ मील ब्रह्मपुत नदी के किनारें पर यात्रापुर हैं। तिष्टा मे यात्नापुर तक रेळ वनी है।</p>
+<p>कुरीग्राम में १३ मील दक्षिण पश्चिम और यातापुर में इसमे कम दूर पर ब्रह्मपुत नदी का चिलमारी घाट है, जिसको ब्रस्मपुत तीर्थ भी कहते 🕅 । कुरी- ग्राम मे वेहाती मार्ग और यात्नापुर मे ब्रासपुल नदी में नाव का रास्ता है।</p>
+<p>त्रसपूत नदी कैलास पर्वत में मानसरोवर के पास से निकल कर हिमालय के उत्तर में पूर्व की ओर वहने के उपरांत पश्चिम को छौटी है और फिर दक्षिण को वह कर दो धारों में वट गई है; जिनमें से पूर्व वाळी धारा नदी के निकास से लगभग १७०० मील वहने के पश्चात् सपुद्र में मिली है और पश्चिम की धारा जिसको युपुना और जनाई कहते है, गंगा की प्रधान धारा पदमा में जामिली है। ब्रह्मपुत को तिब्वत में यारु और सांपू कहते हैं। लोहित नदी के संगप होने के पश्चात् इसका नाम ब्रह्मपुल पड़ा है और समुद्र में गिरने से ६० मीज पहळे यह मेगना कहलाता है। इसके निकट डिन्नूगढ़, शिवसाग़र, नवगांव, तेजपुर, गौंदाटी, ग्वाळपाडा और धुवबी प्रसिद्ध कसवे हे।</p>
+<p>चिलमारी घाट पर चैत सुदी ८ को ब्रह्मपुत स्नान का मेला होता है। जिस साल चैत की बुधाएमी होती है उस साल अधिक यात्री एकत होते हैं। याती गण चिलमारी घाट पर केवल एक रात निवास करके वले जाते हैं। वे लोग वहां के नियमानुसार लौटने के समय पीछें की ओर फिर कर घाट को नहीं देखते । ऐसा मसिन्द्र है कि यहर्षि उपपंदग्नि के पुल परशुरामजी यहां आने पर मातृ-हत्या के दोष से विमुक्त होगए।</p>
+<p>त्युरा।</p>
+<p>जातापुर तक रेल है। . वहां . से आगवोट द्वारा . लगभग २५ मील पूर्व</p>
+<p>१५१ कुछ उत्तर धुवरीं जाना होता है। धुवरी से त्युरा तक लगभग ५० मील टट्टू की सवारी का मार्ग और टेलीयाफ हैं। आसाम प्रदेश में (२५ अंश, २९ कला, ३० विकला, उत्तर अक्षांश और ९० अन्श. १६ कला १० विकला, पूर्व देशांतर में ) समुद्र के जल से लगभग १३०० फीट जपर त्युरा पहाड़ी के सिलसिल पर गारो पहाड़ी जिले का सदरस्थान त्युरा एक गांव है।</p>
+<p>सन् १८८१ की मनुष्य-गणना के समय त्युरा में ७४४ मनुष्य थे। वह जगह रोग वर्द्धक है। वहां लोगों को वोखार बहुत आता है। लकड़ी, वांस और फूस से मकान वने हुए हैं । सरकारी इमारतों में मामूळी कचहरियां और आफिस, २०० कानेष्ट्राल के छिए वारक, डिपोटीकमिक्नर, पुलिस सुप- रिटेडेंट और सिविलसर्जियन के लिये बंगले पने हैं और एक अस्पताल भोर एक स्कूल है, वहां साल में औसत १२६ ईच वर्षी होती है।</p>
+<p>गारोपहाड़ी जिला-इसके उत्तर ग्वालपाड़ा जिला; पूर्व खासी धौर जयंती पहाड़ियां जिळा; दक्षिण और पश्चिम मूवे वंगाल का मैमनसिंह और रंगपुर जिला है। जिले का क्षेत्रफल ३१४६ वर्गेमील है। सम्पूर्ण जिला पहाड़ी देश है। ब्रह्मपुल नदी के उत्तर की पहाड़ियां नीची हैं।</p>
+<p>सन् १८८१ की मनुष्य-गणना के समय इस जिले में १०९५४८ मनुष्य थे, अर्थात् ८५६३४ पहाड़ियों में और २३९१४ मैदान में। गारो लोग स्त्री पुरुष सब कुरूप और काळे होते हैं। इनके गाल की वड़ी हहियां, चौड़ा नाक, मोटा ओठ और कम्वा कान होता है । इनके दाढ़ी पर षाळ वहुत कम जमता है। वे लोग अपने मुख पर जये हुए वालों को तोड़ डालते हैं। स्त्री और पुरुष दोनों अपने सिर के वालों को कभी नहीं कटवाते। पुरुख केवल डेंढ़गज ळंवे कपड़े का भगवा, जिसको वे लोग आपही वनाते हैं, पहनते हैं। स्नियों का वस्न इसमे थोड़ा अधिक फैला रहता है । स्नी और पुरुष दोनों एक छोटे कम्वल लिए रहते हैं, जो साधारण तौर से एक वृक्ष के छाल से वनाया जाता हैं। पूर्व के पहाड़ियों के गारो लोग खासिआ लोगों के समान छोटे अंगरखे पहनते हैं। पुरुष अपने कानों में ३-४ पीतल के वाले और गले में गुरिया का छच्छा पहना करते हैं। स्नियां अपने गळे में कांच और पीतल के गुरिए 942 का लच्छा और कानों में वहुत वड़े और भारी वाला लगाती हैं। गारी लोगों का इथियार, तलवार, वरछी और ढाल हैं। इनकी घराऊ रीति और चाल खासिआ लोगों के समान है । ख्रियां अपने घर की मालिक होती हैं । खासिआ छोगों में सम्पूर्ण घरऊ कामों में ख़ियां वहुत मानी जाती हैं। युवा होने पर वर और कन्या का विवाह होता है। विवाह होने पर पुरुप अपने स्त्री के घर चला जाता है। पुरुप अपनी ली के विना अनुपति मे दूसरा विवाह नहीं कर सकता। वे लोग अपने मुर्डें। को जलाकर उनकी राख अपनी झोपड़ी के दरवाजे के निकट गाड़ देते हैं। छाश जछाने के समय मृतक को मार्ग दिखाने के लिए एक कुत्ता वलिदान किया जाता है । हाल तक मधान के मौत के स्थान पर मनुष्य वलि दिये जाते थे।</p>
+<p>इतिहास-सन् १८६६ ई० में गारो पहाड़ियों में एक अंगरेजी अफ- सर नियत हुआ । सन् १८६७ में त्युरा में डिपोटी कमिश्नर गए । सन् १८६८ में गारो पहाड़ी जिला नियत होकर त्युरा में सिविल स्टेशन वना । सन् १८७१ के अंत तक लगभग १०० गांव अंगरेजी अधिकार में हुए । सन् १८७३ के मई में सम्पूर्ण जिछे का नकवा तैयार हुआ ।</p>
+<p>ग्वालपाडा ।</p>
+<p>यातापुर तक रेल है, वहां से आगवोट में जाना होता है। यातापुर से लगभग २५ मील पूर्व कुछ उत्तर ब्रह्मपुत के दहिने किनारे पर ग्वालपाड़ा जिले का सदर स्यान धुवड़ी एक वस्ती हैं। आगवोट धुवड़ी छोड़ने के दूसरे दिन दोपहर को ग्वालपाड़ा पहुंच जाता है।</p>
+<p>आसाम प्रदेश में ब्रह्मपुत नदी के वांए अर्थात् दक्षिण किनारे पर यात्रापुर से छगभग ८० मील पूर्व कुछ उत्तर (२६ अंश, ११ कला, उत्तर अक्षांश और<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">1</a></sup></p>
+<p>भ्वालपाडा, १८९२।</p>
+<p>86.3</p>
+<p>एक पहाड़ी पर मैदान से २६० फीट ऊपर सिविल स्टेशन वना है। वहां से ब्रह्मपुत्र की घाटी के उत्तम दृश्य और उत्तर ओर हिमालय के शिरो भाग पर वर्फ देख पड़ती है। पहाड़ी के पश्चिम ढालू पर देशी लोगों का कसवा वसा है। मकान लकझी के खंभे, चटाई और कास से वने हुए हैं। कसवा अब तक इस देश में प्रधान तिजारती स्थान है। इसमें बहुतेरे देशी सौदागर और पहाड़ी लोग, जो चमड़े आदि की सौदागरी के लिए नीचे आते हैं, देख पड़ते हैं।</p>
+<p>ग्वालपाड्रा जिला-पूर्वकाल में एक ग्वाला आकर यहां वसा इस- लिये इस वेंश का नाम ग्वाळपाड़ा पड़ा । यह आसाम देश का पश्चिमी जिल्ला झसपुत नदी के ऊपरी घाटी का दरवाजा वनता है । इसके उत्तर भूटान की पहाड़ियां और दक्षिण गारों पहाड़ियां का नया जिला है। जिल्ले का क्षेत्रफल ३८९७ वर्ग मील और सदर स्थान ब्रह्मपुत नदी के उत्तर किनारे पर धुवरी कसवा है। यह जिला व्रस्पुत नदी के उत्तर किनारे पर ६५ मील और दक्षिण किनारे पर १२० मील फैला है। नदी के किनारों पर सघन वॅत और नर्कट और उसके वाद धान के खेत फैले हुए हैं। ब्रह्मपुल के उत्तर मानस, गदाधार और गंगा धार जिले की प्रधान नदियां हैं। जिले में विग्रेप करके पूर्वी द्वारों में वेशकीमती लकड़ी के जंगल हैं और वाघ, गेंड़ा, भैंसा इत्यादि जंगली जानवर वहुत रहते हैं ! जंगली जानवर प्रति वर्ष वहुतेरे लोगों को मार डालते हैं। पहाडियों में मकान वनाने योग्य पत्थर निकाला जाता है।</p>
+<p>इस जिल्ने में सन् १८८१ की मनुष्य-गणना के समय ४४६२३२ मनुष्य थे; अर्थात् ३२९०६६ हिंदू, १०४७७७ मुसलमान, ११७१२ आदि निवासी अर्था- त् पहाड़ी और जंगली, ५१३ क़स्तान, ७९ वोद्ध, ३९ जैन, ३२ व्राह्म और १४ सिक्ख । जातियों के खाने में १९२३० जलिया, जो मछुहे का काम करते हैं, ११७१० गारो, ११२९४ कुलिता, जो वाह्मण का काम करते हैं, २९७० झाह्मण, १७३३ कायस्थ, ५७ राजपूत थे छेप में दूसरी जातियां थीं। पहाड़ी जातियों में राझ, मैच और कवारी ३ जाति अव हिंदुओं में लिखे जाते हैं और कोच ऊंचा-मरतवा रखने के कारण राजवंशी कहाते हैं और हिंदुओं में सामि- छ हुए हैं। ग्वालपाड़ो जिला रोग कारक देश है और इसमें भूकंप बहुधा हुआ करता है। जिले में ग्वालपाड़ा के अतिरिक्त किसी गांव में ५००० मे अधिक मनुष्य नहीं हैं। धुत्ररी और विजनी प्रसिद्ध वस्ती हैं।</p>
+<p>इतिहास---ग्वालपाड़ा सर्वदा बंगाल और आसाम के सीमा पर था। पूर्व काल में यह जिला कामरुप के हिंदु राज्य का एक भाग था। लोग कहते हैं कि पीछे यह कूचविहार के कोचों के अधिकार में हुआ । ,विजनी के वर्त- मान राजा, जिनकी जमीन्दारी इस जिले में फैली हुई हैं, अपने को कूचविद्वार के एक राजा के छोटे पुल का वंशधर कहते हैं</p>
+<p>गौहाटी ।</p>
+<p>थातापुर तक रैंळ हैं । यातापुर से आगवोट द्वारा व्रह्मपुत नदी के मार्म से लगभग ८० मीळ पूर्व कुछ उत्तर ग्वालपाड़ा और ग्वालपाड़ा से ९५ मील ( यात्रापुर से १७५ मीछ ) पूर्व गौंहाटी जाना होता है । आसाम देश के कामरूप जिले का मधान कसवा और जिले का सदरस्थान (२६ अंश, ११ कला, उत्तर अक्षांश और ९१ अंश, ४८ कला, पूर्व देशान्तर में ) ब्रह्मपुल नदी के वाए' अर्थात् दक्षिण किनारे पर गौहाटी एक छोटा कसवा है । ब्रह्मपुत के किनारों पर या इसके आस पास ग्वाळपाड़ा, गौहाटी और २ या ३ दूसरे स्थानों के अतिरिक्त सर्वदा रहने वाळे मकान नहीं वेख पड़ते हैं।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय गौहाटी में १०८१७ मनुष्य थें; अर्थात् ७७७३ हिन्दू, २४०५ मुसलमान, ५१७ एनिमिष्टिक, ९९ क्रस्तान, और २३ जैन। मनुष्य-गणना के अनुसार गौहाटी आसाम में दूसरा शहर है।</p>
+<p>उत्तरी पहाड़ी के ढाळू पर वर्ष में एक वार सौदागरी के लिए भोटिए<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">2</a></sup></p>
+<p>223 सुर ने छीन कर रक्खा था, द्वारिका में ठेजाकर उनमे व्याह किया और म- राभारत में मसिद्ध राजा भनदत्त की यही प्रागज्योतिषपुर राजधानी थी, जिन को कुरुक्षेत के संग्राम में अर्जुन ने मारा । भगदत्त के वंशघरों के महल और मन्दिरों की निक्तानियां अव तक उनकी पराक्रम की साक्षी देती हैं । पुसल- मानों ने उसके बंश का विनाश किया था। लोग कहते हैं कि कूचविंहार, दरंग, विजनी और सीटली के राजा उसी दंश से हैं।</p>
+<p>कासरूप जिला-यह जिला आसाम के व्रह्मपुत घाटी में व्रह्मपुत नदी के दोनों ओर ३८५७ वर्ग मोल क्षेत्र फल में फैला है । इसके उत्तर भू- सन देश; पूर्व दरंग और नौगांव जिला; दक्षिण खसिया पहाड़ियां और प- थिम ग्वालपांड़ा जिला है। जिले का सदर स्थान गौहाटी कसवा है। ब्रह्म- पुल के दक्षिण की पहाड़ियां चंद स्यानों में २००० से ३००० फीट तक ऊंची हैं। इनके ढालुओं पर चाय के वाग वनाये गए हैं। ब्रह्मपुत के दोनों थोर वहुतेरी छोटी नदियां व्रह्मपुल में गिरती हैं । जिछे में लगभग १३० वर्ग मील सेत फल में जंगल लगा है । हायी, वाघ, तेंदुए, भालू, भेंड़ा, भेंसा, वड़ी इरिन और जंगली मूअर, खास कर जिले के उत्तर में वहुत होते हैं। वहुतेरे गांव जंगली जानवरों के भय से घेरान से घिरे हुए हैं 1 मति वर्ष जंगली जा- नवर वहतेरे आट्मियों को मार डालते हैं। जिले में मयूर पक्षी वहुत होते हैं।</p>
+<p>सन् १८८१ की मनुष्य-गणना के समय कामरूप जिछे में ६४४९६० मनुष्य चे; अर्यात् ५६९९०६ हिन्दू, ५०४५२ मुसलमान, २३५२५ आदिनिवासी, ६९० चौड, ३६६ कुस्तान, २० जैन और १ बाहा। जातियों के खाने में १४०९२३ कोतीटा, ९९२९३ कचारी, ८१५५१ कोच, ५३२०३ केवट, ३६३३६ च्राह्मण, २२७२३ राभा, घेष में कटानी, डोम, चंडाल, मिकिर, सुनरिया, इत्यादि जातियां थीं । राजपूत केवछ २११ थे।</p>
+<p>कामम्हप जिल्ला महापुरुषिया करके प्रसिद्ध वैष्णों का प्रधान स्थान है। इसमें ६१ मठ, जो सास्वत कहळाते हैं, प्रसिद्ध हैं। इनके अतिरिक्त देवलायी करके प्रसिद्ध दूसरे वहुतेरे मउ हैं। कामक्ष जिले में कई एक तीर्थ स्थान हैं। इनमें से एक महामुनि का वौद्ध मंदिर है, जहां हिमालय के उस पार के भी बौद्ध याती आते हैं।</p>
+<p>इतिहास-अति पूर्व काल में राजा भगदत्त, जिसकी राजधानी मागज्योतिपपुर (वर्त्तमान काल की गौहाटी) थी, इस देश में राज करता था। उसको कुरुक्षेत्र के संग्राम में अर्दुन ने मार ढाला। ऐसा प्रसिद्ध हैं कि राजा भगदत्त का राज्य पूर्व दिशा में मनीपूर की पहांड़ियों से करतोवा नदी तक और सम्पूर्ण आसाम की घाटी पर फैंळा था। आईन अक्तवरी में लिखा है, कि भगदत्त के वंश में २३ उत्तराधिकारी राजा हुए । एक टीकाकार ने लिखा हैं, कि भौमासुर का पुत भगदत्त था; किंतु पुझको किसी पुराण में यह वात नहीं मिली।</p>
+<p>षेशी कहावत है कि इस देश में भुइयां लोग राज्य करते थे। यह निश्रय है कि पीछे कोच छोंगों ने आसाम से आकंर कूचविहार को जीता। सन् १२०४ ई॰ में मुसलमान वादशाहों के साथ कामरूप का संबंध आरम्भ हुआ। रंगामती का किला, जो अव ग्वालपाड़ा जिले में है, दिल्ली राज्य के अलीर पूर्वोत्तर में वाहरी का पड़ाव था। सन् १८२४ के पीछे आसाम के नीचे की घाटी को अन्नरेजी गवर्नमेंट ने वंगाल में मिला लिया और उपरीघाटी आसाम के राजा पुरंदरसिंह के आधीन एक देशी राज्य वना; परंतु सन् १८३८ में पूरंदरसिंह का सम्पूर्ण राज्य गवर्नमेंट ने छीन छिया । सन् १८७४ ई० में आसाम मदेश एक चीफकमिश्नर के आधोन बंगाल से अलग एक देश नियत हुआ ।</p>
+<p>संक्षिप्त प्राचीन कथा-महाभारत-(उद्योग पन्व, चौथा अध्याय) पूर्व के समुद्र के पास का रहने वाला भगदत्त है। (१९ वां अध्याय) राजा भग- दत्त के संग चीन और किरात देश की सेना हस्तिनापुर में दुयोंधन की सहा- यता के लिए आई। (कर्ण पन्च पांचवां अध्याय) अर्जुन ने राजा भगदत्त को, जो पूर्व समुद्र के निकट के अनूपदेश के किरातों का स्वामी, इंद्र का प्यारा मित और क्षतियों के धर्म में सदा निरत रहने वाला था, कुरुक्षेत्र के संग्राम में मारडाला। ( शांतिपर्व्च १०१ वां अध्याय ) प्रागदेशीय योद्धा लोग हाथियों के युद्ध में निपुण होते हैं।</p>
+<p>श्रीमन्त्रागवत—( दशमर्स्कंध ५९ वां अध्याय ) श्रीकृष्ण्वन्द्र सत्यभामा</p>
+<p>कामाख्या, १८९२।</p>
+<p>શ્દ્રહ के सहित गरुड़ पर चढ़ भौंमासुर के मगर प्रागज्योतिषणुर में गए । वहां पर्वत, जल, अग्नि, पवन और वास्न का किला था। भौमामुर, जिसका नाम नरकामुर भी है, गज़ारुढ़ सेना सहित वाहर निकला। वड़ा युद्ध करने के पश्चात् कृष्ण- भगवान ने पृथ्वी के पुत्न भौमासुर का सिर अपने चक्र से काट डाला और १६१०० कन्याओं को, जिनको भोमासूर ने छीन कर एकत किया था, पाछ- कियों में बैठा कर चार चार दांत वाळे ६४ हायियों सहित द्वारिकापुरी में भेज दिया। वहां संपूर्ण कन्याओं से कृष्णभगवान का व्याह हुआ ( यह कया आदिव्रस्पुराण के ९१ वें अध्याय में भी है )।</p>
+<p>कामाख्या ।</p>
+<p>गौहाटी से लगभग २ मील पश्चिम ( २६ अंश, १० कला, उत्तर अक्षांश और ९१ अंश, ४५ कला, पूर्व देशांतर में) कामाख्या नामक पहाड़ी है। उसके सिर पर एक सरोवर के निकट कामाख्या देवी का, जिनको छोग कामाधा भी कहते हैं, सुन्दर पंदिर है । पंदिर में अंधियारा रहने के कारण दिन में भी दीप जलता है। मंदिर के पास मोदियों की अनेक दुकानें और पंडाओं के मकान वने हैं। हिंदुस्तान के सब विभागों से पाली गण कामाख्या जाकर देवी का दर्शन करते हैं। माघ. भादो और आश्विन में उत्सव के समय वहुत लोग कामाख्या में एकत्र होते हैं।</p>
+<p>क्षित्र के १२ ज्योतिर्खिंगों में के भीमशंकर को शिव्पुराण में कामरूप देश में लिखा हुआ है; किंतु वंवई के पास के भीमर्चकर को लोग ज्योतिर्लिंग कहते हैं।</p>
+<p>संक्षिप्त प्राचीन कथा-देवीभागवत-( ७ वां. स्कंघ ३८ वां अध्या- य ) कामक्रप देश के कामाख्या भूमंडल में देवी का महाक्षेत है । भूमण्डल में इसमें श्रेष्ठ स्थान देवी का नहीं हैं। वहां साधात् देवी मति मास रजस्वका होती हैं। वहां की सब पृथ्वी देवी रूप है। कामाख्या योनि मण्डल से पर और स्थान नहीं है।</p>
+<p>पद्मपुराण-( पाताळ खण्ड १२ वां अझ्पाय ) रात्रुध्नजी यज्ञ-अस्व की रक्षा करते हुए, अहिछता नामक वड़े नगर में पहुंचे । उसने एक देवालय देखकर अपने मन्ती सुमति से पूछा कि यह मन्दिर किसका है। मंती ने कहा कि यह मन्दिर विश्व की माता कामाख्याची का है, जिनके दर्जन माल से संपूर्ण सिद्धि उत्पन्न होती है। अहिछतापुरी के राजा सुपद ने इनको पूजा की; तब से यह इस पुरी में स्थित हुई हैं और सथ का शुभ करती हैं। (१३ वां अध्याय ) राजा सुमद की आडा से पुरजनों ने तोरणादिकों से अपने२ गृह भल्ली भांति से संवारे । सहस्रों कन्या रम्य भूपणों से भूपित होकर हायि- यों पर चढ़ कर शत्रुघ्नजी के सन्मुख उपस्थित हुईं और राजा अपनी मेना सहित भत्रुघ्नजी से जा मिळे। जव राजा शतुघ्नजी को अपने राजमन्दिर को ळेचले तव हाथियों पर चढ़ी हुई कन्याओं ने शत्रुघ्नजी के ऊपर ळावा मिश्रित मोतियों की वर्षा की ।</p>
+<p>दूसरा जिवपुराण-(दूसरा खण्ड ३७ वां अध्याय) शिव की स्त्री सती दक्ष के यज्ञ में अपने ब्वांस को ब्रह्माण्ड में चढ़ाकर शरीर को छोड़ निज ळोक को गई । शिवजी ने दक्ष के यज्ञ विध्वंश करने के पश्चात् सती के शरीर कों गंगा के तट में पड़ा हुआ देखा। तव वह उसको अपने शरीर में छपटाए हुए चारों और दौड़ने छगे । जिस२ स्थान पर सती के अंग गिरे वह सव</p>
+<p>स्थान सिद्धपीठ होगए। काम शैच पर सती को योनि गिरने में कामाख्या</p>
+<p>नाम देवी प्रकट हुई, जिनको कामरूपा कहते हैं।</p>
+<p>वामनपुराण-(८४ वां अध्याय) प्रद्लाद ने कामच्हप वेश में जाकर पा-</p>
+<p>वती बिाव का पूजन किया।</p>
+<p>शिवपुराण - (ज्ञान संहिता ३८ वां अध्याय) शिव के १२ ज्योतिर्छिङ्ग है,</p>
+<p>जिनमें से डॉकिनी में भीमशंकर स्थित हैं। (४८ वां अध्याय) छंका के</p>
+<p>कुम्भकर्ण का पुत्र भीम नामक राक्षस अपनी माता कर्कटी के साथ सहा पर्वत</p>
+<p>पर रहता था। उसने दस इजार वर्ष तक कठोर तप करके ब्रह्माजी से अप-</p>
+<p>मेय वर लाभ किया। उसके पश्चात् वह कामरूप के राजा को परास्त कर वंदि</p>
+<p>खाने में रख कामरूप देश का स्वामी वन गया और देवता गण तथा ऋषि-</p>
+<p>क्वरों को क्रेश देने लगा। कामरूप के राजा ने वन्दिखाने में पड़े हुए अपनी</p>
+<p>शिलांग, १८९२।</p>
+<p>269 स्ती के सहित पार्थिव वनाकर शिवजी की आराधना करने लगा । उधर देव- ताओं ने शिवजी को मसज कर भीम के विनाश के छिए उनमे प्रार्धना की । भीम ने जब सुना कि राजा बन्दिगृह में भी शिव की पूजा करता है तब राजा के पास जा उनको अनेक दुर्वचन कह कर उनके ऊपर तळवार चळाया। उसी समय शिवजी ने पार्थिव से निकल कर भीम की तलवार को अपने पिनाक से सौ टुकड़े कर डाला । भगवान शंकर और भीम कैत्य का मयंकर युद्ध होने लगा। उस समय पृथ्वी डोलने लगी, समुद्र उछल ने लगा और देवतागण अति तसित हुए। जव नारद ने आकर शिवजी की प्रार्थना की तव उन्होंने हुंकार एपी अल्ल से संपूर्ण राक्षसो के सहित भीम को भस्म कर दिया । उस समय देवताओं ने शिवजी से पार्थना की कि हे भगवन् ! आप लोक के हित के लिए इस स्थान में निवास करके इस दुष्ट देश को पवित कीजिए । शिव जी देवताओं के वाक्य स्वीकार करके उस स्थान में रह गए और भीम शंकर नाम से प्रसिद्ध हुए, जिनके दर्शन और स्मरण करने से संपूर्ण पाप का विना- श होजाता है।</p>
+<p>AFTO'SFT-</p>
+<p>नवा ग्रध्याय ।</p>
+<p>(आसाम देश में ) शिलांग, सिलहट,</p>
+<p>सिलचर, और देशी राज्य मनोपुर।</p>
+<p>शिलांग ।</p>
+<p>गौहाटी से ६४ मीळ दक्षिण (२५ अंश,३२ नळा,३९ विकला,उत्तर अक्षंश और ९१ अन्ध, ५५ कला, ३२विकला पूर्व देशान्तर में) समुद्र के जल से ४९०० फीट ऊपर खसिया और जयंती पहाड़ियां जिळे का मधान कसवा और आ- साम के चौफ कमिहनर का सदर स्थान शिळांग एक छोटा कसवा है। गौहाटी मे तांगा की डांक एक दिन में शिलांग चली जाती है ।</p>
+<p><em>Scan pages 157–172 of the <a href="https://archive.org/details/wg180">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p165-1">
+<p>अंश, ४१ कला, पूर्व देशांतर में ) एक गावटुमी पहाड़ी के पादमूल के पास जिछे में प्रधान कसवा ग्वालपाड़ा है, जो पहले जिले का सदर स्थान था । ग्गलपाड़ा कसवे में सन् १८९१ की मनुष्य-गणना के समय ५४४० और सन् १८८१ में ६६९७ मनुष्य ये; अर्थात् ४१५१ हिंदू, २३७३ पुसलमान और १७३ इसरे।&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>छोग एकत्रित होते हैं। गौहाटी के निकट ब्रह्मपुत्न नदी के वीच में उमानंद नामक छोटे चद्दानी टापू में एक मन्दिर है। गौहाटी के पड़ोस का पवन पानी रोग वर्द्धक है।</p>
+<p>पाचीन काल में गौहांटी का नाम प्रागज्योतिषपुर था। यहांही से श्री- कृष्णचन्द्र ने भौमासुर को मार कर १६१०० राजकुमारियों को, जिनको भौमा-&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. भारत-भ्रमण, तीसरा खण्ड, नवां अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. भारत-भ्रमण, तीसरा खण्ड, नवां अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

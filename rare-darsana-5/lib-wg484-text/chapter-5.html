@@ -1,0 +1,677 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg484-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. अधि० १ सू० १ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. अधि० १ सू० १
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1934 -Brahmasutra - Shankarbhashya Ratnaprabha Vol 1 Of 2 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+महर्षिश्रीवेद्व्यासप्रणीतं
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्राङ्करभाष्यरत्नमभाभाषानुवादसहित
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीपरमात्मने नमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अ० १ पा० १
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. अधि० १ सू० १
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. अधि० १ सू० १
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 अधि० १ सू० १
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ब्रह्मस्रत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अधि० २ सू० २
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. अधि० ३ सू० ३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अधि० ४ सू० ४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अधि० ५ सू० ५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अधि० ५ सू० ७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अधि०५ सू० ९
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. अधि० ६ सू० १२
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अधि० ६ सू० १३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. अधि० ६ सू० १५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. अधि०६ सू०१६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अधि०६ सू०१७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. अधि० ६ सू० १८
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अधि० ६ सू०१९
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 अधि० १ सू० १
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: अधि० १ सू० १<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 अधि० १ सू० १<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>रत्नप्रसा</p>
+<p>श्रीमच्छारीरकं भाष्यं प्राप्य वाक् शुद्धिमाप्नुयात् ।</p>
+<p>इति श्रमो मे सफलो गङ्गां रथ्योदकं यथा ॥७॥</p>
+<p>यदज्ञानसमुदृभूतमिन्द्रजालमिदं</p>
+<p>जगत</p>
+<p>सत्यज्ञानसुखानन्तं तदहं ब्रह्म निर्भयम् ॥ ८ ॥*</p>
+<p>इह खलु स्वाध्यायोऽध्येतव्यः” (ज्ञ०ज्रा०११।५।६) इति नित्याध्ययनविधि- ना अधीतसाङ्गस्वाध्याये “तद्विजिज्ञासस्व” ( तै० आ० ९११ ) “सोऽन्वेष्टव्यः स विजिज्ञासितव्यः'' आत्मा वा अरे द्रष्टव्यः श्रोतव्यः'' (बृ० २।४।५) इति श्रवण- विधिरुपलभ्यते । तस्याऽर्थः----अमृतत्वकामेन अद्वैतात्मविचार एव वेदान्तवाक्यैः</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>पढ़त सुनत हो शान्तिसुख, शोकमोहभय जाय है।</p>
+<p>जीव ब्रह्मकी एकता, सहज समझमें आय है ॥ ८ ॥</p>
+<p>शङ्कर चरणन नाय शिर, सूत्र भाष्यकर्तार ।</p>
+<p>शारीरक भाषा कहूँ, व्याख्या सहित सुधार ॥°९ ॥</p>
+<p>व्याख्या सहित सुधार, वेद का वाजे डंका ।</p>
+<p>सरल होय वेदान्त, गूढ़ सब भाजे रांका ॥१०॥</p>
+<p>पढ़ें सुनें हरिमंक्त, तरें भवसिंधु भयंकर।</p>
+<p>भोला को दें शान्ति, व्यास, हरि, शंकर शंकर ॥११॥</p>
+<p>“खाध्यायोऽध्येतव्यः” ( अङ्ग्रोंके सहित अपने वेदका अध्ययन करना चाहिये ) अध्ययन- की इस नित्य विधिसे जिसने षडेङ्ग सहित वेदका अध्ययन किया है, उसको---- 'तद्विजिज्ञासख' ( उस ब्रह्मको जाननेकी इच्छा कर ) 'सोऽन्वेष्ठव्यः स विजिज्ञासितव्यः' ( उसकी खोज करनी चाहिए, उसका विशेषज्ञान प्राप्त करनेकी इच्छा करनी चाहिए) 'आत्मा वा अरे०' ( आत्माका दर्शन करना चाहिए, श्रवण करना चाहिए ) इत्यादि श्रवणविधि उपलब्ध होती है।<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">1</a></sup></p>
+<p>रत्नप्रभा कर्तव्य इति । तेन काम्येन नियमविधिना अर्थादेव भिन्नात्मशास्त्रप्रवृत्तिः वैदिकानां पुराणादिप्राधान्यं वा निरस्यते इति वस्तुगतिः । तत्र कश्चिदिह जन्मनि जन्मान्तरे वा अनुष्ठितयज्ञादिभिः नितान्तविमलस्वान्तो 'अस्य श्रवणविधे: को विषयः, किं फलम्, को अधिकारी, कः सम्बन्धः’ इति जिज्ञासते । तं जिज्ञासुमुपलभमानो</p>
+<p>बादरायणस्तदनुबन्धचतुष्टयं श्रवणात्मकशास्त्रारम्भप्रयोजकं न्यायेन भगवान् निर्णेतुमिदं सूत्रं रचयाञ्चकार “अथातो ब्रह्मजिज्ञासा” (ब्र॰ सू॰ १।१।१) इति ।</p>
+<p>रत्नप्रभाका अनुवाद इसका अभिप्राय यह है कि मोक्षार्थां पुरुषको वेदान्त वाक्योंसे अद्वैते आत्माका विचार करना चाहिए । इस काम्य नियमविधिसे वैदिक पुरुषोंकी आत्मभेद प्रतिपादक शास्रोंमें प्रवृत्तिका तथा पुराण आदिके प्राधान्यका अर्थतः निरसन किया जाता है, यह वस्तुस्थिति है। इस जन्ममें अथवा पूर्व जन्ममें यज्ञ आदि करनेसे जिसका चित्त अखन्त निर्मल हो चुका हो, उस व्यक्तिको जिज्ञासा होती है कि इस श्रवणविधिका विषय क्या है ? फल क्या है ? अधिकारी कौन है ? और सम्बन्ध क्या है ? उक्त जिज्ञासुकी जिज्ञासा ज्ञान्त करनेके लिए भगवान् व्यास- देवजी ने श्रवणात्मक शास्तमें प्रवृत्ति करानेके कारण चार अनुबन्धोंकों न्यायपूर्वक निर्णय करनेके लिए 'अथातो ब्रह्मजिज्ञासा' इस सूत्रकी रचना की है । जैसे---आश्वलायन, आपस्तम्ब, बोधायन आदि कल्पसूत्र), व्याकरण (जिसमें राव्दसाधुत्व वतलाया गया है, जैसे---पाणिनीय आदि ), निरुक्त ( जिसमें कठिन वैदिक शब्दोंकी व्युत्पत्ति तथा अर्थका प्रतिपादन किया गया है, जैसे----यास्क निरुक्त आदि), छन्दःशास्त्र (जिसमें अनुष्टुप् आदि अक्षरवृत्त, आर्या आदि मात्रावृत्तोंका वर्णन है, जैसे-पिङ्गलसूत्र आदि) और ज्योतिष (जिसमें सूर्य आदि यहों- का वर्णन है, जैसे-- लगभ ज्योतिष आदि) ये वेद के छः अङ्ग हैं। √(१) जीव और त्रह्म, जगत् और त्रह्म सब एक हैं। सब त्रह्म है, त्रह्मके सिवा दूसरा कुछ नहीं है। महारूप एक ही वस्तु है, दो वस्तुएं हैं ही नहीं, यह वेदान्त मत है। -(२) नित्य, नैमित्तिक और काम्य ये तीन प्रकार की विधियाँ हैं। जिसका अन्छान नित्य किया जाय एवं जिसके न करनेसे पाप होता हो वह नित्य-विधि है। जैसे ‘‘अहरह: सन्ध्यामुपासीत” (प्रतिदिन सन्ध्योपासन करे)। जिसका अनुष्ठान किसी निमित्तसे किया जाय, वह नैमित्तिक है, जैसे ग्रहण आदिके निमित्त पर स्नान करना । फल्कामनाके अधीन जो विधि है वह काम्य विधि है, जैसे खर्गकी कामनासे ज्योतिष्टोम आदि यज्ञ करना । अवण विधिका अमृतत्वरूप फल है. इसार्रुए अवण काम्यविधि है। यदि कोई वेदान्तको दुरूइ,पुराणको सुगम समझकर पुराण-वाक्योंसे ही आत्मश्रवण करना चाहें तो उस पक्षमें वेदान्तश्रवण अप्राप्त है, उसकी विधायक होनेसे यह नियमविधि है। विचार एव कर्तव्यः।” ्(३) शास्त्रमें विषय, प्रयोजन, अधिकारी और सम्बन्ध ये चार अनुबन्ध कहे जाते हैं।</p>
+<p>ननु अनुबन्धजातं विधिसन्निहितार्थवादवाक्येरेवं ज्ञातुं शक्यम् । तथा हि- “तद्यथेह कर्मचितो लोकः क्षीयत एवमेवामुत्र पुण्यचितो लोकः क्षीयते”(छा०८।१।६) इति श्रुत्या 'यत् कृतकं तद्नित्यम्' इति न्यायवत्या ''न जायते म्रियते वा विपश्चिद्'' ''यो वै भूमा तदमृतम्'' (छा० ७।२४।१) ''अतोऽन्यदार्तम्'' इत्यादिश्रुत्या च भूमात्मा नित्यः, ततोऽन्यदनित्यमिति विवेको लभ्यते । कर्मणा-कृप्यादिना, चितः---सम्पादितः, सस्यादिर्लेको भोग्य इत्यर्थः । विपश्चिद् नित्यज्ञानस्वरूपः । “परीक्ष्य लोकान् कर्मचितान् बाह्यणो निर्वेदमायान्नास्त्यकृतः कृतेन” (मु० १।२।१२) ‘‘आत्मनस्तु कामाय सर्वं प्रियं भवति’’ (वृ० २।४।५) इत्यादिश्रुत्या अनात्ममात्रे वैराग्यं लभ्यते । परीक्ष्य-अनित्यत्वेन निश्चित्य । अक्वतः-मोक्षः, क्वतेन-कर्मणा, नास्तीति कर्मतत्फलेभ्यो वैराग्यं प्राप्नुयादित्यर्थः । “शान्तो दान्त उपरतस्तितिक्षुः समाहितः श्रद्धावित्तो भूत्वाऽऽत्मन्येवात्मानं पत्त्येद्”( इ० ४।४।२३ ) इति श्रुत्या शमादिषट्कं लभ्यते । “समाहितो भूत्वा” इति काण्वपाठः । उपरतिः -- संन्यासः । “न स पुनरावर्तते" (का० रु०) इति खयंज्योतिरानन्दात्मकमोक्षस्य नित्यत्वशुत्या मुमुक्षा लभ्यते ।</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>यहाँ पर ऐसा पूर्वपक्षे होता है कि उक्त चारों अनुवन्ध विधिवाक्योंके समीपवर्ती अर्थवादवाक्योंसे ही जाने जा सकते हैं। ‘‘तद्यथेह०’’ जैसे इस लोकमें खेती आदिसे उत्पन्न हुए अन्न आदि भोग्य पदार्थ नष्ट हो जाते हैं, वैसे ही परलोकमें पुण्यसे सम्पादित लोक भी नष्ट हो जाता है । इस श्रुतिवाक्यसे ऐसा प्रतिपादन किया गया है कि जो जो कर्मसे निष्पादित हैं, वे सव अनिख हैं। इसी प्रकारकी---- ‘न जायते०’ (जिसको निख ज्ञान अर्थात् व्रह्मज्ञान हो जाता है, वह विद्वान् न तो जन्म लेता है और न मरता है) ‘‘यो वै भूमा॰’’ ( जो आत्मा है, वह अमर है, उससे भिन्न सव विनाशी हैं )- इत्यादि श्रुतिसे भी आत्मा नित्य है, और उससे मिन्न सब अनित्य हैं ऐसा विवेके होता है। “परीक्ष्य॰” ( कर्म से प्राप्त किए हुए लोक अनित्य हैं, कर्म से मोक्ष नहीं होता, ऐसा निश्चय करके ब्राह्मण कर्मके प्रति वैराग्य करे ), ‘‘आत्मनस्तु॰” ( अपनी आत्मा की प्रीति के लिए सब प्रिय होते हैं ) इत्यादि उपनिषद्-वाक्यों द्वारा आत्मासे भिन्न देह, इन्द्रिय आदि सब वस्तुओंमें वैराग्य होता है। “शान्तो दान्तं॰” ( शान्त, चित्तनिम्रहयुक्त, इन्द्रियनिग्रहयुक्त, संन्यासी, क्षमाशील, समाधिस्थ और श्रद्धासम्पन्न होकर वुद्धिमें ही आत्माका दर्शन करें।) इस श्रुतिसे शम आदि अर्थात् शम, दम, उपरति, तितिक्षा, समाधान और श्रद्धा ये छः सम्पत्तियां प्राप्त होती हैं। “न स पुनरावर्तते” ( वह पछि नहीं</p>
+<p>(१) सिद्धान्तसे विरुद्ध पक्ष । (२) चार साधनोंमें विवेक प्रथम साधन है ।</p>
+<p>रत्नप्रभा</p>
+<p>तथा च विवेकादिविरोषणवानधिकारीति ज्ञातुं शक्यम् । यथा------------------------------------</p>
+<p>रात्रिसत्रविधौ प्रतितिष्ठन्तीत्यर्थवादस्थप्रतिष्ठाकामः तद्वत् । रात्रीरुपयन्ति'' इति तथा ‘‘श्रोतव्यः’’ इत्यत्र प्रत्ययार्थस्य नियोगस्य प्रकृत्यर्थो विचारो विषयः । विचारस्य वेदान्ता विषया इति शक्यं ज्ञातुम् । ‘आत्मा द्रष्टव्यः’ इत्यद्वैतात्मदर्शन- मुद्दिश्य ‘श्रोतव्यः’ इति विचारविधानात् । नहि विचारः साक्षाद्र्शनहेतुः,</p>
+<p>अप्र--- माणत्वात्, अपि तु प्रमाणविषयत्वेन । प्रमाणं च अद्वैतात्मनि वेदान्ता एव, “तं त्वैापनिषदं पुरुषं” (वृ० ३।९।२६) “वेदान्तविज्ञानसुनिश्चितार्थाः” (मु० ३।२।६) इति श्रुतेः । वेदान्तानां च प्रत्यग्व्रह्मेक्यं विषयः, ‘‘तत्त्वमसि’’ (छा० ६।८।७) “अहं ब्रह्मास्मि” (बू० १।४।१०) इति श्रुतेः ।</p>
+<p>एवं विचारविधेः फलमपि ज्ञानद्वारा मुक्तिः, ‘‘तरति शोकमात्मवित्’’</p>
+<p>रत्नप्रभाका अनुवाद लौटता ) इस श्रुतिवाक्यसे स्वप्रकाश आनन्दस्वरूप मोक्ष नित्य है, ऐसा जाननेसे मुमुक्षा ( मुक्त होनेकी इच्छा ) होती है.</p>
+<p>इस प्रकार जैसे ‘‘य एता॰’’ ( जो प्रतिष्ठा पानेकी इच्छा करते हैं, वे रात्रिसत्र नामक याग करें ) इस रात्रिसत्र विधिमें 'प्रतितिष्ठन्ति' इस अर्थवादसे प्रतिपाद्य प्रतिष्ठा चाहनेवाला अधिकारी जाना जाता है, वैसे ही उपनिषद्-वाक्यों द्वारा ही यह जाना जा सकता है कि विवेक, वैराग्य, शम आदि और मुमुक्षा इन चार साधनोंवाला अधिकारी है। जैसे वेदान्तवाक्योंसे श्रवणविधि- का अधिकारी जाना जा सकता है, वैसे विषय भी जाना जा सकता है। 'श्रोतव्यः' इसमें 'श्रु' प्रक्वैति और 'तव्य' प्रखय है। प्रकृतिका अर्थ विचार है और प्रखयका अर्थ विधि है। इस विधिका विषय विचार है और विचारके विषय वेदान्त हैं, यह जाना जा सकता है। क्योंकि ‘आत्मा द्रष्टव्यः’ में अद्वैत आत्मसाक्षात्कारका उद्देश्य करके ‘श्रोतव्यः’ से विचारका विधान किया है। विचार अप्रमाण होनेसे, आत्माके साक्षात्कारेमें, साक्षात् हेतु नहीं है, किन्तु अन्य प्रमाणका आश्रय लेकर ही आत्मसाक्षात्कार कराता है। अर्थात विचार तर्करूप है, अतः वह आत्म- साक्षात्कारमें खतः प्रमाण नहीं है, किन्तु वेदान्तवाक्यरूप शब्दका सहकारी होकर परम्परया</p>
+<p>“तं त्वौप॰” ( उस उपनिषद्गम्य आत्माको ) और ‘‘वेदान्तविज्ञान॰” प्रमाण है। ( जिन्होंने वेदान्तके ज्ञानसे तत्त्वज्ञान प्राप्त कर लिया है ) इन श्रुतिवाक्योंसे सिद्ध है कि अद्वैत- आत्मामें वेदान्त ही प्रमाण हैं। 'तत्त्वमसि' 'अहं व्रह्मासि' इलादि श्रुतियोंसे प्रलगत्मा और ब्रह्मका ऐक्य ही उपनिषद्-प्रमाणका विषय है ।</p>
+<p>इसी प्रकार ‘तरति शोकं॰’ ( आत्माको जाननेवाला शोकको पारकर जाता है ) ‘‘व्रह्मविद्॰’’ ( वहाज बहा ही हो जाता है ) इलादि श्रुतिवाक्योंसे विचारविधिका फल भी ज्ञान द्वारा मुक्ति है,</p>
+<p>(१) जिसमें प्रत्यय लगाया जाय । (२) प्रत्यक्ष ।</p>
+<p>रत्नप्रभा (छा० ७।१।२) “ब्रह्मविद् ब्रह्मेव भवति” इत्यादिश्रुतेः । तथा सम्बन्धोऽप्यधिका- रिणा विचारस्य कर्तव्यतारूपः, फल्स्य प्राप्यतारूपः इति यथायोगं सुबोधः ।</p>
+<p>व्यर्थमिति चेद्? न, तासामधिकार्यादिश्रुतीनां खार्थे</p>
+<p>सूत्र तसादिदं तात्पर्यनिर्णायकन्यायस्त्राभावे किं विवेकादिविशेषणवानधिकारी उत्त अन्यः, किं वेदान्ताः पूर्वतन्त्रेण गतार्था अगतार्था वा, किं ब्रह्म प्रत्यगभिन्नं न वा, किं मुक्तिः सर्गादिवल्लोकान्तरम्, आत्मसरूपा वा ? इति संज्ञयानिवृत्तेः । तसादागमवाक्ये- रापाततः प्रतिपन्नाधिकार्यादिनिर्णयार्थमिदं सूत्रमावश्यकम् । यार्थमिदं सूत्रम्'' इति ।</p>
+<p>रत्नत्रभाका अनुवाद ऐसा सिद्ध होता है । इसी प्रकार अधिकारीके साथ विचारका कर्तव्यतारूप और फलका प्राप्यता- रूप सम्वन्ध है इलादि स्पष्ट माल्रम हो जाता है। अतएव 'अथातो नवाजिज्ञासा' यह सूत्र व्यर्थ है । उक्त राङ्का करनेवालेसे कहना चाहिए कि सूत्र व्यर्थ नहीं है, क्योंकि पूर्वोक्त अधिकारी आदिका प्रतिपादन करनेवाले श्रुतिवाक्योंका खार्थमें तात्पर्य है ऐसा निर्णय करनेके लिए इस सूत्रकी आवश्यकता है । यदि यह सूत्र न होता, तो विवेक आदि चार साधनोंसे सम्पन्न पुरुष अधिकारी है अथवा कोई दूसरा ? पूर्वशास्त्र अर्थात् पूर्वमीमांसासे वेदान्त गतार्थ हैं अथवा नहीं ? वह्य प्रेखगात्मासे अभिन्न है या नहीं ? खर्ग आदिके समान मुक्ति लोकान्तर है अथवा आत्मखरूप है? इल्यादि संशयोंकी निवृत्ति नहीं होती। यद्यपि वेदान्त वाक्योंसे सामान्यतः अधिकारी आदिका ज्ञान होता है, परन्तु उनका निर्णय नहीं हो सकता। उनका निर्णय करनेके लिए इस सूत्रकी आवश्यकता है ।</p>
+<p>प्रकाशात्मश्रीचरणन कहा है-यद्यपि वेदवाक्योंसे अधिकारी आदिका ज्ञान हो जाता है, तो भी न्यायसे [ सन्देह, पूर्वपक्ष, सिद्धान्त आदिके निश्वय द्वारा ] उनका निर्णय करनेके लिए यह सूत्र रचा गया है। [ इस प्रकार 'अथातो॰' इस सूत्रकी और इसी प्रकार समय व्रह्मसूत्रकी आवश्यकता सिद्ध होती है।]</p>
+<p>(१) कणाद मुनि प्रणीत वैशेषिक शास्त्र, गौतम मुनि प्रणीत न्यायशास्त्र, कपिल मुनि प्रणीत साङ्च यशास्त्र, पतअलि मुनि प्रणीत योगशास्त्र, जैमिनि मुनि प्रणीत पूर्वमीमांसा और वादरायण मुनि प्रणोत उत्तरमोमांसा ये छः दर्शन हैं । पूर्वमीमांसामें कर्मकाण्डका विचार है । उससे यज्ञ आदि कर्मोंके विषयमें होनेवाले संशयोंकी निवृत्ति होती है। उत्तरमीमांसामें ज्ञानकाण्डका विचार है। इस शास्त्रसे ब्रह्मके विषयमें हुए संदायोंकी निवृत्ति होती है।</p>
+<p>(२) जीव।</p>
+<p>रत्नमभा</p>
+<p>येषां मते श्रवणे विधिनीस्ति तेषामविहितश्रवणेऽधिकार्यादिनिर्णयानपेक्षणात् सत्रं व्यर्थमित्यापततीत्यरुं प्रसंगेन ।</p>
+<p>तथा च अस्य सूत्रस्य अवणविध्यपेक्षिताधिकार्यादिश्रुतिभिः स्वार्थनिर्णयाय उत्थापितत्वाद् हेतुहेतुमद्भावश्रुतिसङ्गतिः । ज्ञास्त्रारम्महेत्वनुवन्धनिर्णायकत्वेन उपोद्धातत्वात् शास्त्रादे। संगतिः । अधिकार्यादिश्रुतीनां सार्थे समन्वयोक्तेः समन्वया- ध्यायसंगति: । “ऐतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि” (छा० ६।८।७) इत्यादिश्रुतीनां सर्वात्मत्वादिस्पष्टब्रह्मलिङ्गानां विषयादे। समन्वयोक्तेः पादसङ्गतिः । एवं सर्वस्त्राणां श्रुत्यर्थनिर्णायकत्वात् श्रुतिसङ्गतिः । तत्तदध्याये तत्तत्पादे च समा- नममेयत्वेन संगतिरूहनीया ।</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>जिनके मतमें श्रवणमें विधि नहीं है, उनके मतमें विधिरहित श्रवणमें अधिकारी आदिके निर्णयकी आवरयकता नहीं है, इसलिए यह सूत्र व्यर्थ हो जायगा । अस्तु ।</p>
+<p>श्रवणविधिके लिए अपेक्षित अधिकारी आदिका प्रतिपादन करनेवाली श्रुतियोंसे अपने अर्थके निर्णयके लिए यह सूत्र उत्थापित किया गया है, इसलिए श्रुतिके साथ सूत्रकी हेतुहेतु- मदावें संगति है। शास्त्रारम्भके कारणीभूत अनुवंध चतुष्टयका निर्णायक होनेसे यह सूत्र उपोद्धात (अवतरण) रूप है, अतः सूत्रके साथ शास्त्रकी उपोद्धात संगति है। अधिकारी आदिका प्रतिपादन करनेवाली श्रुतियोंका अपने अर्थमें समन्वय किया गया है । अतः सूत्रकी समन्वयाध्यायके साथ संगति है। "ऐतदात्म्यमिदम्०" (यह संपूर्ण जगत् आत्मस्वरूप है और वह सत्य है, वह आत्मा है, वह तू ही है।) इलादि सर्वस्वरूपादि स्पष्टवह्मज्ञापक श्रुतियोंका विषय आदिमें समन्वय किया है, अतः इस सूत्रकी पादके साथ संगति है। इसी प्रकार सव सूत्र श्रुत्सर्थके निर्णायक हैं, अतः सव सूत्रोंकी श्रुतिके साथ संगति है। इसी प्रकार प्रत्येक अध्याय और प्रत्येक पादमें समान विषयसे संगतिकी कल्पना करनी चाहिए । (१) भामतीकार श्रीवाचस्पतिमिश्र शब्दजन्य वोधको ही श्रवण कहते हैं। वोध प्रमाणके अधीन है, पुरुषके अधीन नहीं है, इसलिए उसका विधान नहीं हो सकता । ‘द्रष्टव्य:’ में तव्य प्रत्य ‘अई’ अर्थमें है, 'विधि' अर्थमें नहीं है। उनके मतमें जब अवणमें विधि नहीं है तब विधिके लिए अपेक्षित विषय, प्रयोजन, अधिकारीका निर्णय भी अनावइयक है। अतः उसके निर्णयके लिए रचा हुआ 'अथातो०' सूत्र व्यर्थ ही हो जायगा। रलप्रभाकार श्रीगोविन्दानन्द अद्वैत ब्रह्ममें वेदान्तवाक्योंके तात्पर्य-निर्णय को अवण कहते हैं । तात्पर्य-निर्णय करना पुरुषके अधोन है, अतः उसका विधान होता है, और विधिके लिए अपेक्षित विषय, प्रयोजन, अधिकारी आदिका कथन आवरयक है, अतः उनके निर्णयके लिए रचित सूत्र सफल है।</p>
+<p>(२) कारण-कार्य, सम्बन्ध ।</p>
+<p>(३) पहले अध्यायमें अधिकारी आदिका प्रतिपादन करनेवाली श्रुतियोंका अपने अर्थमें समन्वय</p>
+<p>रत्नप्रभा</p>
+<p>प्रमेयं च क्रत्सशास्त्रस्य व्रह्म, अध्यायानां तु समन्वयाविरोधसाधनफलानि । -तत्र प्रथमपादस्य स्पष्टब्रह्मलिङ्गानां श्रुतीनां समन्वयः प्रमेयः, द्वितीयतृतीययोः अस्पष्टब्रह्मलिङ्गानाम्, चतुर्थपादस्य पदमात्रसमन्वय इति भेदः। अस्य अघि- करणस्य प्राथम्यात् न अधिकरणसंगतिरपेक्षिता ।</p>
+<p>अथ अधिकरणमारच्यते—‘‘श्रोतव्यः’’ इति विहितश्रवणात्मकं वेदान्तमीमांसा- शास्त्रं विषयः, तत् किमारब्धव्यं न वेति विषयप्रयोजनसम्भवासम्भवाभ्यां संशयः ।</p>
+<p>रत्नप्रमाका अनुवाद</p>
+<p>इस समय शास्त्रका प्रतिपार्ध वहा है। इस शास्त्रके चार अध्यायोंके प्रमेय कमशः समन्वय, अविरोध, साधन और फल हैं। जिनमें ब्रह्मलिङ्ग स्पष्ट है, ऐसी स्पष्टब्रह्मलिङ्गवाली श्रुतियोंका ब्रैझैक्यमें समन्वैय पहले पादमें दिखलाया है। दूसरे और तीसरे पादमें अस्पष्ट- व्रह्मलिङ्गवाली ( जिनमें ब्रह्मका प्रतिपादन स्पष्टरूपसे प्रतींत नहीं होता ) श्रुतियोंका व्रह्मैक्यमें समन्वय दिखलाया है। चौथे पादमें पदमात्रका समन्वय दिखलाया है, अर्थात् पदोंका ही तात्पर्य समझाया है । यह प्रथमाधिकरण है, इसलिए यहाँ आधिर्करणसंगतिकी अपेक्षा नहीं है।</p>
+<p>यह अधिकरण इस प्रकार रचा जाता है। 'श्रेतव्यः' इसमें जिस श्रवणका विधान किया गया है, वह श्रवण जिसका स्वरूप है ऐसा प्रस्तुत वेदान्तमीमांसा शास्त्र इस अधिकरणका विषय है । इस शास्त्रका आरम्भ करना चाहिए या नहीं ? इस प्रकार विषय और प्रयोजनके सम्भव और असम्भवसे संशय उत्पन्न होता है। कहा है अर्थात् सव श्रुतियाँ व्रह्मैक्यका प्रतिपादन करती हैं ऐसा निर्णय किया गया है । इसलिए यह अध्याय समन्वयाध्याय कहलाता है।</p>
+<p>(१) जानने योग्य, प्रमेय । (२) अद्वैत बद्ध । (३) सम्बन्ध, तात्पर्य ।</p>
+<p>(४) पांच अवयवोंका बना हुआ वाक्य-समुदाय ।</p>
+<p>‘‘विषयो विशयश्चैव</p>
+<p>पूर्वपक्षस्तथोत्तरम् ।</p>
+<p>सङ्गतिश्चेति पञ्चाङ्गं शास्त्रेऽधिकरणं स्मृतम् ॥” जिसमें विषय, संशय, पूर्वपक्ष, उत्तरपक्ष और संगति, ये पांच हों, उस वाक्यको शास्त्रमें अधि- करण कहते हैं।<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">2</a></sup></p>
+<p>रत्नप्रभा</p>
+<p>तत्र नाऽहं ब्रह्मेति मेदयाहिपत्यक्षेण, कर्त्तृत्वाकर्तृत्वादिविरुद्धधर्मवत्त्वलिङ्गकानु- मानेन च विरोधेन ब्रह्मात्मनोः ऐक्यस्य विषयस्य असम्भवात्, सत्यबन्धस्य ज्ञानात्- निवृत्तिरूपफलासम्भवात् न आरम्भणीयम् इति प्राप्ते सिद्धान्तः—-‘‘अथातो ब्रह्म- जिज्ञासा'' (ब्र॰ सू॰ १।१।१) इति। अत्र श्रवणविधिसमानार्थत्वाय 'कर्तव्या' इति पदमध्याहर्तव्यम् । अध्याहृतं च भाष्यकृता ‘‘ब्रह्मजिज्ञासा कर्तव्या’’ इति ।</p>
+<p>तत्र प्रकृतिप्रत्ययार्थयोः ज्ञानेच्छयोः कर्तव्यत्वानन्वयात् प्रकृत्या फलीभूतं ज्ञान- मजहल्लक्षणया उच्यते । प्रत्ययेन इच्छासाध्यो विचारो जहलक्षणया । तथा च ब्रह्म-</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>उक्त संदेह होने पर ‘नाहं ब्रह्म’ ( में ब्रह्म नहीं हूँ ) इस प्रकार आत्मा और ब्रह्मके वीचमें भेदका ज्ञान करानेवाला प्रत्यक्ष प्रमाण है । इसी प्रकार ‘जीवव्रह्मणी मिथो भिंचे, कर्तृत्वाकर्तृत्वादि- विरुद्धधर्मवत्त्वात्, तेजस्तिमिरवत्' ( जीव और ब्रह्म परस्पर भिन्न हैं, क्योंकि वे देनों प्रकाश और अन्धकारके समान विरुद्ध धर्मवाले हैं ) इस अनुमानसे भी आत्मा और ब्रह्म दोनोंमें विरोध सिद्ध होता है। इस प्रकार प्रलक्ष और अनुमान दोनों प्रमाणोंसे आत्मा और ब्रह्ममें विरोध होनेके कारण उन दोनोंके ऐक्थरूप विषयकी संभावना नहीं है, और ज्ञानसे सत्य-बन्धकी निर्वृत्ति भी नहीं हो सकती, इसलिए मोक्षरूप फलकी प्राप्ति असम्भव है। विषय और फल (प्रयोजन) दोनोंका अभाव होनेसे वेदान्तमीमांसा शास्त्र अनारम्भणीय है, ऐसा पूर्वपक्ष होने पर ‘‘अथातो ब्रह्मजिज्ञासा” यह प्रथम सूत्र सिद्धान्तका प्रतिपादन करनेवाला है। इस सूत्रमें श्रवणविधिकी समानार्थकताके लिए 'कर्तव्या' पदका अध्याहार करना चाहिए । 'ब्रह्मजिज्ञासा कर्तव्या' ऐसा कह कर भाष्यकारने भी इस पदका अध्याहार किया है। 'जिज्ञासा' राब्दका अर्थ ज्ञानकी इच्छा है। इसमें प्रकृतिका अर्थ ज्ञान और प्रखयका अर्थ इच्छा है।</p>
+<p>ज्ञान और इच्छाका 'कर्तव्या' पदके अर्थके साथ अन्वय नहीं हो सकता, इसलिए अजहल्ल्सणाले प्रकृतिका अर्थ 'अज्ञाननिवर्त्तक अपरोक्ष ज्ञान' और 'जहल्लक्षणा' से प्रत्ययका अर्थ 'इच्छा-साध्य</p>
+<p>(१) एकरूपता ।</p>
+<p>( २ ) संसाररूप वन्धन, प्रवाहरूपसे सतत चलनेवाला देहसे देहान्तरप्राप्तिरूप संसार ।</p>
+<p>(३) नारा।</p>
+<p>(४) वाक्यकी अर्थ-पूर्तिके लिए अश्रुत पदोंका अनुसंधान ।</p>
+<p>(५) जहां शब्दके मुख्य अर्थका वीध होता है, वहां 'जहहुक्षणा' मानकर लक्ष्य अर्थ करना पडता है, जैसे---'गङ्गायां धोषः' ( गङ्गामें ग्वालोंका ग्राम है )। गङ्गा शब्दका मुख्य अर्थ प्रवाह है, उसके साथ घोषका अन्वय नहीं बनता, इसलिये गङ्गा द्याव्दका लक्षणा द्वारा गङ्गातीर अर्थ करना पडता है। जहां मुख्य अर्थके त्याग किए विना ही लक्ष्य अर्थ की अपेक्षा रहती है, वहां अजहछक्षणा मानी जाती है, जैसे----‘‘काकेभ्यो दपि रक्ष्यताम्’’ ( कौओंसे दहीकी रक्षा करो)। यहां काक शब्दका अर्थ दध्युपघातक प्राणी-मात्र ( कुत्ता, विछी आदि ) है, केवल काक-मात्र ही नहीं है ।</p>
+<p>रत्नप्रभा</p>
+<p>ज्ञानाय विचारः कर्तव्य इति सूत्रस्य श्रौतोऽर्थः सम्पद्यते । तत्र ज्ञानस्य स्वतः</p>
+<p>फलत्वायोगात् प्रमातृत्वकर्त्तृत्वभोक्तृत्वात्मकानर्थनिवर्तकत्वेनैव फलत्वं वक्तव्यम् । तत्र अनर्थस्य सत्यत्वे ज्ञानमात्रात् निवृत्त्ययोगात् अध्यस्तत्वं वक्तव्यमिति वन्धस्य अष्यस्तत्वमर्थात् सूचितम् । तच्च शास्त्रस्य विषयप्रयोजनवत्त्वसिद्धिहेतुः । तथा हि-शास्त्रमारब्धव्यम्, विषयप्रयोजनवत्त्वाद्, भोजनादिवत्। शास्त्रं प्रयोजनवत्, बन्धनिवर्तकज्ञानहेतुत्वात्, रज्जुरियम् इत्यादिवाक्यवत् । बन्धो ज्ञाननिवर्त्यः, अध्यस्तत्वात् , रज्जुसर्पवत् , इति प्रयोजनसिद्धिः ।</p>
+<p>एवमर्थाद् ब्रह्मज्ञानात् जीवगतानर्थअमनिवृत्तिं फलं सूत्रयन् जीवब्रह्मणोरैक्यं विषयमपि अर्थात् सूचयति, अन्यज्ञानात् अन्यत्र अमानिवृत्तेः । जीवो ब्रह्माभिन्नः,</p>
+<p>रत्नप्रभाका अनुवाद विचार' करना चाहिए, तब ब्रह्मसाक्षात्कारके लिए विचार करना चाहिए ऐसा सूत्रका शब्दार्थ होता है। ज्ञान स्वतः फल नहीं हो सकता, इसलिए जीव प्रमाता, कर्ता और भोक्ता है इत्यादि अविद्यासे जीवमें प्रमातृत्व, कर्तृत्व, भोक्तृत्व आदि धर्मु प्रतीत होते हैं, इस अनर्थका निवर्तक होनेके कारण ज्ञान फल है, ऐसा कहना चाहिए। संस वस्तुकी निवृत्ति ज्ञानसे नहीं होती है, अर्नथ यदि सत्य है, तो उसकी निवृत्ति ज्ञानमात्रसे नहीं हो सकेगी, अतः अनर्थ अध्यस्त है, ऐसा कहना चाहिए । इस प्रकार बन्ध अध्यस्त है, ऐसा अर्थतः सूचित किया जाता है । बन्ध अध्यस्त है इस कारण शास्त्र विषय और प्रयोजनसे युक्त है, यह सिद्ध होता है। इसी वातको दिखाते हैं---- शास्त्र आरेब्धव्य है, भोजन आदिके समान, विषय और प्रयोजनसे युक्त होनेके कारण, इस अनुमानसे शास्त्र आरम्भ करने योग्य है, यह सिद्ध होता है। ‘वन्धका नाश करनेवाले ज्ञानका हेतु होनेसे शास्त्र प्रयोजनयुक्त हैं, ‘यह रज्जु है’ इत्यादि वाक्यकी तरह ।’ इस अनुमानसे शास्त्र प्रयोजनयुक्त है, ऐसा सिद्ध होता है । ‘अध्यस्त होनेके कारण बन्ध ज्ञानसे निवर्ट्य है, रज्जुमें सर्पकी तरह । इस अनुमानसे वन्धनाश-रूप प्रयोजन सिद्ध होता है । / इस प्रकार ब्रह्मज्ञानसे जीवगत कर्तृत्व, मोक्तृत्व आदि अनर्थ भ्रमेकी निवृत्तिरूप फलको दिखलाते हुए सूत्रकार जीव-ब्रह्मके अभेदरूप विषयको भी अर्थतः सूचित करते हैं, क्योंकि एक वस्तुके यथार्थ ज्ञानसे ही उसका पूर्वका अयथार्थ ज्ञान निवृत्त हो सकता है । दूसरी वस्तुमें भ्रम दूसरी वस्तुके ज्ञानसे निवृत्त नहीं होता । ब्रह्म-ज्ञानसे नष्ट होनेवाले अध्यासका आश्रय</p>
+<p>(१) मिथ्या आरोप। (२) आरम्भ करने योग्य। (३) रस्सी । ‘यह रस्सी है’ इस सत्य ज्ञानसे जैसे सर्पका अम जाता है, वैसे ही । (४) नाश होने के योग्य। ( ५ ) अयथार्थज्ञान, विपरीत निर्णय । राख पोला है, स्फटिक लाल है, सीप चाँदी है इत्यादि ञ्चम हैं।</p>
+<p>युष्मदस्मत्प्रत्ययगोचरयोः विषयविषयिणोः</p>
+<p>तमःप्रकाशवदिरुद्ध- स्वभावयोः इतरेतरभावानुपपत्तौ सिद्धायां तद्धर्माणामपि सुतराम् इतरे-</p>
+<p>विषयिणि चिदात्मके</p>
+<p>इत्यतोऽस्मत्प्रत्ययगोचरे तरभावानुपपत्तिः,</p>
+<p>भाष्यका अनुवाद</p>
+<p>अन्धकार और प्रकाश के समान विरुद्ध-स्वभाववाले ‘तुम’ और ‘हम’ ऐसी प्रतीति के योग्य विषय और विषयी का तादात्म्य युक्त नहीं है, ऐसा सिद्ध होने पर उनके धर्मों का भी तादाल्य नितरां नहीं बन सकता, यह सिद्ध ही है, इसलिए हम ऐसी प्रतीति के योग्य जो चैतन्य-खरूप ( आत्मा ) विषयी है,</p>
+<p>रत्नप्रभा तज्ज्ञाननिवर्त्याध्यासाश्रयत्वाद्, यदित्थं तत् तथा, यथा शुक्तयभिन्नः इदमंश इति । विषयसिद्धिहेतुरध्यासः । इत्येवं विषयप्रयोजनवत्त्वात् शास्त्रमारम्भणीयमिति ।</p>
+<p>अत्र पूर्वपक्षे बन्धस्य सत्यत्वेन ज्ञानाद् अनिवृत्तेरुपायान्तरसाध्या मुक्तिरिति फलम् । सिद्धान्ते ज्ञानादेव मुक्तिरिति विवेकः, इति सर्वं मनसि निधाय ब्रह्म- सूत्राणि व्याख्यातुकामो भगवान् भाष्यकारः सूत्रेण विचारकर्तव्यतारूपश्रौतार्था- न्यथानुपपत्त्या अर्थात् सूत्रितं विषयप्रयोजनवत्त्वमुपोद्धातत्वात् तत्सिद्धिहेत्वध्यासा- क्षेपसमाधानभाष्याभ्यां प्रथमं वर्णयति---- युब्मदुरुमत्व्रत्ययगौचरयौरिति ।</p>
+<p>रत्नप्रभाका अनुवाद होनेसे जीव ब्रह्मसे अभिन्न है, जो जिसके ज्ञानसे हटनेवाले अमका आश्रय होता है, वह उससे अभिन्न होता है, जैसे ज़ुक्तिके ज्ञानसे नष्ट होनेवाले रजतभ्रमका आश्रय इद्संश ज़ुक्तिसे अभिन है। इस प्रकार जीव और ब्रह्मके ऐक्यरूप विषयकी सिद्धिका हेतु अध्यास है। अतः विषय और प्रयोजनसे युक्त होनेके कारण शास्त्रका आरम्भ करना चाहिए ऐसा सिद्ध होता है।</p>
+<p>पूर्वपक्षमें वन्ध सत्य है, इसलिएं ज्ञानसे उसकी निवृत्ति नहीं हो सकती है, और मुक्ति अन्य उपायसे साध्य है यह फल है। ज्ञानसे ही मुक्ति होती है यह सिद्धान्त पक्षका फल है। पूर्वपक्ष और सिद्धान्त पक्षमें यही अन्तर है। इन सबको मनयें रखकर ब्रह्मसूत्रका भाष्य करनेकी इच्छासे भाष्यकार भगवान् श्रीशङ्कराचार्य 'विचार करना चाहिए' यह जो जिज्ञासा पदका श्रौत अर्थ है वह तब तक नहीं बन सकता, जब तक कि विषय और प्रयोजन साऌस न हों, अतः 'अथातो०' इस सूत्रसे अर्थात्सूचित उपोद्धातरूप विषय एवं प्रयोजनका----उनकी सिद्धिके हेत अध्यासके आक्षेप-भाष्य एवं समाधान-भाष्य द्वारा--पहले वर्णन करते हैं---‘‘यूष्मदस्मत्प्रत्यय- गोचरयोः” इत्यादिसे ।</p>
+<p>एतेन सूत्रार्थास्पर्शित्वाद्ध्यासमन्थो न भाष्यमिति निरस्तम्, आर्थिकार्थ- स्पर्शित्वात् ।</p>
+<p>यतु मङ्गलाचरणाभावादव्याख्येयमिदं भाष्यमिति, तन्न; “सुतरामितरेतर- भावानुपपत्तिः’’ इत्यन्तभाष्यरचनार्थं तदर्थस्य सर्वोपद्रवरहितस्य विज्ञानघनप्रत्य- गर्थस्य तत्त्वस्य स्मृतत्वात् । अतो निर्दोषत्वादिदं भाष्यं व्याख्येयम् ।</p>
+<p>लोके शुक्ताविदं रजतमिति अमः सत्यरजते इदं रजतमिति अधिष्ठानसामान्या- रोप्यविशेषयोः ऐक्यममाहितसंस्कारजन्यो दृष्ट इति । अत्रापि आत्मनि अना- त्माहङ्काराध्यासे पूर्वप्रमा वाच्या, सा च आत्मानात्मनोवीस्तवैक्यमपेक्षते, नहि तदस्ति। तथाहि---आत्मानात्मानौ ऐक्यशून्यौ, परस्परैक्यायोग्यत्वात् , तमः- मकाशवत्, इति मत्वा हेतुभूतं विरोधं वस्तुतः मतीतितो व्यवहारतश्च साधयति- युष्मदस्मत्प्रत्ययगोचरयोगिति ।</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>इससे अध्यासप्रंथ सूत्रके अर्थसे सम्बन्ध न रखनेके कारण भाष्य नहीं है ऐसा कहनेवालोंका सन्देह जाता रहा, क्योंकि शब्दतः सूत्रार्थके साथ सम्बन्ध न होने पर भी अर्थतः सूत्रार्थका इससे सम्बन्ध है ही, इसलिए यह भाष्य है।</p>
+<p>यहाँ कोई ऐसी राङ्का करे कि यन्थ के आरम्भमें निर्विन्न परिसमाप्तिके लिए और शिष्टाचारके परिपालनके लिए भाष्यकारको सङ्गलाचरण करना उचित था, सो नहीं किया, इसलिए भाष्य पर टीका करना योग्य नहीं है। यह राङ्का व्यर्थ है, क्योंकि भाष्यकारने ‘सुतरामितरेतरभावानु- पपत्तिः' यहाँ तक भाष्य रचनेके लिए उसके अर्थभूत सर्वविन्न-रहित, विज्ञान-स्वरूप, प्रत्यगात्म- रूप तत्त्वका स्मरण किया है, इसालेए मङ्गलाचरण है ही, अतः भाष्य निर्दोष है और इस पर टीका करना उचित है।</p>
+<p>ब्यवहार में हम देखते हैं कि प्रथम सत्य चाँदी में 'यह चाँदी है' ऐसी प्रमी उत्पन्न होती है। इस प्रमासे मनमें जो संस्कार पड़ता है, उससे सीप और चाँदी दोनों में, समान चमक होनेसे, 'यह चाँदी है, ऐसा सीप में अम उत्पन्न होता है। इसी प्रकार अम उत्पन्न होनेके पहले सर्वत्र प्रमा होनी चाहिए । प्रस्तुत विषय---आत्मा में भी अनात्मा अहङ्कार आदिके अध्यासरो पहले प्रमा कहनी चाहिए। इस प्रमाके कहनेके लिए आत्मा और अनात्माके वास्तविक ऐक्य- की आवरयकता है। परन्तु, वास्तविक ऐक्य है नहीं, क्योंकि- अन्धकार और प्रकाशके समान, परस्पर ऐक्यके अयोग्य होनेसे आत्मा और अनात्मा ऐक्यरहित हैं'---ऐसा अनुमान होता है।<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">3</a></sup> ा ज न च ः ‘‘प्रत्ययोत्तरपदयोश्च’’ (पा० सू० ७।२।९८) इति सूत्रेण ‘‘प्रत्यये चोत्तरपदे च परतो युव्मदस्मदोर्मपर्यन्तस्य त्वमादेशे। स्तः'' इति विधानात् ''त्वदीयं मदीयं त्वत्पुत्रो मत्पुत्रः” इतिवत् “त्वन्मत्प्रत्ययगोचरयोः” इति स्यादिति वाच्यम्। “त्वमावेकवचने” (पा० सू० ७।२।९७) इत्येकवचनाधिकारात् । अत्र च युष्मद- स्मत्पदयो: एकार्थवाचित्वाभावात्, अनात्मनां युष्मदर्थानां बहुत्वाद् अस्मदर्थचैतन्य- स्याऽपि उपाधितो बहुत्वात् ।</p>
+<p>नन्वेवं सति कथमत्र भाष्ये विग्रहः ? न च 'यूयमिति प्रत्ययो युष्मत्प्रत्ययः, वयमिति प्रत्ययोऽस्मत्प्रत्ययस्तद्गोचरयोः’ इति विग्रह इति वाच्यम् , शब्दसाधु- त्वेऽप्यर्थासाधुत्वात् , नहि अहङ्काराद्यनात्मनो यूयमिति प्रत्ययविषयत्वमस्तीति चेत्, न; गोचरपदस्य योग्यतापरत्वात् । चिदात्मा तावदस्मत्यत्ययोग्यः तत्मयुक्तसंशया-</p>
+<p>‘न तावद्यमेकान्तेन अविषयः, अस्मत्प्रत्ययविषयत्वाद्” दिनिवृत्तिफलभाक्त्वात्, इति भाष्योक्तेश्च। यद्यप्यहङ्कारादिरपि तद्योग्यस्तथापि चिदात्मनः सकाशादृ अत्य- न्तमेदसिद्ध्यर्थं युष्मत्प्रत्यययोग्य इत्युच्यते ।</p>
+<p>रत्नप्रभाका अनुवाद मपर्यन्त भागके स्थानमें कमसे ‘त्व’ ‘म’ आदेश होते हैं) इस सूत्रसे जैसे ‘त्वदीयम्’ ‘मदीयम्’ त्वत्पुत्रः’ मत्पुत्रः' प्रयोग होते हैं, वैसे ही यहाँ पर भी 'त्वन्मत्प्रत्ययगोचरयोः' ऐसा पाठ होना चाहिये। एकवचन में ही होते हैं। यहाँ पर 'युव्मत्' 'अस्मत्' शब्द एकार्थवाची नहीं हैं, किन्तु अनेकार्थके वाचक हैं, क्योंकि 'युष्मत्' पदके अर्थ अनात्मा बहुत हैं। 'अस्मत्' पदके अर्थ आत्मा वस्तुतः एक होने पर भी उपाधि भेद से अनेक हैं।</p>
+<p>शङ्का-भाष्य में उन पदों का विग्रह कैसा है ? 'यूयमिति प्रत्ययः युष्मत्प्रत्ययः, वयमिति प्रत्ययः अस्मत्प्रत्ययः' ऐसा विग्रह तो नहीं कर सकते हैं, क्योंकि इसमें यद्यपि शब्दकी गलती तो नहीं है, किन्तु अर्थको गलती रहती ही है, क्योंकि अहझार आदि अनात्मा 'यूयम्' इस प्रत्ययके विषय नहीं होते हैं। योग्य ही है, क्योंकि उसके विषयमें होनेवाले संशय आदिको निवृत्तिरूप फलका योग है। ‘‘आत्मा सर्वथा अविषय नहीं है, क्योंकि ‘अस्मद्’ इस प्रत्ययका विषय है’’ ऐसा भाष्यकार भी कहते हैं। यद्यपि अहङ्कार आदि भी 'अस्मद्' इस प्रत्ययके योग्य हैं, तो भी चिदात्मा से अत्यन्त भेद सिद्ध करने के लिए उसे 'युष्मद्' इस प्रत्ययके योग्य कहा है ।</p>
+<p>रत्नप्रभा</p>
+<p>आश्रमश्रीचरणास्तु टीकायोजनायामेवमाहुः— ‘‘सम्बोध्यचेतनो युष्मत्पद- ंवाच्यः, अहङ्कारादिविशिष्टचेतनोऽस्मत्पदवाच्यः । तथा च युष्मद्स्मदोः स्वार्थे प्रयुज्यमानयोरेव त्वमादे शनियमो, न लाक्षणिकयोः, ‘‘युष्मदरमदोः षष्ठीचतुर्थी- द्वितीयास्थयोर्वाज्ञावै।'' (पा० सू० ८।१।२०) इति सूत्रासाङ्गत्यप्रसङ्गत् । अत्र शब्दलक्षकयोरिव चिन्मात्रजडमात्रलक्षकयोरपि न त्वमादेशः, लक्षकत्वाविशेषादु” इति ।</p>
+<p>यदि तयोः शब्दबोधकत्वे सत्येव त्वसादेशाभाव इत्यनेन सूत्रेण ज्ञापितम्, तदाऽस्मिन् भाष्ये युष्मत्पदेन युष्मच्छब्दजन्यप्रत्यययोग्यः परागर्थो लक्ष्यते, अस्म- त्पदेन अरमच्छब्दजन्यप्रत्यययोग्यः प्रत्यगात्मा । तथा च रुक्ष्यतावच्छेदकतया शब्दोऽपि बोध्यते इति न त्वमादेशः । न च पराक्त्वप्रत्यक्त्वयोरेव लक्ष्यताव-</p>
+<p>रत्नप्रभा का अनुवाद</p>
+<p>आश्रमश्रीचरण टीकायोजनामें कहते हैं---- ‘‘जिसको उद्देश्य करके बोलते हैं, वह चेतन 'युष्मत्' पदका अर्थ है एवं अहङ्कारादियुक्त चेतन 'अस्मत्' पदका अर्थ है। जहाँ पर 'युष्मत्' और 'अस्मत' पदोंका इस प्रसिद्धार्थमें प्रयोग होता है, वहीं पर इन शब्दोंके सपर्यन्त भागमें कमसे 'त्व' और 'म' आदेश होते हैं । लेकिन जहाँ इन पदोंका लक्षणा द्यत्तिसे अर्थ किया जाता है. वहाँ 'त्व' और 'म' आदेश नहीं होते हैं । अन्यथा ''युष्मदस्मदोः'' (पदसे परे रहनेवाले पदके आदिमें न रहनेवाले षष्ठयादि विभक्तियोंसे युक्त ‘युष्मत्’ ‘अस्मत्’ शब्दोंके स्थानमें कमसे ‘वां’ तथा ‘नौ’ आदेश होते हैं) यह सूत्र असङ्गत हो जायगा। जैसे शब्दलक्षक ‘युष्मत्’ तथा ‘अस्मत्’ के स्थानमें 'त्व' और 'म' आदेश नहीं होते हैं, वैसे ही चिन्मात्र तथा जडमात्र लक्षकके स्थानमें भी आदेश नहीं होते हैं, क्योंकि दोनों स्थलोंमें लक्षकत्वरूप धर्म समान ही है।</p>
+<p>यदि कोई कहे कि 'युष्मत्' एवं 'अस्मत्' शब्द जब शब्दके बोधक होते हैं, तभी उनके स्थानमें 'त्व' और 'म' आदेश नहीं होते हैं ऐसा सूत्रकारका अभिप्राय है तो इस भाष्यमें ‘युष्मत्’ पदसे युष्मत् शब्दजन्य प्रत्ययके योग्य वाह्य अर्थ लक्षित है और ‘अस्मत्’ पदसे अस्मत्- शब्दजन्य प्रत्ययके योग्य प्रत्यगात्मा लक्षित है, तब लक्ष्यतावच्छेदैक शब्दके बोधक ये पद हो जायँगे इसलिए 'त्व' और 'म' आदेश नहीं होते हैं। यहां यदि कोई शङ्का करे कि 'लक्ष्यतावच्छेदक केवल वाह्य अर्थत्व एवं प्रत्यगात्मतव मानेंगे, शब्दयोग्यत्वको नहीं मानेंगे, उसे माननेमें गौरव</p>
+<p>(१) समाधानका तात्पर्य यह है कि लक्ष्यमें रहनेवाले धर्म (लक्ष्यमें विशेषणीभूत पदार्थ) को लक्ष्यतावच्छेदक कहते हैं। युष्मत् एवं अस्मत् पदोंका लक्ष्य जव क्रमशः युष्मत्-शब्दजन्यप्रत्यययोग्य वाह्य अर्थ और,असत्-पदजन्यप्रत्यययोग्य प्रत्यगात्मा है तो जैसे तादृश अर्थत्व और प्रत्यगात्मत्व लक्ष्यताव- च्छेदक हैं, वैसे ही ताट्राज्ञाब्दजन्यप्रत्ययोग्यत्व भी रुक्ष्यतावच्छेदक हैं। उनमें ज्ञाब्द भी अन्तर्गत है। इसलिए वे पद शब्दवोधक हैं। अतः उनके स्थानमें ‘त्व’ और ‘म’ आदेश नहीं होते हैं।</p>
+<p>(रत्नप्रभा) च्छेदकत्वम्, न ज्ञाब्दयोग्यत्वां झस्य गौरवादिति वाच्यम्, पराक्ष्मतीचोर्विरोध- स्फरणार्थं विरुद्धशब्दयोग्यत्वस्याऽपि वक्तव्यत्वात् । अत् एव इदमस्मत्यत्यय- गोचरयोरिति वक्तव्येऽपीदंशब्दोऽस्मदर्थे लोके वेदे च वहुशः ‘‘इमे वयमास्महे’’ “इमे विदेहाः … अयमहमस्मि” इति च प्रयोगद्रीनात् नास्मच्छब्द्विरोधीति मत्वा युष्मच्छब्दः प्रयुक्तः, इदंशब्दप्रयोगे विरोधास्फूर्तेः । एतेन चेतनवाचित्वा- दस्मच्छब्दः पूर्वं प्रयोक्तव्यः , ‘‘अभ्यर्हितं पूर्वम्’’ इति न्यायात् । ‘‘त्यदादीनि सर्वैर्नित्यम्’’ ( पा० सू० १।२।७२ ) इति सूत्रेण विहित एकरोषश्च स्यादिति</p>
+<p>‘‘युष्मदस्मदोः’’ इति सूत्र इव अत्रापि पूर्वनिपातैकरोषयोरमाप्तेः, निरस्तम्, एकरोपे विवक्षितविरोधास्फूर्तेश्च ।</p>
+<p>वृद्धास्तु “युष्मदर्थादनात्मनो निष्कृष्य शुद्धस्य चिद्धातोरध्यारोपापवादन्यायेन ग्रहणं चोतयितुमादे। युष्मद्ग्रहणम्'' इत्याहुः ।</p>
+<p>रत्नप्रभाका अनुवाद है। यह नहीं हो सकता है, क्योंकि वाह्यार्थ और प्रखगात्माका विरोध दिखानेके लिए विरुद्ध शब्द योग्यत्व भी कहना पडेगा। ‘यह’ और ‘हम’ ऐसे प्रत्ययके योग्य ऐसा कहनेसे स्पष्ट विरोध जाननेमें नहीं आता, क्योंकि ‘इदम्’ शब्द व्यवहार और वेदमें वहुधा ‘अस्मत्’ शब्दके अर्थमें आता है। ये हम वैठते हैं, यह विदेई है ... यह मैं हूँ इखादि प्रयोगेंमें ‘यह’ और ‘हम’ का समान अर्थमें साथ प्रयोग है। इन प्रयोगों द्वारा माऌ्स होता है कि ‘इदम्’ शब्द ‘अस्मत्’ शब्दका विरोधी नहीं है। इसलिए अत्यन्त भेद दिखलानेके लिए 'युष्पत्' शब्दका प्रयोग किया है ।</p>
+<p>शङ्का----‘अस्मत्’ शब्द चेतनवाची है, इसलिए ‘पूज्यका पूर्व प्रयोग होता है’ इस वार्तिकके अनुसार 'अस्मट्' शब्दका पूर्व प्रयोग करना उचित था अर्थात् भाष्यकारको 'अस्मट्युष्मत्प्रत्यय- गोचरयोः' ऐसा कहना चाहिये था, क्योंकि अस्मदर्थ चेतन होनेसे अम्यर्हित (पूज्य) है, और युष्मदर्थ अचेतन होनेसे पूज्य नहीं है। एवं 'त्यदादीनि' ( त्यद् , तद् आदि सर्वनाम शब्दोंके साथ अन्य किसी शब्दका प्रयोग हो, तो केवल त्यदादि शेष रह जाते हैं ) इस सूत्रपर पठित 'खदादिषु यत्परं तच्छिष्यते' इस वचनसे जैसे 'स च अयं च इमौ' होता है, वैसे ही 'अस्मत्य- त्ययगोचरयोः' होना चाहिये। समाधान----‘युष्मदस्मदोरनादेशे’ इस सूत्रमें जैसे ‘युष्मत्’ का प्रयोग ‘अस्मद्’ के पूर्व किया है, एवं एकरोष भी नहीं किया है, इसी प्रकार भाष्यकारने भी किया है। यदि एकरोष हो जाता तो पूर्वोक्त विरोधका भान भी नहीं होता ।</p>
+<p>वृद्ध टीकाकार कहते हैं कि 'युष्मत्' शब्दके अर्थ जे। अध्यारोपित अनात्म पदार्थ हैं, उनसे</p>
+<p>(१) 'इमे विदेहा यथेष्टं मुज्यन्तामयमहमस्मि दासभावे' इस वाक्यका एकदेद्रा 'अयमह' इस अंशको उदाहरण जानना चाहिए। (२) मिथ्या।</p>
+<p>रत्नप्रभा</p>
+<p>तत्र युष्मदस्मत्पदाभ्यां पराक्प्रत्यक्त्वेन आत्मानात्मनोर्वस्तुतो विरोध उक्तः । मत्ययपदेन मतीतितो विरोध उक्तः । मतीयत इति मत्ययोऽहङ्कारादिरनात्मा हरुयतया भाति, आत्मा तु प्रतीतित्वात् प्रत्ययः स्वप्रकाशतया भाति ।</p>
+<p>गोचरपदेन व्यवहारतो विरोध उक्तः । युष्मदर्थः प्रत्यगात्मतिरस्कारेण कर्ताऽहमित्यादिव्यवहार- गोचरः, अस्मदर्थस्तु अनात्मप्रविलापेन “अहं ब्रह्स्” इति व्यवहारगोचर इति त्रिधा विरोधः स्फुटीकृतः । युष्मच अस्मच युष्मदस्मदी, ते एव प्रत्यये। च तौ गोचरे। चेति युष्मदस्मत्यत्यगोचरौ तयोस्त्रिधा विरुद्धस्वभावयोरितरेतरभावोऽत्यन्ता- मेदस्तादात्म्यं वा तद्नुपपत्तौ सिद्धायामित्यन्वयः । ऐक्यासम्भवेऽपि शुक्लो घट</p>
+<p>रत्नप्रभाका अनुवाद अध्यारोपांपैवादन्याय द्वारा शुद्ध चैतन्यको प्रथक् कर ग्रहण करना चाहिए, इसे स्चित करनेके लिए ही 'अस्मत्' के प्रयोगसे पूर्व 'युष्मत्' का प्रयोग किया है ।</p>
+<p>'युष्मदस्मत्प्रत्ययगोचरयोः' पदमें भाष्यकारने आत्मा और अनात्मामें तीन तरहका विरोध प्रकट किया है। प्रथम तो 'तुम' और 'हम' शब्दों द्वारा खरूपसे विरोध वतलाया है, क्योंकि युष्मतुका अर्थ वाह्यवस्तु है और अस्मतुका अर्थ प्रखगात्मा है। दूसरा विरोध प्रत्यय पदसे सूचित किया है । क्योंकि जिसका ज्ञान हो वह प्रखय है, इस कर्मव्युत्पत्तिसे सिद्ध 'प्रखय' शब्दसे अहङ्कार आदि अनात्माका दृश्यरूपसे भान होता है। 'प्रत्यय' शब्दका दूसरा अर्थ प्रतीति अर्थात् ज्ञान है। आत्मा प्रतीतिरूप है और उसका भान खप्रकाशैरूपसे होता है। इस प्रकार ज्ञानसे भी आत्मा और अनात्मामें विरोध है। 'गोचर' पदके द्वारा तीसरा विरोध व्यवहारसे है ऐसा प्रकट किया है। 'युष्मत्' शब्दका वाच्य अनात्मा प्रत्यगात्माका तिरस्कार कर 'मैं कर्ता भोक्ता हूँ' ऐसे व्यवहारके योग्य है और 'अस्मद्' राब्दका वाच्य चिदात्मा अनात्माका तिरस्कार कर 'में ब्रह्म हें' ऐसे व्यवहारके योग्य है। इस प्रकार आत्मा और अनात्मामें खरूपसे, प्रतीतिसे और व्यवहार- से विरोध स्पष्ट है। ‘युष्मद्’ और ‘अस्मद्’ का द्वन्द्व समास करके उसका ‘प्रत्यय’ पदके साथ कर्मधारय समास करना चाहिए। इस प्रकार तीन तरहसे विरुद्ध स्वभाववाले आत्मा और अनात्माका अन्योन्यभाव अर्थात् अत्यन्त अभेद अथवा तादात्म्यकी अनुपपत्तिके सिद्ध होने पर ऐसा अन्वय है । आत्मा और अनात्मामें ऐक्य सम्भव नहीं है, तो भी ‘शुक्लो घटः’ (सफेद घड़ा) यहाँ पर शुक्ल गुण है और घट द्रव्ये है अर्थात् शुक्ल और घट ये भिन्न पदार्थ हैं, परन्तु शुक्लगुण घटदव्यमें</p>
+<p>(१) 'अध्यारोपापवादाभ्यां निष्प्रपञ्चं प्रपञ्च्यते ।' ( अध्यारोप-- सृष्टिप्रकरण और अपवाद- ‘नेह नानाऽस्ति किञ्चन’ इत्यादि निषेध द्वारा प्रपञ्चसे रहित ब्रह्मका उपदेश किया जाता है ) इस न्याय द्वारा।</p>
+<p>(२) अपने आपमें ही जिसका ज्ञान हो जो स्वयं प्रकाश (ज्ञान) स्वरूप हो।</p>
+<p>( ३ ) गुण का आश्रय । जिसमें गुण और किया रहें । पृथ्वी, जल, तेज, वायु, आकाश, काल, दिशाएँ, आत्मा और मन ये नौ द्रव्य हैं। इतिवत् तादात्म्यं किं न स्यादित्यत आह--विषयविषयिणोरिति । चिज्जडयोः विषयविषयित्वाद् दीपघटयोरिव न तादात्म्यमिति भावः । युष्मदस्मदी पराक्प्रत्य- ग्वस्तुनी, ते एव प्रत्ययश्च गोचरश्चेति वा विग्रहः । अत्र प्रत्ययगोचरपदाभ्यां आत्मानात्मनोः प्रत्यक्पराग्भावे चिदचित्त्वं हेतुरुक्तः । तत्र हेतुमाह-विषय-</p>
+<p>। अनात्मनो ग्राह्यत्वाद्चित्त्वम्, आत्मनस्तु ग्राहकत्वाचित्त्वं विषयिणोरिति वाच्यम् । अचित्त्वे स्वस्य स्वेन ग्रहस्य कर्मकर्तृत्वविरोधेन असम्भवात् अप्रत्यक्ष- त्वापत्तेरित्यर्थः । यथेष्टं वा हेतुहेतुमद्भावः ।</p>
+<p>ननु एवमात्मानात्मनोः पराक्प्रत्यक्त्वेन चिदचित्त्वेन याह्य प्राहकत्वेन च विरोधात्</p>
+<p>रत्नप्रभाका अन्वाद है, इसलिए ग्रुक्त घटात्मक है। जैसे इन दोनों पदार्थोंमें ऐक्य नहीं है, किन्तु तादात्म्य है, वैसे ही आत्मा और अनात्मामें भी ऐक्य नहीं, किन्तु तादात्म्य है, ऐसी यदि कोई राङ्का करे तो भाष्यकार कहते हैं--- ‘‘दिषयविषयिणोः’’ इत्यादि । अर्थात् अनात्मा जड़ है, इसलिए विषय है । आत्मा चैतन्य-रूप है, इसलिए विषयी है। जैसे दीपनें और घटनें तादात्म्य नहीं हो सकता, and the second second second इसी प्रकार चित् ( आत्मां ) और जड़ ( अनात्मा ) का परस्पर तादात्म्य नहीं वन सकता । अथवा 'युष्मत्' पराक् अर्थात् वाह्य वस्तु 'अस्मत्' प्रत्यक् अर्थत् आन्तर वस्तु वे ही हुए प्रत्यय और गोचर ऐसा विग्रह है। यहाँ प्रत्यय और गोचर इन पदोंसे आत्नाके प्रत्यग्भावमें चित्त्व ( चैतन्य ) और अनात्माके पराग्भावमें अचित्त्व ( जडता ) कारण है, ऐसा कहा गया है, अतः आत्मा चेतन है, अनात्मा जड़ है, इसका कारण वतलते हें-''विषय॰'' इत्यादिसे। अनात्मा प्राह्य है, इसलिए जड़ है; आत्मा प्राहक है, इसलिए चेतन है। यदि कोई राह्या करे कि 'आत्मा जड़ क्यों नहीं हैं ? आत्माका गुग ज्ञान है, वह जैसे घटादि विषयका प्रहण करता है, वैसे हो खाश्रय आत्माका भी प्रहण करेगा ? उत्तका उत्तर यह है कि एकही वस्तु प्राहक और प्राह्य नहीं हों सकती, अपना प्रहण अपनेसे नहीं हो सकता है। एक वरनू में कर्मत्व, कर्नुत्वरूप विरुद्ध दो धर्म नहीं रह सकते हैं अर्थात् जो प्रहण-कर्ता है वह प्रहणका कर्न (विषय) नहीं हो सकता है। अतः आत्माका प्रत्यक्ष नहीं होगा। आत्मा का प्रत्यक्ष होतां है अतः आत्मा जड़ नहीं है, चेतन है। प्रत्यक्तका चित्त्व, चित्त्वका विषयित्व एवं पराक्त्वका अचित्त्व, अचित्त्वका विषयुत्व कारण है, ऐसा पहले बतलाया गया है। प्रत्यक्त्व आदि तोन एवं पराक्त्व आदि तीन समव्याप्तहें, अतः यथेष्टकार्यकारणभाव भो कह सकते हैं अर्थात् चित्त्वका प्रत्यक्तव, विषयित्वका चित्त्व एवं अचित्त्व का पराक्त, विषयत्वका अचित्त्व कारण है इत्यादि रूपते भी कार्यकारण भाव कह सकते हैं। प्राह्म और जड़रूप है, इसलिए अन्धकार और प्रकाशके समान दोनोंमें विरोध होनेसे ऐक्य</p>
+<p>(१) आन्तर, । (२) वाहर । (२) ग्रहग करने योग्य, हेय। तमः प्रकाशवदैक्यस्य तादात्म्यस्य वानुपपत्ते। सत्यां तत्प्रमित्यभावेऽां .चैतन्यसुखजाड्यदुः खादीनां विनिमयेन अध्यासोऽस्तु इत्यत आह-तद्भर्मा तयोरात्मानात्मनोर्धर्मास्तेषामपि इतरेतरभावानुपपत्तिः-इतरत्र धर्म्यन्त धर्माणां भावः संसर्गस्तस्य अनुपपत्तिरित्यर्थः । नहि धर्मिणोः संसर्गं वि विनिमयोऽस्ति । स्फटिके लोहितवस्तुसान्निध्यात् लैहित्यधर्मसंसर्गः । धर्मिणः केनाऽप्यसंसगाद्धर्मिसंसर्गपूर्वको धर्मसंसर्गः कुतस्त्य इत्यभिष्रेत्य रामिति ।</p>
+<p>ननु आत्मानात्मनोस्तादात्म्यस्य तद्धर्मसंसर्गस्य चानावेऽप्यध्यासः वि त्यत आह-इत्यत इति । इति--- उक्तरीत्या तादात्म्याद्यभावेन तत्प्रमाय अतः--प्रमाजन्यसंस्कारस्य आध्यासहेतोरभावाद् , अध्यासो मिथ्येति भविर् न्वयः । मिथ्याशब्दो द्वचर्थः-अपहृववचनोऽनिर्वचनीयतावचनइचेति अपहवार्थः । ननु कुत्र कस्याध्यासोऽपहनूयते इत्याराक्य आत्मनि अ</p>
+<p>रत्नप्रभाका अनुवाद अथवा तादात्म्य नहीं हो सकता एवं तादात्म्यका यथार्थ ज्ञान न होनेसे अध्यास में परन्तु चैतन्य, सुख, जाड्य, दुःख आदि दोनोंके धर्मोंका विनिमयरूपसे अध्यास व</p>
+<p>इस राङ्का पर भगवान् भाष्यकार समाधान करते हैं---‘‘तद्धर्माणाम्’’ इत्यादित्ते । भी अन्योन्यभाव अत्यन्त अयुक्त है, यह सिद्ध ही है। 'आज्ञय यह है कि दूसरे धर्मोंका संसर्ग नहीं वन सकता । धर्मियोंके संसर्गके विना धर्मोंका परस्पर संसर्ग न स्फटिक और रक्त पदार्थ, इन दोनों धर्मियोंका जब संसर्ग हो, तभी स्फटिकमें का धर्म रक्तता आ सकती है, असज्ज आत्मारूप धर्माका किसी भी धर्माके साथ है, तो धर्म का संसर्ग कहां से हो ? इसी कारण ‘‘सुतराम्’’ ऐसा कहा है ।</p>
+<p>राङ्का-आत्मा एवं अनात्माके तादात्म्यका तथा उनके धर्मोंके संसर्गका अ भी अध्यास क्यों नहीं हो ? अर्थात् वास्तविक तादात्म्यका अभाव होने पर तादात्म्य मानकर अध्यास हो ही सकता है राङ्घा करनेवालेका यह अभिप्राय है ।</p>
+<p>समाधान-पूर्वोक्त रोतिसे आत्सा और अनात्मामें तादात्म्य नहीं है,</p>
+<p>इसां की प्रमा अर्थात् यथार्थ ज्ञानके न होनेसे अध्यासका हेतु प्रमाजन्य संस्कार भी नह 'अध्यास युक्त नहीं है' यह कहना ठोक है ऐसा अन्वय है। 'निथ्या, राज्द के दो ( १ ) अपहव (निषेध) और ( २ ) अनिर्वचनीयता । यहां अपहव अर्थ विवक्षित किसके अध्यासका अपहव किया है ऐती शङ्घा पर ‘‘अन्तरप्रस्ययगोचर’’ इत्यादि हैं कि आत्मामें अनात्मा और उन्नके धर्मोंके, और इसी प्रकार अनात्मामें आत्म</p>
+<p>(१) एक भर्नीके धर्मका अन्य धर्मीमें भान होना।</p>
+<p>रत्नप्रभा णाम् अनात्मनि आत्मतद्धर्माणामध्यासो निरस्यत इत्याह-अस्तत्र त्ययगोचर इत्यादिना । अहमिति प्रत्यययोग्यत्वं बुद्धचादेरप्यस्तीति मत्वा तत आत्मानं विवेचयति---बिषयणीति । बुद्धचादिसाक्षिणीत्यर्थः । साक्षित्वे हेतुः--चिदात्मके इति । अहमिति भासमाने चिदंशात्मनीत्यर्थः । युष्मत्य्रत्ययगोचरस्येति । त्वंका- रयोग्यस्य इदमर्थस्येति यावत् । नन्वहमिति भासमानबुद्धचादेः कथमिदर्थत्व- मित्यत आह—विषयस्येति । साक्षिभास्यस्येत्यर्थः । साक्षिभास्यत्वरूपरुक्षण योगाद बुद्ध्यादेर्घटादिवदिदमर्थत्वं न प्रतिभासतः इति भावः ।</p>
+<p>अथवा यदात्मनो मुख्यं सवीन्तरत्वरूपं प्रत्यक्त्वं प्रतीतित्वं ब्रह्मास्मीति व्यवहारगोचरत्वं चोक्तं तद्सिद्धम्, अहमिति प्रतीयमानत्वाद्, अहंकारवत्, इत्याशंक्याह---- अस्तत्वत्ययगोचर इति । अस्मचासै। प्रत्ययश्चासै। गोचरश्च तस्मिन्नित्यर्थः । अहंवृत्तिव्यंग्यस्फ़रणत्वं स्फ़रणविषयत्वं वा हेतुः । आद्ये दृष्टान्ते हेत्वसिद्धिः, द्वितीये तु पक्षे तदसिद्धिरित्यात्मनो मुख्यं प्रत्यक्त्वादि युक्तमिति भावः ।</p>
+<p>रत्नप्रभाका अनुवाद धमोंकि, अध्यासका अपहब किया है। बुद्धि आदि भी 'अहम्, ऐसे प्रत्ययके योग्य हैं ऐसा मानकर उनसे आत्माका भेद दिखानेके लिए ‘‘विषयिणि’’ कहा है। विषयी अर्थत वृद्धि आदि- का सार्धा । आत्मा वुद्धि आदिका साक्षी है इसके हेतु दिखलाया है ‘‘चिदात्मक’’ पदसे । चिदात्मके अर्थात् ‘मैं’ ऐसा भासनेवाले चिदात्मामें, ‘‘युष्मत्प्रत्ययगोचर’’ ‘तू’ ऐसे प्रत्ययके योग्य अर्थात् ‘यह’ ऐसे भासनेवाले अनात्म पदार्थ। ‘मैं’ इस प्रत्ययसे भासित होनेवाले वुद्धि आदि ‘यह’ इस प्रत्ययके योग्य कैसे हो सकते हैं ? इस शङ्काको दूर करनेके लिए कहते हैं-‘‘विषयस्य’’ विषय- साक्षिभास्य । ‘यह’ इस ज्ञानको विषयता घट आदिकी तरह वुद्धि आदिमें माऌम नहीं होती है परन्तु, साक्षिभास्यत्व लक्षण होनेके कारण इदमर्थत्व उनमें भी है । अथवा आत्माका जो सर्वान्तरत्वरूप प्रत्यक्तव है वह मुख्य है, आत्मा प्रतीतिखरूप है, और ‘मैं व्रह्म हूं’ इस व्यवहार- के योग्य है ऐसा जो पहले कहा गया है, वह असिद्ध है, क्योंकि अहङ्कारकी तरह आत्मा भी ‘अहम्’ इस प्रतीतिका विषय है । इस शङ्का पर कहते हैं----‘‘अस्मत्प्रत्ययगोचर’’ इत्यादि । यहाँ अस्मत, प्रत्यय और गोचर इन तीनों पदोंके कर्मधारय समाससे 'अस्मत्प्रत्ययगोचर' शब्द बना है और यह उसका सप्तमी विभक्तिका रूप है। (हेत्वर्थमें दो विकल्प करके उक्त अनुमानका खण्डन करते हैं) 'अहमू' इस वृत्तिसे व्यक्त होनेवाला स्फरणत्व हेतु है या स्फ़रण- विषयत्व हेतु है ? प्रथम पक्षमें दष्टान्तमें हेतु नहीं रहेगा, क्योंकि अहंकार स्फुरणरूप नहीं है। द्वितीय कल्पमें पक्षमें हेतु नहीं रहेगा, क्योंकि पक्ष आत्मा है, वह स्फुरण रूप ही है, स्फुरणका विषय नहीं है। दोनों अर्थोंके निर्दुष्ट न होनेसे हेतु नहीं वन सकता। हेतुके अभावमें अनुमान नहीं हो सकता, इसलिये आत्माका मुख्य प्रत्यक्त्व आदि सिद्ध है ऐसा अभिप्राय है। यदि कोई कहे कि आत्माका विषयित्व असिद्ध है, अहंकारकी तरह, क्योंकि यदात्मानो विषयित्वं तदसिद्धम् ‘‘अनुभवामि’’ इति शब्दवत्त्वाद् अहंकारवदित्यत आह---विषयिणीति । वाच्यत्वं रक्ष्यत्वं वा हेतुः ? न आद्यः, पक्षे तदसिद्धेः । न अन्त्यः, दृष्टान्ते तद्वैकल्यादिति भावः । “देहं जानाभि” इति देहाहङ्कार- योर्विषयविषयित्वेऽपि मनुष्योऽहमित्यभेदाध्यासवद् आत्माहंकारयोरप्युभेदाध्यासः • स्यादित्यत आह---चिदात्मके इति । तयोर्जाड्याल्पत्वाभ्यां साहत्र्यादध्यासेऽपि चिदात्मनि अनवच्छिन्ने जडाल्पाहङ्कारादेने अध्यास इति भावः । “अहम्” इति भास्यत्वात् आत्मवदहङ्कारस्यापि प्रत्यक्त्वादिकं मुख्यमेव, ततः पूर्वोक्तपराक्त्वाद्य- विरोधात्, चिद्भास्यत्वं चिदात्मनि नास्ति इति हेत्वसिद्धिः । अतो वुद्धचादेः प्रति- भासतः प्रत्यक्त्वेऽपि पराक्त्वादिकं मुख्यमेवेति भावः ।</p>
+<p>युष्मत् पराक् तचासौ पतीयते इति पत्ययश्चासै। कर्तृत्वादिव्यहारगोचरश्च तस्येति विग्रहः । तस्य हेयत्वार्थमाह--विषयस्येति । षिञ् वन्धने । विसिनेाति बभ्नाति इति विषयस्तस्येत्यर्थः ।</p>
+<p>रत्नप्रमाका अनुवाद ‘मैं अनुभव करता हूँ’ ऐसा अभिसान उसमें देखा जाता है। इस शङ्काका निरास करनेके लिए कहा—‘‘विषयिणि’’ । या लक्ष्यत्व । पहला पक्ष सङ्गत नहीं हो सकता है, क्योंकि पक्षमें हेतुकी खरूपासिद्धि हो जायगी । पक्ष आत्मा है, वह अनुभवपदवाच्य नहीं है । दूसरा पक्ष भी ठीक नहीं है, क्योंकि दृष्टान्तमें हेतु असिद्ध हो जायगा । दृष्टान्त अहङ्कार है वह (अनुभवपद) लक्ष्य नहीं है । यद्यपि ‘शरीरको जानता हूँ’ इस प्रतांतिमें शरीर विषय है और अहङ्कार विषयी है तो भी ‘‘मैं मनुष्य हूँ’’ इस अभेदाध्यासके समान आत्मा और अहंकारका भी अभेदाध्यास हो सकता है, इस राङ्काको हटानेके लिए कहते हैं----- ('चिदात्मके''। शरीर तथा अहङ्कार जड़ और अल्प हैं, इसलिये उनका अभेदाध्यास हो भी सकता है, परन्तु अपरिच्छिन्न चिदात्मामें अल्प और जड़ अहङ्कारका अध्यास नहीं हो सकता है। आत्माकी तरह अहङ्कार 'मैं' ऐसा मासता है, इसलिए अहङ्कारमें भी प्रत्यक्त्व आदि मुख्य ही हैं, अतः पूर्वोक्त पराक्त्व आदिकी असिद्धि होती है, ऐसी शङ्घा होने पर कहते हैं----‘‘युष्मत्’’ इत्यादि । अहंग्रत्तिभाखत्व अहङ्कारमें नहीं है अर्थात् अहङ्कार ‘अहं’ इस इत्तिसे नहीं भासता है, क्योंकि कर्तृत्व और कर्मत्वका विरोध है (एक ही वस्तु कर्ता और कर्म नहीं हो सकती है)। चिद्रास्यत्व चिदात्मामें नहीं है अतः हेतु असिद्ध है। इसलिए बुद्धि आदिमें प्रखक्त्वका भान होनेपर भी पराक्त्व आदि ही मुख्य है।</p>
+<p>युष्मत----पराङ्----वाह्य पदार्थं, प्रतीत होता है, इसलिए प्रत्यय, और कर्तृत्व आदि व्यवहारका गोचर, इन पदोंके कर्मधारय समाससे 'युष्मत्प्रखयगोचर' वना है। उसका युष्म- त्प्रखयगोचरस षष्टी विभक्तिका रूप है। वह हेय ( लाज्य ) है इस वातको दिखलाते है---</p>
+<p>रत्नप्रभा</p>
+<p>आत्मनि अनात्मतद्धर्माध्यासो मिथ्या भवतु, अनात्मनि आत्मतद्धर्माध्यासः किं तःस्यात् ? “अहं स्फ़ुरामि, सुखी” इत्याचनुभवादित्याशंक्याह-तद्विपर्ययेणेति । तस्मादनात्मनो विपर्ययो विरुद्धस्वभावश्चेतन्यस्, इत्थम्भावे तृतीया । चैतन्यात्मना विषयिणस्तद्धर्माणां च योऽहङ्कारादे। विषयेऽध्यासः स मिथ्येति—नास्तीति भवितुं युक्तम् , अध्याससायग्न्यभावात् । नहि अत्र पूर्वेप्रमाहितसंस्कारः सादृश्यमज्ञानं वाऽस्ति । निरवयवनिर्गुणस्वप्रकाज्ञात्मनि गुणावयवसाहृ च अज्ञानस्य चायोगात् ।</p>
+<p>नन्वात्मनो निर्गुणत्वे ‘तद्धर्माणाम्’ इति भाष्यं कथमिति चेद्, उच्यते-वुद्धि- वृत्त्यभिव्यक्तं चेतन्यं ज्ञानम्, विषयाभेदेन अभिव्यक्तं स्फुरणम्, शुभकर्मजन्यवृत्ति- व्यक्तमानन्द इत्येवं वृत्त्युपाधिकृतभेदात् ज्ञानादीनामात्मधर्मत्वव्यपदेशः । तदुक्तं पृथगिव अवभासन्ते'' इति । अतो निर्गुणब्रह्यात्मत्वमते ''अहङ्करोमि'' इति मतीतेरर्थस्य च अध्यासत्वायोगात् ममात्वम् , सत्यत्वच्च ‘‘अहं नरः’’ इति सामानाधि-</p>
+<p>रत्नप्रभाका अनुवादः - “विषयस्य” पदसे । विषय शब्दमें पिञ् धातु है । उसका अर्थ है वन्धन । विशेष रूपसे अर्थात दढतासे वन्धन करता है, इसलिए उसका नाम विषय है।</p>
+<p>कोई कहे कि आत्मामें अनात्मा और उसके धमोंका अध्यास भले ही हो, परन्तु. अनात्मामें आत्मा और उसके धर्मोका अध्यास क्यों नहीं होता ? क्योंकि 'मैं भासता हूँ' 'मैं सुखी हूँ' इत्यादि अनुभव होता है, इस शङ्का का निवारण करनेके लिए कहते हैं---- ‘‘तद्विपर्ययेण?’ अर्थात् अनात्मासे चैतन्य विरुद्ध-स्वभाव है। यहां पर तृतीया अभेदमें है। चैतन्यरूपसे विषयी ( आत्मा ) और उसके धर्मोंका अहंकार आदि विषयों में अध्यास नहीं वन सकता ऐसा कहना युक्त है, क्योंकि अध्यासको सामग्री ही नहीं है। यहां पूर्व प्रमाजन्य संस्कार, सादृरय और अज्ञान नहीं है, क्योंकि आत्मा अवयवरहित, निर्गुण और खप्रकाश है, इसलिए आत्मामें गुण या अवयव द्वारा साहइय या अज्ञानका योग नहीं है।</p>
+<p>कोई कहे कि आत्मा निर्गुण है तो 'तद्धर्माणाम्' यह कैसे संगत होगा ? इसका उत्तर यह है कि बुद्धिवृत्तिमें अभिव्यक्त चैतन्य ज्ञान, विषयके अभेदसे अभिव्यक्त चैतन्य स्फ़रण और शुभ-कर्मजन्य वृत्तिमें अभिव्यक्त चैतन्य आनन्द है। इस प्रकार वृत्तिरूप उपाधिके भेदसे ज्ञान आदि आत्माके धर्म कहे जाते हैं। आनन्द, विषयका अनुभव और निखत्व ये तीन आत्माके धर्म चैतन्यसे भिन्न नहीं है, तो भी भिन्न-से भासते हैं, ऐसा टीकामें कहा है। जिनके सतमें निर्गुण वृद्ध हो आत्मा है, उनके मतमें 'मैं करता हूं' इस प्रतीतिका और उसके अर्थका अध्यासत्व नहीं हो सकता है। इसलिए अगत्या उस मतको तिलाजलि देकर न्यायमतानुसार वह प्रतीति प्रमा है, उसका अर्थ अवाधित है और 'मैं मनुष्य हूँ' ऐसी सामानाधिकरण्यकी प्रतीति गौण है, यह मानना पड़ेगा। पूर्वपक्षीका तात्पर्य यह कि बन्ध सख है, इसलिए ज्ञानसे उसका युष्मत्प्रत्ययगोचरस्य विषयस्य तद्धर्माणां च अध्यासः, तद्विपर्ययेण विषयि- णस्तद्धर्भाणां च विषये अध्यासी मिथ्येति भवितुं युक्तम्। तथापि अन्योन्य- स्मिन अन्योन्यात्मकताम अन्योन्यधर्माश्च अध्यस्य इतरेतराविवेकेन,</p>
+<p>भाष्यका अनुवादः . उसमें 'तुम' ऐसी प्रतीति के योग्य जो विषय (देह, इन्द्रिय आदि जड़ अनात्म वस्तु) है, उसका एवं उसके धर्मों का अध्यास और इसके विपरीत, विषयसें विषयी और उसके धर्मोंका अध्यास नहीं बन सकता है, तो भी जाड्य, चैतन्य आदि धर्म और अहङ्कार एवं आत्मरूपी धर्मी, जो अत्यन्त भिन्न हैं, इनका परस्पर भेद न समझ</p>
+<p>रत्नमभा करण्यस्य गैाणत्वमिति मतमास्थेयम् । तथा च बन्धस्य सत्यतया ज्ञानात् निवृत्तिरूपफलासम्भवाद् बद्धमुक्तयोः जीवब्रह्मणोः ऐक्यायोगेन विषयासम्भवात् शास्त्रं न आरम्भणीयमिति पूर्वपक्षभाष्यतात्पर्य्यम् ।</p>
+<p>युक्तग्रहणात् पूर्वपक्षस्य दुर्बेठत्वं सूचयति । तथांहि--किमध्यासस्य नास्तित्वमयुक्तत्वाद्, अभानाद् वा, कारणाभावाद् वा ? आद्य इष्ट इत्याह---- तथापीति । एतदनुरोधादादौ यद्यपीति पठितव्यम् । अध्यासस्य असङ्गस्व- प्रकाशात्मनि अयुक्तत्वमलङ्कार इति भावः । न द्वितीय इत्याह---अयमिति । “अज्ञः कर्ता मनुष्योऽहम्” इति प्रत्यक्षानुभवादध्यासस्य अभानमसिद्धमित्यर्थः ।</p>
+<p>रत्नग्रभाका अनुवाद नाश नहीं हो सकता, अतः नाशरूप प्रयोजनका अभाव है। वद्ध जीवका और मुक्त व्रह्मका ऐक्य नहीं हो सकता, इसलिए विषयकी भी सम्भावना नहीं है। विषय और प्रयोजन दोनोंके अभावसे वेदान्त-मीमांसाशास्त्र अनारम्भणीय है ।</p>
+<p>यह पूर्वपक्ष दुर्बल है, इसे साध्यकार "युक्त" शब्द से प्रकट करते हैं। पूर्वपक्षीसे पूछना चाहिए कि अध्यासके न होनेका क्या कारण है ? क्या अयुक्त है इसलिए ? अथवा उसका भान नहीं होता है इसलिए ? अथवा उसके कारणका अभाव है इसलिए ? प्रथम पक्ष तो हमको इष्ट ही है, इस बातको ‘‘तथापि’’ पदसे दिखलाते हैं। ‘‘तथापि’’ पदके अनुरोधसे प्रारम्भमं 'यद्यपि' पद जोड़ना चाहिए। असङ्ग खप्रकाश आत्मामें अध्यास अयुक्त है, यह कथन अल- झाररूप है। दूसरा पक्ष ठीक नहीं है, यह दिखलानेके लिए लोकव्यवहारमें ‘‘अयम्’’ विशेषण दिया है। मैं अज्ञ, कर्ता, मनुष्य हूँ ऐसा प्रखक्ष-अनुभव होनेसे यह सिद्ध नहीं होता कि अध्यासका भान नहीं होता है, क्योंकि ‘मैं कर्ता हूँ’ इत्यादि अनुभवोंमें ‘मैं’ अर्थात् आत्मामें अज्ञत्व, कर्तृत्व और मनुष्यत्व आदि अनात्माका भान ही सिद्ध होता है ।</p>
+<p>(१) अज्ञानतत्कार्यंनिवृत्तिरूप मोक्ष।</p>
+<p>न चेदं प्रत्यक्षं कर्तृत्वादौ प्रमेति वाच्यम् । अपौरुषेयतया निर्दोषेण उपक्रमा- दिलिङ्गावधृततात्पर्येण च “तत्त्वमसि” (छा० ६।८।७) इत्यादिवाक्येन अकर्तृत्व- ब्रह्मत्ववोधनेन अस्य अमत्वनिश्चयात् । न च ज्येष्ठप्रत्यक्षविरोधाद् आगमज्ञान- स्यैव वाध इति वाच्यम्, देहात्मवाद्पसङ्गात् । ‘‘मनुप्योऽहम्’’ इति प्रत्यक्षविरोधेन “अथायमज्ञरीरः” (वृ० ४।४१७) इत्यादिश्रुत्या देहादन्यात्मासिद्धेः । तस्मात् ‘‘इदं रजतम्’’ इतिवत् सामानाधिकरण्यप्रत्यक्षस्य अमरवशङ्काकलङ्कितस्य न आगमात् प्रावल्यमित्यास्थेयम् । किञ्च, ज्येष्ठत्वं पूर्वभावित्वं वा, आगमज्ञानं प्रत्युपजीव्यत्वं</p>
+<p>आद्ये न प्रावल्यम् , ज्येष्ठस्यापि रजतअमस्य पश्चाद्भाविना शुक्तिज्ञानेन</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>यदि कोई कहे कि आत्मामें कर्तृत्व आदिका अध्यास नहीं है, किन्तु प्रमा है, अर्थात् कर्तृत्व आदि धर्म आत्माके न होते हुए उसके माने जाते हों, ऐसी वात नहीं है, किन्तु यथार्थ रीतिसे ये धर्म आत्माके हैं, इसलिए कर्तृत्व आदि धर्मोंका यथार्थ ज्ञान है। यह कथन ठीक नहीं है, क्योंकि उपकम आदि छिङ्गोंसे जिनके तात्पर्यका निश्चय किया गया है एवं अपौरुषेय होनेके कारण निर्दोष 'तत्त्वमसि' आदि श्रुति-वाक्योंसे आत्मामें कर्तृत्व आदि धर्म-संसर्ग रहित व्रह्मके ऐक्यका वोध होता है, इसलिए 'आत्मा कर्ता है' यह प्रमा नहीं, किन्तु अम है। कोई यह शङ्का करे कि प्रत्यक्ष प्रमाण ज्येष्ठ है, अतः यदि इसके साथ श्रुति-वाक्यका विरोध हो तो श्रतिवाक्यका वाध होना चाहिए, यह शङ्का भी ठीक नहीं है, क्योंकि 'मनुष्योऽहम्' ( सें मनुष्य हूँ) इस प्रत्यक्ष प्रमाणसे देह आत्मा है, ऐसा ज्ञान होता है और इस प्रत्यक्ष प्रमाणको 'अथायमशरीरः' ( और यह अशरीर है ) इस श्रुति-वाक्यसे वळवत्तर मानें तो देहसे आत्मा भिन्न है यह वात श्रुति-वाक्यसे सिद्ध न होगी, किन्तु देह ही आत्मा है, इस देहात्मवादी चार्वाकके मतकी पुष्टि होगी। इसलिए जैसे 'इदं रजतम्' ( सीपको 'रजत' समझना ) भ्रम है, वैसे ही 'अज्ञः कर्ता, मनुष्ये।ऽहम्' ( मैं अज्ञ, कर्ता, मनुष्य हूँ ) यह सामानाधिकरेण्यवाला प्रत्यक्ष भी भ्रम ही है, इसलिए श्रुति-वाक्यसे बलवान् नहीं हैं। रांका करनेवालेसे यह भी पूछना • चाहिए कि प्रत्यक्ष प्रमाण श्रुति-वाक्यसे ज्येष्ठ है----यहाँ पर ज्येष्ठ शब्दका अर्थ पूर्वभावों है ? अथवा आगमज्ञानके प्रति कारण होना ? 'पूर्वभावा' अर्थ करने पर प्रत्यक्षज्ञान आगमज्ञानसे अधिक वलवान् नहीं ठहरता, क्योंकि पूर्वमें होनेवाला ज्ञान पश्चात् होनेवाले ज्ञानसे वलवान् हो, ऐसा नियम नहीं है। पहले सोपमें चाँदीका अप होता है, इस अमका ‘इय छाक्तिः’ इस सोपकी प्रमासे वाध हो जाता है। अर्थात् जैसे यहाँ पर पूर्वभावी चाँदांका ज्ञान अम है, उस भ्रमज्ञानका पश्चाद्भावी सीपके ज्ञानसे वाध हो जाता है, वेसे ही 'अज्ञः, कर्ता, मनुष्योऽहम्' आत्मामें कर्तृत्व आदिका जो यह अत्यक्षज्ञान होता है, वह ज्येष्ठ अर्थात् पूर्वभावी होने पर भी</p>
+<p>(१) अभेदसे अन्वयका वोधकत्व । जैसे---'नीलो घटः' (नीला घट) यहां पर नील पदार्थ और घट पदार्थका परस्पर अमेद सम्बन्धसे अन्वय है।</p>
+<p>रत्नप्रस बाधदर्शनात् । न द्वितीयः, आगमज्ञानोत्पत्तौ प्रत्यक्षादिमूलवृद्धव्यवहारे संग- तिमहद्वारा, शब्दोपलब्धिद्वारा च पत्यक्षादेः व्यावहारिकप्रामाण्यस्य उपजीव्यत्वेऽपि तात्त्विकप्रामाण्यस्य अनपेक्षितत्वाद्, अनपेक्षितांशस्य आगमेन बाधसंभवादिति ।</p>
+<p>यत्तु क्षणिकयागस्य श्रुतिवलात् कालान्तरभाविफलहेतुत्ववत् ‘‘तथा विद्वान् नामरूपाद्रिमुक्तः” (मु० ३।२।४) इति श्रुतिवलत् सत्यस्यापि ज्ञानाद् निवृत्तिसम्भ- वादध्यासवर्णनं व्यर्थमिति, तन्न, ज्ञानमात्रनिवर्त्यस्य कापि सत्यत्वादर्शनात्, सत्यस्य चात्मनो निवृत्त्यदर्शनाच; अयोग्यतानिश्चये सति सत्यबन्धस्य ज्ञानात् निवृत्तिश्रुतेर्वोधकत्वायोगात् । न च सेतुदर्शनात् सत्यस्य पापस्य नाशदर्शनाद् न अयोग्यतानिश्चय इति वाच्यम् , तस्य श्रद्धानियमादिसापेक्षज्ञाननारयत्वात् । वन्धस्य च ‘‘नान्यः पन्था’’ (रुवे० २।८) इति श्रुत्या ज्ञानमात्राद् निवृत्तिप्रतीतेः । अतः श्रुतज्ञाननिवर्त्यत्वनिर्वाहार्थम् अध्यस्तत्वं वर्णनीयम्। किञ्च, ज्ञानैकनिवर्त्यस्य</p>
+<p>रत्नप्रभाका अनुवाद ‘तत्त्वमसि’ आदि कर्तृत्वादि-रहित ब्रह्म-बोधक वेदान्त-वाक्योंसे होनेवाले तत्त्वज्ञानसे वाधित होता है। दूसरा 'कारणरूप' अर्थ भी नहीं हो सकता, क्योंकि आगमजन्य ज्ञानकी उत्पत्तिमें तथा प्रत्यक्ष आदि मूलक वृद्ध-व्यवहारमें सम्वन्ध-ग्रहण एवं शब्द-श्रावण-प्रत्यक्ष द्वारा प्रत्यक्षादिके व्यावहारिक प्रामाण्यके कारण होनेपर भी तात्त्विक प्रायाण्यके लिए उसकी अपेक्षा नहीं है। जिस अंशकी अपेक्षा नहीं है, उस अंशका आगमसे वाध हो सकता है। अतः ज्येष्ठका अर्थ कारणरूप मानना भी ठीक नहीं है । कोई कहते हैं कि जैसे श्रुतिके वलसे क्षणिक (तृतीय क्षणमें नष्ट होनेवाल) कियात्मक यज्ञ कालान्तरमें ( बहुत दिनोंके वाद ) होनेवाले फलका कारण होता है, वैसे ही ‘तथा विद्वान्॰’ ( विद्वान् नाम और रूपसे) मुक्त होता है ) इस श्रुतिके बलसे सत्यवन्धका भी) ज्ञानसे नाश हो सकता है, अतः अध्यासका वर्णन करना व्यर्थ है। यह कथन ठीक नहीं है, क्योंकि केवल शानसे नष्ट होनेवाला पदार्थ कहीं भी सख नहीं देखा गया है। जो सख आत्मा है, वह नाश्य ही नहीं है। यदि यह निश्चय हो जाय कि सत्य बन्ध नाश होने योग्य नहीं है; तव 'सत्य बन्ध, ज्ञानसे नष्ट होता है' ऐसा प्रतिपादन करनेवाली श्रुतिसे अर्थका बोध भी नहीं होगा। 'सेतुके दर्शनसे सत्य पापका नाश होना देखनेमें आता है, अतः सत्य वस्तुमें ज्ञानसे नाश होनेकी योग्यता है' यह कहना भी ठीक नहीं है, क्योंकि श्रद्धा, नियम आदि सहकारियोंके साहाय्य द्वारा ज्ञानसे पाप नष्ट होता है, न कि केवल ज्ञान से। वन्ध तो ‘‘नान्यः पन्था” ( दूसरा रास्ता नहीं है ) इस श्रुतिके अनुसार केवल ज्ञानसे ही नष्ट होता है । अतः उक्त श्रुतिके अर्थके निर्वाहके लिए बन्धको अध्यस्त मानना पड़ेगा। और, केवल ज्ञानसे नाश</p>
+<p>(१) पारमार्थिक । अत्यन्तविविक्तयोर्धर्मधर्मिणोर्मिथ्याज्ञाननिभित्तः सत्यानृते मिथुनीकृत्य,</p>
+<p>भाष्यका अनवांद कर, अन्योन्य में अन्योन्य स्वरूप और अन्योन्य के धर्म का अध्यास कर, सत्य और अनृतका मिथुनी-करण करके ‘में यह’ ‘यह मेरा’ ऐसा मिथ्याज्ञान-</p>
+<p>रत्नप्रभा किं नाम सत्यत्वम् ? न तावद् अज्ञानाजन्यत्वम् । ‘‘मायां तु प्रकृतिम्’’ (श्वे०४।१०) इति श्रुतिविरोधात् मायाऽविद्ययोरैक्यात् । नापि खाधिष्ठाने खाभाव- शून्यत्वम् , ‘‘अस्थूलम्’’ (बृ० ३।८।८) इत्यादिनिषेधश्चतिविरोधात् । नापि ब्रह्मवद् बाधायोग्यत्वम् , ज्ञानाद् निवृत्तिश्रुतिविरोधात् । अथ व्यवहारकाले बाध- शून्यत्वम् , तर्हि व्यावहारिकमेव सत्यत्वमित्यागतमध्यस्तत्वम् । तच्च श्रुत्यर्थे योग्यताज्ञानार्थं वर्णनीयमेव, यागस्य अपूर्वद्वारत्ववत् । न च ‘तदनन्यत्वाधिकरणे’ (ब्र० सू० २।१।१४) तस्य वर्णनात् पौनरुक्त्यम् । तत्र उक्ताध्यासस्यैव प्रवृत्त्य- ङ्गविषयादिसिद्ध्यर्थमादौ स्मार्यमाणत्वादिति दिक् ।</p>
+<p>रत्नप्रभाका अनुवाद होनेवाले वन्धका संखत्व क्या है ? ‘अज्ञानसे उत्पन्न न होना’ संखत्व है ऐसा नहीं कह सकते हैं: क्योंकि "मायां तु०" (माया को प्रकृति जानना चाहिये) इस श्रुतिसे विरोध हो जायगा, कारण कि माया, अविद्या दोनों एक ही हैं। ‘अपने अधिष्ठानमें अपना अभाव न रहना’ सत्यत्व है ऐसा भी नहीं कह सकते हैं; क्योंकि 'अस्थूलम्' इस निषेधश्रुतिसे विरोध हो जायगा । 'ब्रह्मकी तरह वाधका अयोग्य होना' सलात्व है, यह भी नहीं कह सकते हैं, क्योंकि ज्ञानसे वंधका निराकरण करनेवाली श्रुतिसे विरोध हो जायगा । यदि 'व्यवहारकालमें जिसका बाध नहीं होता है, वह सल है' ऐसा कहा जाय तो केवल व्यावहारिक सलत्व ही कहा गया, वही अध्यस्तत्व 🕈</p>
+<p>वह तो श्रुखर्थमें योगैयताज्ञान करनेके लिए वर्णनीय ही है, जैसे कि 'खर्गकासो यजेत' इस श्रतिके---स्वर्ग-साधन यज्ञ है----अर्थमें योग्यता ज्ञानके लिये अपूर्वरूप द्वार वर्णनीय होता है ।</p>
+<p>शङ्का-अगि 'तदनन्यत्व' अधिकरणमें अध्यासका वर्णन है, इसलिए पुनरुक्त दोष होगा ।</p>
+<p>समाधान-विचार-प्रवृत्तिके अङ्गभूत ( साधन ) विषय आदिकी सिद्धिके लिए उस जगह वर्णित अध्यासका स्मरण यहाँ कराया गया है ।</p>
+<p>(१) आज्ञय यह है कि ज्ञब्दजन्यवोधमें योग्यताज्ञान कारण है। अतः यदि कर्तृत्व आदि संसारको सत्य माने, तो ‘तमेव विदित्वातिमृत्युमेति’ श्रुतिसे संसारनिवृत्तिरूप मोक्षका कारण ज्ञान है, ऐसा वोध नहीं होगा, क्योंकि सत्यकी निवृत्ति करनेकी योग्यता ज्ञानमें नहीं है। तथा 'स्वर्गकामो यजेत' इस श्रुतिसे क्रियाकलापात्मक यज्ञमें कालान्तरमें होनेवाले खर्ग-साधनताका वोध नहीं होगा, क्योंकि</p>
+<p>साष्य अहमिदं ममेदमिति नैसर्गिकोऽयं लोकव्यवहारः )) आह-कोऽयमध्यासो</p>
+<p>भाष्यका अनुवाद निमित्त यह खभावसिद्ध' लोक-व्यवहार चलता है ( पूर्व पक्षवादी ) कहता है</p>
+<p>रत्नप्रभा</p>
+<p>अध्यासं द्वेधा दर्शयति-लोकव्यवहार इति । लोक्यते मनुष्योऽहमित्य- भिमन्यते इति लोकोऽर्थाध्यासः । तद्विषयो व्यवहारोऽभिमान इति ज्ञानाध्यासो दर्शितः । द्विविधाध्यासस्वरूपलक्षणमाह-अन्योन्यस्मिन् इत्यादिना धर्मधर्मिणोः इत्यन्तेन । जाड्यचैतन्यादिधर्माणां धर्मिणो अहङ्कारात्मानौ, तयोरत्यन्तं भिन्नयोः इतरेतरमेदाम्रहेण अन्योन्यस्मिन् अन्योन्यतादात्म्यमन्योन्यधर्माश्च व्यत्यासेन अध्यस्य लोकव्यवहार इति योजना । अतः ‘‘सोऽयम्’’ इति प्रमाया न अध्या- सत्वम्, तदिदमर्थयोः कालमेदेन कल्पितमेदेऽपि अत्यन्तमेदामावात् इति वक्तु- मत्यन्तेत्युक्तम्। न च धर्मितादात्म्याध्यासे धर्माध्याससिद्धेः ‘धर्माश्च’ इति व्यर्थमिति वाच्यम् । अन्धत्वादीनामिन्द्रियधर्माणां धर्म्यध्यासास्फ्रटत्वेऽपि अन्धोऽहमिति</p>
+<p>रत्नप्रभाका अनुवाद</p>
+<p>‘‘लेकन्यवहार’’ शब्दसे भाष्यकारने दो प्रकारका अध्यास दिखलाया है। ‘लोक’ शब्द ‘लोक्ट’ धातुसे बना है। ( मैं, मंनुष्य हूँ' ऐसे अभिमानके विषयको लोक कहते हैं ) यह अर्थाध्यांस है। लोकविषयक व्यवहार (अभिमान) लोकव्यवहार है, इसे ही ज्ञानाध्यास कहते हैं। ‘‘अन्योन्यस्मिन्’’ इल्यादिसे लेकर ‘‘धर्मधर्मिणोः’’ पर्यन्त ग्रन्थसे दोनों प्रकारके अध्यासका खरूपलक्षण कहते हैं। जाब्य, चैतन्य आदि धर्मोंके कमसे अहङ्कार और आत्मा धर्मी हैं। आपसमें अलन्त मिन्न उन दोनों धर्मियोंका परस्पर भेदज्ञान न होनेसे परस्परमें परस्परका तादात्म्य और परस्परके धर्मोंके विनिमयसे अध्यास करके लोकव्यवहार होता है ऐसी योजना करनी चाहिए। ‘से।ऽयम्’ ( वह यह है ) यह प्रमा है, अध्यास नहीं है।</p>
+<p>इसमें ‘वह’ और ‘यह’ पदार्थोंका कालके भेदसे कल्पित भेद है, अखन्त भेद नहीं है, ऐसा कहने- के लिए 'अखन्त भिन्न' इसमें 'अखन्त' पद लगाया है। धर्माका अध्यास कहनेसे 'धर्मका अध्यास सिद्ध ही है, इसलिए ‘धर्मका अध्यास प्रथक् कहना व्यर्थ है, यह शङ्का न करनी<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">4</a></sup></p>
+<p>रत्नप्रभा स्फुटो ऽध्यास इति ज्ञापनार्थत्वात् । ननु आत्मानात्मनोः परस्पराध्यस्तत्वे शून्यवादः स्यादिति आश्रङ्मच आह-सत्यानृते मिथुनीकृत्येति । सत्यमनिदं चैतन्यम्; तस्य अनात्मनि संसर्गमात्राध्यासो न स्वरूपस्य । अनृतं युष्मदर्थः, तस्य स्वरूपतोऽमि अध्यासात् तयोर्मिथुनीकरणमध्यास इति न शून्यतेत्यर्थः ।</p>
+<p>ननु अध्यासमिथुनीकरणलोकव्यवहारशब्दानामेकार्थत्वे अध्यस्य मिथुनी- कृत्येति पूर्वकालत्ववाचिक्त्वाप्रत्ययादेशस्य ल्यपः कथं प्रयोग इति चेत्, न; अध्यासव्यक्तिभेदात् । तत्र पूर्वपूर्वाध्यासस्य उत्तरोत्तराध्यासं मति संस्कारद्वारा पूर्वकारुत्वेन हेतुत्वचोतनार्थं ल्यपः प्रयोगः । तदेव स्पष्टयति—नैसर्गिक इति । प्रत्यगात्मनि हेतुहेतुमद्भावेन अध्यासप्रवाहोऽनादिरित्यर्थः । ननु प्रवाहस्य अवस्तु- त्वादध्यासव्यक्तीनां सादित्वात् कथमनादित्वमिति चेत्, उच्यते---अध्यासत्वा- वच्छिन्नव्यक्तीनां मध्ये अन्यतमया व्यक्त्या विना अनादिकालस्य अवर्तनं कार्या-</p>
+<p>रत्नप्रभा का अनुवाद ऐसा बोध करानेके लिए 'धर्मांश्च' पृथक् पद दिया है। आत्मा और अनात्माका परस्पर अध्यास करनेसे सून्यवादकी सिद्धि होती है, इस शंकाको दूर करनेके लिए कहते हैं---"सलान्रते मिधुनीकुला"। सल अर्थात् चैतन्यरूप 'यह' इस प्रतीतिके अविषय आत्माके संसर्गमात्रका अनात्मामें अध्यास है, सरूपाध्यास नहीं है। और अन्नत-असत्यरूप अनात्माका आत्मामें खरूप से भी अध्यास है, इसलिए आत्मा और अनात्माका मिथुनीकरण अध्यास है। इस प्रकार श्रान्यवादका प्रसंग नहीं आता ।</p>
+<p>अध्यास, मिथुनीकरण और लोकन्यवहार ये शब्द पर्यायवाची हैं तो 'अध्यस्य' और 'मिथुनी- कृत्य' इनमें पूर्वकालवाचक 'क्त्वा' प्रत्ययके स्थानमें हुए 'ल्यप्' का प्रयोग कैसे किया ? ऐसी शंका नहीं करनी चाहिए; क्योंकि अध्यासोंका व्यक्तिभेद है अर्थात् वे तीन भिन्न भिन्न अध्यास हैं। पूर्व-पूर्व अध्यास संस्कार द्वारा उत्तरोत्तर अध्यासके प्रति कारण हैं, इसे सूचित करनेके लिए पूर्वकालवाचक 'ल्यप' का प्रयोग किया है और यही स्पष्ट करनेके लिए ''नैसर्गिक'' कहा है। तात्पर्य यह कि पूर्व-पूर्व अध्यास उत्तरोत्तर अध्यासके प्रति कारण हैं। इसीसे प्रखगात्मामें अध्यास- का प्रवाह अनादि है। यदि कोई शंका करे कि प्रवाह कोई वस्तु नहीं है और जिसका प्रवाह चलता है, ऐसी कोई अध्यास व्यक्ति अनादि नहीं है, किन्तु सब सादि हैं; तव अध्यासका प्रवाह अनादि किस प्रकार कहा जाग ? इस राङ्काका निराकरण इस प्रकार है---काल अनादि है और अध्यास व्यक्तियोंमेंसे किसी भी व्यक्तिके बिना अनादि काल नहीं रहता, अध्यास व्यक्तियोंमेंसे कोई व्यक्ति अनादि कालमें अवस्य होती ही है यही कार्यके अनादिपनेका स्वरूप है।</p>
+<p>(१) जिनका युग्म (जोड़ा) न हो सकता हो उनका युग्म बना देना, इसका नाम मिधुनाकरण है।</p>
+<p>रत्नप्रसा नादित्वमित्यङ्गीकारात् । एतेन कारणाभावादिति कल्पो निरस्तः । संस्कारस्य निमित्तस्य नैसार्गकपदेन उक्तत्वात् । न च पूर्वप्रमाजन्य एव संस्कारो हेतुरिति</p>
+<p>लाधवेन पूर्वानुभवजन्यसंस्कारस्य हेतुत्वात् । अतः पूर्वाध्यासजन्यः वाच्यम् । संस्कारोऽस्तीति सिद्धम् । मिथ्याज्ञानं तत् निमित्तम् उपादानं यस्य स तन्निमित्तस्तदुपादानक इत्यर्थः। अज्ञानस्य उपादानत्वेऽपि संस्फ़रदात्मतत्त्वावरकतया दोषत्वेन अहंकाराध्यासकर्तुः ईश्वरस्य उपाधित्वेन संस्कार-काल्ल-कर्मादिनिमित्तपरिणामित्वेन च निमित्तत्वमिति चोतयितं निमित्तपदम् । स्वप्रकाशात्मनि असंगे कथमविद्यासंगः संस्कारादिसामग्रयभावातः इति शंकानिरासार्थं मिथ्यापदम् । प्रचण्डमार्तण्डमण्डले पेचकानुभवसिद्धान्धकारवत</p>
+<p>इत्यनुभवसिद्धमज्ञानं दुरपहृवम्, कलिपतस्य अधिष्ठानास्पर्शित्वातः ‘‘अहमज्ञः’’</p>
+<p>रत्नप्रभाका अनुवाद इस कथनसे 'अध्यासका कोई कारण नहीं है, इसलिए वह नहीं है' इस राङ्घाका म निराकरण हो गया: वयोंकि नैसर्गिक पदसे सिद्ध होता है कि संस्कार अध्यासका कारण है पूर्व प्रमासे उत्पन्न संस्कार ही अध्यासका कारण है ऐसा नियम नहीं कर सकते, क्योंकि पू प्रमाकी अपेक्षा लाघवसे पूर्वानुमवजन्य संस्कारको ही अध्यासका कारण कहना ठीक है। इस लिए पूर्वाध्याससे संस्कार उत्पन्न होता है, यह वात सिद्ध है।</p>
+<p>“मिथ्याज्ञाननिमित्त” इस शब्दसे अध्यासका उपादानं कारण वतलाया है। मिथ्या अज्ञान जिसका निमित्त ( कारण ) हो, उसका नाम मिथ्याज्ञाननिमित्त हैं । अज्ञान यद्या उपादान कारण है, तो भी उसको निमित्त कहां है, इसका कारण यह है कि स्फुरंण होते हुए आत्मत्त्वका आवरण करनेसे मिथ्याज्ञान दोपरूप हैं, अहङ्काराष्ट्र्यास करनेवाले ईश्वरका उपाधि है और यही मिथ्याज्ञान संस्कार, काल, कर्म आदि निमित्तिरूपमें परिणत होकर अध्यासका निमित्त होता है, यह निमित्त पदसे दिखलाया है। यदि झोई राष्ट्र करे कि आत्मा खप्रकाश और असङ्ग है, इसमें अविद्याका सङ्ग कैसे ? क्योंकि संस्कार साइंरय आदि अध्यासकी सामग्री नहीं है, तो इस राज्जाको दूर करनेके लिए 'मिथ्या पद दिया है। जैसे प्रचण्ड सूर्यमण्डलमें, दिवान्य होनेसे, उल्द अन्यकारका अनुमव करता है, इसी प्रकार 'अहमज्ञः' (मैं अज्ञ हूँ) ऐसे अनुभवसे सिद अज्ञानका अपहव नहीं हो सकता । कल्पित पदार्थ अधिष्ठानका स्पर्श नहीं कर सकता और निख खरूप ज्ञानका विरोध</p>
+<p>(१) कार्यसे अभिन्न कारणका नाम उपादान कारण है। जैसे- वटका उपादान कारण मृत्तिका, कुण्डलका सुवर्ण, पटका तन्तु है। क्योंकि ये सब कारण कायोंसे अभिन्न हैं। इस उपादान कारणको नैयायिक समवायिकारण कहते हैं।</p>
+<p><em>Scan pages 27–53 of the <a href="https://archive.org/details/wg484">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p27-1">
+<p>गङ्गामें जाकर जैसे नालीका जल शुद्ध हो जाता है, उसी प्रकार पावन शारीरक भाष्यसे सम्वद्ध होकर मेरी वाणी झुद्धिको प्राप्त हो इसीसे मेरा श्रम सफल है ॥ ७ ॥</p>
+<p>जिस (ब्रह्म) के अज्ञानसे इन्द्रजाल तुल्य यह प्रपन्च उत्पन्न हुआ है, वही सत्य, ज्ञान, अनन्तसुखरूप निर्भय ब्रह्म में हूँ॥ ८ ॥</p>
+<p>(१) 'अध्येतव्य:' इसमें तव्य प्रत्यय विधिका वोधक है । और द्विजको वेद न पढ़नेसे प्रत्यवाय होता है, इससे तथा वाक्यमें फलके अश्रवणसे यह नित्य विधि है।</p>
+<p>(२) शिक्षा कल्पो व्याकरणं निरुक्तं छन्दसां चयः ।</p>
+<p>ज्योतिषामयनं चैव वेदाङ्गानि षडेव तु-॥</p>
+<p>शिक्षा (जिस ज्ञास्त्रमे वर्ण, स्वर आदिके उच्चारणकी रीति वतलाई गई है, जैसे-पाणिनि- शिक्षा, नारद-शिक्षा, व्यास-शिक्षा आदि ), कल्प (जिसमें गृह्य, यज्ञ आदि विधिका प्रतिपादन है,-&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>जिस वाक्यके अर्थका प्रतिपादन हो उस योग्य वाक्य को ‘विषय’ कहते हैं। संशय अर्थात् यह ऐसा है या नहीं, ऐसे विकल्पका नाम ‘विशय’ है । सिद्धान्तके विरुद्ध कोटिको ‘पूर्वपक्ष’ कहते हैं । पूर्वपक्ष की युक्तिका खण्डन करके सत्पक्षमें युक्ति दिखलानेवाला वाक्य ‘उत्तरपक्ष’कहलाता है, इसीको ‘सिद्धान्त’ भी कहते हैं। संगति-सम्वन्ध। प्रत्येक अध्यायकी पूर्व अध्यायके साथ, प्रत्येक पादकी पूर्व पादके साथ, प्रत्येक अधिकरणकी पूर्व अधिकरणके साथ संगति है, इस वातको स्थल-स्थल पर बतलायेंगे।&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>इस अनुमानमें हेतुभूत विरोधको स्वभाव, प्रतीति, और व्यवहारसे सिद्ध करते हैं ‘युष्मदस्म- त्प्रत्यय॰' इत्यादिसे ।</p>
+<p>(१) यथार्थ ज्ञान, चाँदामें चाँदीका ज्ञान।&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>चाहिए; क्योंकि अन्धत्व आदि इन्द्रियोंके धर्म हैं, इनके धर्मी इन्द्रियोंका अध्यास स्पष्ट नहीं होता है, तो भी 'अन्धोऽहम्' ( मैं अन्धा हूँ ) इस प्रकार अन्धत्वरूप धर्मका अध्यास स्पष्ट है, अव्यहितोत्तरवतीं कार्य्यकी ही कारणमें साधनताकी योग्यता होती है। अतः श्रुतिप्रामाण्यके अनु- रोधसे पहले स्थलमें संसारको अध्यस्तत्व और अनन्तर स्थलमें अपूर्वरूप द्वारको स्वीकार करना होगा।</p>
+<p>(१) पदार्थरूप अध्यास, यहां पर अध्यास ज्ञाब्द कर्म्मधञन्त है।&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. अ० १ पा० १">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. अ० १ पा० १
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. ब्रह्मस्रत्र">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. ब्रह्मस्रत्र
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

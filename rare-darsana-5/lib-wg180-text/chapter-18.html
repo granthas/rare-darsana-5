@@ -1,0 +1,651 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg180-text/chapter-18.html">
+<link rel="prev" href="chapter-17.html">
+<link rel="next" href="chapter-19.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#161-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1902 -Bharat Bhraman (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण के तीसरे खंड का सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत-भ्रमण, तीसरा खण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारत-भ्रमण, तीसरा खण्ड, पहला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारत-भ्रमण, तीसरा खण्ड, दूसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारत-भ्रमण, तीसरा खण्ड, तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारत-भ्रमण, तीसरा खण्ड, चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. भारत-भ्रमण, तीसरा खण्ड, पांचवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारत-भ्रमण, तीसरा खण्ड, छठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारत-भ्रमण, तीसरा खण्ड, सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारत-भ्रमण, तीसरा खण्ड, आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारत-भ्रमण, तीसरा खण्ड, नवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारत-भ्रमण, तीसरा खण्ड, दसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारत-भ्रमण, तीसरा खण्ड, ग्यारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारत-भ्रमण, तीसरा खण्ड, बारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारत-भ्रमण, तीसरा खण्ड, तेरहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत-भ्रमण, तीसरा खण्ड, चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-18.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+16. भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारत-भ्रमण, तीसरा खण्ड, सत्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारत-भ्रमण, तीसरा खण्ड, अठारहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-16-">Chapter 16: भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय<a class="headerlink" href="#chapter-16-" title="Permanent link">&para;</a></h1>
+<h2 id="161-">16.1 भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय<a class="headerlink" href="#161-" title="Permanent link">&para;</a></h2>
+<p>२९४ सब यात्री गाड़ी छोड़कर पैदल जाते हैं। कितने यात्री तो उस स्थान से कई मील पहिलेही अपने जूते को रख देते हें। ‘अठारहताला’का पुल जिसको मरहटा पुछ भी कहते हैं,२७८ फीट लम्वा और ३८ फीट चौड़ा है; उसके नीचे १९ मेहरा- अवियां वनी हें और ऊपर से सड़क निकली हैं । यह पुल वहुत पुराना है ।</p>
+<p>कटक और पुरी के वीच में जगह जगह कैलों के वाग, केवड़ों के जंगल और रुंधान, दीमकों के टीले ( वल्मीक ), जिनमें कोई कोई दो गज ऊंचे और चार गज घेरे के हैं और खजूर तथा नारियल के वाग देख पड़ते हैं। चट्टियों पर यालियों के टिकने के मकान और खानें पीने का सामान तैय्यार रहता है।</p>
+<p>जगन्नायपुरी सूबे उड़ीसे में भारतवर्ष के पूर्व के समुद्र के किनारे पर (१९ अंश.४८ कला, १७ विकला उत्तर अक्षांश और ८५ अंश,५१ कला.३९ विकला पूर्व देशांतर में ) पुरी जिले का प्रधान कसवा और सदर-स्थान भारत वर्ष के ४ धामों में से एक पचित्र तीर्थ-स्थान है । जगन्नायजी के कुछ याती कल- कत्तें से कटक तक आगवोंट द्वारा और कटक से सड़क द्वारा और कुछ लोग रानीगंज से वांकुडा, मेदनीपुर और कटक होकर पैदल सड़क द्वारा पुरी में पहुँचते हैं। दक्षिण-पश्चिम के याली भी पैदलही आते हैं, किन्तु अव दक्षिण पश्चिम वेनवाड़ा, झहापुर और सुवनेक्वर होकर कटक के पास तक रेळवे ळाइन तैयार होचुकी है और पूर्वोत्तर आसिनसोल से मेदनीपुर, वाळेक्वर और कटक होकर पुरी तक कई वरसों में रेलवे खुल जायगी। पुरी की सीमा समुद्र से मधुपुर नदी तक ११ मीछ चौड़ी और वलिखंडा में लोकनाथ के मन्दिर तक ३१ मील लम्बी है । पुरी यालियों के टिकने का शहर है । यहां दस्तकारी और तिजारत वहुत कम है । मन्दिर की आंमदनी और पूजा मे यहां के लोग परवरिश होते हैं।</p>
+<p>सन् १८९१ की मनुष्य-गणना के समय पुरी में २८७९४ मनुष्य थे, अर्थात् २८४७६ हिन्दू, २६९ मुसलमान, ४५ क्रस्तान और ४ दूसरे। इनमें में १५९३० पुरुष और १२८६४ सियां थीं। लेकिन वड़े तिहवार पर १ लाख याती वढ़ जाते हैं। इर महीने में दिन और रात यातियों की झुन्ड पुरी में पहुंचते हैं। सालाना करीव ५० हजार से अधिक और कभी कभी साल में</p>
+<p>जगनाधपुरी १८९३।</p>
+<p>294 त्तीन लाख याती पुरी में आते हैं। केवल रथयाता के समय कभी कभी लगभग १ लाख पाली इकद्ठे होजाते हैं । पंडे लोगों के हजारों नौकर या हिस्मेदार हिन्दुस्तान के इर जिले से यातियों को खोज कर पुरी में लें आते हैं । पंडे छोग उनके टिकाने को मकान वेते हैं।</p>
+<p>जगनाथनी के पन्दिर से जनकपुर तक चौड़ी सड़क गई है उसके सिवाय सब सड़क तंग और कच्ची हें। कसया नीची जमीन पर वसा है। धीच में ऊंची वाखूदार जमीन होने के कारण कसवे का पानी समुद्र में नहीं गिरता, इस लिये नसवे का जलवायू रोग कारक रहता है । यहां के इर एक मकान करीत्र ४ फीट ऊंचे चत्रूतरे पर बना हैं । मकानों की दीवारें टट्टियों की हैं। टट्टियों पर मट्टी का छेवार दिया हुआ है । प्रतित्रर्प सैंकड़ों याती पुरी में गरते हैं । उड़ीसे के जलवायू रोग वर्ख क होने के कारण यातियों में से पति वर्ष इजारो मनुष्य पुरी और पैदल के रास्ते में मरजाते हैं; परन्तु अंगरेजी वन्दोवस्त से तन्दुरस्ती में अव तरकी हुई है । टिकने वाले मकानों के लिये मकान के मालिक को लेसन्स लेना पड़ता है और मकानों में टिकने वालों की संख्या नियत की जाती है। पुरी जिछे का सदर स्थान है। पर यहां की दिवानी कटक के जज के आधीन है। पुरी की सरकारी कचहरियां समुद्र के निकट बनी हैं। पंडो के मकानों के अतिरिक्त यहां वड़ा छत्तामठ, समाधिमठ, रामगोपालमठ, आचारीमठ, सन्यासीमठ, साधु चैव्णवमठ, गौड़ियामठ इत्यादि वहुतेरे मठ हैं, जिनमें कई वड़े धनवान है। पंढे लोग यात्रियों से उनके नाम और पते अपनी स्याही कलम से वही में लिखवाते हैं, पर उड़ीसे के रीत्यनुसार वे लोग अपनी ताड़पत की वही पर कार्ट के कलम से उड़िया अकर में यातियों के नाम और पते लिख छेते हैं। ( आदि ब्रह्मपुराण-उत्तरार्द्ध के प्रथम अध्याय में ताल्ल-पत्न पर देवाक्षरों में पुस्तक लिखने की कथा है)। पुरी में वन्दर वहुत हैं।</p>
+<p>मार्कण्डेय तालाव, चन्दनतालाव, व्वेतगंगातालाव, पार्वतीसागर ( लोक- नाथ के पास ) और इन्द्रच झतालाव को लोग पंचतीर्थ कहते हैं। पुरी में ५ महादेव प्रख्यात हैं, लोकनाथ, पार्कडेश्वर, कपालमोचन, यमेक्वर और नीलकंठ।</p>
+<p>भारत-भ्रमण, तीसना खण्ड, सोलाहवां अध्याय। રરદ</p>
+<p>जगन्नाथजी का मन्दिर-पुरी के वीच में प्रधान सड़क के अलीर पश्चिम समुद्र मे लगभग १ मील उत्तर आस पास की भूमि से लगभग २० फीट ऊची जमीन पर, जिसको 'नीलगिरि' कहते हैं, जगन्नाथजी का पन्दिर है। उसके भीतर, अन्य धर्मी और नीच जाति के मनुष्य तथा चमड़े की कोई चीजें नहीं जाने पाती हैं।</p>
+<p>मन्दिर के वाहर का घेरा ६६५ फीट लंबा और ६४५ फीट चोड़ा है। इसकी कंगूरेदार दीवार लगभग २२ फीट ऊंची है, जिसके प्रत्येक वगल के मध्य में एक वड़ा फाटक वना है । उनमें से पूर्व का फाटक सव फाटकों से उत्तम है। उसका चौखट नकाशीदार काले पत्थर का और किवाड़ साल की छकडी का वना है। फाटक के ऊपर के चौखुटे मकान में संगतरासी का उत्तम काम है; प्रतिमाओं में कई मूर्तियां आदमी के समान वड़ी है । दरवाजे के दोनों तरफ दो सिंह की मूर्तियां हैं, इससे इसका नाम सिंह दरवाजा पड़ा है। उत्तर के फाटक पर पत्थर के २ हाथी और काठ के ३ सारयी हैं; जो याता के समय रथों पर वैठाए जाते हैं और दक्षिण के फाटकपर पत्थर के २ घोड़े थे, जो अव नहीं हैं। दक्षिण का फाटक १५ फीट ऊंचा है, जिसके उ.पर वहुतसी पूर्तियां वनी हैं। मन्दिर के घेरे के वाहर चारो तरफ ४५ फीट चौडी सडक है।</p>
+<p>सिंहदरवाजे के आगे काळे रंग के एकही पत्थर का ३५ फीट ऊंचा. १६ पहल का सुन्दर अहणस्तंभ खड़ा है, जिसके सिर पर सूर्य के साथी अरुण की</p>
+<p>मूर्ति हैं। लोग कहते हैं कि १८ वी शदी के आरंभ में महाराष्ट्र लोक कोणार्क</p>
+<p>क़ें सूर्य के मन्दिर से इस स्तंभ को यहां छाए थे।</p>
+<p>सिंहदरवाजे के पूर्व के मैदान में वाजार है, जिसमें मूखा भात का महा-</p>
+<p>मसाद और जंगन्नाथ आदि के पट यात्री लोग खरीदते हैं और कोई कोई यहाँ</p>
+<p>से वेत तालपत्र का छाता और चन्दन भी प्रसाद छेजाते हैं।</p>
+<p>वाहर के घेरे के भीतर ४५० फीट छंवा और ३०० फीट चौड़ा दूसरा घेरा</p>
+<p>है, जिसके भीतर जगनायनी और दूसरे देवताओं के वहुत से मन्दिर खड़े हैं।</p>
+<p>इसकी दीवार वाहर की दीवार से वहुत कम ऊंची है। इसमें भी चारो तरफ</p>
+<p>थ फाटक हैं।</p>
+<p>जगन्नायपुरी, १८९३।</p>
+<p>260</p>
+<p>जंगझाथजी के खास मन्दिर के आगे; अर्थात् पूर्व जगमोहन, जगमोहन के आगे नृत्यमन्दिर और इससे आगे भोगमन्दिर हैं; चारो परस्पर मिळे हुए हैं। इतिहासों से जान पड़ता है कि जगन्नायजी के वर्तमान मन्दिर को राजा अनंगभीमवेव ने, जिसने हुगली से गोदावरी नदी तक राज्य किया था, बन- षाया । १४ वर्ष काम होने के उपरान्त सन् ११९८ ई० में मन्दिर तैय्यार हो गया। तवसे यह कई वार मरम्मत हुआ। इस समय भी मरम्मत हो रहा है, इसके लिये करीव १ लाख रुपया चन्दा हो चुका है । नृत्यमन्दिर पीछे का षना हुआ है । भोगमन्दिर को पिछळे शतक में महाराष्ट्रों ने वनवाया।</p>
+<p>जगन्नाधनी का निन मन्दिर १९२ फीट ऊंचा, ८० फीट छंवा और इत- नाही चौड़ा है। चारो ओर मन्दिर और जगमोहन पर स्तियों और पुरुषों की बहुतसी प्रतिमाएं धनी हुई हैं और लिखित चित्न भी हैं। मन्दिर के - ऊपर अर्थात् इसके कटि स्थान पर दक्षिण की कोठरी में वळिराजा, पश्चिम वाली में नृसिंहजी और उत्तर की कोठरी में कलियुग की मतिमा है और शिखर के ऊपर नील चक्र और पताका लगा है।</p>
+<p>मन्दिर के भीतर पश्चिम ओर ४ फीट ऊंची और १६ फीट लम्बी पत्थर की घेदी हैं, जिसको रत्नवेदी कहते हैं। रत्नवेदी के दहिन और वाएं ४ फीट और उसके पीछे अर्थात् पश्चिम ३ फीट चौड़ी गली है, जिसमे होकर सव यात्री लोग जगन्नाथजी आदि मन्दिर के देवताओं की परिक्रमा करते हैं। रत्नवेदी के ऊपर उत्तर तरफ ६ फीट लम्वा सुदर्शनचक्र है, जिससे दक्षिण जगन्नाथजी, सुभद्रा और वलभद्रजी ऋप से खड़े हैं । जगन्नाथजी, के एक तरफ लक्ष्मीजी और दूसरी ओर सत्यभामा और आगे राजा इन्द्र- धुम्न की धातु-प्रतिमा हैं। वलभद्रजी ६ फीट ऊंचे गौरवरण, जगन्नाथजी वर्लभद्रजी से एक अंगूल छोटे झ्याम रंग और सुमद्राजी ४ फीट ऊंची पीत घरण हैं। तीनों मूर्तियां काष्ट्रमय हैं; इनके हाथ और पांव हूँडे और नासिका यड़े हैं। देखने में सुभद्रा की चांह नहीं है, पर वे कपड़े के मीतर छटकी हैं। जगन्नाथजी और वलभद्रजी के ललाट पर एक एक हीरा लगा है। तीनों मूर्तियों को नित्यही समय समय पर और उत्सवों के समय भांति भांति की 295 प्रोज्ञाक और रंग वरंग की पगड़ियां तथा सुन्नहले हाथ और दूसरी पोजाके पहनाई जाती हैं और अनेक मकार के शृहरार होते हैं । वहुत सकाळे जाप्रन के समय मंगूला आरती का सादा शहरार होता है। तव अवकाश वेष, वाद महर वेष और उसके वाद चन्दन लगा वेष वनाया जाता है। सन से मसिद्ध वड़ा हरङ्गार वेष है. जो गोधुली के बाद सन्ध्या धूप के तुरन्तही पीछे बनाया जाता है। इनके अतिरिक्त समय समय पर जगन्नाथजी का दामोदर मेप, मामन वेष, वुद्ध वेप, गणेश वेष आदि वनाय जाते हैं।</p>
+<p>पूर्तियों को पोशाक पहनाने और हाँगार हो ज़ाने के उपरान्त मन्दिर का फाटक खुलता है और यातीगण दर्शन करते हैं'। मन्दिर में अन्ध्रियारा रहने के कारण दिन में भी दीप ज़छाया जाता है, मंगुछा आरती के समय पहर दिन चढ़ने पर प्रधान भोग लगजाने पर और गोधुली के बाद के बड़े छूं गार के समय नित्य ३ वार यालीगण खास मृन्दिर में जाकर रत्नुबेदी की परिकपा करते हैं और पूर्तियों के चरण के पास अपना सिर नवाते हैं; माकी समयों में जगमोहन से दर्शन होता है।</p>
+<p>मन्दिर के आगे का जगमोहन १२० फीट ऊँचा. ८० फीट लम्बा और इतनाही चौड़ा है। इसके मध्यमें चौखुटे ४ पाये और वगल में दो बानू हैं। जगमोहन में ३ तरफ बड़े दरवाज़े हैं। उत्तर के बाज़ू में जगन्नाथजी का असवाब रहता है । यातींगण जगमोहन में इक्तहे होकर जगन्नाय आदि वेवताओं का दर्शन करते हैं; नियत समयों में वे छोग खास मन्दिर के भीतर जाते हैं।</p>
+<p>लगमोइन से पूर्व नृत्यमन्दिर है। इसके उत्तर और दक्षिण के वगल में धार चार चौखूटे पाये और भीतर चार चार पायाओं के ४ कत्तार हैं। पायाओं में देवताओं के चित्र बनाए गए हैं। नृत्यमंदिर भीतर से ६९ फीट छम्वा और ६७ फीट चौड़ा है। इसके पश्चिम के द्वार पर. जो जगमोहन के पास है, जय और विजय की पूर्तियां और पूर्व के हिस्मे में एक स्तंभ पर गरुड़ की मूर्ति है। इस मन्दिर में समय समय पर स्त्रियां नावती हैं और वाजा धजता है।</p>
+<p>जगन्नाथपुरी; १८९३।</p>
+<p>266.</p>
+<p>नृत्यमन्दिर के पूर्व १२० फीट ऊँचा, ६० फीट छँवा और इतनाहीं चौड़ा भोगमन्दिर है, जिस पर नीचे से जपर तक पत्थर खोद कर अंसंख्य पूर्तियां मनाई गई हैं। लोग कहते हैं कि पिछले शतक में महाराष्ट्रों ने कोणार्क के काले गन्दिर के हिस्से का पत्यर लाकर ४० लाख रुपये के खर्च से इसको वनवाया । पाककाळे से भोगमन्दिर तक एक पाटा हुआ रास्ता है। भोग की सामग्री पाकशाले से तैय्यार करके इसमें लाई जाती हूं।</p>
+<p>भीतरीवाळे हाते में जगन्नाथजी के मन्दिर से दक्षिण एंक पीपल का हक्ष है। उसके पास ३८ फीट छंवा और इतनाही चौड़ा; जिसमें पांचे लगे हुए हैं, मुक्ति मंडप हैं, जहां पंडित लोग शास्तार्थ करते हैं। उसके वाद अक्षयवट हैं, जिसको यालीगण अंकमाल करते हैं। उसके पास मलंयकाल के विष्णु की वालपूर्ति है, जिसको वाल्युकुन्द कहते हैं। उसी तरफ रोहिनीकुंड नामक एक बहुत छोटा कुंड, जिसके पास पत्यर को चतुभूँजी काक है और विमला देवी, नृसिंहजी, लक्ष्मीजी, एकादशी आदि वहूत देव देवियों के मंदिर हैं । वड़े मन्दिर से पश्चिम सरस्वती, कर्मावाई, कर्म ळिखने वाळा विधाता, काळी आदि देव मूर्तियां हैं। उत्तर के दरवाजेके पास सीतजा की मूर्ति हैं। इनके अतिरिक्त घेरे के भीतर शिव, मूर्य्य, इन्मान, गणेश, मंगला आदि देवदेवियों के बहुत से मन्दिर हैं। उस हाते में लगभग ५० स्थान और मंदिर वने हुए हैं।</p>
+<p>वाहर के हाते में सिंहदरवाने पर घेरे के भीतर २१ सीड़ियों के ऊपर मन्दिर का फर्श है। दरवाजे से मवेश करने वालों के दहिने महामसाद वेंचने वाळी की दूकानें हैं, जहां वहुतेरे लोग महाप्रसाद खरीदते हैं। फाटक की मेहंराची के एक ताक में जगन्नाथजी की छोटी पूर्ति हैं, जिसको लोग पतितपावन कहंते हैं। चमार इत्यादि नीच जाति के लोग, जो मन्दिर के हाते में नहीं जाने पाते, इसी मूर्ति का दर्शन करते हैं। इसी जगह श्रु हाय के ताक में २२ भूजवाळे ठाकुरजी हैं। सिंहदरवाजे से उत्तर स्नान की बेदी हैं, जहां ज्येष्ट में जगन्नाथजी स्नान के लिये लाये जाते हैं। दरवाने के पास एक इमारत है, जिसमें स्नान देखने के लिये लक्ष्मीजी वैठती हैं और दरवाजे के दक्षिण एक दूसरी इमारत है, जिसमें भगवान के फिरने पर स्वागत के छिये छह्मींजी</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, सोळहवां अध्याय । 200 जाती हैं। वाहर के हाते के पूर्व-दक्षिण के कोने के पास जगन्नायजीकी पाक- शाला है, जिसमें सैंकड़ों चूल्हे बने हुए हैं; एक एक चूल्हे पर कई एक भांड़े चढ़ते हैं। उत्तर के हाथी फाटक से पश्चिम-दक्षिण वैकुंठ नामक छोटा मकान है, जहां घहुतेरे पंडे अपने यातियों से अटका संकल्प कराते हैं</p>
+<p>जगन्नाथजी का मन्दिर।</p>
+<p>जत्तर</p>
+<p>दक्षिण</p>
+<p>फीट का स्केल</p>
+<p>१ रज्ञ का १५० फीर</p>
+<p>The state पुरीमें श्रीजगन्नाध्जीका सन्दिर।</p>
+<p>- Star</p>
+<p>कपालमोचन और यमेश्वर-जगदीश के मन्दिर के कोट के वाहर उसके पश्चिम-दक्षिण गहड़ी जमीन पर कई एक मन्दिरों के साथ तीन मूख वाळे कपालमोचन शिवका मन्दिर है । कपालमोचन से र् मील दक्षिण. एक मन्दिर में यमेक्वर शिवलिंगहैं । यमेक्वर से थोड़ा दक्षिण गोपीनाथ का मंदिर है। रास्ते के पास ब्वेतगंगा नामक एक पक्का ताळाव है. जिसके पूर्व किनारे पर इवेतकेशव का मन्दिर चना हुआ है । इवेतकेशव की मूर्ति जगन्नायजी के समान काष्ट्रमय है । जगन्नाथजी के कळेवर वद्लने के समय इनका भी कलेवर वद्कता है।</p>
+<p>खर्गद्वार-जगन्नायजी के मन्दिर से १ मील दक्षिण-पश्चिम समुद्र के किनारे पर एक चौथाई मीछ की लंबाई में स्वर्गद्वार है, जहां यात्नी छोग समुद्र की लहर में स्नान करते हैं। वड़े तेहवारों के समय लगभग ४० हजार आदमी समुद्र की कहर में गोता मारते हैं। समुद्र को नारियल और रत्नों की भेट दी जाती है। एक छोटे मन्दिर के पास ४ फीट ऊंचा एक स्तंभ है, जिसपर पूजा रक्ली जाती है। समुद्र के किनारे के पास वाळू पर वहुत्तेरे छोटे छोटे मठ हैं। मटूकदास के पठ में जनकी मूर्ति का दर्शन होता है और दुकड़ा अर्थात् लीटी और साग प्रसाद मिळता है। कवीरदास के मठ में कवीदास के चौरा का दर्शन होता है और तुर्रानी अर्थात् भात का पानी प्रसाद मिलता है। वहां नानक शाहियों का भी एक मठ है। वहुतेरे लोग मरने के समय स्वर्गद्वार में जाते हैं। वहां समुद्र में पानी वहुत कम है, किनारे से १ मील से अधिक निकट थागवोट नहीं आ सकते हैं।</p>
+<p>लीकनाथ महादेव-जगवायजी के मन्दिर से १ मीछ पश्चिम लोक- नाथ का मन्दिर है। सड़क कच्ची और वाळूदार है। छोकनाथ के मन्दिर में जल की भूरि फूटी है। मन्दिर सर्वदा अथाइ जल से पूर्ण रहता है। जल के भीतर शिवलिंग है। वह जल एक नाला होकर पार्वती तालाव में गिरा करता है। पानी का नाला एक दूसरे मन्दिर तक है। फाल्गून वदी ११ मे उस दूसरे मन्दिर से पानी वाहर निकाला जाता है; शिवरात्नी के दिन सम्पूर्ण जल निकल जाने पर लोकनाथ का दर्शन होता है। पीछे मन्दिर में फिर दस हाथ फंचा जल होजाता है । सैकड़ों याती शिवराती की राती में मन्दिर के आस पास अपने अपने आगे दीप जला कर राली भर जागते हैं। उस दिन करीव २० इजार मनुष्यों का वहां मेला होता है। मन्दिर से थोड़ी दूर पर पार्वती तालाव पक्का वना हुआ है।</p>
+<p>मार्कण्डेयतालाख---जगन्नाथ के मन्दिर से ध्रु मील उत्तर मार्भण्डेय तालाव'है।' पश्चिम के फाटक से तालाव तक सड़क गई है। तालाव'के चारो तरफ पक्की सिढ़ियां और दीवारें हैं; दक्षिण किनारे पर पार्कण्डेव्वर शिव का षडा मन्दिर और दूसरे कई देव मन्दिर वने हैं। सम्पूर्ण यात्री वहां स्नान करके जगनाथजी का दर्शन करते हैं।</p>
+<p>चन्दनतालोब—मार्कण्डेय तालाव से पूर्व कटक की सड़क के पास छगभग २२५ गज चौड़ा और इसमे अधिक छंवा चन्दनतालाव नाम का वड़ा- पोखरा है। उसके चारो तरफ पक्की सिढ़िया वनी हैं और मध्य में चवूतरे के साथ एक मन्दिर है। नाव द्वारा उस मन्दिर में जाना होता है । बैशाख- की अक्षय तृतिया को देवताओं की चल पूर्तियों को नाव पर वदा कर उस तालाव में जलकेलि कराई जाती है और वे उस मन्दिर में वैठाई जाती हैं।</p>
+<p>जनकपुर्-जगन्नायजी के मन्दिर से ११ मील दक्षिण-पूर्व जनकपुर है, जिसका नाम पूराण में गुड़िन क्षेत्र छिखा है। उसी जगह काष्ट मूर्तियां रची गई थीं इस लिये उसको जनकपुर (जन्म स्थान) कहते हैं। एक चौड़ी सड़क, मन्दिर से जनकपुर तक गई है। सड़क के दक्षिण बगल पर पुरी के राजा मुकुंद- देव का मकान है।</p>
+<p>जनकपुर के मन्दिर के चारो तरफ दोहरी कोट हैं। बांहर की कंगूरेदार दीवार करोब '२० फीट ऊंची 'है। मन्दिर का मधान फाटक पश्चिम तरफ है, जिसके पास पत्यर के २ सिंह खड़े हैं। । पुरी के मन्दिरों के समान वहीं भी खास भन्दिर; जगमोइन, उत्यमन्दिर और भोगमन्दिर छगातार को हुए हैं; पर' वहां के पन्दिर पुरी के मन्दिरों ' से दरने में बहत कम हैं । ' खास' मन्दिर में ४ फीट ऊंची और १९ फीट छम्वी पत्थर की रतनवेदी (सिंहासन ) हैं, जिसपर रथयाता के समय पुरी के जगन्नाथ, चलभद्र और मुभद्रा वैठाई जाती हैं। घेरे के भीतर एक जगह पांकशाळा और दूसरे कई स्थान और मकान वने हुए हैं। जनकपुर के मन्दिर वहुत पुराने हैं।</p>
+<p>इन्द्रयुम्न तालाव-जनकपुर के मन्दिर से योड़ा पूर्व मार्कडेय ताळाव से कुछ छोटा इन्द्रग्रुझ तालाव हैं। उसके चारो वगलों में पत्थर की सिढ़ि- यां वनी हैं। तालाव में कछुए वहुत रहते हैं। तालाव के पास एक मन्दिर में नीककंठ महादेव और इन्द्रच ुझ और दूसरे मन्दिर में पद्मनाभ भगवान हैं।</p>
+<p>जगन्नाथजो के मंदिर का प्रबंध--मन्दिर की वार्षिक आमदनी जागीर आदि से लगभग ५ लाल इपये और यातियों की पूजा से करीव ६ लाख रूपये हैं'। मन्दिर के पुजारी, पंडे, मठधारी, नोकर और दूसरे देशों से यातियों को छे जाने वाले गुमारते तथा नोकर सब मिळकर ६ इजार से अधिक मनुष्य हैं। २० हज़ार से अधिक पुरुष, स्त्री और लड़के जगन्नायजी से पर्वरिश पाते हैं। जिनमें से लगभग ६५० आदमी मझ्दिर के कामो में मोक़र- र हैं। इन में से कोई जगन्नायजी का विस्तर लगाता है, कोई उनको जगाता है, कोई पानी, कोई भोजन,कोई पान देता है, कोई कपड़ा घ्रोता है, कोई पोवाक गिनवा है इत्यादि। ४०० रखोईदारों के घर के छोग, १२० नृत्व करने वाळी छड़कियां और कई एक इजार पुजारी और पंडे हैं। उनमें वहुतेरे वड़े धनी हैं। मंदिर के प्रधान प्रवंधकर्त्ता पुरी के राजा हैं।</p>
+<p>जगत्रथजी की नित्य की सेवा-मुवह को घंटी वजाकर जगन्नाथ, चलभद्र आदि देवता जगाये जाते हैं। वादु कृपाट खोला जाता है और उनको धूप दिखलाया जाता है। ११ वृजे आराम के लिये उनकी पार्थना की जाती है और भोज़न की संपूर्ण सामग्री सिंहासन् के आगे छाकर रक्ली जाती है। समय समय के भोगों में सकाल भोग, द्विपहर भोग, सन्धा भोग और ( उसके पीछे का ) इन्तार भोग प्रधान हैं। बहुतसी सामग्री तैय्यार करके भोग मन्दिर में रक्ली जाती हैं और फाटक खोखकर भोग छगाई जाती है। साधुमों की खास सामंत्री भी भोग मन्दिर में रचली जाती है। राजा की सामग्री खास मन्दिर में भोग लगती है। राजाकी गोपाल वल्लभ नामक एक खास सामग्री और महल की बनी हुई मिठाई नित्यही' भोग लगजाने के पीछें बेंच दी जाती हैं; उनका दाम राजा के खानगी हिसाव में रक्खा जाता है। चारी भोगों के समय एक एक घंटे तक पट वन्द रहता है।</p>
+<p>ऐसा प्रसिद्ध है कि कर्मावाई नामक एक स्त्री वात्सलय उपासक हुई। वह नित्य मातःकाल . उठ कर विना मातःकाल की क्रिया किए हुए अंगारों पर एक छोटे पाल में खिचड़ी वना कर अत्यंत मोति और प्यार से भगवान को भोग लगाती थी। जगन्नाथजी पुरुपोत्तमपूरी से आकर उस खिचड़ी को खाते थे। एक दिन एक साधु आकर आचार पूर्वक भोग लगाने के लिये कर्मी- वाई को शिक्षा वेकर चला गया। जब कर्मावाई स्नानादिक क्रिया करके आचार पूर्वक भोग लगाने लगी, तव जगन्नाध्नी के भोजन में विलंव होने लगा। भगवान की आज्ञानुसार जनके पंडे ने उस साधु को हुंढ कर उससे कहा कि तुम कर्मावोई को उपदेश देआओ कि वह प्रथमही के समान विना आचार का सवेरे भोग लगाया करें। साधु ऐसीही सिक्षा दे आया; तव कर्मावाई अति प्रसन्न होकर पहळे की भांति विना स्नानादि क्रिया किए हुए सबेरे खिचरी वनाकर भोग छगाने छगी। अब तक पुरुषोत्तमपुरी में सब भोगों से पहछे कर्णावाई के नाम से जगन्नायनी को खिचड़ी का भोग लगाया जाता है।</p>
+<p>महाप्रसाद---भोजन की सामग्री में भोग लगने से पहले स्पर्शका मेद माना जाता है। सम्पूर्ण सामान पाक्साले से भोग लगने के स्थान पर वड़े नियम से छाया जाता है; पर भोग छग जाने के उपरान्त कूळी छोग मन्दिर से महाप्रशाद निकालते हैं। भोग लग जाने पर वह वड़ा पवित हो जाता है। हिन्दुस्तान के सब पदेशों के याही सूखाहुआ भातका महाप्रसाद अपने घर छे ज़ाते हैं। सभी जाति सभी को भात परोसता है। उच्छिष्ट प्रसाद भोजन करने में भी छोग दोष नहीं मानतें हैं। परोसनेवाळे जूठे पत्तछ को स्पर्श करके भात परोसते हैं थोर किसी किसी यात्री के पुखर्षे एक प्रास ख़िला देतें हैं या उसमें से एक ग्रास आप खाळेते हैं; परन्तु यवन आदि अन्य धर्मी और चमार आदि नीच जातियों से पंक्तिभेद और स्पर्शदोष माना जाता है। वे मन्दिर के हाते के भीतर नहीं जाने पावे हैं। वहां के छोग कहते ये कि पूरी के राला की ओर से २५०)रुपये की सामग्री नित्य भोग लगाई जाती है। पेंडे लोग अपने यात्नियों के मोजन के लिये, दूकानदार लोग वेचने के लिये और कोई २ याली वाहाण भोजन के लिये पाक्रशाले में भोग की सामग्री तैय्यार कराकर के भोग लगवाते हैं। और पाक वनाने वालों को नियत हिस्सा देते हैं। पुरी के लोगों के घर जो रसोई वनती है वह मन्दिर में भोग नहीं छगती उसमें स्पर्श थेद माना नाता है ।</p>
+<p>पुरी का उत्सव-(१) स्नान याता-यह याता रथयाता को छोड़ कर पुरी के सब उत्सवों में प्रधान हैं। ज्येष्ठ की पूर्णिमा को जगन्नाय- जी, वलभद्रजी और सुभद्राजी वाहरी हाते में पूर्वोत्तर के कोन के पास स्नान वेदी पर लाई जाती हैं। अक्षयवट के पास के पवित कूप से जल लाकर दो पहर दिन के समय इनको स्नान कराया जाता है और सुन्दर पोशाक पहना कर मंत्रों को पढ़कर इनकी पूजा की जाती है। इसके उपरान्त जगमोहन के वंगल की कोठरियों में से एक यें, जिसका नाम अन्दर घर हैं, जगन्नायजी आदि देवता १५ दिन रहते हैं । इतने दिन भोग नहीं लगता; पाकशाला और वाहर का फाटक वन्द रहता है । कहा जाता है कि वहुत स्नान करने से वे छोग वीमार हैं । ऐसे समय में किसी वूजा आपाढ़ में इनके कछेवर वदछते हैं। उस वर्ष की रचयाता के समय यातियों का वहुत भारी मेला होता है। (२) रययाता पुरीका प्रधान उत्सव है। जगन्नाथजी, वल- मद्रजी, और सुभद्राजी रथ में बैठ वड़े सामान और तैय्यारी के साथ जनक- पर के अपने विश्राम वाटिका में जाते हैं। जगन्नाथजी का रय ४५ फीट ऊंचा और ३५ फीट लम्वा तथा इतनोही चौड़ा है, जिसमें ७ फीट व्यास के १६ पहिये छगे हैं। वलभड़जी का रय ४४ फीट ऊंचा १४ पहियेवाला और सुभद्राजी का रथ ४३ फीट ऊँचा १२ पहियें का है। आषाड़ सुदी २ के दिन तीनों मूर्तियां सिंहदरवाने पर लाकर रथ में वैठाई जाती हैं । उस समय तीनों देवताओं को सुनहरे हाथ और पाव समाये जाते हैं। उसके बाद पुरी के राजा हाथी, घोड़े, पालकी, आदि असवावों के साय वहां आते हैं। अगछे रथ से लगभग १०० गज दूर आने पर वह गाड़ी से उतर कर पेंदल चछते हैं और रधके आगे की भूमि को रत्न छगे हुए झाड़ू में यहारते हैं थौर पूर्तियों की पूजा करते हैं। सबसे पहिले राजा क्रम मे तीनों रयकी ढोरी पकड़ कर छोड़ देते हैं; तव पड़ोस के जिलों के ४२०० कूली, जिनको इस कामके लिये विना लगान की जमीन मिली है, रयको खीचते हें और बहुतेरे याली भी वड़े मेम उत्साह से इस काम में ळगते हैं। रथों के पहिए वान्टू में गड़ जाते हैं, मार्ग में कई दिन लग जाते हैं। जगन्नायजी जितने दिन मार्ग में रहते हैं, उतने दिन पक्की सामग्री भोग लगती है । जनकपुर पहुँचने पर तीन दिन कची भोग की तैय्यारी होती है। चौथी रात को छहमीजी बहुत जल्र्स के साथ अपने स्वामी के दुर्शन के लिये मन्दिर से आती हैं। उस तिथी को छोग हरिपंचमी कहते हैं। जगन्नाथजी आदि देवता चार पांच दिन तक ज- नकपुर में रह कर दसमी को छोटते हैं और विजय द्वारहोकर वाहर होते हैं। फिरने के समय याती छोगों के कम हो जाने के कारण मार्ग में विछंव होता है। सिंहदरवाने पर रय पहुंचने पर ठौट आने का उत्सव होता है। मन्दिर के सिंहासन पर आने के पीछे स्पर्श दोप मिराने के चिये मूर्तियों के सं- स्कार होते है।</p>
+<p>(३) इरि सयनो एकादशी-आपाढ़ शुरू एकादशी को भगवान के सयन का उत्सव होता है। (४) जूलन उत्सव-आवण शुक्र एकादशी से पूर्णिमा तक मदनमोहननी झूळन पर रहते हैं । इस समय नाच गान से आनन्द मनाया जाता है। (५) जन्माप्टमी का उत्सच-भादों कृष्ण-अप्टमी को जन्म का एत्सव होता है । (६) पार्क्व परिवर्तन-भादो शुक्र एकादशी को विष्णु के करवट फेरने का उत्सव होता हैं। (७) काछिय दुमन-कृष्ण ने कालिय नाग का दमन किया था, उसका उत्सव होता है। (८) वामन जन्म-भादो शुद्ध द्वादशी को वामनजी के जन्म के दिन जगन्नाथजी को पोशाक पहनायें जाते हैं और वामनजी के मानिन्द इनको एक छाता और कमण्डछ दिया जाता है। (९) शरत्पूनो-आश्विन की पूर्णिमासी को शरत्पूनो का उत्सव होता है। (१०) देवोत्यान-कार्तिक शुक्त एकादशी को विष्णु के जागने का उत्सव होता है। (११) गरम कपड़े पहनाने का उस्सव-मार्गशीर्ष में जिस दिन मूर्तियों को जाबे के कपड़े पहनाये जाते हैं; उस दिन उत्सव होता है। (१२) पृष्या- भिषेक -- यह उत्सव पौष की पूर्णिमा को होता है। (१३) मकरकी संकान्ति-- मकर के सूर्य्य होने के दिन उत्सव होता है। (१४) फूळदोळ-- रथयाता और स्नान याता को छोड़ कर होली पुरी में सब से अधिक प्रसिद्ध उत्सव है। धुलहड़ी के दिन मदनमोहनजी झूलते हैं। यात्तीगण अवीर गुलाल चढ़ाते हैं। उसी दिन जगन्नायजी का राजमेंट उत्सन होता है। (१५) राग नवमी--रामचन्द्र के जन्म के दिन जगन्नायजी को रामचन्द्र के समान पोशाक पहनाई जाती हैं। (१६) दमनमंजिका याता - दमन नामक कैत्य के वध का जत्सव होता है। (१७) चन्दन याता-वैशाख की अक्षय तृतीया को चन्द- नतालाव पर यात्रा होती है उस समय देवताओं की चल प्रतिमाओं को नाव में बैठा कर चंदनतालाव में जल क्रीड़ा कराई जाती हैं और फूलों का वड़ा इंगार किया जाता है। छतावृक्षों से वृन्दावन वनाया जाता है। (१८) रुक्मिणी हरण। इनके अतिरिक्त वीचगीच में कई वार पुरी में महोत्सव होता है।</p>
+<p>संक्षिप्त प्राचीन कथा-प्रमुपाण-(पाताल खण्ड,१७ वां अध्याय) शतुघ्रजी ने अञ्च की रक्षा करतें हुए जावे जाते एक पर्वताश्रम देखकर अपने मंत्री से पूछा कि यह क्या है। सुमति नामक मंत्री वोला कि यह नील पर्वत पुरुषोत्तम जगन्नायजी से शोभित है। यहां पुरुषोत्तमज्ञी सदा टिके रहते हैं। इस पर्वत पर चढ़ कर पुरुषोत्तमजी को नमस्कार कर उनकी पूला करके नैवेद्य भोजन करने से प्राणी चतुर्भुंज हो जाता है। इस विषय में पंडित कोग यह पुराना इतिहास कहते हैं,--</p>
+<p>छोंक में प्रसिद्ध कांची नामक पुरी हैं। उसमें महाराजा रत्नग्रीव राज्य करता या। उसने अपने पुत्र को राज्य देकर तीर्थयाता का विचार किया। . एक दिन राजा ने अपनी सभा में एक तपस्वी ब्राझण को देख कर उसमे तीर्थों का वृतान्त पूछा । झासण वोला कि हम पर्यटन क़रते हुए एक</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, सोलहनां अध्याय। 306 समय गंगासागर के जल से प्रशालित नील नामक पर्वत पर गये। वहां हमने चतुर्भुंजी मूर्तिवाले और शंख, चक, गदा, पद्म धारण किये हुए भीलों को देखा; तव उनसे चतुर्भु न होने का कारण पूछा। (१८ वां अध्याय) किरातों नै कहा कि हम लोगों का एक छोटा वालक अन्य वालकों के साथ खेलता हुआ इस पर्वत के झूंग पर चढ़ गया। तव उसने वहां मणियों से खचित सुवर्ण की दीवारों मे बना हुआ एक अद्भुत देवाछय देखा। वह एक मन्दिर में लक्ष्मी नारदादिकों से सेवित श्रीहरि को देखकर समीप चलागया। जब देवगण पूजा करके नैवेच लगाकर अपने अपने लोकों को चले गए तब छस छड़के ने नैवेद्य के एक भात का सीथ पड़ा हुआ पाया और श्रीहरिका दर्शन करके भातका सीथ खाळिया, जिसमे वह वत्रभूंज हो गया। उस वालक से यह समाचार पाकर हमलोग भी इकडे होकर देवडेव का दर्शन किया और स्वादु युक्त वहां का भात आदि नैवेद्य भोजन करके इम छोग चतुर्भुंज रूप हो गए। (१९ वां अध्याय) ऐसा कह झाहाणने रत्नग्रीव से कहा कि हमभी गंगासागर के संगम में स्नान करके उस छू'ग पर चढ़े। वहां वेव देवादिकों से वन्दित महाराज को देख में ने नमस्कार किया और वहां के भात के भोजन से शंख चक्रादिकों से चिहित चतुर्भुजत्व पाया। (२१ वां अध्याय) ऐसा ब्राह्मण का वचन सुन राजा रत्नग्रीव ब्राह्मण की आज्ञा से पुरुषोत्तमजी के दर्शन को चळा और गंगासागर मंगम में पहुंच कर आह्मण से चोळा कि नीलपर्वत कितनी दूर है.। तव ब्राह्मण ने विस्मित. होकर कहा कि नीलपर्वत का स्थल तो यही हैं; यहां ही भील दिखाई दिये थे और इसी पार्ग होकर हम पर्वत पर चड़े थे। हे राजन् ! जव तक पुरुपो- त्तमजी का दर्शन नही तवतक आप यही' ठहरे रहें। राजा श्रीहरि का ध्यान करने लगा। जब राजा को, परमेश्वर के गुणगान करते पांच दिन वीत गये</p>
+<p>तब भगवान त्रि दण्डी का वेष धारण किये हुए राजा के समीप आकर वोळे कि<sup id="fnref:p329-1"><a class="footnote-ref" href="#fn:p329-1">1</a></sup> देखें गे । (२२ वां अध्याय) दूसरे दिन मध्याह के समय नीलपर्वंत राजा को दिखाई दिया, जो चान्दी के हांगों से अति कोभित हो रहा था। तव पांचो आदमी विजय मुहूर्त में नीलपर्वत पर चढ़े। उसके एक हां गके ऊपर सुवर्ण से वने हुए देवमन्दिर में, सूवर्ण के सिंहासन पर विराजमान, चतुर्भुजी मूर्ति धारण किये हुए श्रीहरि को देख कर सवों ने प्रणाम किया । उसके अनन्तर सब लोग चतुर्भुंजरूप हो शंख, चक्र, गदा, पद्म हाथों में लिये हुए विमानों पर चढ़ कर विष्णू लोक को चले गये।</p>
+<p>( ८० वां अध्याय ) महादेवजी ने पार्वतीजी से कहा कि ज्येष्ठ मास में विष्णु भगवान् को यत्न से स्नान कराने से ब्रह्महत्यादि सइस्रों पाप नष्ट होते हैं। आषाढ़ में रथयाता और आषाढ़ के शुक्त पक्षकी एकादशी को विष्णु ज्ञयन का महोत्सव करना उचित है। आवण में अवण नक्षत अर्थात् पूर्णिमा से आवण में अवण नक्षत्न के दिन तक आवणी उत्सव अर्थात् झूछनोत्सव होना चाहिए। भादो मास में जन्माष्टमी और वामन द्वादशी को उपवास में तत्पर होना उचित है। भाद्रपद की जुक्काद्वादशी को शयन किये हुए भगवान् का परि- वर्ठन कराना चाहिए। आश्विन के शुक्त पक्ष में महामाया की पूजा, कार्तिकं में दामोदरजी के लिए दीपदान, मार्गशीर्ष के शुक्त पक्षकी पष्ठी को खेत वल्लों से जगदीश की पूजा, पौष मास में पुष्य जल से भगवान् को स्नान; माघ पास में संक्रान्ति के दिन गुड़ मिश्रित तण्डुछ और तिछ से भगवान् की पूजा और मांघ बूक्तापञ्चमी को केशवजी को स्नान कराना उचित हैं । मनुष्य को चां- हिए कि फाल्गुन मास की चतुर्वशी को अठवें पहर में अथवा पौर्णमासी में जव प्रतिपदा का संयोग होजाय तब विविध प्रकार के कुं कुपादि चूणों से परमेक्व- रको तृप्त करें; एकादशी से इस दोलोत्सव का आरम्भ करके फिर पंचमी को समाप्त करे अथवा ५ दिन वा ३ दिन दोलोत्सव करे। दोला पर चढ़े हुए कृष्ण- चन्द्र को एक वार भी देखकर मनुष्य अपराध समूहों से छूट जाते हैं। वैशाख मास में दमनारोपण करके सब पदार्थ छुष्णचन्द्र को समर्पण करना चाहिए। वैशाख मास की शुक्र तृतीया को जल के मध्य में वैठा कर अयवा दमनारोपण मंडल में श्रीइरि को विश्वेष पूजा करनी चाहिए। गंधाष्टक को अन्य सृगंधित 380 वस्तुओं से युक्त करके विष्णु के अंगों में लगाने, वहां पर वृन्दावन वनाने और उसमें सब प्रकार के फलित वृक्ष लगावे इत्यादि ।</p>
+<p>( पद्मपुराण, उत्तरखंड, ८३ वां अध्याय )चैत्र मास की गुकुा एकादशी को उत्सव के साथ दोलाऋढ़ श्रीकृष्ण, भगवान की पूजा करनी चाहिए। दोला पर चढ़े हुए भगवान के दर्शन करने से मनुष्य हजारों पाप से विमुक्त होजाते हैं और उनको झुलाने से करोड़ों जन्म के पाप छूट जाते हैं। चेत्र और वैशाख में दोछोत्सव के समय संपूर्ण देवता और पृथ्वी के सब माणी भगवान के दोळोत्सव में आते हैं। उस समय दोला में स्थित विष्णु भगवान के दर्शन करने वाला मतुष्य अंत काल में विष्णू के साथ आनंद करता है। दोला में भगवान के पास श्रीलक्ष्मीजी को और उनके आगे नारद आदि सुरपि और विष्वक्सेन आदिक भक्तों को स्थापित करके प्रत्येक पहर पर - यत्न से उनका पूजन करना चाहिए।</p>
+<p>( ८४ वां अध्याय ) चैत मास की शुक्रा द्वादशी को अच्छी विधि मे दमनोत्सव करना उचित है। देवताओं को आनंद से उत्पन्न दिव्य दमनमंजरी हैं । उत्सव करनेवाळे मनुष्य को उचित है कि वागीचे में जाकर रति समेत मदनमंजरी का पूजन करें और गीत और वाजा के शब्द के सहित उसको अपने घर छावे; एकादशी की रालि में सर्वतोभद्र वना कर रति के सहित दमन अर्थात् कामदेव को स्थापित करके उसको पूजे; उसके पश्चात् दमनक मुष्टि को ग्रहण कर छक्ष्मीजी और विष्णु आदि देवताओं को अर्थण करे और फिर चंदन आदि पदार्थों से महती पूजा और गीत, वाजा तथा नाचों से भारी छत्सव करे । व्रह्मधाती आदि वड्रेपापी मनुष्य भी दमनकोत्सव के दर्शन करने से निःपाप हो जाते हैं । जो मनुष्य मंजरी से दमनक की पूजा करता है उसका सब तीयों के करने का फळ लाभ हो जाता है। चैल और वैशाख में दमनक के उत्सव करने वाळे मनुष्य को इजार गोदान का फल मिलता है। ( भविष्यपुराण-- उत्तरार्द्ध के १२१ वें अध्याय में दमनकोत्सव और दोल्लेत्सव का और १२२ वें अध्याय में रथयाता का विधान हे )।</p>
+<p>(८५ वां अध्याय) वैष्णवों को उचित है कि वैशाख की पूर्णिमा को जल में स्थित भगवान की पूजा; एकादकी में वड़े उत्साह से मगवान का दर्शन करे। वह सोना, चांदी, तावे या मही के वर्तन में ठंढे सुर्गध युक्त जल में विशेष करके गोपाल जी अथवा शालिप्रामशिला को स्थापन करे। मनुष्य जेष्ठ मास में जल में स्थित भगवान के दर्शन करने से प्रलय पर्यन्त ताप रहित हो जाता है। मियून और कर्क राशि के सूर्य में अर्थात् चान्द्र मास के आपाड़ और आवन में विशेष करके द्वादशी तिथि में जल में स्थित भगवान की पूजा करने से सौ किरोड़ यह करने का फल लाभ होता है।</p>
+<p>( ८६ वां अध्याय ) सावन मास में पवित्रारोपण विधि करना चाहिए । विष्णुजी के पवितारोपण करने से आत्मा को सुख होता है, इत्यादि ।</p>
+<p>अग्निपुराण-( ८० वां अध्याय ) दमनकारोहण विधि इस भांति जगत में मचछित हुई,--पूर्व काल में शंकरजी के कोध से भैरव की उत्पति हुई। जव घह देवताओं का दमन करने लगे तब महादेवजी ने उनको शाप दिया कि तूम बुक्ष हो जाओ। पीछे भैरवजी की पार्थना से प्रसन्न होकर शिवजी ने कहा कि हे भैरव ! जो मनुष्य सप्तमी और लयोदशी को दमनक वृक्ष का पूजन करेगा, उसको संपूर्ण फल प्राप्त होगा। पूजा के अंत में प्रार्थना करनी चाहिए कि हे इरमसाद मंभूत ! तुम इस स्थान पर सन्निहित हो । अपने गृह पर भी द्यनक के आहुान करके पूजने के उपरांत सायँकाल में विसर्जन कर देना उचित है।</p>
+<p>आदि ब्रह्मपुराण—( ४१ वां अध्याय ) उत्कल देश में पुरुषोत्तम भगवान निवास करते हैं। उस देश में वसनेवाळे मनुष्य धन्य हैं। पुरुपोत्तम पुरी में निवास करनेवाले का जन्म सुफल हो जाता है । जो पुरुष तीर्थराज के जल में स्नान करके पुरुषोत्तम भगवान का दर्शन करता है, उसका सदा स्वर्ग मं निवास होता है। जो उस क्षेत में शरीर छोड़ता है, उसका जीवन सफछ है।</p>
+<p>( ४२ वां और ४३ वां अध्याय ) पृथ्वी में सव नगरियों में उत्तम अव- न्ती नामक नगरी है। कृतयुग में उस नगरी का राजा इन्द्रयुग्न था। वह एक समय विष्णु की आराधना की इच्छा से वहुतसी सेना, भृत्य और पुरोहितों को संग छे अवन्तीपुरी में चल कर लवणोदक समुद्र के तीर पर</p>
+<p>भारत-भ्रगण, तीसरा खण्ड, सोळहवां अध्याय। ३१२ पहुँचा। राजा ने दस योजन छम्या और ५ योजन चीड़ा बहुत आश्रयों से युक्त तीन लोक से पूजित उस दुर्लम क्षेत्र को देख कर वहां निवास किया।</p>
+<p>(४४ वां अध्याय) पुरुषोत्तम के दहिने एक वट का चुझ है, जो कल्पांतर में भी विनाग नहीं होता। वट को देखने और उसकी छाया में माप्त होने से ब्रह्म इत्या भी दूर होजाती है । उस बृक्ष की मदक्षिणा और उसको नमस्कार करने से संपूर्ण पाप छूट जाते हैं। यट के उत्तर दिशा में केशव के मासाद अर्थात् धर्ममय स्यान में भगवान की रची हुई मूर्ति है। एक समय मूर्य्य के पुत धर्पराज ने वट के समीप विष्णु भगवान की स्तुति की और मणाम करके जनमे कहा कि हे नाथ ! इस विख्यात और पवित्न पुरुपोत्तम स्थान में सब कायना देनेवाळी एक पूर्ति है । उसके दर्शन और उसमें श्रद्धा करने वाळे संपूर्ण मनुष्य व्वेतभुवन को चळे जाते हैं; इस कारण से यमपुरी भून्य हुई जाती है, हे देव ! तुम मुझ पर प्रसन्न होकर इस प्रतिमा को हर छो । धर्मराज का ऐसा वचन सुन विष्णु ने उस इंद्रनील की मूर्ति को पुरुपोत्तम क्षेत्न के वाळू में गुप्त कर दिया । उसके पश्चात् इंद्रयुग्न का आगमन हुआ ।</p>
+<p>(४५ वां अध्याय) राजा इंद्रयुम्न पुरुषोत्तम क्षेत्र में जाकर विचार करने लगा कि विष्णु भगवान का मनम्ब्पी पुरुषोत्तम क्षेत्र है । कल्पचृक्ष कें समान यहां वटवृक्ष स्थित है। इन्द्रनील प्रतिमा को भगवान ने गुप्त कर दिया है, विष्णु भगवान की अन्य कोई सुन्दर मूर्ति यहां नहीं देख पड़ती, इस छिये जिससे भगवान प्रत्यक्ष मुझको दर्शन दें, मैं प्रयत्न करता हूँ। ( ४६ वां अध्याय ) ऐसा कह राजा ने उत्तम शास्त्र के जानने वाले गणकों को वूला- कर यत्न से भूमि का शोधन करवाया और उस पर सोने और रत्नों से सु- शोभित और सुन्दर भीतों तथा सोने के स्तंभों से युक्त भगवान का मन्दिर बनवाया। (४७ं वां अध्याय) उसके उपरांत राजा इन्द्रचुम्न ने भगवान के पाप्ति के छिये वड़े विधान से अक्वमेध यज्ञ समाप्त किया।</p>
+<p>(४८ वां अध्याय) राजा की स्तुती से प्रसन्न हो वासुदेव भगवान ने उन्हे स्वप्न में दर्शन दिया और उसने कहा कि हे राजन् ! जो तू सनातनी राज पूच्य प्रतिमा को यहां स्थापित करने की इच्छा करता है तो मैं उसका</p>
+<p>ĘŞĘ. खपाय तुझ में कहता हूं; जब राति व्यतीस हो जावे गी और निर्मक मूच्योंदय होगा, तम अनेक प्रकार के बूकों से सुशोभित समुद्र के तट के समीप छवणो- द्धि समुद्र में जल बहेगा । उस समय कोलाळंधी नामक महा हक्ष समुद्र को बेला से इन्यमान होने पर भी न कांपे गा; उस समय जब तू हाय में फुट्राड़ा छे कर वहां अकेळे गमन करे गा तव उस इस को देखे गा, निदान लुम इन चिन्हों को बेख कर अधंकित हो उस हक्ष से दिव्य प्रतिमा बनाना। राजा इन्द्रचुम्न मभात होने पर समुद्र में स्नान कर व्राह्मणों को दान वे अकेळा समुद्र के तट पर गया और अति तेजमान महान शालों वाला करड़ा मंजीठ के बरण के समान कान्तिवाका विष्णु के उस पुण्य हक्ष को जल में स्थित देस कर प्रसम हुआ। जब वह कुल्हाई से उसे छेदन करने लगा और उसने मीच से छेदन करने की इच्छा की तब उस निरीक्ष्यमान काष्ट में उस को अञ्चत दर्शन हुए । उस समय प्रकाशमान हो महात्मा लोग राजा के पास आकर ससमें नोळे किं तू किसलिये इस वृक्षको काटता है।राजाने कहा कि है बाह्मणों! में जगत के पति देववेच के आराधना के किये इस से पूर्ति वनाऊंगा। या सुन कर उनमें से एक बोका कि हे महाभाग ? तू इस वृक्ष की छाया में इमारे संग स्थित हो; शिरप कर्मवालों में श्रेष्ठ यह दूसरा जासण, जो सब कम्मी में विश्वकर्मा के समान है, तेरे उद्देश के अनुसार मतिमा वना देगा। यह सुन राजा ते बृक्षकी छाया में वैठ कर उस बाहाण से कहा कि तुम कृष्ण, बलवेव भौर सुभद्रा इन तीनों की तीन मतिया बनाओ। शिल्प कम्मों में निपुण ब्रासण वेषधारी विश्वकर्मा ने झुन ठामणों से पुक्त दिव्य वस्नों को पहिनी हुई अनेक रत्नों से अछंकृत मनोहर प्रतिमाओं को बनाया। यह देख कर राजा परम बिस्मय को माप्त हो वोळा कि तुम दोनों देवताओं के समान आचरण करने वाले कौन हो। (४९ वां अध्याय) ब्राह्मणों में से एक पुरुष बोळा कि तुम मुझ को पुरुषोत्तम भगवान् जानों; जव तक समुद्र, पर्वत और स्वर्ग में देवता रहेंगे, तवतक इन्द्रयु म्न नामवाछा और यहांग से संभव यह तीर्थ रहेगा । मनुष्य एक वार् यहाँ स्नान करने से इन्द्रलोक में पाप्त हो जावेंगे । जो मनुष्य इस सरीवर के तट पर खिंडदान करेगा उसके २१ कुलका उद्धार 398 हो जावेगा। इस सरोवर के दक्षिण भागके नैऋत्य कोन में एक बंट का बृक्ष हैं; उसके समीप एक मुन्दर मंडप बना है। ऐसा कह विश्वकर्मा समेत हरि भगवान अन्तर्खीन हो गये । राजा श्रीकृष्ण, वलदेव और मुभद्रा को बिमान के समान रयमें बैठा कर छाया और शुभ तियि तथा मुन्दर मुहूर्त में ज्ञासणों के सहित अपने उत्तम मन्दिर में इन की मतिष्ठा की। ( ५० मां अध्याय) मार्कडेय मुनि महाप्रलय के समय महावहि को देख कर भयसे ज्याकुल होकर पृथ्वी में झमता फिरा । जब उसे कहीं विश्राम न मिला तब वह पुरुषेश के पास सनातन बटराज के समीप जाकर उसके मूल में. स्थित हुआ, जहां न कालाग्नि का ही भय था और न शरीर को खेद होता था। ( ५१ वां अध्याय ) जब पृथ्वी जलार्णव होगई तव डूवते हुए यार्अंडेय गुनिने उस बट. की शाखा पर पर्छंग के ऊंपर वाल छप छल्ण भगवान को देखा । उस बालक के कहने पर मुनि उसके मुख में मवेश कर गया। ( ५२ वां अध्याय ) और वालक के मुखमें सम्पूर्ण ब्रह्मांड को देख कर अन्त यें वाहर निकला। (५३ वां अध्याय ) उसने वाहर निकल वर्ट वृक्ष के ऊपर पर्डंग पर हिथत उस बालक को फिर देखा। वालक वोला कि हे छुने ! सुख से यहां विश्राम कर; जब ब्रह्मा उत्पन्न होंगे, तब मैं पृथ्वी, आक्ताश और सब जीवों को रचू गा। मार्कंडेय वोळे कि हे भगवन् ! में परमात्मा र्यंकर को स्थापन करूंगा, तुम कहो मैं किस स्थान में उन को स्थित कर्ड । जगग्नाथजी बोछे कि हे पुने । तम शीप्ही' शिवालय बना कर शिव की स्यापना करो। शिव के स्थापना में मेराही स्यापन हो जावेगा; क्योंकि इयारे और जिव में कुछ अन्तर नही है। हे विम ! पुरुषोत्तम देव के उत्तर दिशा में अपने नाम से चिन्हित :शिवाळय बनाओ । यह मार्कंडेय नामक तीर्थ करके छोक में विख्यात होगा।</p>
+<p>(५५वां अध्याय) मनुष्यों को उचित है कि मार्कंडेय हूद में स्नान कर शिवाळ- य में जाकर तीन वार जिव की पदछिणा करे और मार्कंडेय तथा केवव भगवान, के पूजन करके उनकी स्तुति और उनको प्रणाम करे और कल्पवृक्ष के समीप जाकर तीन मदकिणा करके उस वटदक्ष का पूजन करें । जो मनुष्य कृष्ण के आगे स्थित गरुइ का दर्शन करता है वह विष्णुलोक में माप्त होता है और</p>
+<p>ર્ક્રશ્લ્ जो बट, गरुड़, पुरुषोत्तम, बलदेव, और सुभद्रा का दर्शन करता है; उसको परम गति लाभ होती है। (५६ वां अध्याय) जहां इन्द्रनील मय विष्णु भगवान रेत से आबृत हो कर छिपे हैं, उस स्थान के दर्शन करने से मनुष्य विष्णु प्र में जाता है। जिस भयवान ने नृलिंह रूप धर हिरण्यकशिषु वैत्य को मारा था वही वहां स्थित हैं'।</p>
+<p>( ५७ वां अध्याय ) सतयुग में झ्वेत नाम से विख्यात एक राजा था। वह नई हजार वर्षों तक राज्य करके अन्त काछ बें इस ळोक की कामनाओं से बिरत हो दक्षिण दिशा के समुद्र के बट पर मया। वहां उसने एक अति उत्तम देवमन्दिर दनवा कर उत्तम चन्छमा के समान कान्तिवाली माधव की मूर्ति को स्थापित किया। राजा की स्ठुति ले प्रसन्न हो विष्णु भगवान मकड होकर वोळे कि हे राजन् ! तेरी यह की विं तीनों ळोकों में मकाशित होगी और इवेत गंगा का यश खम्पूर्ण नर तथा देवता गान करेंगे। जो मनुष्य क्वेत- गंगा के जल को कुशा के अद्ययाग से स्पर्ध करेगा उस का निवास स्वर्ग में होगा। जों कोई माधव की प्रतिमा का दर्श्वन करेगा; वह मेरे लोक में जायगा।</p>
+<p>( ५८ बां अध्याय ) चतुर्दशी को मार्र्लवेय हूद में और पूर्णिमा को समुद्र में स्नान का बढ़ा पुण्य हैं। मार्दडेय बट, रोहिण्याहूद, ऊष्ण, महोदधि और इन्द्रद्युम्न सरोवर ये पांच पंपतीर्थ हैं। ज्येष्ठ मास की पूर्णिमा कों जो ज्येष्ठा नक्षत हो तो तीर्पराज में स्नान करने से महान फल लाभ होता है। मनुष्यों को उचित है कि बह को नमस्कार करके उससे ३०० घनुप दक्षिण ओर सण्ड्र के .निकट, जहां मन को रयण करने वाका स्वर्ग के द्वार का चिन्ह देख पड़ता है, गमन करे। वह पहले उग्रमन को देख कर स्वर्ग द्वार से समुद्र पर जाय और ( ६१ वां अध्याय ) पश्चात् यक्षांग संभव तीर्थ में जाकर इन्द्रयुक्त नामक पवित सरोवर में आचमन कर मंत का उच्चारण करे। जो एकादशी के दिन व्रतकर ज्येष्ठ की पूर्णिमा के दिन पुरुषोत्तमको देखता है वह भगवान् के छोक में जाता है। पृथ्वी पर जितने तीर्थ, नदी, सरोवर, तालाव, वावली, कुंए और इद हैं, वे सव ज्येष्ठ के महीने में पूरुषोत्तम तीर्थ में शयन करते हैं और अयेष्ठ शुक्रा दशमी के दिन प्रत्यक्ष होते हैं। यह दशमी दस पायों का नाश क़रती है, इस किये इसका नाम दक्कहरा पड़ा है। वैशाल शुकूा तृतीया के दिन जो मनुष्य चन्दन से बिभूषित श्रीकृत्ण का दर्शन करता है वह भगवान के स्थान में माप्त होता है। ( ६३ वां अध्याय ) ज्येष्ठ के महीने में ज्येष्ठा नमझ सहित प्णिंपासी के दिन सदा हरि का स्नान कराया जावा है। ( ६४ वां अध्याय) जो मनुष्य "गुड़िन क्षेत्र" में जाते हुए स्थ में स्थिव श्रीकृष्ण, वरुदेव और सुभद्रा के दर्शन करते हैं, वे हरि के भवन में माप्त होते हैं । जो पुरुष यहां ७ दिन तक मंहप में स्थिव श्रीकृष्ण, वजदेव और सुभद्रा का दर्शन करते है, वे विप्णुलोक में जाते हैं । पूर्व काल में राजा इन्द्रध्य स्न ने इरि की पार्थना करके उसने कहा कि दे मभो । मेरी इच्छा है कि सरोवर के तीर आपकी याता हो । तव पुरुपोत्तम भगवान ने. उसको वरदिया कि “गुड़िच सेत्र” में सरोवर के तीर ७ दिन तक मेरी याता रहेगी। आषाड़ क्रुवड में गुड़िवा नामवाली याता के समय भीकृष्ण, वलवेव और सुभद्रा के दर्शन करने से अख़्येध यहा से भी अधिक फल होता है ( आगे ७० वां अध्याय तक पुरुषो- त्तमक्षेत की कथा है)।</p>
+<p>पुरुषोत्तम साहात्म्य-( चौरासी हजार वावा स्कन्द्पुराण, उत्तर खण्ड, पहिला अध्याय) समुद्र के किनारे पर पुरुपोत्तमछेत्र १० योजन में बिस्तृत है। उसके मध्य में नीजाचळ नामक वड़ा पर्वत सुशोभित है। सृष्टि के आदि में ब्रह्मा ने विष्णु भगवान की स्तुति की; तव भगवान ने मकट होकर झसाजी से कहा कि समुद्र के उत्तर और महानदी के दक्षिण का मवैद्य सब तीयों के फल को वैनेवाला है। उस देश में वड़े पुण्यवान् मनुष्य जन्म छेते हैं और निवास करते हैं। एकाप्रक वन से दक्षिण समुद्र के तीर तक की भूमि पद पद में श्रेष्ठ और पवित है। समुद्र के तीर पर पूथ्वी में अत्यन्त गुप्त नीक पर्वत बिराजमान है । मैं वहां सर्वदा निवास करता हूं। उस स्थान की कभी मृष्टि अथवा लय नहीं होता है। नीलगिरि पर बटबूस के मूल से पश्चिम 'सुप्रसिद्ध रोहिणीकुण्ड के तीर पर मैं स्थित रहता हूँ। जो मतुष्य उस कुण्ड में स्नान करके मेरा दर्शन करता है। उसको मुक्ति मिलती है। तुम वहां ही जाकर पेरा ध्यान करो । इसारी प्रसन्नता से गुप्त और प्रकट संपूर्ण विषय तुमको झात हो जायगा।</p>
+<p>( बूसरा अध्याय ) झसाने पुरुषोत्तम छेल में जाकर भगवान का दर्शन किया । उसी समय एक काक ने रोहिणीकुण्ड में गोता मारा और नीकमाधव अर्थात् नीलमणि की भगवान को मूर्ति का दर्धन कर अपने शरीर को छोड़ चतुर्भुज हो कर भगवान के पास चला गया। काक की ऐसी गति देख कर जहाा चिस्पित हो गये। उसी समय यमराज ने खास ळेवे हुये वहां आकर माधव और लक्ष्मी की स्तुति की और उसने कहा कि मैं अपने अधिकार से रहित हुवा जाता हूँ, अर्थात् सवलोग [तुन्हारे दर्शन करने से स्वर्ग को ज़ळे जाते हैं। उक्ष्मी ने कहा कि जिस किये तुम मेरी स्तुति करने हो वह नहीं ही सकेगा । हम दोनों पुरुषोत्तमक्षेत्र को नहीं छोड़ सकते हैं । यहां के बसे हुये मनुष्य तुम्हारे वसमें कभी नहीं हो सकेंगे । नीळेन्द्रमणि के नारायण की मूर्ति के दर्शन करने वाळे बन्धन से छूट जाते हैं।</p>
+<p>( तीसरा अध्याय )- छक्ष्मीजी कहने जगीं कि जिस समय प्रखय से सव चराचर ळीन हो रहा था, यह छेल और भगवान् के वक्षस्थव में मैं शेष रह गई थी। उस समय सप्तकल्प जीने बाळा मार्कण्डेय मुनि मलय के समुद में वहता हुआ पुरुषोत्तम क्षेत्र में आया। उसने वहां एक वट हक्ष और उसके ऊपर पत्र के दोने में मेरे सहित वाळरूप चतुर्भुंज भगवान् को देखा। वाळक ने कहा कि हे पुने ! तुम इमारे मुख में पैठ कर बैठ जावो । मार्कण्डेय ने.वालक के मुल द्वारा उसके उदर में जाकर भीतर ज्रह्मादिक वेवता और नदी पर्वत समुद्र इत्यादि वस्तुओं को देखा । पीछे वह वाहर आकर भगवान की वड़ी स्तुति करके जनसे वोला कि आप ऐसा उपाय करें जिससे में मृत्यु को न प्राप्त होऊं। भगवान् ने मुनि के मनोरथ सिद्ध करने के लिये वटदृश के वायुकोण में अपने चक्र से एक तालाव खोदा । मार्कण्डेय मुनि ने उस तालाव के समीप महादेवजी की आराधना करके मृत्यु को जीत छिया । उसी मुनि के नाम से सरोवर का नाम मार्कण्डेय तालाव हुवा, जिसमें स्नान-करके मार्कण्डेयेश्वर शिव के दर्शन करने से अभ्यमेध यहा का फल मिलता है । पुरुषोत्तम क्षेत्र समुद्र के तट पर पांच कोस में विस्तृत हैं। समुद्र के निकट यमेश्वर शिव स्थित हैं, निनके दर्शन और पूजन करने से कोटि किङ्ग के दर्शन और पूजन का फल पिछता है।</p>
+<p>( चीया और पांचना अध्याय ) पुरुपोत्तम झेल झेख के आकार का है। इसकी पश्चिम सीमा अर्थात् मस्तक स्थान पर रूपभध्वज महादेव और अग्रभाग में ( अर्थात् पूर्व ) नीलकंड महादेव हैं । समुद्र से छेकर के बट के मूल तक अँख का उदर भाग है। शंख के दूसरे भाग में कपालमोचन झिव हैं। जब महादेवजी ने ज्ञासा का, पांचवां सिर काट खिया था; उस समय वह सिर उनके हाय में रूपट गया। तव शिवनी पृथ्वी पर भ्रमण करते हुये पुरुपोत्तय क्षेत्र में आये। यहां आने पर वह सिर इनके हाथ से छूट गया, तवमे इस स्थान का नाम कपालमोचन पड़ा । कपालमोंचन शिव के दर्शन करने से व्रह्मइत्यादिक पाय इट जाते हैं। शंख के तीसरे चक ये विमका बेवी की मूर्ति की पूजा करने मे मुक्ति होजाती है। कपाटमोचन से अद्वींशनी देवी तक शंख का मध्य भाग है। यह देवी महामलय के समय समूद्र के आधे जल को पी जाती है। समुद्र के किनारे से वटवृक्ष तक की भूमि में जितने कीट पर्यन्त जीव मरते दे; सबकी मुक्ति होजाती है। इस अन्तर्वेवी को वेचतालोंग भी इच्छा करते हैं। रोदि- णीकुण्ड के जल स्पर्श करने से प्राणीमाल की मुक्ति होजाती हैं। जगन्नायजी के दक्षिण ब्रह्मस्वरूप नरसिंह भगवान् विराजते हैं, जिनके दर्शन करने से यु- क्ति मिळती है । समुद्र में स्नान करने और कल्पवृक्ष अर्थात् वट की छाया में जाने वाळा मनुष्य किसी स्थान में मरे; उसकी मुक्ति होजाती है। गौरी की आठ मूर्तियां इस क्षेत्र की रक्षा करती हैं;--वट के मूळ में मंगळा, पश्चिम में विमला, शंख के पृष्ठभाग में सर्वमंगला, उत्तर दिशा में अर्द्धाशिनी और लम्वा, दक्षि- ण में कालराति, पूर्व में मरीचिका और कालराति के पीछे चण्डरूपा । शिवजी भी रुद्राणी के आठ रूप देखकर आठरूप धारण कर यहां स्थित हुए;---क्रपाळ- मोचन, क्षेत्रपाल, यमेश्वर, मार्कण्डेयेश्वर, ईशान, विल्बेश, नीळकण्ठ, और वट के मूल में वरेश।</p>
+<p>( ६ वां अध्याय )-दक्षिण के समुद्र के तीर पर ऋषिकुल्या से जेकर के दक्षिण के समुद्र में जाने वास्ती स्वर्णरेखा अर्थात् सुवर्णरेखा नदी तक परम प- वित उत्कल देश है, जिसमें वहुत से तीर्थ विद्यमान हैं।</p>
+<p>( ७ वां अध्याय ) संतयुग में ब्रसा के पांचवें पीड़ी में इन्द्रद्युम्न नामक</p>
+<p>398 सूर्यवंशी राजा मालववेश के अवन्तीनगरी में निवास करता था। एक समय उसने अपनी सभा में लोगों से पूछा कि ऐसा कौन उत्तम क्षेत्र है, जिसमें इम साक्षात्. भगवान् का दर्शन कर सकेंगे । एक ब्राह्मण, जिसने वहुतेरे तीयों में भ्रमण किया था, राजा से बोळा कि पहाराज ! भारतवर्ष में विख्यात ओढ़ देश में दक्षिण समुद्र के निकट पुरुपोत्तम क्षेत्न है । वहां नीलगिरि पर्वत के ऊपर चारों ओर से १ कोस में विस्तृत कल्पवृक्ष है, जिसके पश्चिम दिशा में रोंहिणीकुण्ड है। उसके पूर्व तट पर नीळेन्द्रमणि की वासुदेव की प्रतिमा है। जो मनुष्य उस कुण्ड में स्नान करके पुरुषोत्तम का दर्शन करता है उसको १००० अक्वमेध मा फर्ज मिलता है और मुक्ति मिलजाती है। तुम विष्णु के मक्त हो, इसलिए यह चात कहने को में तुम्हारे पास आया हूँ । ऐसा सुन राजा इन्द्रछुम्न ने अपने पुरोहित को वहां भेजा । वह अपने भाई के साथ महानदी को पार क- रके एकाएक वन में पहुँचा और आगे जाकर नीछाचळ पर चढ़कर भगवान् को दूढ़ने लगा। जब उस्को मार्ग नही मिला, तव वह कुशौं को विलाकर वहांही सो गया; किन्तु उस्का छोटा भाई विद्यापति ऊपर चढ़कर एक स्थान में चुपचाप बैठ गया । उस समम विश्वावसु नामक एक शवर पुरुषोत्तम की पूजा करके उस स्थान पर आया । उसने बाह्मण से पूछा कि तुम कहां से आये हो। बाह्मण ने अपने आने का सब वृतान्त सुनाकर उससे कहा कि तुम मुझको भगवान का दर्शन करावो।</p>
+<p>(८ वां अध्याय)-शवर ज्ञाह्मण का हाथ पकड़ कर विषम अन्धकार मार्ग से ऊपर जाकर रोहिणीकुण्ड और कल्पवृक्ष के वीच के कुझ में पुरुषो- सम भगवान् के पास पहुँवा और ब्राह्मण के साथ भगवान् का दर्शन करके सार्य- काल अपने घर लौट आया। उसने अपने घर में ब्राह्मण को राजदुर्छभ भोग भोजन करवाया और जाहाण के विस्पित होने पर उसने कहा कि इन्द्रादि दे- वता नित्यही दिव्य पदार्थ लाकर जगन्नायजी को अर्पण करते हैं; इसी को इम छे आते हैं। विष्णु के निर्मालय भोजन करने से हम लोगों की जरा और,<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">2</a></sup></p>
+<p>भारत-भ्रमण, तीसरा खण्ड, सोकाहवां अध्याय । 220 दप कर मन्तर्द्धीन होजायगी। यह वृतान्तं तुम राजा में मत कहना। भोर होने पर भवर और झासण ने सपुर में स्नान और भगवान् का दर्धन करके इन्द्रघुम्न के रहने का स्थान निर्णय किया । ब्रासण रय पर चढ़ अवन्ति- कापरी में कौट आया।</p>
+<p>( ९ वां अध्याय )-वाह्मण के चछे जाने पर सायंकाल में, जिस समय वेवता कोग पूजा करने आये थे, वड़ी आँधी चली, जिसमे भगवान् की पूर्ति और रोहिणीकुण्ड बाळू के राशि में डप गया।</p>
+<p>विद्यापति वाह्मण ने अवन्तीपुरी में आकर राजा से वर्श का सब वृतान्त कह सनाया। ( १० वां अध्याय ) उसने कहा कि पुरुपोत्तमक्षेत्र का विस्तार ५ कोस का है। वहां ? कोस का छंया चौड़ा एक यट इस सुशोभित है, जिसमें फल फूल कुछ नहीं लगता। पूर्व की वेदी के मध्य में चटहस के नीचे पीत वस्त पहने हुए वहुमूरय भूपणों से भूपित ८१ अङ्गुछ परिमित इन्द्रनीछ पत्यर की भगवान् की प्रतिमा है। उनके घाम पार्झ्व में अक्ष्मीजी, पीछे छलाकार छेपजी और आगे सुदर्शन चक्र है और पीछे हाथ जोड़े हुए गरुद खड़े हैं। उसी समय महर्षि नारद राजा के पास आ गये।</p>
+<p>( ११ वां अध्याय ) राजा इन्द्रग्रुग्न ने नारद और सब पुरजनों तथा चतुरंगिणी सेना के सहित ज्येष्ठ शुद्धा पंचमी बुधवार के पुष्प नक्षत्न में पुरुषो- त्तम क्षेत्र को प्रस्थान किया। अवन्तिकापुरी जनों में शून्य होगई। राजा ने उत्कल देश की सीमा पर चर्चिका देवी को देखकर रय मे उतर उसकी स्तुति की और वहां से चल चित्रोत्पला नदी के तीर पहुंच कर धातुकन्दर में अपनी सेना को विश्राम कराया । उत्कल वेन्न का राजा, जिसको ओद्र देशपति भी कहते हैं, वहां आकर इन्द्रयुन्न से मिळा। इन्द्रयुन्न ने ओद्रपति से सेत का इत्तान्त पूछा। ओदपति ने कहाँ कि दक्षिण समुद्र के पास का नीछाद्रि पर्वंत और उस पर के देवता नहीं देख पड़ते हैं। मैंने मुना है कि पवन के चछने से वे वाळू में दप गये हैं। इसी कारण से इमारे राज्य में वुर्भिक्ष पड़ गया है। यह इत्तान्त सुनकर इन्द्रचु स्न बहुत दुःसी हुए। नारद ने कहा कि</p>
+<p>जगनाधपुरी, १८९३।</p>
+<p>328 है राजन् ! भगवान् तुम्हारे लिये पृथ्वी में फिर अवतार लेंगं। ब्रह्माजी ने इसी काम के लिये मुझको तुम्हाने पास भेजा है।</p>
+<p>(१२ वां अध्याय) राजा इन्द्रधुम्न पातःकाल होने पर आगे चले। ओदू देश का राजा आंगे२ मार्ग वताने लगा। इन्द्रचू म्न ने वेगवती शीततोया नदी के पार हो एकामूक क्षेत्र में पहुँच कर नारद से पूछा कि यह कौन सा क्षेत्र है। नारद ने कहा कि यहां में ३ योजन आगे नीलगिरी है। यह गौरी- पति का एकामूक नामक क्षेत्र है।</p>
+<p>राजा के पूछने पर मुनि कहने लगे कि पूर्व काल में महावेवजी गौरी से विवाह करके अपने श्वसुर हिमालय के गृह रहने लगे। एक समय गौरी की भाता ने परिहास से उस से कहा कि हे पुत्रि ! तुमने महत् तपरंया करके ऐसा निष्कुल और निर्गुण रुद्ध वर को माप्त कियाः तुमने कौनसा गुण अपने पत्ति में देखा था; वह तो इमारे ही यहां रहते हें। पार्वती ने शिव के पास जाकर उनसे कहा कि प्र्वसुर के घरमें रहना उचित नहीं हैं; तुम किसी वूसरे स्थान में चल कर निवास करो। ऐसा सुन महावेवजी पार्वती के साथ वैल पर सवार हो वहां से चल दिये और गंगा के उत्तर तट पर वाराणसीपुरी वसाकर उसमें रहने लगे। वहुत काल वीतने पर वह कैलास पर चले गये। द्वापर युग में काशी के राजा ने महाटेव को प्रसन्न किया । शिवजी ने कहा कि समय आने पर में युद्ध में तुम्हारी सहायता करुंगा। विप्णु की आजा मे सुदर्शनचक्र ने काशि- राज का सिर काट डाला। महादेवजी ने अपने गणो सहित वहां आकर अपना पाशुपति अस्त चलाया । जव उनका अस्त विफल होगया और काशी जलने छगी तत्र शिवजी विष्णु की स्तुति करने छगे। विष्णु भगवान् प्रकट हो कर वोले कि हे महादेव ! तुम काशी को वचाने चाहते हो तो दक्षिण समुद्र के पास नीलाचल से उत्तर एकामूक वन में जाकर कोटि लिंगों के राजा वनो; व्रह्मा तुमको स्थापित करेगें। ऐसा मुन पार्वती के साथ शिवजी वहां चळे गये। राजा इन्द्रद्युम्न ने एकामूक क्षेत्र के विन्दु तीर्ध में स्नान करके उसके तीर पर स्थित पुरुपोत्तम का पूजन किया और कोटिलिंगेक्वर के द्वार पर बा- हाणों को वहुतसा धन दिया।</p>
+<p>63 B</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय। ३२२</p>
+<p>राजा इन्द्रचुम्न ने वहां से दूसरे दिन कपोतस्थली में आकर समुद्र की वर्वं सीमा पर विल्वेश और कपोतेश का पूजन किया ।</p>
+<p>( १४ वां अध्याय) राजा इन्द्रयुग्न विचापति पुरोहित के साथ नीलकण्ठ क्षेत्र के समीप आये। (१५ यां अध्याय) उन्होंने वहां नीलकण्ठ और दुर्गा का पूजन किया और नीलपर्यंत पर चड़कर नीलचन्दन के हस के नीचे नृसिंहजी की दिव्य मूर्ति को देखां। उस समय राजाने भगवान् को दण्डवत करके वड़ी स्तुति की । तब आकाशवाणी हुई कि हे राजन् ! तुम चिन्ता मत करो; हम तुमको दर्शन देंगे; तुम नार्द के उपदेश से चलो।</p>
+<p>(१६ वां अध्याय) नारद की आज्ञा में विध्वकर्गा के पुत्र सुघटक ने चन्दन के वृक्ष के नीचे ४ दिनों में नृसिंहजी के लिये पत्थर का मन्दिर तैयार कर दिया। ज्येष्ठ शुक्ता द्वादशी को स्वाति नक्षत में पृथ्वी और छक्ष्मी की मूर्ति के साथ नृसिंह की दूसरी मूर्ति स्थापित की गई।</p>
+<p>(१७ वां अध्याय) राजा ने यज्ञ कर्ष के लिये अनेक देवता, ऋषि, ज्ञाहाण, राजा और अन्य मनुष्यों को बुलाया। विश्वकर्मा ने यद्वशाला वनाई। राजाने यह आरंभ करके अम्ब को छोड़ा। इन्द्रय स्नपुर स्वर्ग से भी अधिक मनोहर हो गया। ९९९ यज्ञ समाप्त हो जाने पर सहस्रवें यज्ञ के समय राजा की दिव्य गति हो गई । उसनें सात दिन के पीछे राति के चतुर्ध प्रहर के स्वपू में स्फटिक का वना हुआ क्वेतद्वीप देखा, जिसको चारो ओर से क्षीर सागर घेरे हुए था। उसने वहां भगवान् को वेखकर उनकी स्तुति की।</p>
+<p>(१८ यां अध्याय) राजा के मेवकों ने आकर उनमे कहा कि मंजिष्ठ वर्ण का एक वड़ा हक्ष समुद्र के तीर में पड़ा है। उसका मूल जल में तैरता है। नारद ने कहा कि हे राजन । तुमनें खेतद्वीप में विष्णु की जिस पूर्ति को देखा था उसी के अङ्ग का गिरा हुआ १ रोम में यह हक हुआ है। तुम यज्ञान्त स्नान कर के वड़ी वेदी के ऊपर इक्षरूपी यज्ञ भगवान का स्थापन करो। राजा ने समुद्र के किनारे आकर ४ साखाओं में युक्त उस वृक्ष को देखा; तव व्राह्मणों को चुळा कर मंगल पूर्वक उसको वाहर निकलवाया और पाला, गँध, तथा चन्दन से भूषित कर उसको महावेदी पर रक्ता । उस</p>
+<p>जगन्नाथपुरी, १८९३।</p>
+<p>३२३ समय आकाशवाणी हुई कि वेदी में भगवान् आप उत्तर आवेंमें, तुम पंद्रह दिनों तक वेदी को ढांक कर गुप्त रक्लों। इस वृष्ट बढ़ई को भीतर रख कर द्वार बन्द कर दो । बाहर बाजा बजवाबो. जिसमें कोई मूर्ति वनने का शब्द. न सुने । कोई पनुष्य घेरे के भीतर न जावें । जब भगवान् बन जायंगे तब अपने आप संपूर्ण काम की आह्या देगें। उसी समय एक बढ़ई ने आकर राजा से कहा कि तुमने जिनको स्वप्न में देखा था इम उन्ही को दिब्य रूपी काष्ठ से बनावेंगे। ऐसा कह वह वेदी पर अन्तर्खान हो गया। (१९ वां अध्याय ) राजा आकाशवाणी के आज्ञानुसार सव कार्य करने छगा। दिन२ दिच्य गंध का अनुभव होने लगा । १५ दिन चीत जाने पर बळवेव, सुभद्रा और सुदर्शनचक्र के साथ दिव्य सिंहासन पर वैठी हुई भगवान की मूर्त्ति मगट हुई। भगवान् के हाथ में शंख, चक्र, गदा और पद्म और बलभद्र के हाथ में गदा, मूसल, चक और कमळ और जपर ७ फन फैलाये हुए सर्प का मुकुट था। सुभद्रा के हाथों में वर, अभय और कमल था। इनके पास सुदर्शनचक्र वना हुआ था। इस भांति द्वाद्व वढ़ई द्वारा चार पूर्तियां प्रकाशित हुई । उस समय आकाशवाणी हुई कि हे राजन् ! नीळपर्वत पर कल्प वृक्ष के वायब्य दिशा में १०० हाथ आगे और नृसिंह जी से १००० हाथ उत्तर ऊंचे स्थान पर एक दृढ़ मन्दिर बनवाकर उस में इन मूर्तियों की मतिष्ठा करो । तुम्हारे पुरोहित और विक्वावसु शवर की सन्तान सर्वदा इनके छेप संस्कार कर्म करेंगी।</p>
+<p>( २० वां अध्याय )-- राजा इन्द्रय, झ के दान देने के जल से जो स्थान भर गया वही इन्द्रचुझसर के नाम से प्रसिद्ध हुआ । मनुष्य उसमें पितरों को पिण्डदान देते हैं। उसकी महिमा गंगा के समान है।</p>
+<p>( २१ वां अध्याय )--इन्द्रद्युझ ने असंख्य धन लगाकर अद्वितीय हहत् मन्दिर बनवाया और मन्दिर के काम पूर्ण होने के पहळेही नारद के साथ विमान पर चढ़कर वह ब्रह्म छोक में गये । ( २३ वां अध्याय ) राजा ने ब्रह्मा से कहा कि काछ की देह धारण कर भगवान् प्रकट हुए हैं; तुम चल कर उनकी मतिष्ठा करो । ब्रह्मा ने कहा कि ७१ मन्वन्तर चीत गये; तुम्हारे कड़ोरों वंग</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय। 328 का नाक होगया; किन्तु तुम्हारा वनाया हुआ मन्दिर विद्यमान है; चलो में तुम्हारे पीछे आर्फगा । (२४ वां अध्याय) राजा ब्रह्मळोक में पुरुपोत्तम. पुरी में आये। जनके पीछे देवता लोग भी आकर उपस्थित हुए । राजा ने मन्दिर का काम पूरा हुआ देख कर विचार किया कि मेरे स्वर्ग के जाने के समय मन्दिर आधा चना था; किन्तु भगवान् फे प्रसाद से अव पूरा होगया है। (२५वां अध्याय) विव्यकर्मा ने एकही दिन में ३ रथों को वनाया;- जि- नमें से भगवान् का रथ १६ पहिये का, सुभद्रा का वारह पहिये का और वल्लमद्र का १४ पहिये का था । जिस रय में जितने पहिये थे उसका चिस्तार जतनेही हाथ का था । ( २६ वां अध्याय ) विष्वकर्मा ने राजा की आझा मे एक वड़ी सभा वनाई। मतिष्ठा की संपूर्ण सामग्री एकत्र की गई। ज्ञासण लोग मतिष्ठा कार्य में नियुक्त हुए । राजा के ब्रह्मलोक में जाने पर गाल नाम- क एक राजा ने माधव की पापाणमयी प्रतिमा को बना कर उसी बड़े मन्दिर में स्थापित कर दिया था। पीछे इन्द्रघ्रुझ ने एक छोटा गन्दिर वनवा कर उस मूर्ति को मन्दिर मैं(निकाल कर उसमें स्थापित कर दिया। (२७ वां अध्याय) ज्रसाजी व्रसलोक में आकर तीनों पूर्तियों और सुदर्शनचक को टेखकर नीखाचल पर्वंत पर मन्दिर और यहाशाला के पास चले गये । मतिष्ठा का काम पारंभ हुआ। वैसाख के शुक्त पक्ष की अष्टगी को पुष्प नक्षत्न में ब्रह्मा ने मूर्तियों को मन्दिर में स्थापित किया । जो यनुष्य उस तिथि में जगन्नाथजी की पूजा करता है उसके कोटि जन्म का पाप छूट जाता है।</p>
+<p>( २९ वां अध्याय ) भगवान् की काष्ट मतिमा राजा रे वोल्ली कि तुम्हारी भक्ति से मैं मसन्न हूँ। मन्दिर के मङ्ग होजाने पर भी मैं इस स्यान को नहीं त्याग करुंगा। कालान्तर में वूसरा मन्दिर वन जाने पर भी उसमें तुम्हारा ही नाम चल्लैगा। वट के उत्तर का कूप मही से ढप गया है, उसको तुम मकट करो । जो मनुष्य ज्येष्ठ की पूर्णिमा को उस कूप के जल से हम लोगों को स्नोन करावैगा, उसको हमारा लोक मिळेगा । ई्वान दिशा में एक मण्डप वनाकर वहां हम लोगों को स्नान करा कर ले चलो । उसके वाद १५ दिनों तक मुझको कोई त देखे । गुड़िच नामक महायाला को करो । माघ - शुकुा</p>
+<p>३२५ पञ्चमी और चैत्न शुक्रा अष्टमी को गुड़िच याता का उत्तम समय है; किन्तु पुष्य नक्षत्र से युक्त आपाढ़ शुक्ता दितीया इस याला का सर्व प्रधान दिन है। जस दिन हम लोगों को रथ में बैठा कर गुड़िन क्षेत में, जहां हम लोगों की उत्पत्ति हुई है, ले जाना चाहिये। वह स्थान मुझको अत्यन्त प्रिय है। उत्थान परिवर्तन, मार्ग पावरण, पुष्पाभिषेक, और फाल्गून में दोछोत्सव का उत्सव करना उचित है। चैत शुक्रा १४ को दमनों से पेरी पूजा करनी चाहिये। वशाख की अक्षय ३ को जो मतुष्य गन्ध से मेरा लेपन करेंगा उसको चारो धर्ग मिळैगा । ऐसा कइ जगन्नाथजी मौन होगये । वृत्तादिक देवता अपने २ ळोक को चळे गये।</p>
+<p>(३० वां अध्याय) मनुष्यों को उचित है कि ज्येष्ठ शुद्धा १० को पञ्चतीर्थी का विधान करें । मार्कण्डेय स्थान में शिव की पूजा कर नारायण के पास जावें। उससे दक्षिण के बट का दर्शन और पदक्षिणा करके भगवान् के आगे के गरुड़ को प्रणाम करें। उसके पश्चात् मन्दिर में जाकर भगवान् की तीन पद- क्षिणा और पूजा करें। उसमे पीछे समुद्र में स्नान करके स्वर्ग द्वार पर जावे, जिस स्थान में देवता लोग भगवान् के दर्शन के किये नित्य आते हैं। वहाँ समुद्र में पितरों को तिलोदक देवें। ( ३१ वां अध्याय ) उसके अनन्तर वृसिंह तीर्थ और इन्द्रय, झ तीर्थ में क्रम से जाकर पितरों का तर्पण करें। ( ३२ वां अध्याय) एकादशी को कमुल की माला और खीर के नैवेद्य से चतुर्भुज भगवान् का पूजन करें। १२ को यज्ञवाराह की, १३ को प्रधुझ की और १४ को नृसिंह भगवान् की पूजा करके पांच दिन का ज्येष्ठपंचकन्नत समाप्त करें।</p>
+<p>( ३७ वां अध्याय ) भगवान् के नैवेद्य खाने से मद्य पानादिंक महापातक नष्ठ हो जाते हैं। नैवेद्य से पितरों के कर्म करने से पितर तृप्त होकर विष्णु लोक में चले जाते हैं'। प्रसाद से वढ़ कर कोई वस्तु पवित्र नहीं है।</p>
+<p>ल्लेतायुग में ब्वेत नामक राजा ने पुरुषोत्तम्पुरी में १०० वर्ष पर्यन्त घोर तप किया। टुसिंह भगवान् ने मगट होकर राजा से कहा कि तुम वर मांगो। राजा वोळे कि हे भगवन् । मै आप के सारूप्य को पाप्त होऊं और मेरे राज्य</p>
+<p>भारत-भ्रमण, तीसरा खण्ड, सोलहवां अध्याय। ३२६ में अकाल पृत्यु न हो । भगवान् वोले कि तुम सहस्र वर्ष पर्यन्त राज्य करके द्तिण भाग में मेरे रूप को माप्त होगे और वटट्रस और समुद्र के मध्य में मत्स्यावतार के संमुख तुम स्फटिक प्रतिमा कृप से इवेतमायव के नाम मे वि- ख्यात होगे। तुम्हारे उत्तर के ताळाव में स्नान और तुम्हारा दर्शन करने में मनुष्यों की पुक्ति होगी</p>
+<p>( ३८ वां अध्याय ) भगवान् का उच्छिष्ठ संपूर्ण पापों का नाज्ञ करने चाला है । विष्णु के मन्दिर में भोग लगे हुए निर्मालय को पतित खोग भी स्पर्ध करें तो वह अशुद्ध नहीं होता । झती कोग भी प्रसाद को भोजन कर सकते हैं । किसी याती को विष्णु के निर्पाटय के खाने में अभिमान नहीं करना चाहिये। किसी प्रकार से निर्माल्य भोजन करने से पावक छूट जाते हैं। जो मनुष्य उसकी निन्दा करता है उसको भगवान् स्वयं दण्ड देते हैं। वहुत काल का सूखा हुआ, वहुत दूर टेगया हुआ, सव निर्माल्य उपकारी है। कुचे के मुख से यिरा हुआ भी मसाद को यदि बाह्यण भी मोजन करळे तो दोप नही है।</p>
+<p>(४५ वां अध्याय) वारह यातावों में एक दमनमॅजिका याता है। मनुष्यों को उचित है कि चैंत शुक्ता १३ को मूट सहित दमनक तृण को खाकर मण्डप में रख कर उसकी पूजा करें और अर्द्ध राति में छल्मी और सत्य- भामा को पूर्जे। पूर्वकाल में भगवान् ने इसी तिघि की अर्छराति में दमनासुर को मारा या और उसके अङ्ग से निकदा हुआ दमनक तृण को खाकर वह मसन हुए ये। उस तियि में उस तृण को वैत्य समझना चाहिये और उसके वध करने के लिये भगवान् के हांय में उसको देना चाहिये।</p>
+<p>(४८ वां अध्याय) राजा इन्द्रयूझ नारद के साथ ब्रह्म लोक में चले गये ।</p>
+<p>कूर्पपुराण-( उपरिभाग, ३४ वां अच्याय ) पूर्वदिशा में, जहां महानदी और विरजा नदी हैं, पुरुषोत्तम तीर्य में पुरुषोत्तम भगवान निवास करते हैं। वहां तीर्ध में स्नान करके पुरुषोत्तमजी की पूजा करने से मनुष्य विष्णु छोक को पाप्त करता है।</p>
+<p>भविष्यपुराण-( १२५ वां अध्याय ) सव देवताओं की मतिमा ७ मकार की होती हैं;---सुवर्ण की, चांदी की, तामू की, पापाण की, पृतिका की, काष्ठ की और चित्र में लिखी हुई।</p>
+<p>ब्रह्मवैवर्तपुराण-( कृष्णजन्म खंड, ३७ वां अध्याय ) विष्णु निवेदित समस्त चस्तु शुद्ध रहती हैं। पंडितगणों को उचित है कि विप्णुनिवेदित अन्न से समस्त देव और पितरों की पूजा तथा अतिथियों का सत्कार करें। ( ७५ वां अध्याय ) जो पुरुष विष्णु का प्रसाद भोजन करता ह उसके १०० पूर्व पुरुषे पवित्र हो जाते हैं। जो मनुष्य रथ में स्थित जगन्नाथजी का दर्शन और पूजन करता है वह भववंधन से विमुक्त हो जाता है।</p>
+<p>नरसिंहपुराण-( १० वां अध्यायः) मार्कंडेय मुनि ने पुरुषोत्तमपुरी में जा- कर स्नान करने के उपरान्त गंध पुष्पादिकों से पुरुपोत्तमजी की पूजा करके जनकी वड़ी स्तृति की । विष्णु भगवान प्रकट हो कर वोले कि हे पुनिझ्वर.! तुम चिरजीवी. हो; यह तीर्थ आज से तुम्हारेही नाम से ( मार्कंडेयक्षेत ) मसिद्ध होगा।</p>
+<p>इतिहास--- इतिहासों में लिखा है कि सन् ३१८ ई० में जगनाधनी की मूर्ति प्रगट हुई। उड़ीसे के राजा ययाति केसरी ने, जो सन् ४७४ में उड़ीमें का राजा वना, जगनाथनी की पूर्ति को जंगल में ढूंढ कर पुरी में स्थापित किया। धार्मिक हिंदूओं ने कई वार विधर्मियों से उस मूर्ति को वँचाया। उड़ीसे के गंगावंश के पांचवें राजा अनंगभीमदेव ने, जिसका राज्य सन् ११७४ से १२०२ ई० तक या, जगन्नाथजी के वर्त्तमान मंदिर को वनवाया। मंदिर का काम सन् ११८४ से आरंभ हो कर सन् ११९८ ई० में समाप्त हुआ। जस राजा का राज्य उत्तर में हुगड़ी नदी में दक्षिण में गोदावरी तक और पश्चिम में मध्य देश के सोनपुर के जंगल से पूर्व ओर वंगाल की खाड़ी तक फैंका हुआ या । राजा से पारव्धवस एक ब्रह्महत्या हो गई; अर्थात्ं उसने एक ब्राह्मण को मारडाळा। ऐसा प्रसिद्ध है कि उसने जगन्नाथजी के पन्दिर के अलावे ब्हूतेरे देवपंदिर, १० चौड़ी नदियों पर पुळ और १५२ घाटों को वनवाया था। सन् १५३२ ई० में गंगावँश के राजा की मृत्यु हो जाने पर उसका दीवान गंगावंश के लोगों को मार कर उड़ीसे का राजा वन गया।</p>
+<p>भारत-ञ्रमण, तीसरा खण्ड, सोलहवां अध्याय ( 326 वाद उड़ीसा कई आदमियों के आधीन हुआ । सन् १८०३ में पुरी जिले पर अंगरेजी अधिकार हुआ। सन् १८०४ ई० में जब खुरदा का स्वाधीन राजा वागी हुआ, तव अंगरेजी सरकार ने उसका राज्य छीन लिया; किन्तु मंदिर का मतन्य अब तक खुरदा के राजा के, जिन का महल अब पुरी कसवे में है, आधीन है। वर्तमान राजा के पिता निर्दयता में खून करने के अपराघ में डंडित होकर सन् १८७८ ई० में कालापानी भेजे गए । हिंदूलोग पुरी के राजाओं को मंदिर का प्रबंधकर्ची समझ कर उनका वड़ा मान करते हैं । वहुतेरे याली राजा का दर्शन करते हैं और उनके निकट मेंट रखते हैं।</p>
+<p>पुरी जिल्ला- उसके उत्तर वांकी सरकारी मिलकियत और अंठगढ़ का मालगुजार राज्य, पूर्व और पूर्वीत्तर कटक जिला; पूर्व-दक्षिण और दक्षिण वंगाल की खाड़ी और पश्चिम मदरासहाते में गंजाम जिला और उड़ीसे के रानापुर का मालगुजार राज्य है। जिछे का सदर-स्थान सन् १८२८ में पुरीं कसवा है। पुरी जिले में भागेंवी, दया और नूर ये तीन नदियां मधान हैं, जो चिलका झील में मिल गई है। ये वरसात में भयंकर मवाह को धारणा करती हैं; किन्तु सूखी ऋतुओं में स्थान स्थान पर सूख कर पानी के कुण्ड वन जाती हैं । गवनीमेंट ने बाढ़ से वेश को वंचाने के लिये बहुत रूपये खर्च करकें अनेक वांध वनवाये हैं।</p>
+<p>पुरी कसवे से पंद्रह वीस मील दक्षिण-पंत्रिम सूर्वे उड़ीसे के दक्षिण- पश्चिम के कोन में समुद्र के निकट पसिद्ध चिलका झील है, जो तंग ऊँची जमीन हारा समुद्र से अलग हुई है । झील के पश्चिम ऊंची पहाड़ियां हैं । झील की छंवाई ४४ मीछ और इसके उत्तरी भाग की औसत चौड़ाई २० मीछ और दक्षिणीय भाग की औसत चौड़ाई ५ मील है। इसका क्षेत्रफल सूखी ऋतुओं में ३४४ वर्गमील और वर्षा काल में लगभग ४५० वर्गमील रहता है। इसकी औसत गहराई ३ फीट से ५ फीट तक रहती है। प्रतिवर्ष झीछ से लगभग २००००० मन नमक वनता है।</p>
+<p>पुरी जिछे में सरकार को माछगुजारी मिलने योग्य कोई जंगल नहीं है; किन्तु मधू, मोम, गूण्डी नामक रंग, रेशम और अनेक भांति की दवा नूटी धहुत होती हैं । पुरी और कटक कसवे के वीच में खंडगिरि और जदयगिरि पहाड़ी पर बहुत वौद्ध गुफाएँ और पुरी कसबे से पूर्वोत्तर ओर समुद्र के किनारे पर कोणार्क का पुराना पंदिर है। एउळे के पश्चिमोत्तर भाग में भुवनेश्वर के मंदिरों के झूण्ड और उससे सीधे दक्षिण जगन्नाथपूरी है। पुरी जिळे के साधारण निवासी गरीव हैं।</p>
+<p>सन् १८८१ की मनुष्य-गणना के समय पुरी जिळे के २४७३ वर्गमील क्षेत्रफल में ८८८४८७ मनुष्य थे; अर्थात् ८७३६६४ हिंदू, १४००३ मुसलमान, ८१९ कुस्तान और १ सिनख । हिंदुओं में २१७४०६ चासा, ८८६९२ व्राह्मण, द्९३०७ वाउरी, द्द्द्द्र ग्वाला, ३८९१६ तेली, २९३५७ जूद्र, २८७३८ कान, २८४७६ कॅंवट, २००९४ नापित, १८७४२ खंडाईत, १६७३९ खंडारा, १४०५४ वनिया, ३८९८ राजपूत और श्रेप में दूसरी जातियों के लोग थे। पुरी जिले में पुरी कसवे को छोड़ करके किसी कसवे में ५००० से अधिक मनुव्य नहीं थे।</p>
+<p>कोणार्कं ।</p>
+<p>पुरी कसबे से १८ मीज पूर्वोत्तर पुरी जिले में समुद्र से २ मीलं दूर सूर्वमारायण का तीर्थ कोणार्क है, जिसको सर्वसाधारण लोग कनारक कहते हैं। कोणार्क का अर्ध (उड़ीमे के) कोनेका सूर्य्य है। यह १९ अंग, ५३ कला, २५ विंकळा उत्तर अक्षांश और ८६ अंश, ८ कला, १६ विंकला पूर्घ देशान्तर में स्थित है। बैलगाड़ी, पालकी और टट्टू वहां जा सक्ते हैं। रास्ता पहले दो मीळ उत्तर तव दहिने फिर कर घास के मैंदान हो कर सीधा पूर्व जाता है। मार्ग में पुरी से १३१ मील पर कुशकद्वा नामक छोटी नदी के पास केवल एक झोपड़ा मिलता है। खाने की सामग्री साथ ले जाना चाहिये। माघ शुक्रा- सप्तमी को कोणार्क का मेळा होता है। वह सप्तमी रविवार को पड़े तब अवलियों की अधिक भीड़ होती है। चंद्रभागा नदी, जिसको चनाव कहते हैं, काझ्मीर और पंजाव में वहती है; किन्तु कोणार्क का एक खाळ चंद्रभागा करके मसिद्ध है। याली लोग माची सरस्वती और ख़ाल में स्नाम करते हैं। 330</p>
+<p>कोणार्क में सूर्य्य का विचित्र और मसिद्ध एक पुराना मंदिर है। उड़ीसे के छेख से जान पड़ता है कि राजा नरसिंहदेव छंगोरें ने उड़ीसे की १२ वर्ष की आमदनी खर्च करके सन् १२३७ और सन् १२८२ ई० के वीच में वर्तमान मन्दिर को वनवाया था। मन्दिर का शिखर गिरगया है। जो वाकी है वह वाहर से ९० फीट छंवा और इतनाही चौड़ा तथा १२४ फीट ऊंचा है। याने उसकी खड़ी दीवार ६० फीट और उसका शिखर ६४ फीट है। जसकी दीवारें सुन्दर ख़ियों, हायी, घोड़सवारों और दूसरी पूर्तियों से पूर्ण हैं और उसका शिखर भी हायी, घोड़े, घोड़सवार, और पैंदल सेना से छिपा हुआ है। यह मन्दिर भीतरी ४० फीट छंवा तथा चौड़ा है। मंदिर. का जगमोहन ६० फीट छंवा और इतनाही चौड़ा है। इस की दीवारे वीस वीस फीट तक मोटी हैं। मंदिर खाली पत्यर में वना है। पत्यर के टुकड़ें छोहें से एक दूसरे में जड़ दिए गए हैं । यह इस समय अतिशय हीन दशा में पड़ा हुआ है। मन्दिर के उजाड़ स्थानों पर जंगल लग गया है। मन्दिर के पीछे ४५ फीट ऊंचा और करिव ७० फीट छम्वा मन्दिर के तवाहियों का ढेर है। मन्दिर के वाहर के हाते की दीवार अव नहीं है। उस के पत्यरों को महाराष्ट्रों के अफसर लोग पुरी में ले गए।</p>
+<p>जगमोहन के दक्षिण एक वहुत वड़ा चुझ, जिसके पास वहुतेरे छोटे दरख्त और खजूर का कुंज है और एक वाग में एक मठ और विना पूर्ति का एक मन्दिर है।</p>
+<p>कोणार्क के पास के समुद्र में पानी वहुत कम है । वहां वहुतेरे जहाज डूव गये हैं; परन्तु गँवई के लोग इसका कारण ऐसा कहते हैं कि मन्दिर के शिखर के ऊपर वड़ें चूम्वक की एक तह थी, जो जहाजों को वालू पर खैंच .छेती थी। जब एक मुसलमान मल्लाह ने मन्दिर पर चढ़ कर चुम्बक को उतार किया तब पुजारी लोग अपने देवता के संग पुरी में चले गये।</p>
+<p>संक्षिप्त प्राचीन कथा-आदिव्रह्मपुराण-( २७ वां अध्याय) देक्षिण के समुद्र के समीप में ओढ़ देश विख्यात है, जिसमें कोणादित्य नाम से विख्यात मूर्य्य निवास करते हैं। वह क्षेत्र समुद्र के तट पर ७ योजन</p>
+<p>332 विस्तार में है। मनुष्यों को उचित है कि प्रति मास के शुकुपक्ष की सप्तमी में वहां समुद्र में स्नान कर सूर्य्य का स्मरण और पितर आदि का तर्पण करें। झासण, अतिय, बैश्य, शूद्र और स्नियां सवछोग मूर्य्य को अर्घ दे कर परम गति को माप्त होवेंगे । जब तक सूर्य्य को अर्ध निवेदन न करें तब तक विष्णु और महादेव का पूजन न करना चाहिये । सूर्य्यगंगा के जल में स्नान करने से मनुष्य को स्वर्ग पिछता है। परम भक्ति से कोणार्क की पूजा करनी चाहिये। चैल मास के शुकूपक्ष में, सूर्य्य के शयन में, स्यापन में, संक्रांति में, अयन में, रविवार में और सप्तमी तियि में सूर्य्य की यात्रा का विशेष दिन है। समुद्र के तीर पर वामरेव नाम से विख्यात महादेव स्थित हैं।</p>
+<p>न्नस्ववैवर्त्तपुराण-(कृष्णजन्म खंड, ७६ वॉ अध्याय) जो व्यक्ति उत्तरायण सूर्य्य के समय सूंय्य का दर्शन और पूजन करेगा, उसका जन्म संसार में फिर नहीं होगा।</p>
+<p>भविष्य पुराण—( पूर्वार्झं ६८ंवां अध्याय )जम्बूह्रीप में सूर्य्यनारायण क ३ स्थान पुख्य हैं;---इन्द्रवन, पुंडार और कालमिय। इस द्वीप में और भी एक स्थान चन्द्रभागा नदी के तट पर साम्वपुर हैं, जहां साम्वकी भक्ति मे लोकानु- ग्रह के लिये सूर्य्यनारायण पित्ररूप से निवास करते हैं'। जो भक्ति से उनका पूजन करता है, उसको वह ग्रहण करते हैं।</p>
+<p>राजा शतानीक के प्रञ्न करने पर सुपंतु मुनि कहने छगे कि श्रीकृष्ण की जाम्ववती नाम भार्य्यां से साम्व नामक पुत्र हुआ। वह पिता के शाप से जब कुछी होगया तव सूर्य्यनारायण के आराधन करके रोग से मुक्त हुआ। उसीने अपने नाम से नगर वसाकर उसमें सूर्य्यनारायण को स्थापन किया है।</p>
+<p>( १२१ वां अध्याय ) साम्व चन्द्रभागा नदी के तट पर मितवन नामक सूर्य्य के क्षत्र में जाकर तप करने छगा । सूर्य्य ने प्रकट होकर साम्वका रोग दूर किया और चम्द्रभागा के तट पर अपनी प्रतिमा स्थापन करने के लिये जसको आज्ञा दी। ( १२३ वां अध्याय ) साखने नदी में वही. जाती हुई सूर्य- की प्रतिमा को पाया, जिसको विश्वकम्मी ने कल्पवृक्ष के काष्ठ से वनाकर नदी में वहाया था साम्वने मिलवन में मन्दिर वनाकर विधिपूर्वक प्रतिमा को स्थापन किया । (१३३वां अध्याय) उसने शाकद्वीप से भग ब्राह्मणों के कुमारों को लाकर सूर्य्य का पूजक (पुजारी) वना दिया।</p>
+<p>(६९) राजा के प्रक्षन करने पर सुमंतु मुनि पूर्व का वृत्तांत कहने छगे कि एक समय नारदजी ने श्रीकृष्णचन्द्र के पासजाकर कहा कि आपका पुल साम्य अति रूपवान है, इस लिये आपकी सोलहों हजार रानी इसपर मोहित हैं। कृष्णचन्द्र की स्त्रियों के समीप जव साम्व वुछाया गया तव उसका रूप देख स्त्रियों का चित्त चळायमान होगया। उस समय श्रीकृष्णभगवान् ने स्त्रियों को शाप दिया कि तुमको पतिलोक और स्वर्गकी प्राप्ति न होगी और. अन्त में तुम लोग चोरों के वज्ञ में पड़ोगी। इसी ज्ञाप से श्रीकृष्ण के वैकुण्ठ जाने के पीछे अर्जुन के देखते बेखते सव स्तियों को चोर हर लेगये। इसके पीछे श्रीकृष्णचन्द्र ने साम्व को भी ज्ञाप दिया कि तू कुछी होना। (वाराहपुराण के १७१ वें अध्याय; पद्मपुराण, मृष्टि- खंड के २३ वें अध्याय और मत्स्यपुराणके ६९ वें अध्याय में भी शाप की कया है)।</p>
+<p>( ७० वां अध्याय ) चन्द्रभागा नदी के तट पर सूर्य्यनारायण का सनातन स्थान है । साम्ब ने पीछे वहां सूर्य्य को स्थापित किया । उस स्थान में पर- ब्रह्म स्वरूप जगत् के स्वामी सूर्य्यनारायण ने मित्र रूप से तप किया था। वह सब देवता तथा मनुष्यों की सृष्टि कर आप १२ रूप धर अदिती कें गर्भ से उत्पन्न हुए। जिनमें से मिल नामक वारहवें सूर्य्य की मूर्ति चन्द्रभागा नदी के तट पर विराजमान है। साम्बपुर और साम्वके श्वाप की कथा साम्वपुराण के तीसरे अध्याय में है )।</p>
+<p>( १९८ वां अध्याय ) प्रलय के समय जब सब जीव नष्ट होगए और सर्वल अंधकार व्याप्त होरहा था उस समय पहिले बुम्झि उत्पन्न हुई, बुद्धि से अर्ह- कार, अहंकार से महाभूत और महाभूतों से अंड उत्पन्न हुआ, जिसमें सातों समुद्रों सहित सात छोक स्थित हैं। उसी अण्ड में ज्रह्मा, विष्णु और शिव स्थित थे; पर्न्तु वे सब अन्धकार से ब्याकूल होरहे थे । उस समय जब वे परमेश्वर का ध्यान करने लग तब अन्धकार को इरने वाला एक तेज उत्पन हुआ, जिसको देख वे सब स्तुति करके कहने लगे कि आप के इस मचंडरूप को कोई देख नहीं सक्ता, इस लिये आप सौम्यरूप धारण करें। ऐसा सून मूर्य्यनारायण ने सव लोकों को सुखदेने वाला उत्तम रूप धारण किया ।</p>
+<p>( वाराहपुराण ( २६ वें अध्याय ), मत्स्यपुराण (२ रे अध्याय) और मार्क- ण्डेय पुराण ( १०२ रे अध्याय ) में भी मृष्टि के आदि में सूख्य की उत्पत्ति की कथा है। भविष्यपुराण के ४२ वें अध्याय और वाराइपुराण में विखा है कि सूर्य्यभगवान सप्तभी तिथि में मगट हुए, इस लिये जो पुरुष वा ख़ियां सप्तभी वत करके सूर्य्य की पूजा करती हैं वे अन्त में सूर्य्य लोक को जाती हैं।)</p>
+<p>भविष्यपुराण-( उत्तरार्छ, ४६ वां अध्याय) माघ शुक्रा सप्तमी को अचला सप्तमी का वत होता है।</p>
+<p>पद्मपुराण-( स्वर्गेखण्ड, ४५ वा अध्याय ) ब्रह्मा की आज्ञा से सूर्य्य के कहने पर विक्वकर्पा ने सूर्य्य के किरणों का वहुतसा भाग काटडाळा ( यह कथा भविष्यपुराण के ४२ वें अध्याय में भी हैं)।</p>
+<p>आदिव्रह्मपुराण—( ३१ वां अध्याय ) अक्त्वी ने वैत्यों से देवताओं का पराजय देख कर सूर्य्य भगवान् की स्तुति की, जिसमे सूर्य्यनारायण अदिती को वरदान देने के उपसन्त उसके गर्भ में स्थित हुए । सूर्य्य के जन्म होने पर इन्द्र ने युद्ध के लिये वैत्य और दानवों को वुलाया । असुर और देवताओं का -घोर युद्ध हुआ। उस समय सूर्य्य ने अपने तेज से दैत्यों को भस्म करदिया। सव देवता अपने अधिकार को पाप्त हुए । मार्बण्ड ने भी अपने अधिकार को पाया (,सूर्य्य के कश्यप मुनि से उत्पन्न होने की कथा मत्स्यपुराण के ६ वें अध्याय में, मार्कण्डेयपुराण के १०५ वें अध्याय में और पद्मपुराण-स्वर्ग खंड के<sup id="fnref:p354-1"><a class="footnote-ref" href="#fn:p354-1">3</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0320.jpg" alt="Page 320 of the scan: a picture, a plate or a page with little text." loading="lazy" width="594" height="1015">
+<figcaption><strong>Scan page 320.</strong> Page 320 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0321.jpg" alt="Page 321 of the scan: a picture, a plate or a page with little text." loading="lazy" width="594" height="1015">
+<figcaption><strong>Scan page 321.</strong> Page 321 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 313–354 of the <a href="https://archive.org/details/wg180">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p329-1">
+<p>हे राजन् ! करुइ मध्याह समय में श्रीहरि तुमको अपना दर्शन ढंगे। तुम, तुम्हारा मंत्री, तुम्हारी स्ती, यह तपस्वी ब्राह्मण और तुम्हारे पुरका करम्व नायक कोरी, जो वड़ा साधु है, ये सब नील पूर्वत पर जायमें और वहां श्रीहरि के धाम को&#160;<a class="footnote-backref" href="#fnref:p329-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-1">
+<p>रोग नष्ट होगया है। हमने सुना है कि राजा इन्द्रच्रुम्न यहां आवेगाः किन्तु छ-. सको भगषान् का दर्शन नहीं होगा। भगवान् की पूर्ति सुवर्ण की वालुका में&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-1">
+<p>वें अध्याप में भी लिखी हुई है )।</p>
+<p>(पद्मपुराण में लिखा है कि सूर्य्य वारहों मासों में वारह राशियों पर जाते हैं, इसी से इनका द्वादशात्मा नाम हैं; क्योंकि वारहों पर वारह नाम से सूर्य्य रहते हैं )</p>
+<p>मत्स्यपुराण--(१७ वां अध्याय) माघ शुक्ता सप्तमी मन्वन्तरादि तिथि है. जसमें सूर्य्य रथ में वैठते हैं, इसी से वह रथसप्तमी कहलाती है।</p>
+<p>महाभारत-( वन पच्च, ३ रा अध्याय ) युधिष्ठिर ने कहा कि हे सूर्य्य ! जो मनुष्य सप्तमी वा छठ को तुझारी पूजा करता है, उसकी सेवा कक्ष्मी करती है।&#160;<a class="footnote-backref" href="#fnref:p354-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-17.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+15. भारत-भ्रमण, तीसरा खण्ड, पन्द्रहवां अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-19.html" class="md-footer__link md-footer__link--next" aria-label="Next: 17. भारत-भ्रमण, तीसरा खण्ड, सत्रहवां अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+17. भारत-भ्रमण, तीसरा खण्ड, सत्रहवां अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

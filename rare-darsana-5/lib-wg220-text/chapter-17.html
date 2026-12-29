@@ -1,0 +1,593 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg220-text/chapter-17.html">
+<link rel="prev" href="chapter-16.html">
+<link rel="next" href="chapter-18.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. भविष्यपुराण ९ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. भविष्यपुराण ९
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1936 -Ashtadash Puran Darpan (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराण दर्पण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराणदर्पणकी विषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराणदर्पण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ब्रह्मपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. वायुपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. नारदीयपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. पद्मपुराण २
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. विष्णुपुराण ३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. शैव वा वायुपुराण ४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भागवतपुराण ५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. देवीभागवतपुराण ६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. नारदपुराण ६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. मार्कण्डेयपुराण ७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. आग्नेयपुराण ८
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. भविष्यपुराण ९
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-17.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. भविष्यपुराण ९
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 भविष्यपुराण ९
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ब्रह्मवैवर्त्तपुराण १०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. शिवपुराण ११
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. वराहपुराण १२
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. स्कन्दपुराण १३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. वामनपुराण १४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. कूर्मपुराण १५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. मत्स्यपुराण १६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. गरुडपुराण १७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ब्रह्माण्डपुराण १८
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 भविष्यपुराण ९
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12">Chapter 12: भविष्यपुराण ९<a class="headerlink" href="#chapter-12" title="Permanent link">&para;</a></h1>
+<h2 id="121">12.1 भविष्यपुराण ९<a class="headerlink" href="#121" title="Permanent link">&para;</a></h2>
+<p>६ विवाह योग्यकन्या निरूपण, अष्टविध विवाहलक्षण और पुण्यदेश विवरण, ७ वासोचित स्थाननिर्णय, नारीचरित्र, पतिकी कर्त्तव्यताकथन, ८शास्त्रसे विहित निषिद्ध कार्य्यादि जाननेके नियम, ९ चरित्रभेदसे स्नियोंका उत्तममध्म- मादि संज्ञाभेद, कुलीनाम्नियोंकी कर्त्तव्यता निरूपण, १०-१४ म्रियोंका कर्त्तव्यानिर्णय, १५ प्रतिपदादि पन्द्रह तिथियोंमें विशेष २ द्रव्याहार रूप वतविधान, १६ ब्रह्माईनमाहात्य, १७ तिथि विशेषमें ब्रह्माके रथयात्रा दीपदानादि विशेष कर्म्मविधान, १८ शर्घ्यातिदुहिता सुकन्याके साथ च्यवन- का विवाह, सुरूपपुत्राभिछाष और शय्यांतिरुत यज्ञकथा,कार्त्तिक शुक्ला दितीयावत विधि, १९ अश्रन्यशयनादितीयावतविधि, २० तृतीयागौरीवत- विधि, २१ विनायकवताविधि, २२-२५ पुरुषोंके शुभाशुभलक्षण, २६ स्वियोंके शुभाशुभलक्षण निरूपण, २७विनायककी मूर्त्तिगठनमें पारेमाणभेद, होममें इव्यमेर और मंत्रभेद कथन, २८ अङ्गारकचतुर्थीवत, २९-३० नागपश्चमी वतविधान,सप दंशन और सर्पजातिभेद कथन,सर्पदंशनके अष्ट- विध हेतु और लक्षणादि कथन, सर्पदंशितकी मृत्यु, जीवन प्राप्ति कारण, उस- का निर्देश समयादि निरूपण, ३१-३२ नागोंका जाति कुल वर्ण निरूपण सपदेष्टोंके रसरकादि गत विषयमे औषध कथन, ३३-३४ भाद्रपद और आश्विनपञ्चमीमें नागपूजाविधान, ३५ कार्त्तिक षष्ठचादि स्कन्दपूजा- विधि, ३६-४१ सविस्तार बाह्मणोंकी दशविध संस्कारकथा, ४२ भाइपद षष्ठीमें स्नान दानादि प्रशंसा, कार्त्तिकेय पूजा माहात्म्य, ४३ शाकसप्तमी वर्तावेधि, ४४ वासुदेव साम्बसंवादमें सूर्य्यमाहात्म्य, ४५ सूच्याईन विधि, ४६ ब्रह्मयाज्ञवल्क्य सम्वादमें स्ट्यका परमात्मस्वरूप कथन, ४७ सुमेरुके चारों तरफ सर्य्यरथका पारभामण, दो २ मास करके सूर्य्यरथका गन्धर्व यक्षादिछोकमें अवस्थान, ४८ सूर्य्यको चन्द्र- मण्डलमें अमृतोत्पत्ति कारणत्व औषधि आदिका हेतुत्व कीर्त्तन, उद- यास्त मध्याह्व अर्द्धरात्रादि समयमें संयमनी पुर्घ्यादिमें स्पर्यरथका अवस्थान कथन, ४९ ब्रह्मायाज्ञवल्क्य सम्वादमें सूर्य्यमाहात्म्य कीर्त्तन. ५० सूर्घ्यकी रथयात्रा विधि, ५१-५२ सूर्घ्य रथयात्राकाल कीर्त्त, नवग्रह और गणपत्यादिको एक नैवेचदान विधि, ५३ रथशोभाकर इव्यकथन, सुवर्णद्वारा रथनिमीण कथन, ४४ रथसप्तमीवत विधि. ४४ ब्रह्मामहर्षिसम्वादमें सूच्याराधन और तत्फल कीर्त्तन, ५६ – ५७ ब्रह्माहत्या पापक्षय निमित्त कियायोगानुष्ठानमें दण्डिनके प्रति तपसे प्रसन्न हुए सूर्घ्यका आदेश, ५८-५९ ब्रह्मासे दण्डीका कियायोग श्रवण,६०-६८ शंखद्विज सम्वादमें सूच्येकी रथयात्रा और पूजाविधि, ६९ साम्बका कुछरोग विवरण, ७०-७१ छण्णनारद मंवादमें साम्बकी कुष्ठमुक्तिका उपाय निर्द्धारण, ७२ रुष्णकी आज्ञासे साम्यका दारका गमन और नारदके निकट कुष्ठरोग शान्तिका उपाय, प्रयंचावधारण, ७३ कुष्ठरोगकी शान्तिक निमित्त सूच्योंप।सनात्मक उपायकथन, ७४ नारदसाम्ब सम्बादमें सूर्य्यमाहात्म्य कीर्त्तन, सूर्य्यका जन्मकम्मे विवरण, ७५ सूर्य्यपुत्रोंका जन्मविवरण, ७६ नारदसाम्ब सम्वादमें सूर्य्यपूजाविधि इव्यविशेषमें पूजामाहात्म्य, ७७ समयविशेषमें जयाविजयाआदि संज्ञा कथन, विजयालक्षण, सूर्य्यार्चनमें विशेष फलकीर्त्तन, ७८ आदित्योपास- नमें नन्दादि द्वादश वारकथन, नन्दादि तिथिमें सूर्घ्यपूजाकी विशेषविधि ७९ भद्रामें पूजाविधि और फल, ८० सौम्यवारलक्षण और पूजाफलकी र्चन, ८१कामदेलक्षणकथन और पूजाफल, ८२पुत्रदलक्षण और पूजाफल, ८३ जयलक्षण और पूजाफल, ८४-८८ जयंतलक्षण और पूजाफल, ८९-९० देशकाल्लमेदसे कम्मीनुष्ठानमें और द्रव्यविशेषोपहारमें मार्च- ण्डपूजाकी फलअुति, ९१-९६ जया, जयन्ती, अपराजिता, महाजया, नन्दा,भद्रादिछक्षण और उस उस तिथिमें सूर्य्यार्चनका विशेप फछकथन, '९७ तिथिनक्षत्र और देवताकथन, स्वस्व ातीथे नक्षत्रमें तत्तदेवताकी पूजाविधिकथन, ९८ सूच्यपूजा प्रकरणमें फल्अीत और अकरणमें दोष कथन, ९९ कामदसप्तमी वतकथा. १०० पापहरसप्तमी वतविधि, १०१ सूर्य्यपूजामें गणाधिपसतमीकथा, १०२ मार्त्तण्डसत्तमीवत कथा, १०३ नतसप्तमी, १०४ अभ्यङ्ग सप्तमीवन, १०५ भानुपद सप्तमीवत, १०६ त्रितयसममोवत, १०७ सम्प्र्यप्रतिष्ठा फलकीर्त्तन, १०८ मूच्यी- राधनामें कौसल्याको स्वर्गादिगमनरूपफल्प्राप्ति, सूर्य्यपूजामें देयपुष्पादि निरूपण, १०९-११० राजा सत्राजित और उसकी स्नीको पूर्वजन्मकत सूय्यग्रह सम्मार्जनादि कम्मेफलसे राजा और राजपत्नीत्व प्राप्तिकी कथा, परावसुके मुखसे सुनकर राजा सत्राजित्का फिर सूच्याईनमें मनन और परावसुके निकटसे सूर्य्यार्चनविविधि श्रवण, १११ भद्रोपारूया- न, १९२ सूर्य्ययहमें दीपदानमाहातम्य ९९३ सूर्य्यपूजामें फल्अुति, ९९४ आदित्यस्तव कथन, १९५ सूर्यका तेजोहरण विवरण, तेजसे विष्णुचक विनिम्मीण कथन, मेरुश्वज्ञमें इन्द्रादिदेवगणोंका वासस्थान निर्माण, ११६ सूर्य्योपासनसे साम्बकी कुष्ठरोगशान्ति, ११७ सूर्य्यस्तवकथन, ११८ चंद्रभागानदीमें स्नानार्थगत साम्बको उस नदीसे सूर्य्यप्रातिमा प्राप्ति विवरण, ११९ नारदमुखसे साम्बका सूर्यादि देवताकी ग्रहनिम्मीण विधि अवण, १२० देवप्रतिमा करणमें सुवर्णादि सप्तविधवसुनिर्देश, प्रतिमायोग्य वृक्षनिरूपण, वृक्ष छेदन विधिकथन, १२१ सूर्य्यप्रतिमानिम्मणमें अंगप्रत्यंगादि पारेमाणकथन, उस प्रतिमाके शुभाशुभ लक्षणादि कथन, १२२ सूर्य्यका अधिवासगृहनिर्माणविधि, सूर्य्यशरीरमें</p>
+<p>सर्वदेवका अधिष्ठानकथन, १२३ सूर्य्यप्रतिमाका प्रतिमासमय निरूपण, मण्डलविधि कथन, १२४-१२५ सूर्य्यप्रतिमाप्रतिष्ठाविधि, १२६ ध्वजारेापणविधि, १२७-१२८प्रतिष्ठितस्य्यंका पारेचय्याथ अधिकारित्वविवेचन उस प्रसंगमें मगभोजक, अग्नि और रविषुत्रादिकी उत्पत्ति विवरण, मगभोज- कवंशीयगणका निवासस्थापन कथन, १२९ अव्यंग संज्ञक वस्तुविशेष- की उत्पत्ति कथन, धारणमें फलकीर्त्तन, ९३० भोजकगणोंका ज्ञानोः त्कर्ष कीर्त्तन, १३१-१३२ भोजकगणोंका महत्त्व कीर्त्तन, आर्दित्यमा हातम्य अवणफलु.</p>
+<p>२ भविष्य ।</p>
+<p>पुराणोपकममें व्यास ऋषिगण सम्वाद, राजा अजमीढको धर्म्भशास्त्र कथनार्थ अभ्यर्थित व्यासशिष्य सम्वाद, भविष्य पुराण प्रस्ताव, बाह्य, ऐन्द्र, याम्य, रोंद्र, वायव्य, वारुण, सावित्र्य, वैष्णव- भेद्से अष्टविध व्याकरण कथन, महापुराणका नामकीतन, भविष्य पुराणकी ५० हजार श्लोकसंख्या कथन, महापुराण ऌक्षण, चतुर्दश विद्यालक्षण, अष्टादशाविया कथन, सृष्टिकथन, प्रसंगमें ब्रह्माका जन्मादि कथन, प्रसंगक्रमसे प्रथम जलसृष्टि कथन, काल्डसंख्पा निरूपण, बाह्मणके ४८ प्रकारके संस्कार निर्णय, क्षमाशौचादि छक्षण, ५-६ जातकम्मांदि निरूपण, बाह्मण क्षत्रिय गणके नामछक्षण, वेदाध्ययनके पश्चात् कत- समावर्त्तनका विवाहविधान, स्रीछक्षण, धनहीनको विवाहादि विडम्बना- कथन, अर्थोपार्जनकी आवश्यकता, भार्य्याहीनकी सब कर्म्ममें अयोग्यता कथन, असदशाविवाह सम्बन्ध निषेध, ७-९३ वास्तव निर्माणयोग्य देशादि निरूपण, स्नीरक्षोपाय वर्णन, स्नियोंकी वृत्ति निरूपण, देवर और पतिके मित्रके साथ उनका विविक्तदेशावस्थान और पारेहासादि वर्जनीयता कथन, उनका सर्वत्र स्वातंत्र्यानिषेध, गाईस्थधम्म निरूपण, सेवकोंकी वेतन दानव्यवस्था, साध्वीकर्त्तव्य निरूपण, दुर्भगाका लक्ष णादि, स्वामिदोषसे स्नीका दुर्भगत्व कथन, आश्रमधम्म निर्देश, १४-२० प्रतिपदादि तिथिनियम, विधातृपूजामें कर्त्तव्यताविधान, कार्त्तिकपाण. मासीमें ब्रह्माकी रथयात्राविधि, कार्तिकी अमावस्यामें दीपदानविधि, ययातिदुहिता सुकन्याके साथ च्यवनका विवाह, अश्विनीकुपारकी प्राथ- नासे च्यवनके साथ उनका जलप्रवेश, आवणद्वितीयामें अशून्यशय. वतविधि, वैशाखतृतीयामें वीरतृतीयावत, गणेश और कार्तिकेयके विरोध असंगमें समुद्रगर्भमें स्नीपुरुष लक्षणज्ञान, शास्त्र निक्षेप वृत्तान्तकीर्त्तन,विनाय- कको एकदन्तप्राप्ति कथन, २१-३१ गणेशको विघ्नराजत्व प्राप्तिकथन, दुःस्वप्नदर्शनशान्तिकथा, सामुद्रिक शास्त्रोत्पत्ति कथन, मामुद्रिकमें स्त्री और पुरुष उक्षणकथन, श्वेतार्कमुलमें गणशप्रतिमूर्ति निर्माणपूर्वक पूजाविधाना- दिकथन, श्वेतकरवीरनिर्मित गणेशपूजाविधि, भाद्रमासमें शिवाचतुर्थी वत- विधान, माघमासमें शान्ताचतुर्थीवतविधान, अंगारकरसुखावह चतुर्थी वतविधि, ३२- ३३नागपञ्चमीविधान, कडुका अभिशाप, सर्पभयनिवारणार्थ भाइपञ्चमीमें नाग्पू जाविधान, ज्येष्ठ वा आषाढमें नागनियोंका गर्भाधान, चारमास गर्भधारण और कार्तिकमासमे, २४० करके अण्डप्रसवकथन, प्रस्तीद्वारा प्रस्त सर्पशावकका भक्षणादि भागनिरूपण, उनकी १२० वर्ष परमायुकथन दन्तोद्धव कञ्चुकत्यागादि कालनिरूपण सन्धि- स्थापन संख्याकथन अकालजातसर्पका निव्विषत्व कथन द्विजिह्न और द्वात्रिंशद्दशनस्व कथन, चार दाँतका विषावहत्व कथन, और तल्लक्षणादि निरूपण ३५-३६ दाँतमें विषागमप्रकार कथन सर्पदर्शन कारण निरूपण दृष्टस्थानलक्षण कालदृष्टलक्षण विषवेग निरूपण त्वचागतत्व हेतु विषकी औषधत्व निरूपण । रक्तादिगत विषलक्षण उसकी अवस्थाका औषधकथन मृतसञ्जीवनी औषधकथन ३७-४० स्त्रीपुरुष नपुंतक सर्पदंशित गणका लक्षण बाह्मणक्षत्रियादि जातीय सर्पदंशित गणोंका लक्षण, संपौंका वासस्थानादि भेद कथन सपौंका ६४ प्रकार- कथन, सर्पभयनिवारणार्थ द्वारके दोनों तरफ गोमयरेखा दान कर्त्तव्यता- कथन, भादशुक्त पञ्चमीमें नागपूजा विधान, कार्तिक मासमें षष्ठीवत, विधान, बाह्यणत्व जाति निरूपण और संकेत कथन जातिभेद- कारणादि कथन दशप्रकारके संस्कार युक्त बाह्यणत्व कथन ४१-४६ ब हाण क्षत्रिय वैश्य आदिकी साधारण प्रवृत्ति कथन और छत्य निरूपण शीलादि सम्पन्नशूद्रका बाह्रण अपेक्षा आधिक्य कथन, भाद- पदशुक्रवधोंमें षष्ठी पूजाविधि मार्तण्डपरनी दाक्षायणीका वडवारूपसे उत्तर कुरुवर्षमें तपस्या छायाके गर्भसे शनि और तपतीकी उत्पत्ति कथन, यमुना और तपतीके परस्पर शापसे नदीभावपाप्ति, छायाके शापसे यमको प्राणिहिंसकत्व प्राप्ति, विश्वकम्मी द्वारा सूच्यांगच्छेदनादि द्वारा प्रकाश्य- रूप प्रकटन करवीर पुष्प और रक्तचन्दन प्रलेपदानसे वेदनाकातर मुर्य्यका प्ररुतिस्थ होना और तत्पुष्पादिका सूर्य्याप्रियत्वकथन अश्व- रूपधारी रविका वड़वागर्भसे अश्विनीकुमारकी उत्पत्ति, शाकसप्तमीवत विधि ४७-५७ श्रीरूष्ण शाम्बसम्वादम स्य्वेमाहात्म्य कीर्त्तन सवि- स्तार सम्प्र्यूजा विधि रथसप्तमी वत विधान, बहचकका सूम्प्र्यरथत्व- निरूपण, सम्यकिरणमें आकर्षित जलसे मेचकी उत्पात्ते, उदयास्त समयादि निरूपण, जगत्को आदित्यमूलकत्व कथन, सूर्घ्यरथयात्राविधानमहराान्ति विधि, ब्रह्म शिव सूर्य्धादिकी प्रियवस्तु निरूपण ५८-६६ ब्रह्मऋषि गणसम्बादमें कियायोगकथन द्वादशमासिक वतविधि ब्रह्मडि. ण्डिसम्बादम रहस्यसप्तमी वतविधि, नीलवस्तपार्रधानमें बाह्मणके दोष कीर्तन शंखमोज कुमार सम्वाद शाम्बछत स्योंपासना विवरण; सूच्धका ऐश्वर्य वर्णन ६७-७६ उपचार षिशेषमें मूर्घ्ययूजामें फलविशेष-कथन स्वमदर्शनका शुभाशुभ निर्णय आदित्य सर्षप वत विधान आदित्यादि स्तोत्र शाम्बके प्रति दुर्वासाका अभिशाप वृत्तान्त, शाम्बके सौन्दर्य्ध दर्शनसे विमुग्ध किसी २ रूष्णमाहिषीको छण्णदत्त शापविवरण शाम्बको कुष्ठरोग पानि, शाम्बकत सूर्य्यू- रुष्णदत्त शापाविवरण शाम्बको कुष्ठरोग प्राप्ति, शाम्बरुत सूच्ये- प्रतिमा प्रतिष्ठा, नारदका सुच्यलोक गमन ७६-८५ सूर्य्यका जन्मादि वृत्तान्तकथन, पुरुषनाम निर्वचन स्पर्मेंडलका बिस्तार कथन, सर्यका तेजोमय गोलोकत्व कथन सम्यंकिरणजालमें समुद्रतडागा- दिसे जलाकर्षण, रश्मिका नामभेदकथन, कार्य्यभेदानिरूपण, मराचि, बृहस्पति आदिका जन्मवृत्तान्त कथन, संज्ञाके गर्भमें सूर्य्यका पुत्रोत्पादन, विजयसप्तमीवत विभि, परिजयाविधि, जयन्तविधि, जयविधि ८६-९६ उदयेस अस्तपर्य्यन्त आदित्याभिमुखमें स्थितिविधान, आदित्यहृदय पाठविधि, रहस्यविधि, महाश्वेतावार विधि, सूर्य्यब्रेमें दीपदानादि विधि, पुराणपाठ विधि, कार्तिकेय ब्रह्मसम्वादमें धनपालनामक वैश्यका उपाख्यान, सूर्य्यप्रदक्षिण माहात्म्य, जयासप्तमीवत-विधान, जयन्ती सप्तमी वत विधान, अपराजिता सप्तमी वतविधि, महाविजया सप्तमीवत विधान, नन्दाकल्प कथन, ९७-१०६ भदाकल्पकथन, अतिपदादितिथिका देवताविशेषमें प्रियत्व कथन, उस २ दिनमें उस २ देवताका पूजाफल, नक्षत्रविशेषमें देवताविशेषकी पूजाफल, सूर्घ्ययह माहात्म्य कीर्त्तन, कामदा सप्तमी विधान, पापनाशिनी सतमीविधान, भानुपदद्वयव्रत विधान, सर्वावाप्ति सप्तमीवत विधि, मार्चण्ड सप्तमीवत विधि, अभ्यङ्गसप्तमीवत विधि,अनन्त सप्तमीवत् विधि, विजयासप्तमीवत विधि १०७-१०८ सूर्घ्य प्रतिमा निम्मीणादिफलकथन, वृतादि द्वारा सूर्य्यप्रतिमा स्नपनफल, गौतमी कौशल्या सम्वाद, आदित्यवार, माहात्म्यं कथन, सत्राजित्राजाका उपाख्यान, उपलेपन माहात्म्य कथन, पुस्तकपाठ अवणादि फलकीर्त्तन, दीपदानकथा प्रसङ्गर्मे भद्रो- पाख्यान कथन, ब्रह्मा विष्णु सम्वादरें सूच्ये माहात्म्य कीर्तन, भविष्य- पुराण विवरण, ११८-१२७ देवगणकत सूर्घ्यस्तोत्र, देवगणोंकी प्रार्थनामें विश्वकम्माद्वारा सूर्य्यतेज शातन, मूर्य्यका परिजनादिकी- र्त्तेन, प्रवरकथन, पृथिवीसे सूर्य्यका दूरत्वनिरूपण, अन्तारक्षलोक वर्णन, व्योममाहातम्य वर्णन, सुमेरु संस्थानादि कीर्त्तन, शाम्बकतसूर्याराधन, सूर्य्यस्तवराज कीर्त्तन, शाम्बछत सूर्य्यप्रासादलक्षण, १२४-१३८ सर्य्यकी सात विभिन्न प्रकारकी प्रतिमानिर्माण कथन, सरुपरीक्षादि निरूपण, प्रतिमालक्षण कीर्त्तन, अधिवास विधान, मण्डलविधि प्रतिष्ठि- तमूर्तिका स्नानादिविधान, ध्वजारोपण विधि, गौरमुख शाम्ब सम्वादमें ध्वजांकमुनिका उपाख्यान, भोजकगणोंकी उत्पत्ति कथन, अभ्यंगाहि विधान, १३७-१५० ऋतुविशेषमें देवतागणोंका सर्घ्यरथाव्स्थान निरूपण, सर्घ्यपूजक गणोंको निर्माकधारणमें फलाधिक्य, अब्यंगोत्प- त्तिकथन, धूपावीधि, वासुदेवके सम्मुखमें कंसदारा भोजकज्ञान स्वक्रम- वर्णन, भोजनकरानेयोग्य बाह्रणनिरूपण, स्टर्यका प्रियोपासक उक्षण, सुदर्शनचकागमविवरण, सर्घ्यमंत्रदीक्षा विधान, पुराणोतिहासश्रवणादि पाठप्रकारकीत्तेन, अदित्यमाहात्म्य श्रवणविधि.विष्णुपर्वके पूर्वभागमें १४१ अष्टमीकल्पमें शिवमाहात्म्य, १५२ प्रात- ष्ठाविधान, १५३ छिंगप्रतिष्ठा विधान, १५४ महादेवमाहात्म्य, १५५ छिंगप्रतिष्ठाविधि, १५६ लिंगलक्षण, १५७ लिंगार्चन विधि, १५८- १७१ हिंगप्रतिष्ठा समाप्ति, ९७२-९७९ विष्णु और सनत्कुमार सम्वाद, १८० अष्टकाष्टमी, १८९ दाम्पत्यपूजन, १८२-१८३ विष्णु सनत्कुमार सम्वाद, १८४ विष्णुकृतस्तव, १८५ शतरुद्रीय, १८६ महा देवमाहात्म्य, १८७ महादेवकी रथयात्रा, १८८ महादेव रूपवत १८९ महावत, १९०-१९३ महावतविधि, १९४ पुष्पाध्याय, १९५-१९६ महाष्टमी, १९७ ज्यन्त्यष्टमी, १९८-२०२ गौरीमाहात्म्य, २०३- २०४ गौरीविवाह, २०५-२०६ चित्रसेनकत स्तव, २०७-२१० बह्लहत्यामें पायश्वित्तविधि, २११-२१३ बह्लहत्या प्रायश्वित्त, १९४ सुरापान प्रायश्चित्तविधि, २१५-२१८ नवमीकल्पमें दुर्गामाहात्म्यू, २१९ भगवतीस्तोत्र, २२०-२२१ चण्डिकाराधन, २२२ चण्डिका स्तव, २२३-२२४ दुर्गास्नान फल, २२५-२३० दुर्गामा- हात्म्य २३१ दुर्गामाहात्म्यमें दोनों नवमी, २३२ भगवतीनवमी, २३३ रथनवमी, २३४ विष्णुछत भगवतीका स्तव, २३५- २३७ महान्वमी, २३८-२४० सर्व मंगलार्चन विधि, २४१ मंत्रोदार, २४२-२४७ भगवतीयज्ञ, २४८-२४९ सिद्यध्यास, '२५'० रहत्वय, २५१-२५१ कौजस्मिवध, २५३ कुम्मान- कुम्भवध, २५४ निकुम्भवध, २५५ कुम्भवाहवध, २५६ सुकुम्भवध, २५७-२५९ घण्टाकर्णवध, २६० मेघनादवध, २६१ जम्भासुरवध, २६२ रुरुउपाख्यान, २६३ रुरुवध, मङ्गलविधि, २६४-२६७ मातृ- मण्डलविधान, २६८ देवीका नाम विधान, २६९ रथयात्रा, २७० दुर्गायात्रा समाप्ति, २७३-२७३ मंत्रोद्धार, २७४-२७५ आनन्द- नवमीकल्प, २७६ नन्दिनीनवमी, २७७ नन्दानवमी २७८ नन्दकल्प, २७९ नन्दिनीप्रतिष्ठा, २८० महानवमी कल्पसमाप्ति, २८१ प्रतिष्ठा- तंत्रमें मूमिपरीक्षा, २८२ प्रासादछक्षण, २८३ शिलालक्षण, २८४ बह्लण्याचीलक्षण, २८५ प्रतिमालक्षण, २८६ प्रतिष्ठामंत्रमें अधिवासविधि, २८७ नवमीकल्पसमाप्ति.</p>
+<p>मध्यतंत्रके उपारीभागमें-१ सूतऋषिसम्वादमें उपरिभागप्रसंग, २-३ पातालवर्णन, ४ ज्योतिश्चक, ५-६ गुरुमाहात्म्यकथन, ७ पुस्त- कादिमान लक्षण, ८--९ यूपनियम, १०-१७ प्रतिमालक्षण, १८ षोडशोपचारविधि, १९ आग्निनाम, २० द्रव्यपरिमाण, २१ द्रव्यनिर्णय, २३-२४ मण्डलकथन, २५ मण्डलाध्याय कथन.</p>
+<p>मध्यतंत्रके द्वितीयभागमं-१ मूल्यकथन, २-५ तिथिखण्ड, ६ वता- दिकथन, ७ प्रवरकथन, ८ वास्तुनिर्णय, ९-१० अर्घ्यदानविधि, ११ -२२ मध्यप्रतिष्ठा विधि, २३ क्षुद्रारामप्रतिष्ठा विधि, २४-२५ अश्व- त्थप्रतिष्ठा विधि, २६ वटप्रतिष्ठाविधि.</p>
+<p>तृतींयभागमें-१-५ पुष्पारामप्रतिष्ठा विधि, ६-७ सेतुप्रतिष्ठा विधि, ८-११ बहहोम विधि, १२-१४ प्रतिष्ठाविधि, १५-१६ महालक्ष्मी जत प्रतिष्ठाविधि, १७ एकादशीवत प्रतिष्ठाविधि, १८ पवित्र विधान, १९ ध्वजारोषण, २० कुम्भदानविधि, २१-२२ पासादपातिष्ठा विधि।</p>
+<p>चतुर्थभागमें- १ दानविधि, १-७ धेनुदान विधि, ८- १० प्रायश्वित्त विधि, ११ सुरापान प्रायश्वित्त.</p>
+<p>भविष्य ।</p>
+<p>प्रथमभागमें-१ सूतके साथ ऋषियोंके सम्वादमें उत्तर विभागप्रतिज्ञा कथन, गाईस्थ्याश्रम प्रशंसा, २ धर्म्ममाहात्म्य कथन प्रवृत्ति निवृत्ति भेदसे दोषकारके कम्म निरूपण, निवृत्ति प्रशंसा, शमदमादि षांडशाविधगुणानिरूपण, बाह्यणोंके गुण निरूपण,रुद्रसे जगत् सृष्टि प्रकिया- कथन, विशेषरूपसे सेश्वरसांख्यका मत प्रतिपादन, रुइसे ब्रह्मा और विष्णुकी उत्पत्ति कथन, युग मन्वन्तर कालादि निरूपण, ३-४ मह- लोंक और तपोलोकादिका संस्थानादि निरूपण, उस उस स्थानके अधिवासि कथन, ब्रह्मलोकादि वर्णन, रुद्रलोक वर्णन, सप्तपाताल वर्णन, जम्बू और प्रक्षआदि सप्तद्वीपका वर्णन, जम्बुद्वीपका संस्थानादि कथन, उस स्थानका वर्ष और पर्वतादि स्थान निर्देश, ज्योतिश्वक निरूपण, सूर्घ्य और चन्द्रका शीघ गामित्व निरूपण, उनका नीचोचादि कथन, ५ बाह्यण प्रशंसा,बाह्यण मुखसे देव पितृलोक आदिक भोग कालकथन बाह्यणको देखकर अभिवादन न करनेसे प्रत्यवाय कथन, मनुष्योंमें तीन प्रकारके अधम लक्षण,दो प्रकारके विषम लक्षण,चार प्रकारके पशु लक्षण, त्रिविध पापलक्षण, त्रिविध पापिष्ठलक्षण,सप्तविध नष्टलक्षण, पाँचप्रकारके लक्षण,द्विविध रुष्ट लक्षण;छैप्रकारके दुष्टलक्षण, द्विविधपुष्ट लक्षण,अष्टविध कुष्ठ लक्षण,दिविध आनन्द लक्षण,दिविधकारा लक्षण,सरण्डलक्षण, त्रिकु लक्षण, चण्डचपल मलीमसादिका लक्षण, दण्ड,पण्ड,खल, नीच,वाचाल, कदर्घ्य आदिके लक्षण और उनका अवान्तर भेद कथन६-७गुरु निरू. पण,द्वादशी अमावस्या तिथिमें दानविधान,अपर पक्षमें तर्पणविधि,पितृस्तोत्र कथन, ज्येष्ठभाताको पितृतुल्यत्व कथन पुराण अवण फल कथन,उनका कम कथन,धम्मशास्त्र आगम तंत्र यामल डामर परायण आदिके अधिष्ठातू देवता कथन,मधुक्षीरा यवक्षीरादिकी परिभाषा कथन,कद्रुके आगे वासुदेवके गुणकीर्त्तमें फल कथन, दुर्गाके आगे वासुदेवके गुणकीर्त्तनमें दोषकथन, पुस्तकादि हरणके दोष कीर्त्तन, पुराणादि लिखनेके नियमादि कथन, अबाह्मणकी लिखीहुई पुस्तकको निष्फलत्व कथन, लिंपिकरणमें दिङ्- निरूपण और निषिद्ध दिन कथन, लिपिकरण वेतन, महणादिमें प्रत्य- वाय कथन, पुस्तक परिमाणादि कथन, ताड अगर भोजपत्रादि विधान, पुराण पाठमें स्वरादि विधि कीर्त्तन, शुद्रको धर्म्भशास्त कथन निषेध पुराण वाचकको व्यास उपाधि, ८-२२ अनध्याय काल निरूपण, छात्र लक्षण, अध्यापना प्रकार कथन, म्लेच्छोक शास्त्रादि पारित्यागकी आवश्यकता कथन, कलिमें निगम ज्योतिष, वेद आदिके संग्रहमें दोष कथन, अन्तर्वेदि बहिर्वेदि कर्म निरूपण, देवगृह निर्माणादि विधि कथन, पुष्करिणी और दीर्घिकादि परिमाण कथन, प्रासाद, पुष्करिणी आदिकी प्रतिष्ठा न करनेका दोष कथन, पतित देवगृहादि संस्करणका फलकथन, जलाशय दानादि माहात्म्य कीर्त्तन, शिवलिङ्ग चालनादि निषेध कथन, पुष्करिणी करण योग्य स्थान निरूपण, जलाशय प्रतिष्ठा करके यूपादि निरूपण भूमिशोधनादि विधि कीर्त्तन, मुद्रादि सप्तत्रीहि कथन, जलाशय और गृहादि आरंभमें वास्तु बलिदानादि कथन, वृक्षरोपणादि विधि कथन, नदीतट श्मशान और घरके दक्षिण और तुलसी वृक्षरोपण दोष कर्त्तिन अश्वत्थ और वृक्षरोपण फल कथन वृक्षच्छेदनका दोष कीत्तरि, उद्धिज विद्या कथन, वृक्षोंका देहादिकथन, १९–२० कूपादि प्रतिष्ठा वि्धि, प्रतिमा लक्षण कथन, उसका अङ्ग प्रत्यङ्गादिका पारमाण कथनपूर्वक निम्मीण प्रकार कीर्त्तन, कुण्ड निर्माण प्रकार कथन, होम विशेषमें होमसंख्या निरूपण, कुण्ड संस्कार विधि कथन, होम विधि कथन, वह्नि जिह्वा कथन, होमावसा- नमें पूजा विधान, षोडशोपचार मंत्र कथन, होमभेदमें वह्निनाम भेद कीर्त्तन, होमद्रव्य परिमाण कथन, छिन्न भिन्न द्वारा होम करणमें दोष कथन, २१-२२ प्रतिष्ठाके वृक्षादि निरूपण खुक् सुवादि निर्माण प्रकार कथन, होम संख्या करनेके निमित्त गंगामृत्तिका गृटिकादि विधान उसके आसनादि निरूपण देवता भेदसे मण्डल निर्माण प्रकार कीर्त्तन,वेदी निर्माण प्रकार कथन, मण्डल निर्माण प्रकार कथन, मण्डप, निर्माण प्रकार कथन, मण्डपकी द्वारादि करण विधि, पद्मादि निर्माण प्रकार, कौञ्च घाण निर्माण प्रकार कीर्त्तन, प्रासादमें मयूर वृषभ सिंहादि मूर्ति निर्मा- णकी फल श्रुति कथन, सर्वतोभद्र मण्डलादि निर्माण प्रकार कथन,राज- इव्य प्रमाण कीत्तन, यज्ञका स्वर्ण दक्षिणादि पारेमाण कथन, दक्षिणा दानकी आवश्यकता कथन, पुराण पाठकी दक्षिणा निरूपण।</p>
+<p>द्वितीय भागमें १-४ शाल्याम दानकी दक्षिणा कथन, पूर्णपात्र परिमाणादि कथन, कुण्डलादि निम्मीण, वेतनादि निरूपण, पुष्करिणी आदि खोदनेका परिमाण और वेतनादि निरूपण वस्त्रनिर्माणादिका वेतने कथन, नरवाहनादिका वेतनादि निरूपण, शान्तिकल्शादि निरूपण, उसमें पञ्चपछवादि दानकी आवश्यकतादि कथन, कल्श स्थापनकी विधि कीर्त्तन, चन्द्र सूर्य्यादिका चतुर्विध पारेमाण लक्षण कथन, कम्म विशेषमें मास विशेषका नियम, मलमाममें प्रतक्रिया विधान, कथन सपिण्डनादि विधि कीर्त्तन, शुक्रका उदय और अस्तकाल,युद्धादि कथनदिराषाढादि निरूपण, ५-१० पूर्वाह्नमें देवकार्य कंत्तव्यता, मध्याह्वमें एकोदिष्टादि कर्त्तव्यता, खर्वदर्पादि त्रिविध तिथि उक्षणादि कीर्त्तन शुक्ल रूष्णतिथि ब्यवस्था कथन, युग्मादि तिथि व्यवस्था कथन,तिथि की उपवास व्यवस्था कथन, अम्बु घट आद विधि, भार्थ्या पुत्र रहित का यज्ञानुष्ठानादिमें अनधिकार कथन, कार्तिकमासादिमें स्नान दाना- दिकी फल्आति कथन, अशून्य शयनवत विधान, आवण पंचमीमें</p>
+<p>मानस पूजा, भाद्रमासमें षष्ठी पूजा, और जन्माष्टमी व्यवस्था, दशहरा</p>
+<p>कथन, एकादशीका उपवास कथन, विष्णुश्रंखलादि निरूपण, शको-</p>
+<p>त्थान विधि, रटन्ती चतुईशी, शिव चतुईशी, चैत्रादि पूर्णिमाम स्नान</p>
+<p>दानादिकी फैल श्रुति कथन, ११-१७ काश्यप, गौतम, मौड़ल्य,</p>
+<p>शाण्डिल्य आदि गोत्रका प्रवर कीत्तिन, वास्तुयांग विधान कथन, मण्डल निम्मीणादि कथन, वास्तुयागमें कथित समस्त देवगणोंका ध्यानादि कथन, उनकी पूजा विधि कथन, अर्ध्य दान विधान, गृह्याग्नि विधि कीर्तन, होम विधान कथन, वहि जिहाका ध्यान कथन, द्वादि प्रतिष्ठाके पूर्वदिनमें अधिवासन विधि कथन, होतृ आचार्य्यादि वरण विधि कीर्त्तन, सर्वत्र यज्ञादिमें संकल्पकी आवश्यकता निरूपण, संकल्प विधि कथन, प्रतिष्ठादिके मास तिथि नक्षत्र वारादिनिरूपण, मण्डपवेदी आदि निम्मीण प्रकार कथन, जलाशय प्रतिष्ठादि वृद्धि आद्ध कर्त्तव्यता कीर्त्तन, जलाशय मतिष्ठा विधान कथन.</p>
+<p>तृतीय विभागमें १-११ । आरामादि प्रतिष्ठा विधि कीर्त्तन, गोप्र- चार विधान कथन, अनाथ मण्डप दान विधि कथन, प्रपादान विधि कथन, क्षुद्राराम प्रतिष्ठा विधि कथन, अश्वत्थ वृक्ष प्रतिष्ठा विधि कथन, पुष्करिणी प्रतिष्ठा प्रयोग कथन, वटस्नान ।विधि कथन, बिल्वप्रतिष्ठा विधि कथन, शिलादारुमयादि मण्डप प्रतिष्ठा विधि, पुष्पाराम प्रतिष्ठा विधि, तुलसी प्रतिष्ठा विधि कथन, सेतुप्रतिष्ठा विधि कथन, भूमिदान विधि कथन, सामान्य प्रकारसे अधिवासन विधि कथन, दुनिंमित्त निरूपण, उत्तर विभागका अनुकम.</p>
+<p>४ भविष्योत्तर।</p>
+<p>१ व्यासजीका आना, २ ब्रह्मांडोत्पत्ति, ३ वैष्णवी माया कथन, ४ संसार दोष ख्यापन, ५ पापोत्पादक कम्म भेद कथन, ६ शुभाशुभ कर्म्भ फल निर्देश, ७ शकट वत कथन, ८ तिलक वत कथा, ९ कोकिल वत, १० बृहत्तपोवत, ११ नरवत, १२ पंचामि साधन, रम्भा तृतीया वत कथा, १३ गोष्पद तृतीया वत कथा, १४ हारे- काला वत, ( हारेताली वा हारेकाली ), 9 ४ लंखिता तृतीया वत, १६ अवियोग तृतीयांवत, १७ उमामहेव्यंरवत, १८ रम्भातृतीयात्रत, १९ सौभाग्याष्टक तृतीयावत, २०अनन्त तृतीयावन, २१ रसकल्याणी वत, २२ आईनिन्दकरी वत, २३ चैत्र भाइपद माघ तृतीयावत, २४ अनन्ततृतीया वत, २५अक्षयतृतीया वत,२६अंगारक चतुर्थी वत, २७ विनायक स्वपन चतुर्थी वत, २८-२९नागशान्ति वत, ३०सारस्वतवत, ३१ पंचुमी वत, ३२ श्रीपञ्चमी वत, ३३ अशोक षष्ठी वत ३४ फल्एषष्ठी वत, ३% मन्दारषष्ठी वत, ३६ छछित षष्ठी वत, ३७ कार्तिकेयषष्ठी वत, तत्प्रसंगमें स्कन्दपुराणीय कपिछा षष्ठीवत कथा, ३८ महातप सप्तमी वत, ३९ विजया सप्तमी वत, ४० आदित्य मण्डप विधि, ४१ त्रयोदश वर्ज्यो सप्तमी वत, ४२ कुक्कुटी मर्कटी वत, ४३ उभय सप्तमी वत,४४ कल्याण सप्तमी वत, ४५ मप्तमी वत ४६ कमला सप्तमी वत, ४७ शुभ सप्तमी बत ४८ आदित्य स्वपन सप्तमी वत, ४९अचडा सप्तमी वत, ५० उमा सप्तमी वत, तत्रसंगम स्पर्धे पुराणान्तर्गत पुत्रकाम छब्ग पञ्चमी वत, ५९ आमाष्टमी वत, ५२ दूर्वाष्टमी वत ५३ छूष्णाष्टमी वत, ५४ बुधाष्टमी वत, ५५ अनघाष्टमी वत, ५६ सोमाष्टमी वत, पुछ श्रीवृक्षनवमी वत, पुछ ध्वज नवमी वत, पुछ उल्कानवमी वत, ६० दशावतार दशमी वत, ६१ आशादशमी वत, ६२ तारक दादशी वत, ६३ अरण्य द्वादशी वत, ६४ रोहिणी चन्द्र वत, ६५ हरिहर हिरण्य प्रभाकरादिका अयोग वत, ६६ गोवत्सद्वादशी वत, ६७ द्वादश जनोत्थापन द्वादशीव्रत, ६८ नीराजन द्वादशी व्रत, ६९ भोष्मपञ्चक व्रत, ७० मल्लद्वादशी वत, ७१ भीम द्वादशी वत, ७२ वणिक वत, ७३ अवण द्वादशी वत, ७४ सम्प्राप्ति द्वादशी वत, ७५ गोविन्ददादशी वत, ७६अखण्ड द्वादशा वत, ७७मनोरथ द्वादशी वत,७८तिल द्वादशी वत,७९ सुरुत द्वादशी वत, ८० धरणी वत, ८१ विशोक द्वादशी वत, धेनु विधान, ८२ विभूति द्वादशी वत, ८३ अनंग द्वादशी वत, ८४ अंक पाद वत, ८५ श्वेत मन्दार निम्बार्क करवीराऽर्क वत, ८६ यमादर्श त्रयोदशी वत, ८७ अनंग त्रयोदशी वत, ८८ पाली वत, ८९ रम्भा वत, ९० आनन्द चतुर्दशी वत, ९१ अवणिका वत, ९२ चतुर्दश्यष्टमी नक्त वत, ९३ शिवचतुर्दशी वत, ९४ सर्वफल रयाग चतुर्दशी वत, ९५ जयपूर्णिमा वत, ९६ वैशाखी कार्तिकी माची ( पूर्णिमा ) वत, ९७ युगादि तिथिमाहात्म्य, ९८ सावित्री वत, ९९ कार्तिकमें छत्तिका वत, १०० पूर्ण मनोरथ वत, १०१ अशोक पूर्णिमा वत, १०२ अनन्त- फल वत, १०३ साम्भरायणी वत, १०४ नक्षत्र पुरुष वत, १०५ शिवनक्षत्र पुरुष वत, १०६ सम्पूर्ण वत, १०७ कामदान वेश्या वत, १०८ ग्रह नक्षत्र व्रत, १०९ शनैश्चर व्रत, ११० आदित्यदिन नक्त विधि, १११ संकान्त्युचापन वत, ११२ विष्टिवत, ११३ अगस्त्यार्घ्य विधि वत, ११४ अगस्त्याच्य विधि, ११५ शुक्त बहस्पत्यर्घ्य, ११६ वत- पञ्चाशीति, ११७ माधस्नान विधि, ११८ नित्यस्नानविधि ११९ रुद- स्नानविधि, १२० चन्द्रादित्यग्रहण स्नानविधि, १२१ अनशन वत विधि, १२२वापी कूप तडगोत्सग व्रत विधि,१२३वृक्षोद्यापन विधि,१२४देवपूजा फल, १२५ दीपदान विधि, १२६ वृषोत्सर्ग विधि, १२७ फाल्गुनोत्सव विधि, १२८-१३० मदन महोत्सव,१३१ भूतमातोत्सव,१३२ श्रावणी पूर्णि- मामें रक्षाबन्धन विधि, १३३ महानवम्युत्सव विधि, १३४ महेन्द्र महोत्सव, १३५ कौमोदकी निर्णय, १३६ दीपोत्सव विधि, १३७ लक्षहोम विधि, १३८ कोटिहोम विधि, १३९ महाशान्ति विधि, १४० गणनाम शान्तिक, १४१ नक्षत्रहोम विधि, प्रसंगोंन ब्रह्मपुराणाउन्तर्गत अपराध, शतव्रत और गरुड्पुराणीय विष्णुसम्वाद्में काञ्चन वत कथा, १४२ कन्या प्रदान, १४३ बाह्मण्य विधि शुश्रूषा, १४४ वृषदान विधि, १४५ प्रत्यक्ष धेनु दान विधि, १४६ तिल्धेनु दान विधि, १४७ जल धेनु विधि, १४८ घृत घेनु विधि, १४९ खवणधेनु विधि, १५० सुवर्णधेनु विधि,१५१ रत्नधेनु विधि, १५२ उभय मुखी धेनु विधि, प्रसङ्गक्रमसे आदि वराह पुराणोक कपिलादान माहात्म्य कथा, १५३ महिषीदान विधि, १५४ अविदान विधि, १५५ भूमिदान माहात्म्य, १५६ पृथिवदिान माहात्म्य, १५७ हलपंक्तिदान विधि, १५८ अपाकदान विधि, विष्णुपूजा रुद्रप्रार्थना मंत्र, स्कन्दपुराणोक्त अर्द्वोदय</p>
+<p>त्रतकथा और बराह पुराणोक्त अद्धादय, ापतृस्तव, १५९ गुर्व्वष्टभी वतप्रसंग कमसे स्कन्द- पुराण शिवरात्री व्रत कथा १६०-१६१ उमामेहश्वर सम्वादमें शिव- रात्री व्रतोग्रापन विधि, तत्प्रसंगमें श्रीविश्वरूप निवन्धकें दान खण्डोक्त बृहस्पाति सम्वादमें चन्द्र सहस्रोयापन विधि तथा बृहस्पति वसिष्ठ सम्वादमें भीमरथीव्रत और स्कन्दपुराणीय सिद्धि विनायक पूजन विधि, १६२ भौमस्तुति, १६३ गृहदान विधि, १६४ अन्नदान माहा- त्म्य, १६५ स्थालीदान विधि, १६६ दासीदान विधि, १६७ प्रपादान- विधि, १६८ अग्निकाष्ठिका दान विधि, १६९ विद्यादान विधि, १७० नुलापुरुषदान विधि, १७१ हिरण्यगर्भदान विधि, १७२ ब्रह्माण्डदान विधि, १७३ कल्पवृक्षदान, १७४ कल्पछता दान, १७५ गजरथाश्व- दान विधि, १७६ काळपुरुष दान विधि, १७७ सप्तसागर दान विधि, १७८ महाभूत घट दान विधि, १७९ शघ्यादान विधि, १८० आत्मप्रतिकतिदान विधि, १८१ हिरण्याश्व दान विधि, १८२ हिरण्यरथ दान विधि, १८३ रूष्णाजिन दान विधि, १८४ विश्वचक्र दान विधि, १८५ हेम हास्ति रथि दानविधि, १८६ भुवन दानप्रतिष्ठा विधि, १८७ नक्षत्रविरोषण द्रव्यविरेष दान विधि, १८९ वराहदान विधि, १९० धान्यपवत दान विधि, १९१ लवणपर्वत दान विधि, १९२ गुडा दल दान विधि, १९३ हेमपर्वत दान विधि, १९४ तिलाचल दान विधि, १९५ कार्पासाचल दान विधि,१९६ घृताचल दान विधि, १९७ रत्नाचल दान विधि, १९८ रौप्याचल दान विधि, १९९ शर्कराचलदानविधि, अविष्यपुराणकी जा चारेषकारकी पौथी पाई गई हैं, उनकी विषयसूची दीगई ( १ ) किन्तु बात यह है कि, इन मेंसे हम किसीको भी आदिभविष्य कहकर ग्रहण नहीं करसकते.</p>
+<p>मत्स्यपुराणके मतसे-</p>
+<p>“ यत्राधिकृत्य माहात्म्यमादित्यस्य चतुर्मुखः ।</p>
+<p>अघोर्कल्पवृत्तान्तप्रसङ्गेन जगत्स्थितम् ॥</p>
+<p>मनवे कथयामास भूतग्रामस्य लक्षणम् ।</p>
+<p>चतुईशसहस्राणि तथा पञ्चशतानि च॥</p>
+<p>भविष्यचरितप्रायं भविष्यं तदिहोच्यते ” ५३ । ३१</p>
+<p>जिस यन्थमें चतुर्मुख ब्रह्माने सूर्य्यका माहात्म्य वर्णन करके अघोर कल्पवृत्तान्त प्रसंगमें जगत्की स्थिति और भूतयामके लक्षण वर्णन किये हैं जिसमें अधिकांशही भविष्य चारेत वर्णित और १४५०० श्लोक युक्त हैं, वह भविष्यपुराणक नामसे विख्यात है.</p>
+<p>शैव उत्तरखण्डके मतसे-"भविष्योक्ते भविष्यकम्" अर्थात् भविष्याक्ति वर्णित होनेसे भविष्य पुराण नाम हुआ है.</p>
+<p>(१) ग्रन्थान्तरमें-१० करवीर व्रत, ११ भद्रोप चार, प्रतिपद व्रत, १२ अशून्यशयन द्वितीय वत, १३ गोपद त्रिरात्र व्रत, २० रसकच्याणी तृतीया वत, २१ रसकच्याणी त्रत, २२ आनन्दकतृतीया वत, ३२ विषष्ठी वत, ३४ षष्ठी वत, ३८ शाण्डिल्यसप्तमी वत, ४१ अभीष्टसंतमी वत, ४५ शर्करासप्तमी वत, ५१ जन्माष्टमी वत, ८१ अनन्तचतुर्द्शी व्रत, ९ साम्भगयणी व्रत, ( ? ) ९६ भद्रा व्रत, ९८ भार्गवार्घ्य विधि, ११० मूतमा छोत्सर्ग विधि, ११४ होम विधि, १२८ परक्षी रधेनु दान विधि, दधि धेनु दान विधि, मधुधेनु दान विधि, १४८ इसके पश्चात् फडधेनु दान विधि,नवनीतधेनु दान विधि, रसघेनु दान विधि, १४९ फिर ऋष्णगोदान विधि, गोसहस्रदानविधि, वृषदान विधि, १२५ फिर अश्वदान विधि, कत्तेव्य निर्णय, प्रेतृत्व पार्रहारक दान विधि, आद्धतत्त्व निर्णय, आद विधि, बाह्यविवाहादि लक्षण, १५४ फिर विश्वचक दान विधि, १८५ अच्यायके पीछे वर्त्तमान ग्रन्थोंके १११ अध्यायके साथ आदर्श ग्रन्थके १९९ अध्याय- गत शर्कराचल दान माहात्म्य पर्य्वत विषयगत मेल है । दोनोंके बीचमे जो असाम- झस्य वा बिषयगत पृथक्षन रुक्षित हुआ है, वही ऊपर सन्निवेशित हुआ किन्तु वर्त्तन प्रन्थमे अतिरिक्त और भी कई अध्याय देखे जाते हैं, यथा १७२ सदाचार-</p>
+<p>भविष्य ।</p>
+<p>बम्बई के छपे भविष्यपुराणके देखनेसे विदित होता है कि यह सब भविष्य उसमें संयुक्त है इसमें पर्व भी हैं हम उनकी सूची यहां प्रकाश करते हैं प्रथम बाह्मपर्व</p>
+<p>१ मङ्गलाचरण, शतानीककी राजसभामें भृगुव्यासादिका आगमन भविष्यपुराण प्रस्ताव, २ भविष्यपुराण विभाग विराट् ब्रह्माण्ड सृष्टिदेवादिसृष्टिवर्णन, ३ वर्णाश्रमोंके धर्म जातकर्म संस्कारादि, ४ केशान्तकर्म ब्रह्मचर्य वर्णन, ५ स्त्री सामुद्रिक लक्षण वर्णन,६ स्त्रीलक्षण सद्वृत्त कथन, ७ अष्टविधि विवाह लक्षण वर्णन, ८ गृहस्थ धम स्त्री पुरुष सदूवृत्त वर्णन, ९ पुरुष विषयमें स्त्रीका वत्तीव आगम प्रशंसा, १० पतिव्रता स्त्रीधर्म,११ पतित्रता स्नियोंकी गृहकायमें दक्षता, १२ स्त्री धर्म, स्त्री कर्तव्य वर्णन १३ स्त्री सदाचार वर्णन, १४ प्रोषित भर्तृका सपत्नी कर्तव्य वर्णन, १५ यति शुश्रूषामें सपत्नी वृत्ति वर्णन, १६ पंच यज्ञ, तिथि वत प्रतिपदा- का वत माहात्म्य वर्णन, १७ ब्रह्मार्चन विधि वर्णन, १८ कार्त्तिक रूष्ण मतिपदामें ब्रह्मपूजन माहात्म्य, १९ द्वितीया व्रत च्यवन सुकन्या वृत्तान्त वर्णन, २० फल दितीया अशून्य शयन वत वर्णन, २१ तृतीया वत, २२ चतुर्थी विनायक वत, २३ विद्रेश पूजा, २४ सामुद्रिक</p>
+<p>लक्षण २५ पुरुष शुभाशुभ लक्षण, २६ पुरुष सामुद्रिक लक्षण,२७ राजदेह लक्षण वर्णन, २८ स्त्री सामुद्रिक छक्षण, २९ गणेशाराधन, ३० निम्बादि मूलमय गणेश पूजन, ३१ मुखाह्वांगार चतुर्था, ३२ नाग- पञ्चमी वत, ३३ नागजाति उत्पत्ति, ३४ कालदृष्ट वृत्त वर्णन, ३५ सप्तधातु गत सर्पविषौषधिक्रिया कथन, ३६ सर्पविष चिकित्सा, ३७ भाइपद नाग पंचमी वत, ३८ आश्विनमें नाग पूजा, ३९ स्कृन्द षष्ठी त्रत, ४० कार्तिक माहात्म्य, ४३ बाझगोंका बाह्यण्य विवेक, -लक्षण कथन, १७३ व्रतसमुद्दके नामकीर्त्तन १७४ मत्स्यपुराणोक्त तिलपात्र दान विधि, १७५ ऋषिपंचमीवत, १७६-१७७ ऋषिपंचमी वता विधि कथन। ४२ बाह्मण्य संस्कार,४३वर्णव्यवस्था विवेक वर्णन, ४४ वर्णधर्म विभाग, ४५ कार्तिकेय माहात्म्य,४६ कार्तिकेय पष्ठी व्रत,४७ सममीकल्प आरभ शाक सप्तमीवत कथन, ४८ आदित्य माहात्म्य, ४९ आदित्याराधन विधि, ५०रथसप्तमी माहात्म्य, ५१ माव शुक्रा महासप्तमी वत, ५२ रथ- यात्रा विधि, ५३ सूर्यगति विवेक, ५४ आदित्यकी श्रेष्ठता, ५५ आदित्य रथयात्रा, ५६ रथपर्यटन विधिवर्णन, ५७ रथयात्राके उत्तर कर्तव्य कर्म, ५८ रथयात्रा माहात्म्य, ५९ माव शुक्ठा सप्तमीमें सूर्य्याराधन, ६० स्व पारेचर्या माहात्म्य, ६१ सय योग माहात्म्य, ६२ स्य दण्डिसम्वाद, ६३ ब्रह्मदण्डी सम्वाद, ६४ सप्तमी फल वर्णन, ६ ५ सप्तमी वत माहातम्य ६६ शाम्बरूयान, ब्रह्मा याज्ञवल्क्य सम्वाद, ६७ सर्व स्वरूप माहात्म्य, ६८ सिद्धार्थ सप्तमी वत,६९उस दिनके स्वमका फल वर्णन, ७०सर्षप सप्तमी वत माहात्म्य, ७१ ब्रह्माके केंह सयनाम,७२ शाम्बको दुर्वासाका शाप, ७३स्यके आराधनसे शाम्बका कुष्ठनाश,७४चन्द्रभागाके किनारे सर्यका द्वादश मूर्तिस्थान विभाग७ ५शाम्ब नारद समागम,७६ नारदका शाम्बक प्रति सर्यपरिवार कथन, ७७ सर्यका बिराट् रूप, ७८ सर्यका सृष्टचवतार माहातम्य,७९ विश्वकर्मा द्वारा स्यतेज शातन,८० सप्तमी वत माहात्म्य, ८१ विजयासप्तमी वत माहात्म्य, ८२ विजयासप्तमीवत माहात्म्य, ८३ नन्दादित्य वत माहात्म्य,८४भद्रानामक आदित्य वार वत माहात्म्य,८५ सौम्य आदित्यवार व्रत, ८६ कामद आदित्यवार व्रत, ८७ पुत्रनामक आदित्यवार वत, ८८-९२ जयन्त विजय आदित्याभिमुख हृदय रोगहर महाश्वेत नामक आदित्यवार वत कथन, ९३ सर्याराधन ९४ सर्यछे- कमें पुरुष वृत्तान्त वर्णन, ९५ आदित्यलय माहात्म्य, ९६-१०१ जब जयन्ती, अपराजिता, महाजया नन्दा भद्रासप्तमी वत, १०२ नक्षत्र पूजा विधि, १०३ स्वेपूजा, १०४ काम्योपवास, १०५ कामदा सप्तमीवत, १०६पापनाशिनीसप्तमीवन, १०७भानु पादद्वय वत, १०८- १११ सर्वार्थावाण्ति मार्तण्ड,अनन्त,अभ्यंग सप्तमीवत, ११२ तृतीयापद वत, ११३ आदित्यलय बंधन मार्जनादि फल, ११४आदित्यप्रतिमा स्नान योग, 994 कौसल्याका आदित्यअचैन विधि कहना, 99६ सत्राजित उपा- ख्यान, १९७ भोजक महात्म्य, ११८-११९ आदित्यके निभित्त दीप- दान माहात्म्य, १२० सर्यपूजा माहात्म्य, १२९ विश्वकर्माका सर्यतेज शातन, १२२ १२३ ब्रह्मादि देवताओंका स्येकी स्तुति करना, १२४ स्येंके अनुचरोंकी निरुक्ति, १२५ भुवन कोश वर्णन, १२६ छोकपाल लोक वर्णन, १२७ सांबकत स्थेस्तुति, १२८ स्प्रीका सांबको वर देना, १२९ साम्बको सर्यप्रतिमा लाभ, १३० चन्द्रभागाके किनारे साम्बका सर्य मूर्तिस्थापन करना, १३१प्रतिमा निर्माणमें दारुपरीक्षा, १३२ सर्वदेवप्रतिमा लक्षण, १३३ प्रतिमा प्रतिष्ठा विधि, १३४ प्रतिष्ठा मण्डल वर्णन, १३५ प्रतिमास्नानविधि, १३५ सर्यप्रतिमा अधिवासन प्रकार, १३७ सर्वदवप्र- तिष्ठा प्रासाद प्रकार वर्णन, १३८ध्वजारोपण प्रकार, १३९गौरमुख पुरोहित सांब सम्वाद, १४० साम्बका चन्द्रभागाके किनारे साम्बपुर वसाना, १४१ भोजक जाति वर्णन, १४१ अव्यङ्गोत्पात्त, १४२ नारदकी कही धूपदान विधि, १४४ व्यासदारा भोजकोत्पात्ति कथन,१४५-१४६ भोजक ज्ञानप्राप्ति वृत्तान्त, १४७ सूर्यको प्रिय अप्रिय भोजक लक्षण वर्णन, १४८ श्रीरूष्णको सुदर्शनकालचक्रपाप्ति, १४९ सूर्यचक सर्यदीक्षा विधि वर्णन, १५० स्थंडिलमें सर्यार्चन, १५१ और धर्म प्रस्ताव, १५२ सूर्यार्चनमें अनेक प्रश्न, १५३ देवतोंदारा सूर्यस्तुति, १५३ सूर्यका ब्रह्मादिके प्रति अपनी त्रयीमूर्ति कथन, १५५ आदित्यका बसाके प्रति स्व माहात्म्य कथन, १५६ शालिमामस्थलमें जाकर तप करते हुए बिष्णुके निमित्त सूर्यका वरदेना, १५७ सूर्यावतार कथा षस्ताब, १९८ सूसोंत्पाचि वृज्ञान्त, १९९ नानाविधि सूर्यावतार कथा, १६० ब्रह्मादिको मूर्यरूप दर्शन, १६१-१६२ सर्यपूजा फल प्रश्न १६३-१६४ सूर्यपूजा सूर्यवंधी वत, १६५ सब महीनोंका सप्तमी वत माहात्म्य, १६६ निक्षुभार्कवत माहात्म्य १६७ निक्षुभार्क वत, १६८- १६९ कामप्रद सर्यव्रत, १७० सर्यंके निमित्त गोदान, १७१ मागध वृत्तान्त, १७२ भोजक माहात्म्य, १७३ गरुडारुण सम्वाद, १७४ बसरुत सूर्य स्तुति, १७५ अरुणका गरुडको अग्नियज्ञ कथन, १७६- १८० अऱ्रणका गरुडको शान्त्याभिषेक कथन, १८१ भास्करद्वारा पंचविध धर्म कथन, १८२ ब्रह्मचर्य धर्म विवाह विधि वर्णन, १८३ पंचमहायज्ञ, आद विधि, १८४ आद कर्ममें बाह्मण धर्म, १८५ रात्रिमें आद निषेध। मातृआद वृद्धिआद कथन, १८६ प्रायाश्वित्त शुद्धि प्रकार, १८७ खषोल्क मंत्र माहात्म्य, धेनुदान माहात्म्य, १८८ भोजन सत्कार प्रकार, १८९ पात्र अपात्रमें दानका फल १९० पातक उपपातक फल्प्रकार, १९१–१९२ पातक उपपातकके भेदसे तीन प्रकारकी गति, यमयातना, १९३ दंतकाष्ठविधि, १९४ सप्तमीमें देखे स्वमका फल, १९५-१९६ सप्तमी अनुष्ठान वत नियम, १९७ वराटका विधि, १९८ व्यासोक सर्य माहात्म्य, १९९ स्र्य आराधनके मंत्र, २०० सर्यपूजाविधि, २०३ ब्रह्माद्वारा स्यमत्र कहना, २०२-२०३ आदित्यपूजा विधि कथन, २०४ रत्नव्योम प्रति- ष्ठामें भास्कराराधनविधि, २०५ सर्यमंडलके देवताओंकी आराधन विधि, २०६ सर्यमंत्रोद्धार विधि, २०७ सुर्यमहिमा, २०८ सप्त सप्तमी वत, २०९ द्वादश मास सप्तमी वत, २१० सर्यपूजामाहात्म्य, २१९ अर्क सम्पुटिका नाम सप्तमी वत, २१२ होम विधि, २१३ मंरीचि सप्तमी वत, २१४ स्र्यमंत्रोद्धार, २१५ सप्तमी वत माहात्म्य बाह्य पर्व समाप्ति.</p>
+<p>२ मध्यमपर्व ( प्रथम भाग )</p>
+<p>9 मंगळाचरण धर्मस्वरूप कथन, २ ब्रह्माण्डोत्पत्ति विस्तार, ३ पातालादि ऊर्ध्वलोक वर्णन, ४ भूलोक विस्तार ज्योतिश्चक कथन, ५ बाह्यण लक्षण, बाह्यण कर्तव्य, ६ बाह्यण माहात्म्य गुण वर्णन, ७ बाह्य- णोतिहास अवण माहात्म्य, ८त्राह्मणेतिहास विभाग, ९ अन्तर्वेदि बहिवेंदि प्रमाण, १० आराम कर्म वृक्षारोपण, ११ वापी कूपतडाग प्रतिष्ठा विधि, १२ प्रतिदेवता प्रतिमा वर्णन, १३ विविध कुण्ड निर्णय, १४ आहुति होम संख्यामान वर्णन, १५ अष्टादश कुंड संस्कार वर्णन, १६ होमावसाने षोडशोपचार वर्णन, १७ कर्म विशेषमें वाह्निनामकीर्त्तन, १८ होमार्थ इव्य प्रमाण वर्णन, १९ स्रुवदर्वीपात्र निर्माण, २० पूर्णाहुति होमनिर्णय, यथाविधि छत यागफल वर्णन, देवता और कर्मद्वारा विविध मण्डप निर्माण वर्णन २१.</p>
+<p>दूसरे भागमें १ मण्डलोद्धार वर्णन, २ कौंच बाणादि विविध मण्डल वर्णन, ३; कर्मानुसार दक्षिणादि मूल्यपारेमाण वर्णन, ४ पूर्णपात्र परिमाण कर्मानुसार वेतनपरिमाण वर्णन, ' कुछश निर्माण स्थापनादि प्रकार वर्णन, ६ महीनेके आश्रय अनुसार चार प्रकारके मासरूप लक्षण निर्णय, ७ देव पितृ कर्म विशषमें तिथि निर्णय, ८ तिथि विशेषमेंकर्म फलादि वर्णन, ९ गात्र प्रवर सन्तान वर्णन, १० बलि मण्डल- पूर्वक वास्तुयाग विधि, ११-१२ वास्तुपूजामें छन्द ऋषि वर्णन, १३ देवतार्ध्य दान विधि, १४ स्वगृह्योक्त अग्नि कर्म विधि, १५ अग्निकर्ममें कुशकंडिका स्थालीपाक विधान, १६ अग्निजिह्वा ध्यान वर्णन, १७ प्रतिष्ठापूर्वक दिन कर्तव्य विधि, १८ यज्ञकर्मानुसार बाह्मण योजन, १९ प्रतिष्ठा योग काल निर्णय पूर्वक प्रतिष्ठा विधान, २० गृहवास्तु प्रतिष्ठा देवाचन प्रकार वर्णन, २३ मध्यम प्रकारसे गृह वास्तु प्रतिष्ठा विधि ।</p>
+<p>तीसरे भागमें १ आराम प्रतिष्ठा विशेष विधान, २ गोप्रचारोत्सर्ग प्रतिष्ठा विधि, ३ क्षुद्र बगीचेकी प्रतिष्ठा विधि, ४ अश्वरथ प्रतिष्ठा पुष्कारेणी प्रतिष्ठा जलाशय प्रतिष्ठा विधि, ' नलिनी वापी इद प्रतिष्ठा, ६ क्षुद्र आराम बृक्ष प्रतिष्ठा, ७ एकादि वृक्ष प्रतिष्ठा, ८ पुनः अश्वत्थ प्रतिष्ठा, ९ वट प्रतिष्ठा, १० बिल्व प्रतिष्ठा, १९ पूग आम्र फल्युक्त वास्तु प्रतिष्ठा विधि, १२ शैल दारु तृणमय मण्डप प्रतिष्ठा, १३ महायूप प्रतिष्ठा, १४ पृष्पाराम प्रतिष्ठा, १५ तुलसी आदि वृक्ष प्रतिष्ठा विधि, १६ वृक्षादिकी उत्तम मध्यम अधम प्रकारकी प्रतिष्ठा विधि, १७ गोपचार प्रतिष्ठा विधि, १८ एक दिन साध्य प्रतिष्ठा विधि, १९ कल्पादि देवता प्रतिष्ठा, २० दुर्निमित्तसे प्रकट हुए आरेष्टोंकी शान्तिका प्रकार वर्णन, मध्यम् पर्व समाप्ति.</p>
+<p>इसके आगे प्रति सर्ग पर्व है प्रथम खण्डमें, 9 सत युगी वैवस्वत मनुसे सुदर्शन तक राजकाल कथन, २ त्रेता युगी राज्य वृत्तान्त वर्णनमें सुदर्शनसे लेकर सम्वरण राजाका समय वर्णन, ३ द्वापरयुग वर्णनमें सम्वरणसे छेकर म्लेच्छयज्ञकारी प्रयोतनृप पर्यन्त कथन, ४ म्लेच्छ यज्ञ वृत्तान्त, रूष्णका कलिको वरदेना सूतादिका हिमालय गमन व्या- सजीका भविष्य कथारंभ, म्लेच्छ भूमिके उत्कर्ष वर्णनमें आदम श्वेत नुहकी नाश महछछ बृहदहनूक मताचिछल्य, होमक न्यूह सीम सम भाव वृत्तान्त वर्णन, न्यूहका नौकारोहण, भारतवर्षका वृष्टिके जलमें निमग्नहोना, न्यूहका भूमिवास, मुनिकत देवी स्तुति, ५ न्यूह वंश वर्णन म्लेच्छभाषा विधान सिमहाम याकूत जुम्र माजूज, मदी, यूनान, इलीश तरलीश किती आदि राज्यकर म्लेच्छ वंश वर्णन, संस्कृत भाषासे अपनंश हुई वजुभाषा, महाराष्ट्र, यावनी गुरुण्ड भाषाओंके भेद वर्णन, यावनी भाषाके कुछ शब्दोंका अपभ्रंश वर्णन, इ आर्थ्यावर्तमें म्लेच्छोंका आगमन कारण, काश्यप बाह्मण वृत्तान्त, तिसके द्वारा सरस्वती स्तुति, तिसका म्लेच्छोंका शिष्य करना,मगध राजवंश वर्णन,गौतमकी उत्पत्ति. पट्टनमें बौद्ध धर्मका संस्कार, अर्कुदाचलपर कान्यकुब्ज दिजके बसहोम करनेसे प्रमर, सामवेदि, चपहानि, यजुर्विद इन चार प्रकारके क्षत्रियों की उत्पत्ति वर्णन. ७ कलिंजर अजमेर द्वारका, नगरियोंमें प्रमर चौहान शुक्रोंकी स्थिति वर्णन, अग्नि वंशा विस्तार, प्रमर वंश वृत्तान्त, प्रमर वंशमें विक्रमादित्यका जन्म, वेनाल विक्रम सम्वाद, प्रथम खण्ड समाप्ति.</p>
+<p>दूसरे खण्डमें, 9 पद्मावती कथा वर्णन, २ मधुमती वर निर्णय कथा, ३ बीरवर कथा वर्णन, ४ चन्द्रवती कथा, ५ हरिदासकी कन्या महादेवीकी कथा, ६ कामांगी कन्याकी कथा, ७ त्रिलोकसुन्दरी कथा, ८ कुसुमदा देवीकी कथा, ९ कामालसा नामक वैश्य कन्याकी कथा, १० गुणशेखर राजपत्नीकी कथा, ११ धर्मवल्टम भूपालकी कथा, १२ बाह्मण हत्या कथा, १३ सुखभाविनी वैश्यकन्या तथा चोर कथा, १४ चन्द्रावलीकी कथा, १५ जीमूत वाहन शंखचूड गरुड कथा वर्णन, १६ कामवरूथिनी नामक वैश्य कन्या कथा, १७ गुणाकरनाम दिजसुत और यक्षिणी कथा वर्णन, १८ मोहिनी नामक चोर बाह्मणकी स्त्री, तथा चोर पिण्डक कथा वर्णन, १९ विप्रपुत्र कथा वर्णन, २० अनंग मंजरी कथा, २१ विष्णुस्वामीके चार पुत्रोंकी कथा, २२ क्षत्रसिंह नृपतिकी कथा, विक्रमाख्यान वर्णन, २३ विक्रमका यज्ञ करना,भर्तु- हार्रे वृत्तान्त कथन, २४ सत्यनारायण कथा,नारद नारायण सम्वाद,२५ शतानन्द बाह्मणकी कथा, २६ चन्द्रचूड नृपककी कथा, २७ भिष्ठ कथा, २८ सत्यनारायण वतमें साधु वणिककी कथा, २९ साधुकी भार्याका दुःखी होकर सत्यनारायणका वत करना, साधुकी सद्गति, ३० कलियुगकी प्रवृत्ति देखकर पितृशर्म ब्राह्मणका देवीकी स्तुति करना, चतुर्वेदी बाह्रणोंकी उत्पत्ति, ३१ पाणिनी महर्षि वृत्तान्त वर्णन,<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">1</a></sup> स्थानोंमें विभाग,शाढिवाहनका शर्कोंको पराजय करना,आर्यदेश म्लेच्छ देशकी मर्यादा, ईश पुत्रका साम सिंहको म्लेच्छदेशमें स्थापन, शालि- वाहनका६ ०वर्ष तक राज्यकरना,३ शालिवाहन वंशीय नृप राज्य वर्णन, भोजराजकी दिग्विजय, कालिदासका चण्डीयागरभावसे वाहीकको मारना, मुहम्मदीय धर्म,शामसीह स्थलमें स्थिति वर्णन,भोजराजका समय,४भोज- वंशीय चृपति राज्य वर्णन,कलिवृद्धिके निमित्त भगवदवतारप्रस्ताव,वतपाने नाम आभीरीका भगवतसे पुत्रकी घात्रिके निमित्त तप करना, उसका सुमति नृपसे विवाह, उससेदेशराजवत्सराजकी उत्पत्ति, अजयचन्द्र और पृथ्वीराजकी उत्पत्ति, उनका परस्पर देष, ६ जयचन्द्र सुता संयोगिनीका स्वयम्बर, पृथ्वी- राजकी विजय, ७भीष्मराजके तपसे प्रसन्न होकर उनको इन्द्रका वोडा देना, पार्रमल राजके तपसे सन्तुष्टहोकरशंकरका उसके घर निवासका वरदेना, लक्ष्मणराजके तपसे प्रसन्न हो जगन्नाथका ऐरावत देना, ८ जंबुक राजादि राजमण्डल वृत्तान्त वर्णन, ९ देशराज वत्सराज विवाह वर्णन, १० रूष्णांश- चरित्र वर्णन,मछ कीडादि वृत्तांत वर्णन, ११ रूष्णांशद्वारा राजोंका परा- जय, १२कृष्णांशका शत्रुओंसे युद्ध, १३ युद्धका समय वर्णन, पृथ्वीराजका गुर्जर राज्यलेना,धर्मांश बलखानका विवाह वृत्तान्त, १४ जयन्तअव- तार कथा, उसकी इन्दुलनामसे विख्याति, इन्दुल चरित्र वर्णन, १ ५चण्डि- कादेवी वाक्य वर्णन, १६ बलखानि विवाह बलखानि संकट और उससे मुक्ति, १७ पृथ्वीराजको सप्तकौरवांश पुत्र प्राप्ति वर्णन,ब्रह्मानन्द विवाह वृत्तान्त, १८ इंदुलसे हंसोंका पद्मिनीवृत्तान्त कथन,इन्दुलका सिंहल गमन और युद्ध, १९ इन्दुलका पद्मिनीके संग विवाह, २० पांचालदेशके मयूरध्वजको स्कंद प्रसाद वर्णन, सुखखानि विवाह वर्णन, २१ सिंधुदेशके मयूरघ्वजकी कन्याके संग रूष्णांशका विवाह, २२ रुष्णांशका अपनी बहन चन्द्रावलीके घर गमन, २३ चित्ररेखाके संग इन्दुलका विवाह, २४ पृथ्वीराजके आगे चन्द्रका भाषा ग्रंथ निर्माण, जय पराजय वर्णन, २५ शारदानन्द राज-कन्याका स्वयंम्वर वृत्तान्त, २६ महावतीमें युद्धवृत्तान्त वर्णन, २७ कच्छदेशीय युद्धवृत्तान्त वर्णन, २८ रुष्णांशका पुराणभेद अवण, २९ किन्नरी कन्याकी उत्पत्ति, बौद्ध- रोज चीन साम राज्यके साथ युद्ध वृत्तान्त वर्णन, ३० लक्षण पद्मि- नीका लाना और युद्ध, ३१ रूष्णांशका शालयोषिद्विवाह वर्णन,देहलीमें म्लेच्छ राजा सहोदका आगमन, आर्थदेशमें म्लेच्छागमन वृत्तान्त वर्णन, ३२ चन्द्रवंशी राजोंका घोर समर, अलाउद्दीनका दिझीमें कुतुकोद्दीनको स्थापन करना, तृतीय खण्ड समाप्ति.</p>
+<p>चतुर्थ खण्डमें- 9 व्यासका अपने मनके उद्देश्यसे भविष्यकथा वर्णन, अग्नि- वंशीय नृप चरित्रवर्णन, २बुंदेखखण्ड राज्य, कल्पासिंहान्त प्रमर वंश समाप्ति, अजमेर पुर बृत्तान्त,तोमर वंश वृत्तांत,म्लेच्छोंसे उपभुक्त चौहानवंशी क्षत्रि- योंकी पत्नियोंसे जद्व जाटच मेहन आदि क्षुद्र क्षत्रिय जाति वृत्तांत वर्णन, ३ शुक्र नामक अधिवंशीय नृपवंश वर्णन,सिंधु,कच्छभुज,उदयपुर कान्यकुञ्ज वंश वृत्तांत वर्णन, शेष क्षुद्र भूपाछ स्थिति वर्णन, ४ पारेहर भूपति वंश विस्तार वर्णन, ५ बहाके मध्याह्नकालमें भगवदतार वृत्तांत, ६ देहलीमें स्थित म्लेच्छ नृप वृत्तांत वर्णन, सहोज्जीनका देवतातीर्थ खण्डन वर्णन, मौंगल तैमुरलंग राज्य वर्णन, इन्द्राणीके संग इन्द्रका भूमिमें आना, सूर्य माहात्म्य वर्णन, ७ धातृ शर्म दिज चरित्र वर्णन,मित्र शर्म दिज चरित्र वर्णन, रामानंदोत्पात्ति वृत्तांत, निम्बानन्दोत्पत्ति वृत्तांत, ८ माधवाचार्य श्रीधराचार्य विष्णुस्वामी वाणीभूषण भट्टोजिदीक्षित वराहमिहिर उत्पात्ति वृन्तात, ९ धन्वन्तरि सुश्रुत जयदेवोत्पात्ति, वृत्तान्त, १० रूष्ण चैतन्य शंकराचार्योत्पत्ति, ११ आनन्दगिरि वनशर्म पुरीशर्म उत्पत्ति, १२भारतीश गोरखनाथ क्षेत्र शर्म दुण्डिराज उत्पत्ति, १ ३ अघोर पन्थी भैरव हनुमत् जन्म रुद्रमाहात्म्य बाल्टशर्म उत्पत्ति, १४ रुद्रमाहात्म्य रामानुजकी उत्पात्ति, १९ वसुअवतार वृत्तान्तमें कुबेर अवतार,त्रिछे।चन वैश्यकी उत्पत्ति, १६ नामदेव रंकण वैश्यकी उत्पत्ति, १७ कबीर नरशी पीपा नानक नित्यानन्द साधुओंकी उत्पत्ति, १८ अश्विनीकुमार अवतार वर्णनमें सधन रैदास उत्पत्ति, १९ रूष्ण चैतन्यके शिष्य बलमद्र विष्णुस्वामी माध्वाचा- र्यादिका वृत्तान्त, २० जगन्नाथ माहातम्य वर्णन, २१ कण्व बाह्यणकी स्रीमें उपाध्याय दीक्षित पाठक मिश्रा अग्निहोत्री द्विवेदी त्रिवेदी पाण्डेय चतुर्वेदी पुत्रोंकी उत्पत्ति और उनका वंश वर्णन, रूष्णचैतन्न्य द्वारा म्लेच्छ माया निरास वर्णन,२२तिमिरऌंगके पुत्रोंका देहऌीमें अकबर राज्य वृत्तान्त, अकबरका वंश, शिवाजी राज्य वृत्तान्त, मुगळोंका वंश क्षय होना, नादर राज्य रामसे वर पाये गुरुण्डदेशके वंशवाळींका वाणिज्यके निमित्त इस देशमें आना, कलिकत्ता वृत्तान्त, अष्टकौशल्य द्वारा राज्य वृत्तान्त, गुरुंड राज्य समाप्ति मौन राज्य वृत्तान्त, २३ विक्रमादित्यकी बाईसवीं शताब्दीमें किलकिलामें भूतनान्दि शिशुनन्दी आदिकी उत्पत्ति कथा, २७ सत्ताईसर्वी शताब्दीमें वैदिक धर्म प्रवर्तक तीर्थ और क्षेत्रोंका उद्धार करनेवाले पुष्यमित्र राजाकी उत्पत्ति फिर ३१ शताब्दीतक भ्रष्टाचार वर्णन । सोमनाथ राजाकी उत्पत्ति, राहुराज्यमें महमदीय मत प्रचार, सब भूमिमें म्लेच्छमयत्व वृत्तान्त वर्णन, २४ देत्योंका हरिखण्डमें गमन, विश्वकर्माका और खण्डोंका मार्ग रोक देना, वर्णसंकर जीवोत्पत्ति, दिहस्त मनुष्योंकी उत्पत्ति, वामन अंशसे उत्पन्न रार्जोका वृत्तान्त, कछिके दूसरे तीसरे चरणमें वर्तमान जीवोंका वृत्तान्त,२५ चौथे चरणमें नरकका अजीण निवारणके छिये ब्रह्माका भगवानुकी स्तुति करना, कल्की अवतार कथा अठारह कल्पका वृत्तान्त, कल्की पूजा माहातम्य, सत्ययुगके आरंभ दिनका माहातम्य, २६ कृल्कि विजय वृत्तान्त वर्णन बाह्मणादि ब्यवस्थाका स्थापन होना प्रतिसर्ग पर्वको समाप्ति,</p>
+<p>उत्तर पर्वमें १ मंगलाचरण युधिष्ठिरके पास ऋषियोंका आना, राजा- का पाप निवृत्त्यर्थ प्रश्न करना व्यासका श्रीछष्णको उत्तर देनेके लिये कहकर निज आश्रमको जाना, २ श्रीरुष्ण युधिष्ठिर सम्वाद, ब्रह्माण्डोत्पत्ति वृत्तान्त, ३ भगवान्की मायाका वृत्तान्त, ४ जन्म संसार दोषका आख्यान, % अधर्म पाप भेद कथन, ६ यमयातना प्रकार वर्णन, ७ शकट वत माहात्म्य वर्णन, ८ तिलक वत माहात्म्य, ९ अशोक वत माहात्म्य, १० करवीर वत, ११ कोकिला वत, १२बृहत्तपो वत, १३ जातिस्मरत्वमद भद्रो- पवास वत, १४ यमदितीया वत, १ ५अशून्य शयन वत, १६मधूक तृतीया वत, १७मेघप्याली तृतीया वत, १८रम्भा तृतीया, वृत, १९ गोष्पद तृतीया वत, २० हरिकाछी तृतीया वत, २१ छछिता तृतीया वत २२ अतियोग वृतीया वत,२३उमा महेश्वर वत, २४ रंभा वत, २५सौभाग्याष्टक तृतीया वत, २६ रसकल्याणिनी वत, २७ आईानन्दकरी तृतीया वत, २८ चैत्र भाइपद माघ तृतीया वत, २९ अनन्तर तृतीया वत, ३० अक्षय तृतीया वत, ३१ अंगारक चतुर्थी वत, ३२ विनायक स्नपन चतुर्थी वत, ३३ विनायक चतुर्थांत्रत, ३४ पंचम वतम शान्ति वत, ३५ सारस्वत वत ३६ नागेंपंचमीवत ३७ श्रीपंचमीवत, ३८ विशोकषष्ठीवत, ३९ कमलाषष्ठी वत, ४०मंदारषष्ठी वत, ४ १ टालिता षष्ठी वत, ४२ कार्तिकेय पूजा षष्ठी वत, ४३विजय सप्तमी वत,४४आदित्य मण्डल विधि,४५त्रयोदश वर्ज्य सप्त- भीवत, ४६कुक्कुट मर्कटी वत, ४७उभय सप्तमी वत, ४८ कल्याण सप्तमी वत, ४९ शर्करा सप्तमी वत, ५० कमछा सप्तमी वत, ५१ शुभ सप्तमी वत, ५२ स्नपन सप्तमी वत, ५३ अचला सप्तमी वत, ५४ बुधाष्टमी वत, ५५ जन्माष्टमी वत, ५६ दुर्वाष्टमी वत, ५७ छुष्णाष्टमी वत, ५८ अनघाष्टमी वत, ५९ सोमाष्टमी वत, ६० अविृक्ष नवमी वत, ६१ ध्वज नवमी वत, ६२ उल्का नवमी वत, ६३ दशावतार चारेत्र वत, ६४ आशादशमी वत, ६५ तारक द्वादशी वत, ६६ आरण्य द्वादशी वत, ६७ रोहिणी चन्द्र वत, ६८ हारिहर हिरण्यगगर्भ प्रभाकरोंका अविने योग वत, ६९ गोवत्स द्वादशी वत, ७० गोविन्द शयनोत्थापन द्वादशी वत, ७१ नीराजन दादशी वत, ७२ भीष्म पंचक वत, ७३ मछ दाद शीवत, ७४ भीम दादशी वत, ७५ अवण दादशी वत, ७६ विजय अवण दादशी वत, ७७ संप्राप्ति दादशीवत,७८ गोविन्द द्वादशी वत, ७९ अखण्ड द्वादशी वत, ८० मनोरथ द्वादशी वत,८१ उल्का द्वादशी वत, ८२ सुरुत द्वादशी वत, ८३ घरणी वत, ८४ विशोक द्वादशी॰ ८५ विभूति द्वादशी०, ८६ मदन द्वादशी वत,८७अबाधक वत,८८मंदार निम्बार्क करवीर माहात्म्य, ८९यमदर्शनत्रयोदशीव्रत ९० अनङ्ग त्रयोदशी वत, ९१ पाली वत, ९२ रंभा वत, ९३ आत्रेयी चतुर्दशी वत, ९४अनन्त चतुर्दशी व्रत, ९५ आवणिका व्रत, ९६ नक्तोपवास विधान, ९७ शिव- चतुर्दशी व्रत, ९८ फलत्याग चतुर्दशी व्रत, ९९ विजय पौर्णमासी वत, १०० वैशांखी कार्तिकी माधी पौर्णमासी वत, १०१ युगादि तिथि वत, १०२ वटसावित्री वत,१०३ रुत्तिकावत,१०४ पूर्ण मनोरथवत, १०५ विशोक पूर्णिमा वत, १०६ अनन्त वत, १०७ संभरायणी वत, १०८ नक्षत्र पुरुष वत, १०९ शिवनक्षत्र पुरुष वत, ११० सम्पूर्ण वत, १९९ कामदान वेश्या वत, ९१२ वृन्ताक वत, ११२ बह नक्षत्र वत ११४ शनैश्वर वत, ११५ आदित्य दिन नक विधि, ११६ संकांति उद्यापन, ११७ विष्टि वत, ११८ अगस्त्य अर्ध्य विधि वत, ११९ अभिनव चन्द्राद्य वत, १२० शुक्र बृहस्पति अर्ध्य पूजा विधिः १२९ पचासी व्रत माहात्म्य, १२२ माधस्नान विधि, १२३ नित्यस्नान विधिः १२४ रुद्रस्नान विधि, १२५ चन्द्रादित्य ग्रह स्नान विधि, १२६ अपर सांभरायणी व्रत, १२७ वापी कूप तडागोत्सर्ग विधि, १२८ वृक्षो- यापनविधि, १२९ देवपूजा फल वत, १३० दीपदान विधि,१३१वृषो- त्सर्ग विधि, १३२ फाल्गुन पूर्णिमोत्सव वर्णन, १३३ आन्दोलक विधि, १३४ दमनक आन्दोलक रथयात्रा महोत्सव, १३५ मदन महोत्सव १३६ भृतमात्रुत्सव; १३७ श्रावण पूर्णिमा रक्षाबन्धन विधि, १३८महान• वभी व्रत माहातम्य, १३९ महेन्द्रध्वज महोत्सव, १४० दीपालिकोत्सव, १४९ ूंनवग्रह लक्ष विधि, १४२ कोटिहोम विधि, १४२ महाशान्ति विधि, ३४४ गणनाथ शान्ति विधि १४५ नक्षत्र होम विधि, १४६ अपराध शतवत, 9४७ कांचन पुरीवत, 9४८ कन्याप्रदान माहातम्य, ३४९ बाह्मण शुश्रूषा विधि, १५० वृषदान विधि, वर्णन, १५१ प्रत्यक्षधेन दान विधि, १५२ तिल्धेनु दान विधि, १५३ जलधेनु दान विधि, १९४ घृत धेनु दान विधि, १९५ लवणधेनु दान विधि, १५६ काञ्चनधेनु दान विधि, १५७ रत्नधेनुं दान विधि, १५८ उभयमुखी गोदान विधि, १५९ गोसहस्र दान विधि, १६० वृषभ दान विधि, १६१ कपिलादान माहात्म्य, १६२ महिषी दान विधि, १९३ अविदान विधि, १९४ भूमिदान विधि,१६५ सौवर्ण पृथिवी दान विधि,१६६ हलपांकिदान विधि, १६७ आपाक दान विधि, १६८ गृहदान विधि, १६९ अन्नदान माहात्म्य, १७० स्थाली दान विधि १७१ दासी दान विधि, १७२ प्रपा दान विधि, १७३ अग्निष्टिका दान विधि, १७४ विद्या दान विधि, १७५ तुलापुरुष दान विधि, १७६ हिरण्यगर्भ दान विधि,१७७ब्रह्माण्ड दान विधि, १७८ कल्पवृक्ष दान विधि, १७९ कल्पलता दान विधि, १८० रथाश्व गज दान विधि, १८१ कालपुरुष दान विधि,१८२ सनसागर दान विधि, १८३ महाभूत वट दान विधि, १८४ शय्यादान विधि, १८५ आत्म प्रतिक्रति दान विधि, १८६ हिरण्य अश्व दान विधि, १८७ सुवर्णके अश्व रथके दानकी विधि, १८८ रुष्णाजिन दान विधि, १८९ हेस हस्ति रथ दान विधि, १९० विश्वचक रथ दान विधि, १९१ भुवन पातिष्ठा माहातम्य, 19९२ नक्षत्रदान विधि, १९३ तिथि दान माहात्म्य, १९४ वाराह दान विधि, १९५ धान्य पर्वत दान, १९६ खवण पर्वत दान, १९७गुडाचछ दान, १९८हेमाचछ दान, १९९ तिलाचल दान,२००कार्पासाचल दान,२०१ वृतपर्वतदान, २०२ रत्न पर्वत दान, २०३ रौष्य पर्वत दान, २०४ शर्करा पर्वत दान, २०५ सदाचार पर्वत दान, २०६ रोहिणी चन्द्रशयन व्रत माहात्म्य, २०७ रुष्ण युधिष्ठिर सम्वाद समाप्ति, श्रीरुष्णका द्वारका गमन, २०८ उत्तर पर्वकी संक्षिप्त विषयानुऋमणिका, ग्रन्थ समाप्ति.</p>
+<p>नारदपुराणकी सूचीके अनुसार पांच पर्व तो इसमें नहीं मिछते परन्तु बाह्यणपर्व और भविष्य सहित प्रतिसर्ग पर्व इसमें लिखे गये हैं। प्रतिसर्ग- पर्वमें भविष्य कथन बहुतही अपूर्व है, यद्यपि भविष्यमें बहुतसी कथा आधुनिक दिखाई पडती हैं पन्रतु श्रीमान् ठाकुर महानचंदर इस अमृत. सरके यहांकी बहुत पुरानी छिली पोथीसे मिछाकर यह यंथ छापा गया है । क्या आश्चर्य है ? भगवान् व्यासने अपनी दिव्य सामर्थ्यसे यह सब छिखा है और इसकी भविष्य संज्ञा विना भविष्यके चरितार्थ कैसे होगी, तथापि यह किसी प्रकार भी स्वीकार नहीं किया जाता कि यह पुराण ज्योंका त्यों हो । इसके प्रतिसर्ग पर्वमें बहुतसा अंश प्रक्षिंग्त होने पर भी पछि जो चार भविष्य पुराण निर्देशकर आये हैं उनसे इसमें भविष्यके प्रायः विशेष लक्षण पाये जाते हैं और कथा भागभी शायः समस्तके लगभग पाया जाता है.</p>
+<p>जहांतक हमसे बना है पुराणेंकि लिये हमने विशेष खोज की है और जहां कहीं पुराण पुरातन छिसे ।विदित होते हैं वहां स्रोजभी करते हें और जब कोई पूरा ग्रंथ हाथ छगेगा तो इसको फिर प्रकाशित करेंगे.</p>
+<p>नारदपुराणमें भी इसीवकार भविष्यानुकमणिका पाई जाती है-</p>
+<p>“ अथातः संप्रवक्ष्यामि पुराणं सर्वसिद्धिदम् ।</p>
+<p>भविष्यं भवतः सर्वलोकाभीष्टप्रदायकम् ॥</p>
+<p>यत्राहं सर्वदेवानामादिकर्तां समुद्यतः । सृष्टचर्थं तत्र सञ्जातो मनुः स्वायम्भुवः पुरा॥ स मां प्रणम्य पप्रच्छ धम्में सर्वार्थसाधकम् । अहं तस्मै तदा प्रीतः प्रोवाच धर्म्मसंहिताम् ॥ पुराणानां यदा व्यासो व्यासञ्चके महामतिः । तदा तां संहितां सर्वां पञ्चधा व्यभजन्मुनिः ॥ अघोरकल्पवृत्तान्तंनानाश्चर्य्यकथाचितम् । तत्रादिमं स्मृतं सुर्वं ब्राह्मं यत्रास्त्युपक्रमः ॥ स्तशौनकसम्वादेपुराणप्रश्नसकमः आदित्यचरितं प्रायः सर्वाख्यानसमाचितम् ॥ सृष्टचादिलक्षणोपेतः शास्त्रसर्वस्वरूपकः । पुस्तकलेखकलेख्यानां लक्षणञ्च ततः परम् ॥ संस्काराणाञ्च सर्वेषां लक्षणञ्चात्र कीार्त्ततम् । अक्षत्यादितिथीनाञ्च कल्पाः सप्त च कीर्त्तिताः ॥ अष्टम्याद्याः शेषकल्पा वैष्णवे पर्वणि स्थिताः । शैवेचकामतोभिन्नाः सौरेचान्त्यकथाचयः ॥ मतिसर्गाह्वयं पश्चात्रानाख्यानसमाचितम् । पुराणस्योपसंहारसहितं सर्वपञ्चमम् ॥ एषु पञ्चसु पूर्वस्मिन् ब्रह्मणो महिमाधिकः । धम्में कामे च मोक्षे तु विष्णोश्वापिशिवस्य च ॥ द्वितीये च तृतीये च सौरोवर्गचतुष्टये । प्रतिसर्वाह्वयंत्वन्त्यं श्रोक्तं सर्वकथाचितम् ॥ सभविष्यं विनिर्द्धिं पर्वं व्यासेन धीमता । चतुईशसहस्रन्तु पुराणं परिकीत्तितम् । भविष्यं सर्वदेवानांसाम्यं यत्रप्रकीत्तितम् ॥ गुणानां तारतम्येन समं ब्रह्मेतिहिश्चतिः ॥</p>
+<p>जावरा राज्य (मालवा)</p>
+<p>अनन्तर सर्वाभीष्ट और सर्व सिद्धिदायक भविष्यपुराण तुम्होर निकट कहताहूं, जिस पुराणमें में ब्रह्मा सब देवगणोंका आदि कहकर उक्त हुआ हूं पूर्वकाल्टमें स्वायम्भुव मनुने सृष्टिके निमित्त जन्मग्रहण किया । उन्होंने मुझको प्रणाम करके मेरे निकट सर्वार्थ साधक धर्म्म पूँछा उस काल मैंने प्रसन्न होकर उनके निकट धर्म्मसंहिता कही थी । महामति व्यास- देवने पुराणोंका विभाग किया उस समय मेरी कही वह संहिता पाँच प्रकारसे कही थी, उसमें अनेक प्रकारके आश्चर्य्य कथायुक्त अघोर कल्पका वृत्तान्त है.</p>
+<p>इसके आदिमें बाह्यपर्व है,इस पर्वमेंही इसका उपक्रम है इसके प्रथममें सूत और शौनक सम्वादमें पुराण प्रश्न, सर्वाख्यानयुक्त आदित्य चरित्र, सृष्टि आदिके लक्षण युक्त शास्त्रस्वरूप, पुस्तक लेखक और लेख्यका लक्षण, संस्कार समुदायके लक्षण,प्रतिपदादि तिथियोंके सात कल्पपर्चत वर्णित हुए हैं.</p>
+<p>वैष्णव पर्वमें अष्टमी आदि शैवकल्प,शैवपर्वमें कामानुसार विभिन्नता, सौरपर्वमें अन्तकथा समूह और पुराणके उपसंहारके साथ, प्रतिसर्ग पर्वमें नानाल्यान, इस प्रकार पञ्चपर्व कीर्त्ति हुए हैं.</p>
+<p>द्वितीय विष्णुपर्वमें धर्म्भ, काम और मोक्ष विषयमें, तृतीय पर्वभें शिवकी और चतुर्थमें सूर्य्यकी सवें कथा एवं प्रतिसर्ग नामक शेषपर्वमें अवशिष्ट सम्पूर्ण कथा कही है। धीमान् व्यासने भविष्यमें इस प्रकार पर्व निर्द्धि किये हैं, यह पुराण चौदह सहस्र श्लोकपूर्ण है । इसमें सर्व देवकी कथा सम भावसे कही है.</p>
+<p>उद्धृत प्रमाणके अनुसार ४ र्थ वा भविष्योत्तरके अतिरिक १ म २ य ३ य भविष्यमें कुछ कुछ पाचीन भविष्यके लक्षण पाये जाते हैं इन तीन प्रकारके भविष्योंमें आदित्य माहात्म्य वर्णित होने परभी अघोर कल्प वृत्तान्त अथवा बह्यकर्नृक मनुके निकट जगत् स्थितिका प्रसंग नहीं है.</p>
+<p>नारद पुराणके अनुकमानुसार भाविष्य पांच पर्वोंमें विभक्त है-ब्राह्म, वैष्णव, शैव, सौर और प्रतिसंर्गपर्व । हमारी समझमें १ म भविष्यके उपक्रममें भी इन पांच पर्वोंकी कथा है। इस समय नारदीय मतसे इस १ म भविष्यके केवल बाह्य पर्वका सन्धान पाया जाता है । इस पोथीमें और चार पर्व नहीं हैं, मात्स्योक्त चतुर्मुख कथित आदित्य माहात्म्य इस बाह्मपर्वमें दीखता है.</p>
+<p>नारदमतसे-अष्टमी कल्पसे बैष्णव पर्व आरम्भ, २ भविष्यके १५१ अध्यायसे विष्णु पर्व और अष्टमी कल्पका आरम्भ देखा जाता है। किन्तु इस २ य भविष्यमें उसके पूर्वमें जितनी कथा हैं, किसी २ स्थानमें १में भविष्यके साथ मेल होने परभी अधिकांश स्थलमें ही मेल नहीं है। संभ- वतः इसका अधिकांशही प्रक्षिप्त वा परवर्त्ती कालमें संयोजित है.</p>
+<p>कहीं 9 म भविष्यके बाह्य पर्वमें 9 ३१ अध्याय हैं; किन्तु इस दूसरे भविष्यमें विष्णुपर्वके पूर्वाशमें १५० अध्याय पाये जाते हैं अधिकांश पुराणोंके मतसे भविष्यकी श्लोकसंख्या चौदह हजार है। किन्तु द्वितीय भविष्यके प्रथम अध्यायमें लिखा है कि, भविष्य पुराणकी श्लोक- संख्या ५०००० है। शिवपुराणकी वायुसंहितामें पारिवाईत और नवकले- वर प्राप्त शिव पुराण जैसे लक्ष श्लोंकात्मक कहा है,दूसरे भविष्यकी उक्ति वेंसेही अत्युक्ती समझनी चाहिये.</p>
+<p>इस अंशमें बहुतसे विषय संयोजित हुए हैं,इस कारण रुरुवध (२५० अ०) आदि कोई २ विषय एकसे अधिकार वार्णत देखाजाता है, ऊपर कह आये हैं कि,नारदपुराणके मतसे अष्टमीकल्पसे ही विष्णुपर्व आरंभ है, किंतु दितीयभविष्यमें अष्टमीकल्पसे ही विष्णुपर्व निर्द्दिष्ट होनेपरभी इस पर्वमें विशेषरूपसे रुद्रमाहात्म्य वर्णित होनेसे इसके साथ शैवपर्वभी सम्मिलित हुआ है, ऐसा ज्ञात होता है, शेषांशमें सौरपर्वके विषयका भी प्रभाव नहीं है, किंतु प्रतिसर्ग पर्व नहीं पाया गया.</p>
+<p>पुराणप्रबन्धके उपऋममें दिखाया है, आपस्तम्ब धर्म्मसूत्रमें भविष्य पुराणका प्रसंग है, द्वितीय भविष्यके द्वितीय अध्यायमें उक्तविषयका संधान पाया है, इससे जाना जाता है कि, इस अंशमें अनेकवस्तु प्रक्षिप्त होनेपरभी आदिपुराणकी अनेक कथा विद्यमान हैं.</p>
+<p>उपरोक्त दोनों भविष्यकी अपेक्षा ३ य भविष्यमेंही कुछ विशेष मेल मिला है, इसमें भविष्यका कोई २ लक्षण होनेपरभी इसकी विशेषवर्ती कालकी रचना बोध होती है, जिस समय समस्तभारतमें तांत्रिकप्रभावन विस्तारलाभ किया था यह तृतीयभविष्य संभवतः उस समयकी रचना है, तीसरे भविष्यके सातेंव अध्यायमें आगम तंत्र, जामल और डामरादिकी कथा विवृत हुई है.</p>
+<p>मात्स्यमतसे भविष्यपुराणमें अनेक भविष्य कथा हैं, प्रथम और तृतीयभविष्यसे उसका कुछ २ परिचय पाया जाता है, तीसरे भविष्यके नवम अध्यायमें म्लेच्छोक्त शास्तादि परित्यागकी बात है, दशमअध्यायमें कुलिमें निगमज्योतिष और वेदके संग्रहमें दोषकथन और मनसा, षष्ठी, दशहरा आदिकी पूजा कथाहै, और एक वैज्ञानिकोंका ज्ञातव्य विषय है, वह “उद्धिजविद्याका वृत्तान्त Botny दूसरे किसी पुराणमें उद्धिज विद्याका ऐसा प्रसंग नहीं है ”</p>
+<p>नारदपुराणका आश्रयलेकर कहना होता है १ म भविष्यमें अर्थात् बाह्यपर्वमें वह मेल नहीं चलता, इस बाह्यपर्वमें एक अतिगुरुतर ऐतिहा- सिक कथाकी आलोचना पाई गई है, वह यह है.</p>
+<p>शाम्बने सूर्य्यमूर्त्तिकी प्रतिष्ठा की, किन्तु उनका उपयुक्त पूजक नहीं पाया, तब नारदके उपदेशसे वह शाकद्वीपसे १८ प्रकारके कुलीन बासण लाये, यह ‘मग’ नामसे विख्यात हैं, श्रीरूण्णकी आज्ञासे इन सब मगबाह्लणोंने यादवकन्याओंके साथ विवाह किया, उससे ही भेाजकगणोंकी उत्पत्ति एवं यही सूर्य्यपूजाके अधिकारी गिनेगये। प्राचीन कालमें अरब और पारस्य सौर वा अभिपूजकगण ‘‘मग” नामसेही विख्यात थे, सम्भवतः उनकीही कोई शाखा भारतीयके साथ मिलकर शाकद्वीपी बाह्मण नामसे परिचित हुए.</p>
+<p>ब्रह्मवैवर्त्त पुराण १०.</p>
+<p>प्रचलित बह्ववैवर्त्तपुराणमें इस प्रकार विषयसूची है-</p>
+<p>बह्लखण्डमें-१ मंगलाचार, सौतिशौनक सम्वाद, २ परबह्ल निरूपण. ३ सृष्टिनिरूपण, रूष्णदेहमें नारायणादिका आविभीव और श्रीरुष्णका स्तव, ४ सावित्र्यादिका आविर्भाव, ब्रह्माण्डकी उत्पात्ते, महाविराट्जन्म कथन, ५ काल्टसंख्यान, रासमण्डलमें राधाकी उत्पत्ति, राधारुष्ण शरीरमें गोपी गोप और गवादिका आविर्भाव, शिवादिका वाहनदान, गुह्यकादि उत्पत्ति कथन, ६ श्रीरूष्णका शंकरको वरदान, शिवनाम निरुक्ति कथन, सृष्टि निमित्त बाह्मणप्रति नियोग, ७ पृथिवी आदि बह्ममृष्टि कथन, ८ बह्नसर्ग, वेदादिशास्त्रकी उत्पत्ति, स्वायम्भुवमनु और ब्रह्ममा- नसपुत्र पुलस्त्यादिकी उत्पत्ति, बह्यनारद शापोलम्भन, ९ कश्यपादिकी सृष्टि, पृथिवीगर्भमें मङ्गलकी उत्पत्ति, कश्यप वंशवर्णन, चन्द्रके प्रति दक्षका आभिशाप, शिवशरणापन्न चन्द्रके विष्णुवरलाभ और दक्षके साथ गमन, १० जातिनिर्णय प्रस्तावमें घृताची और विश्वकम्मीका परस्पर शाप उपलम्भन, सम्बन्धनिरूपण, ११ आश्विनेय शापविमोचन प्रस्तावमें विष्णु वैष्णव और बाह्मण प्रशंसा, १२ उपबईण गन्धर्वरूपमें नारदका जन्म, १३ बाह्मणके शापसे उपबईंणके प्राण विसर्जन, माला- वतीका विलाप, १४ बाह्मण बालक वेशमें विष्णुका मालावती समीपमें आगमन, बाह्यण और मालावती सम्वादमें कम्मेफल कथन, १ ५ माला- वती कालपुरुषादिका सम्वाद, १६ चिकित्साशास्त्र प्रणयन, १७ बासण देववृन्द सम्वादमें विष्णुकी प्रशंसा, ३८ मालावतीकत महापुरुष-</p>
+<p><em>Scan pages 233–268 of the <a href="https://archive.org/details/wg220">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p256-1">
+<p>तोतादरीस्थित बोपदेव वृत्तान्त, ३३ व्याधकरण बाह्मण वृत्तांत,सप्तशतीं प्रथम चारत्र माहात्म्य, ३४ महानन्दि राजाके वृत्तांत वर्णनमेंसप्तशती मध्यम चारत्र माहात्म्य वर्णन, पतआछि वृत्तांत वर्णनमें भगवती- का उत्तम चारेत्र माहात्म्य वर्णन, द्वितीय खण्ड समाप्ति.</p>
+<p>तीसरे खण्डमें-१ सतका शौनकादिक प्रति भारतयुद्धमें मृतहुए पाण्ड- वादिका पुनः बारहशताब्दीमें अवतार कथन, २ भरत खण्डका १८&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-16.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. आग्नेयपुराण ८">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. आग्नेयपुराण ८
+</div>
+</div>
+</a>
+<a href="chapter-18.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. ब्रह्मवैवर्त्तपुराण १०">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. ब्रह्मवैवर्त्तपुराण १०
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

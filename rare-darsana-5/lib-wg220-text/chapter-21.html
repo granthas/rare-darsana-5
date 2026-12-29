@@ -1,0 +1,766 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg220-text/chapter-21.html">
+<link rel="prev" href="chapter-20.html">
+<link rel="next" href="chapter-22.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>16. स्कन्दपुराण १३ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#161" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+16. स्कन्दपुराण १३
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1936 -Ashtadash Puran Darpan (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराण दर्पण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराणदर्पणकी विषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टादशपुराणदर्पण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ब्रह्मपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. वायुपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. नारदीयपुराण १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. पद्मपुराण २
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. विष्णुपुराण ३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. शैव वा वायुपुराण ४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भागवतपुराण ५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. देवीभागवतपुराण ६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. नारदपुराण ६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. मार्कण्डेयपुराण ७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. आग्नेयपुराण ८
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भविष्यपुराण ९
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ब्रह्मवैवर्त्तपुराण १०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. शिवपुराण ११
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. वराहपुराण १२
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+16. स्कन्दपुराण १३
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-21.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+16. स्कन्दपुराण १३
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 स्कन्दपुराण १३
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. वामनपुराण १४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. कूर्मपुराण १५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. मत्स्यपुराण १६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. गरुडपुराण १७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ब्रह्माण्डपुराण १८
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 स्कन्दपुराण १३
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-16">Chapter 16: स्कन्दपुराण १३<a class="headerlink" href="#chapter-16" title="Permanent link">&para;</a></h1>
+<h2 id="161">16.1 स्कन्दपुराण १३<a class="headerlink" href="#161" title="Permanent link">&para;</a></h2>
+<p>सम्पूर्ण तीर्थका पृथक् २ माहात्म्य, अनेक प्रकारके धर्म्यांख्यान और पौष्कर पर्व इत्यादि मुद्रितवराहमें नहीं हैं।</p>
+<p>सुप्रसिद्ध हेमाडि यन्थमें ख़ष्टीय १३ शताब्दीमें चतुर्वर्गचिन्तामणिमें वराहोक बुद्धदादशीका उल्लेख और खष्टीय १२ शताब्दीमें गौडाधिष बछालसेनके दानसागरमें इस वराहसे श्लोक उद्धृत किये हैं. इसके द्वारा चातुर्मास्यमाहात्म्य, त्र्यम्बकमाहात्म्य, भगवद्गीतामाहात्म्य, मृत्तिकाशौच- विधान,विमानमाहात्म्य, वेंकटमाहात्म्य, व्यतिपातमाहात्म्य और श्रीविष्णु- माहातम्य, यह सम्पूर्ण क्षुड्रपुस्तकें वराहपुराणके अन्तर्गत कहकर प्रसिद्ध हैं.</p>
+<p>स्कन्दपुराण १३.</p>
+<p>इस समय स्कन्दपुराण कहकर कोई स्वतंत्र यन्थ नहीं पाया जाता है। अनेक संहिता, अनेकखण्ड और बहुसंख्यक माहात्म्य इस पुराणके अन्त- गत कहकर प्रसिद्ध हैं । यह सम्पूर्ण संहिता खण्ड और माहातम्य समूह छेकर ही प्रचलित स्कन्दपुराण है,किन्तु इन सम्पूर्ण खण्डोंका कौन आगे बा कौन पीछे होगा, कौन माहात्म्य किस खण्ड वा संहिताके अन्तर्गत है, सो सहजमें स्थिर नहीं किया जाता । इस कारण स्कन्दपुराणकी विषयानु- कमणिका प्रकाशके पूर्वमें इन सम्पूर्ण खण्डादिका पारस्पर्य्य निर्णय करना सबसे प्रथम आवश्यक है,</p>
+<p>स्कन्दपुराणीय शंकरसंहितामें हालास्यमाहात्म्यमें लिखा है-</p>
+<p>“ स्कान्दमद्यापि वक्ष्यामि पुराणं श्रुतिसारजम् ।</p>
+<p>षड्विधं संहिताभेँदुः पञ्चाशत्खण्डमंडितम् ॥</p>
+<p>आद्या सनत्कुमारोका दितीया सूतसंहिता ॥ ६३ ॥</p>
+<p>तृतीया शाङ्करी प्रोक्ता चतुर्थीं वैष्णवी तथा।</p>
+<p>पञ्चमी संहिता बाझी पष्ठी सा सौरसंहिता ॥” (१। ६४)</p>
+<p>वेदके सारसे संकालित स्कन्दपुराण ६ संहिता और ५० खण्डोंमें विभक्त हैं, इसकी आदिसंहिताका नाम सनत्कुमार, दितीय सूतसंहिता, त्तीय शंकरसंहिता, चतुर्थ वेष्णवसंहिता, पंचम बल्लसंहिता और छत्री सौरसंहिता है.</p>
+<p>सूतसंहितामें भी इन छः संहिताओंका उद्धेख है, और प्रत्येक संहिताकी यन्थसंख्या भी इसी प्रकार निर्द्दिष्ट हुई है-</p>
+<p>“ यन्थेन चैव षट्त्रिंशत्सहस्रेणोपलक्षिता।</p>
+<p>आद्या तु संहिता विमाः द्वितीया षट्सहस्रिका ॥</p>
+<p>तृतीया ग्रन्थतस्त्रिंशत् सहस्रेणोपलक्षिता ।</p>
+<p>चतुर्थी संहिता पञ्चसहस्रेणाभिनिर्मिमता॥</p>
+<p>ततो ह्यन्या सहस्रेण प्रन्थेनैव विनिर्मिता ।</p>
+<p>अन्या सद्दस्रतः सृष्टा ग्रन्थतः पण्डितोत्तमाः॥”(१।२२।२४) सनत्कुमारसंहिता की</p>
+<p>यन्थसंख्या</p>
+<p>38000 सतसंहिता</p>
+<p>6000 शंकरसंहिता</p>
+<p>30000 वैष्णवसंहिता</p>
+<p>9000 बासमंहिता</p>
+<p>3000 सौरसंहिता</p>
+<p>9000 स्कन्दपुराणीय प्रचलित प्रभासखण्डके मतसे-</p>
+<p>“ पुरा कैलासशिखरे ब्रह्मादीनां च सन्निधौ ।</p>
+<p>स्कान्दं पुराणं कथितं पार्वत्यंत्रे पिनांकिना ॥</p>
+<p>पार्वत्या षण्मुखस्याये तेन नंदिगणाय वे।</p>
+<p>नन्दिनाऽत्रिकुमाराय तेन व्यासाय धीमते ॥</p>
+<p>व्यासेन तु समाख्यातं भवद्वचोऽहं प्रकीर्त्तये । ” ( १अ.) उसके पीछेके अध्यायमें लिखा है-</p>
+<p>“स्कान्दं तु सप्तधा भिन्नं वेदुव्यासेन धीमता।</p>
+<p>एकाशीतिसहस्राणि शतं चैकं च संख्यया ॥</p>
+<p>तस्यादिमो विभागस्तु स्कन्दमाहात्म्यसंयुतः ।</p>
+<p>माहेश्वरसमाख्यातो द्वितीयो वैष्णवस्य च ॥</p>
+<p>तृतीयो ब्रह्मणः प्रोक्तः सृष्टिसंक्षेपसूचकः।</p>
+<p>काशीमाहात्म्यसंयुक्तश्चतुर्थः परिपठचते ॥</p>
+<p>रेवायां पञ्चमो भाग उज्जयिन्याः प्रकीर्त्तितः ।</p>
+<p>षष्ठः कल्पार्चनं विश्वं तापीमाहात्म्यसूचकः ॥</p>
+<p>सतमोऽथ विभागोऽयं स्मृतः प्राभासिको दिजाः ।</p>
+<p>सर्वें द्वादशसाहस्रं विभागाः साधिकाः स्मृताः ॥ „</p>
+<p>( प्रभासखण्ड )</p>
+<p>पूर्वकाल्टमें कैलासशिखरपर ब्रह्मादिके समक्षमें पिनाकीने पार्वतीको स्कन्दपुराण कहा था। पार्वतीने षडानन कार्त्तिकेयके निकट, कार्त्तिकेयन नन्दीके निकट, नन्दीने अत्रिकुमारको, उसने व्यासको और व्यासदेवने मेरे ( सूतके ) निकट कीर्त्तन किया था.</p>
+<p>यह स्कन्दपुराण वेदव्यासकर्तृक सात भागमें विभक्त और ८११०० श्लोकयुक्त है । इसके आदिभागका नाम स्कन्दमाहात्म्यसंयुक्त माहेश्वर- खण्ड" दूसरा " वैष्णवखण्ड " तसिरा संक्षेपसे सृष्टिवर्णनासूचक" ब्रह्म- खण्ड ” चौथा काशीमाहातम्यसंयुक्त “काशीखण्ड ” पाँचवां उज्जयिनीकी कथायुक्त “ रेवाखण्ड” षष्ठ कल्पपूजा, विश्वकथा और तापीमाहात्म्य- सूचक “ तापीखण्ड ” और सप्तम प्रभासकी कथायुक “प्रभासखण्ड” है। इन सम्पूर्ण खण्डोंनें दादशसहस्राधिक विभाग निर्द्दिष्ट हैं.</p>
+<p>नारदपुराणकी स्कन्दोपकमणिकासे ऐसा आशय पाया जाता है-</p>
+<p>“श्रुणु वक्ष्ये मरीचे च पुराणं स्कन्दसंज्ञितम् ।</p>
+<p>यस्मिन् प्रतिपदं साक्षान्महादेवो व्यवस्थितः ॥</p>
+<p>पुराणे शतकोटौ तु यच्छेवं वर्णितं मया ।</p>
+<p>लक्षितस्यार्थजातस्य सारो व्यासेन कीर्तितः॥</p>
+<p>स्कन्दाह्वयस्तत्र खण्डाः सप्तैव परिकल्पिताः । एकाशीतिसद्दंत तु स्कान्दं सर्वाघकुन्तनम् ॥ यः शृणोति पठेद्रापि स तु साक्षाच्छिवः स्थितः । ( १ ) यत्र माहेश्वरा धम्माः षण्मुखेन प्रकाशिताः ॥ कल्पे तत्पुरुषे वृत्ताः सर्वसिद्धिविघायकाः । तस्य माहेश्वरश्चाद्यः खण्डः पापप्रणाशनः॥ किञ्चिन्यूनार्कसाइस्रो बहुपुण्यो बृहत्कथः । सुचरित्रशतैर्युक्तः स्कन्दमाहात्म्यसूचकः॥ यत्र केदारमाहात्म्ये पुराणोपकवः पुरा । दुक्षयज्ञकथा पश्चाच्छिवलिङ्कार्चने फलम् ॥ समुद्रमथानारुयानं देवेन्द्रचारीतं ततः । पार्वत्याः समुपाख्यानं विवाहस्तद्नन्तरम् ॥ कुमारोत्पत्तिकथनं ततस्तारकसंगरः। ततः पाञ्चपताख्यानं चण्डाख्यानसमाचितम् ॥ दूतप्रवत्तनाख्यानं नारदेन समागमः । ततः कुमारमाहात्म्ये पञ्च तीथकथानकम् ॥ धर्मकर्म्मनृपाख्यानं नदीसागरकीार्त्ततम् । इन्द्रधुम्रकथा पश्चान्नाडीजंचकथाचिता॥ प्राडुभांवस्ततो मह्या कथा दमनकस्य च । महीसागरसंयोगः कुमारेशकथा ततः ॥ ततस्तारकयुद्धं च नानाख्यानसमाहितम् । वधश्च तारकस्याथ पञ्चलिङ्गनिषेवणम् ॥ द्वीपाख्यानं ततः पुण्यं ऊर्द्धलोकव्यवस्थितिः । ब्रह्माण्डस्थितिमानं च वर्करेशकथानकम् ॥ महाकालसमुद्धतिः कथा चास्य महाद्धता । वासुदेवस्य माहात्म्यं कोटितीर्थं ततः परम् ॥ नानातीर्थसमाख्यानं गुप्तक्षेत्रे प्रकीर्तितम् । पाण्डवानां कथा पुण्या महाविद्याप्रसाधनम् ॥ तीर्थयात्रासमाप्तिश्च कौमारमिदमद्भतम् । अरुणाचलमाहात्म्ये सनकत्रह्मसंकथा ॥ गौरीतपःसमाख्यानं ततस्तीर्थनिरूपणम् । महिषासुरजाख्यानं वधश्चास्य महाद्भुतः ॥ शोणाचले शिवास्थानं नित्यदा परिकीर्तितम् इत्येष कथितः स्कान्दु खण्डे माहेश्वरोऽद्धतः ॥ (२) द्वितीयो वैष्णवः खण्डस्तस्याख्यानानि मे शृणु । प्रथमं भूमिवाराइं समाख्यानं प्रकीर्तितम् ॥ यत्र रोचककुअस्य माहात्म्यं पापनाशनम् । कमलायाः कथा पुण्या श्रीनिवासस्थितिस्ततः ॥ कुलालाख्यानकं यत्र सुवर्णमुखरीकथा। नानाख्यानसमायुक्ता भारद्वाजकथाद्भुता ॥ मतंगाञ्जनसंवादः कीर्तितः पापनाशनः । पुरुषोत्तममाहात्म्यं कीर्तितं चोत्कले ततः ॥ माकेण्डेयसमाख्यानमम्बरीषस्य भूपतेः ॥ इन्द्रद्युम्रस्य चाख्यानं विद्यापतिकथा शुभा ॥ जैमिनेः समुपाख्यानं नारदस्यापि वाडव । नीलकण्ठसमाख्यानं नारसिंहोपवर्णनम् ॥ अश्वमेधकथा राज्ञो ब्रह्मलोकगतिस्तथा । रथयात्राविधिः पश्चाजपस्नानविधिस्तथा । दक्षिणामूर्त्तेराख्यानं गुण्डिचाख्यानकं ततः ॥ रथरक्षाविधानञ्च शयनोत्सवकीर्तनम् ॥ श्वेतोपाख्यानमंत्रोक्तं वह्नयुत्सवनिरूपणम् । दोलोत्सवो भगवतो व्रतं सांवत्सराभिधम् ॥ पूजा च कामिभिर्विष्णोरुद्दालकनियोगकः । मोक्षसाधनमंत्रोक्तं नानायोगनिरूपणम् ॥ दशावतारकथनं स्नानादि परिकोर्तितम् । ततो बदारिकायाश्च माहात्म्यं पापनाशनम् ॥ अय्यादितीर्थमाहात्म्यं वैनतेयशिलाभवम् । कारणं भगवद्वासे तीर्थकापालमोचनम् ॥ पञ्चधाराभिधं तीर्थं मेरुसंस्थापनं तथा । ततः कार्त्तिकमाहात्म्ये माहात्म्यं मदनालसम् ॥ धूम्रकाशसमाख्यानं दिनकृत्यानि कार्तिके । पञ्चभीष्मवताख्यानं कीत्तिंदं भुक्तिमुक्तिदम् ॥ तद्वतस्य च माहातम्ये विधानं स्नानजं तथा । षुंड्रादिकीत्तनं चात्र मालाधारणपुण्यकम् ॥ पञ्चामृतस्नानपुण्यं घण्टानादादिजं फलम् । नैवेद्यस्य च माहात्म्यं हरिवासरकीत्तनम् । अखण्डैकादशी पुण्या तथा जागरणस्य च ॥ मत्स्योत्सवविधानञ्च नाममाहात्म्यकीत्तंनम् । ध्यानादिपुण्यकथनं माहात्म्यं मथुराभवम् ॥ मथुरातीथॅमाहात्म्यं पृथगुक्तं ततः परम् । वनानां द्वादशानाञ्च माहात्म्यं कीर्त्तितं ततः ॥ श्रीमद्भागवतस्यात्र माहात्म्यं कीर्त्तितं परम् । वज्रशाण्डिल्यसंवादो ह्यन्तर्लीलाप्रकाशकः ॥ ततो माघस्य माहात्म्यं स्नानदानजपोद्भवम् । नानाख्यानसमायुक्तं दशाध्याये निरूपितम् ॥ ततो वैशाखमाहात्म्ये शय्यादानादिजं फलम् । जलदानादिविषयः कामाख्यानमतः परम् ॥ श्रुतदेस्य चरितं व्याधोपाख्यानमद्धुतम् । तथाक्षयतृतीयादेर्विशेषात् पुण्यकीर्त्तनम् ॥ ततस्त्वयोध्यामाहात्म्ये चक्रव्रह्माह्वतीर्थके । ऋणपापविमोक्षाख्ये तथाधारसहस्रकम् ॥ स्वर्गद्वारं चन्द्रहरिधम्मेहर्य्युपवर्णनम् । स्वर्णवृष्टेरुपाल्यानं तिलोदासरयुयुतिः ॥ सीताकुण्डं गुप्तहरिः सरयूघर्घराह्वयः । गोप्रचारं च दुग्धोदं गुरुकुण्डादिपञ्चकम्॥ घोषार्कादीनि तीर्थानि त्रयोदश ततः परम् । गयाकूपस्य माहात्म्यं सर्वाङ्गं विनिवर्त्तकम् ॥ माण्डव्याश्रमपूर्वाणि तीर्थानि तदनन्तरम् । अजितादिमानसादितीर्थानिगदितानि च ॥ इत्यष वैष्णवः खण्डो द्वितीयः परिकीर्त्तितः ॥ ( ३ ) अतः परं ब्रह्मखण्डं मरीचे शृणु पुण्यदम् । यत्र वै सेतुमाहात्म्ये फलं स्नानेक्षणोद्धवम् ॥ गालवस्य तपश्चय्यां राक्षसाख्यानकं ततः । चक्रतीर्थाहिमाहात्म्यं देवीतपनसंयुतम् ॥ वेतालतीर्थमहिमा पापनाशादिकीत्तनम् । मंगलादिकमाहात्म्यं ब्रह्मकुण्डादिवणेनम् ॥ हनुमत्कुण्डमहिमागस्त्यतीर्थभुवं फलम् । रामतीर्थादिकथनं लक्ष्मीतीर्थनिरूपणम् ॥ शंखादितीथमहिमा तथा साध्यामृतादिकः । धनुष्कोटचादिमाहात्म्यं क्षीरकुण्डादिजं तथा । गायञ्यादिकतीर्थांनां माहात्म्यं चात्र कीर्त्तितम्॥ रामनामस्य महिमा तत्त्वज्ञानोपदेशनम् । यात्राविधानकथनं सेतौ मुक्तिप्रदं नृणाम् ॥ धम्मोरण्यस्य माहात्म्यं ततः परमुदीरितम् । स्थाणुः स्कन्दाय भगवान् यत्र तत्त्वमुपादिशत् । धम्मांरण्यसुसंभूतिस्ततपुण्यपारिकीत्तनम् । कम्मेसिद्धेः समाख्यानमृषिवंशनिरूपणम् ॥ अप्सरस्तीर्थमुख्यानां माहात्म्यं यत्र कोत्तितम् । वर्णानामाश्रमाणां च धम्मैत्त्वनिरूपणम् ॥ देवस्थानविभागश्च बकुलाकेकथा शुभा। छत्रानन्दा तथा शान्ता श्रीमाता च मतंगिनी ॥ पुण्यदात्र्यः समाख्याता यत्र देव्यः समास्थिताः । इन्द्रेश्वरादिमाहात्म्यं द्वारकादिनिरूपणम् ॥ लोहासुरसमाख्यानं गंगाकूपनिरूपणम् । श्रीरामचारतञ्चेव सत्यमन्दिरवर्णनम् ॥ जीर्णोद्धारस्य कथनं शासनुप्रतिपादनम् । जातिभेदप्रकथनं स्मृतिधम्मंनिरूपणम् ॥ ततस्तु वैष्णवा धर्माः नानाख्यानैरुदीरिताः । चातुर्मास्ये ततः पुण्ये सर्वधम्मंनिरूपणम् ॥ दानप्रशंसा तत्पाश्वद्वतस्य महिमा ततः । तपसञ्चेव पूजायाः सच्छिद्रकथनं ततः ॥ प्रकृतीनां भिदाख्यानं शालग्रामनिरूपणम् । तारकस्य वधोपायस्तार्क्ष्यांचीमहिमा तथा ॥ विष्णोः शापश्च वृक्षत्वं पार्वत्यजुनयस्ततः । हरस्य ताण्डवं नृत्यं रामनामनिरूपणम् ॥ हरस्य लिंगपूजा च कथा वेजवनस्य च। पार्वतीजन्मचारेतं तारकस्य वधोऽद्धतः ॥ प्रणवेश्वय्यंकथनं तारकाचरितं पुनः । दक्षयज्ञसमाप्तिश्च द्वादशाक्षररूपणम् ॥ ज्ञानयोगसमाख्यानं महिमाद्वादशार्कजः । श्रवणादिकपुण्यञ्च कीर्तिदं धर्मदं नृणाम् ॥ ततो ब्रह्मोत्तरे भागे शिवस्य महिमाऽद्धतः । पञ्चाक्षरस्य महिमा गोकर्णमहिमा ततः ॥ शिवरात्रेश्च महिमा प्रदोषव्रतकीर्त्तनम् । सोमवारवतञ्चापि सीमन्तिन्याः कथानकम् ॥ भद्रायूत्पत्तिकथनं सद्ाचारनिरूपणम् ॥ शिवधर्म्मसमुद्देशो भद्रायुद्धाहवणर्नम् । भद्रायुमहिमा चापि भल्ममाहात्म्यकीर्तनम्। क्षवराख्यानकं चैव उमामाहेश्वरव्रतम् ॥ रुद्राक्षस्य च माहात्म्यं रुद्राध्यायस्य पुण्यकम् । श्रवणादिकपुण्यं च त्रह्मखण्डोऽयमीरितः ॥ ( ४ )अतःपरं चतुर्थ च काशीखण्डमनुत्तमम् । विन्ध्यनारदयोयत्र संबादः पार्रकीर्त्तितः ॥ सत्यलोकष्रभावश्वागुस्त्यावासे सुरागमः । पतित्रताचारेत्रञ्च तीर्थंचय्यांप्रशसंनम् ॥ ततश्च सप्तपुर्थ्यांख्या संयमिन्या निरूपणम् । ब्रध्नस्य च तथेन्द्रास्योलेंकाप्तिः शिवशम्मणः ॥ अग्नेः समुद्भवश्चेव कव्याद्ररुणसम्भवः ॥ गन्धवत्यलकापुर्यारीश्वय्यांश्च समुद्रवः ॥ चन्द्रोडुबुघलोकानां कुजेज्यार्कसुवां कमात्। सप्तर्षीणां धुवस्यापि तपोलोकस्य वर्णनम् ॥ धुवलोककथा पुण्या सत्यलोकनिरीक्षणम् । स्कन्दागस्त्यसमालापो मणिकर्णीसमुद्रवः ॥ प्रभावश्चापि गङ्गया गङ्गानामसहस्रकम् । वाराणसीप्रशंसा च भैरवाविभवस्ततः ॥</p>
+<p>अष्टादशपुराणदर्पण । (300) दण्डपाणिज्ञानवाप्योरुद्भवः समनन्तरम् । ततः कलावत्याख्यानं सदाचारनिरूपणम् । ब्रह्मचारिसमाख्यानं ततः स्त्रीलक्षणानि च । कृत्याकृत्यविनिर्देशो ह्यविमुक्तेशवर्णनम् ॥ गृहस्थयोगिनो धर्म्भाः कालज्जानं ततः परम्। दिवोदासकथा पुण्या काशीवर्णनमेव च ॥ योगिचर्यां च लोलाकोंत्तरसम्बार्कजा कथा। द्रुपदार्कस्य तार्क्ष्यांख्यारुणार्कस्योदयस्तंतः ॥ दशाश्वमेधतीर्थाख्यो मन्दराच समागमः । पिशाचमोचनाख्यानं गणेशप्रेषणं ततः ॥ मायागणपतेश्वाथ भुवि प्रादुर्भवस्ततः । विष्णुमायाप्रपञ्चोऽथ दिवोदासविमोक्षणम् ॥ ततः पञ्चनदोत्पत्तिर्बिन्दुमाधवसम्भवः । ततो वैष्णवतीर्थाख्यो शुलिनः कौशिकागमः ॥ जैगीषव्येन संवादो ज्येष्ठेशाख्या महेशितुः । क्षेत्राख्यानं कन्दुकेशव्याव्रेश्वरसमुद्भवः । शैलेशरतेश्वरयोः कृत्तिवासस्य चोद्रवः । देवतानामधिष्ठानं दुर्गासुरपराकमः ॥ दुर्गाया विजयश्चार्थं ओंकारेशस्य वर्णनम् । गुनरोङ्कारमाहात्म्यं त्रिलोचनसमुद्रवः । केदाराख्या च धम्मैंशकथा विश्वभुजोद्भवः । वीरेश्वरसमाख्यानं गङ्गामाहात्म्यकीर्त्तनम् ॥ विश्वकम्मेंशमहिमा दक्षयज्ञोद्धवस्तथा। सतीशस्यामृतेशादे मुजस्तम्भः पराशरे ॥ क्षेत्रतीर्थकदम्बश्च मुक्तिमण्डपसंकथा । विश्वेशविभवश्चाथ ततो यात्रापरिक्रमः ॥</p>
+<p>(309)</p>
+<p>स्कन्दुपराण १३. ( ५ ) अतः परं त्ववन्त्याख्यं शृणु खण्डञ्च पञ्चमम् । महाकालवनाख्यानं ब्रह्मशीर्षच्छिदा ततः ॥ प्रायश्चित्तविधिश्चाग्नेरुत्पत्तिश्च सुरागमः । देवदीक्षा शिवस्तोत्रं नानापातकनाशनम् ॥ कपालमोचनाख्यानं महाकालवनस्थितिः । तीर्थं कलकलेशस्य सर्वपापप्रणाशनम् ॥ कुण्डमप्सरसंज्ञ सगैं रुद्रस्य पुण्यदम् । कुटुम्बेशञ्च विरूपकर्कटेश्वरतीर्थकम् ॥ दुर्गद्वारं चतुःसिन्धुतीर्थं शङ्करवापिका । सकरार्कगन्धवतीतीर्थं पापप्रणाशनम् ॥ दुशाश्वमेधेकानंशतीर्थञ्च हरिसिद्धिदुम् । पिशाचकादियात्रा च हत्तमत्कं यमेश्वरौ ॥ महाकालेशयात्रा च वाल्मीकेश्वरतीर्थकम् । ज्ञुकेशमेशोपाख्यानं कुशस्थल्याः प्रदक्षिणम् ॥ अक्रूरमन्दाकिन्यङ्कपादचन्द्रार्कवैभुवम् । करभेशकुक्कुटेशलड्डुकेशादितीर्थकम् ॥ मार्कण्डेशं यज्ञवापीसोमेशं नरकान्तकम् । केदारेश्वररामेशसौभाग्येशनरार्ककम् ॥ केशार्कं भक्तिभेदं च स्वर्णाक्षरमुखानि च। ओंकारेशादितीर्थानि अन्धकस्तुतिकीत्तनम् ॥ कालारण्ये लिंगसंख्या स्वर्णशृङ्गाभिधानकम् । प्द्यावतीकुमुद्धत्यमरावतीतिन्।मकम्॥ विशाला प्रतिकल्पा च विधाने ज्वरशान्तिकम् । क्षिप्राम्नानादिकफलं नागोद्गीता शिवस्तुतिः ॥ हिरण्याक्षवधाख्यानं तीथें सुंदरकुण्डकम्। नीलगंगा पुष्कराख्यं विन्ध्यावासनतीर्थकम् ॥ पुरुषोत्तमाधिमासं तत तीर्थञ्चाघविनाशनम् । गोमती वामने कुण्डे विष्णोर्नामसस्रहकम् ॥ वीरेश्वरसरः काल्भैरवस्य च तीर्थके। महिमानागपञ्चम्या नृसिंहस्य जयन्तिका ॥ कुटुम्बेश्वरयात्रा च देवसाधककीर्त्तनम् । कर्कराजाख्यतीर्थञ्च विम्नेशादिसुरोहणम् ॥ रुद्रकुण्डप्रभृतिषु बहुतीर्थनिरूपणम् । यात्राष्टतीर्थजा गुण्या रेवामाहात्म्यमुत्तमम् ॥ धर्म्भपुत्रस्य वैराग्ये मार्कण्डेयेन सङ्गमः । प्राग्लयानुभवाख्यानममृतापरिकीत्तनम् ॥ कल्पे कल्पे पृथङ्नाम नर्मदायाः प्रकीर्तितम् । स्तवमार्षं नार्मदं च कालरात्रिकथा ततः ॥ महादेवस्तुतिः पश्चात् पृथकल्पकथाद्धुता । विशाल्याख्यानकं पश्चाजालेश्वरकथा तथा ॥ गौरीव्रतसमाख्यानं त्रिपुरज्वालनं ततः । देहपातविधानं च कावेरीसङ्गमस्ततः ॥ दाहतीर्थ ब्रह्मवत्ते युत्रेश्वरकथानकम्। अंग्नितीर्थं रवितीर्थं मेघनादं श्रीदारुकम् ॥ देवतीर्थं नम्मंदेशं कपिलाक्षं करञ्जकम् । कुण्डलेश पिप्पलेशं विमलेशञ्च ग्रूलभित् ॥ शचीहरणमाख्यातमन्धकस्य वधस्ततः । शूलमेदोव्स्वो यत्र दारधम्मांः पृथग्विधाः ॥ ओख्यानं दीघंतपस ऋष्यश्वंगकथा ततः। चित्रसेनकथा पुण्या काशिराजस्य मोक्षणम् ॥ ततो देवशिलाख्यानं शवरीचरितांचितम्। व्याधाख्यानं ततः पुण्यं पुष्कारेण्यर्कतीर्थंकम् ॥ आदित्येश्वरतीर्थञ्च शकतीर्थकरोटिकम्। कुमारेशमगस्त्येशं च्यवनेशं च मातृजम् ॥ लोकेशं धनदेशं च मंगलेशं च कामजम्। नागेशं चापि गोपारं गौतमं शङ्खचूडजम् ॥ नारदेशं नन्दिकेशं वरुणेश्वरतीर्थकम् । द्धिस्कन्दादितीर्थानि इनूमन्तेश्वरस्ततः ॥ रामेश्वरादितीर्थानि सोमेशं पिंगलेश्वरम् । ऋणमोक्षं कपिलेशं पुतिकेशं जलेशयम् ॥ चण्डार्कयमतीर्थं च कह्रौडीशं च नान्दिकम् । नारायणं च कोटीशं ब्यासतीर्थं प्रभासिकम् । नागेशं शङ्कर्षणकं मन्मथेश्वरतीर्थकम् । एरण्डं संगमं पुण्यं सुवर्णाशिलतीर्थकम् ॥ करञं कामहं तीर्च भाण्डारं रोहिणीभवम्। चकतीर्थं धौतपापं स्कान्दमांगीरसाह्वयम् ॥ कोटितीर्थमयोन्याख्यमंगराख्यं त्रिलोचनम् । इन्द्रेशं कम्बुकेशं च सोमेशं कोहलेशकम् ॥ नार्मदं चार्कमाग्नेयं भार्गवेश्वरसत्तमम् । बाह्यं देवं च भागेशमादिवारोहणं रवेः ( ? ) ॥ रामेशमथसिद्धेशमाहल्यं कंकटेश्वरम् । शाकं सौमं च नान्देशं तापेशं रूक्मिणीभवम् ॥ योजनेशं वराइेशं द्वादशीशिवतीर्थके। सिद्धेशं मंगलेशं च लिंगवाराहतीर्थकम् ॥ कुण्डेशं श्वेतवाराहं भागविशं रवीश्वरम् । शुक्तादीनि च तीर्थानि हुंकारस्वामितीर्थकम् ॥ संगमेशं नारकेशं मोक्षं सार्पं च गोपकम् । नागं शांबं च सिद्धेशं मार्कण्डाक्रूरतीर्थके ॥ कामोदर्ज्ञूलारूपाख्ये माण्डव्यं गोपकेश्वरम् । कपिलेशं पिंगलेशं सूतेशं गांगगौतमे ॥ आश्वमेधं भृगुकच्छं केदारेशं च पापनुत । कनखळेशं जालेशं शालग्रामं वराहकम् ॥ चन्द्रप्रभासमादित्यं श्रीपत्याख्यं च इंसकम् । मूलस्थानं च शूलेशमाग्नेयं चित्रदैवकम् ॥ शिखीशं कोटितीर्थं च दशकन्यं सुवर्णकम् । ऋणमोक्षं भारभूतिरत्रास्ते पुंखमुण्डितम् ॥ आमलेशं कपालेशं शृंगेरण्डीभवं ततः । कोटितीर्थं लोटनेशं फलस्तुतिरतः परम् ॥ कृमिजंगलमाहात्म्ये रोहिताश्वकथा ततः । धुन्धुमारसमाख्यानं वधोपायस्ततोऽस्य च॥ वधो धुन्धोस्ततः पश्चात् ततश्चित्रवहोद्भवः । महिमास्य ततश्चण्डीशप्रभावो रतीश्वरः॥ केदारेशं लक्षतीर्थं ततो विष्णुपदीभवम् । मुरवारं च्यबन्धाख्यं ब्रह्मणश्च सरस्ततः ॥ चकाख्यं ललिताख्यानं तीर्थं च बहुगोमखम् । रुद्रावर्त्तं च मार्कण्डं तीर्थ पापप्रणाशनम् ॥ रावणेशं द्युद्धपटं लवान्धुप्रेततीर्थकम् । जिह्वोद्तीर्थसम्भूतिः शिवोद्भेदुं फलअुतिः ॥ एष खण्डो ह्यवन्त्याख्याःश्रुण्वतां पापनाशनः । ( ६ ) अतः परं नागराख्यः खण्डः षष्ठोऽभिधीयते ॥ लिंगोत्पत्तिसमाख्यानः हरिश्चन्द्रकथा शुभा। विश्वामित्रस्य माहात्म्यं त्रिशंकुस्वर्गतिस्तथा ॥ हाटकेश्वरमाहात्म्ये वृत्रासुरवधस्तथा । नागबिलं शंखतीर्थमचलेश्वरवणनम् ॥ चमत्कारपुराख्यानं चमत्कारकरं परम् । गयशीर्षे वालशाख्यं वालमण्डं मृगाह्वयम् ॥ विष्णुपादं च गोकर्णं युगरूपं समाशयः । सिद्धेश्वरं नागसरः सप्तर्षेयं ह्यगस्त्यकम् ॥ भूणगत्तं नलेशञ्च भीष्मदूर्वेरमर्ककम् । शार्मिष्ठं शोभनाथञ्च दौर्गमानर्तकेश्वरम् ॥ जलमग्निवधाख्यानं नैःक्षत्रियकथानकम् । रामहदं नागपरं जडलिङ्गञ्च यज्ञभूः ॥ मुण्डीरादित्रिकार्कञ्च सतीपरिणयस्तथा । बालखिल्यं च योगेशं बालखिल्यञ्च गारुडम् ॥ लक्ष्मीशापः साप्तविंशः सोमप्रासादमेव च । अम्बावृद्धं पादुकाख्यं आग्नेयं त्रह्मकुण्डकम् ॥ गोमुख्यं लोहयष्टचाख्यमजापालेश्वरी तथा। शानैश्वरं राजवापी रामेशो लक्ष्मणेश्वरः ॥ लवणाख्यं कुशेशाख्यं लिङ्गं सर्गोत्तमोत्तमम् । अष्टसृष्टिसमाख्यानं दमयन्त्यास्त्रिजातकम् ॥ ततोऽस्वारैवती चात्र भट्टिकातीर्थसम्भवम् । क्षेमङ्करी च केदारं शुक्तर्तीर्थ मुखारकम् ॥ सत्यसन्धेश्वराख्यानं तथा कर्णोत्पला कथा। अटेश्वरं याज्ञवल्क्यं गौर्य्यं गाणेशमेव च ॥ ततो वास्तुपदाख्यानं अजागहकथानकम् । मिष्टान्नदेश्वराख्यानं गाणपत्यत्रयं ततः ॥ जाबालिचरितञ्चेव वारकेशकथा ततः । कालेश्वर्यन्धकारुयानं कुण्डमाप्सरसं तथा ॥ पुष्यादित्यं रोहिताश्वं नगरोत्पत्तिकीर्त्तनम् । भागवं चरितञ्चैव वैश्वामित्रं ततः परम् ॥ सारस्वतं पैप्पलादं कंसारीशञ्च पैण्डिकम् । ब्रह्मणो यज्ञचरितं सावित्र्याख्यानसंयुतम् ॥ रैवतं भर्तृयज्ञारूयं मुख्यतीर्थनिरीक्षणम् । कौरवं हाटकेशाख्यं प्रभासं क्षेत्रकत्रयम् । षौष्करं नैमिंधं धार्म्ममरण्यत्रितयं स्मृतम् । वाराणसी द्वारकाख्यावन्त्याख्यति पुरीत्रयम् ॥ वृन्दावनं खाण्डवाख्यमद्रैताख्यं वनत्रयम् । कल्पः शालस्तथा नन्दो ग्रामत्रयमनुत्तमम् ॥ आसिशुका पितृसंज्ञं तीर्थत्रयमुदाहृतम् । अर्बुदोरेवतश्चेव पर्वतत्रयमुत्तमम् ॥ नदीनां त्रितयं गंगा नम्मेदा च सरस्वती । सार्द्धकोटित्रयफलमेकेकञ्चेषु कीर्त्तितम् ॥ कूपिकाशखताथञ्चामरकं बालमण्डनम् । हाटकेशक्षेत्रफलप्रदं प्रोक्तं चतुष्टयम् ॥ शम्बादित्यः श्राद्धकल्पो यौधिष्ठिरमथान्धकम् । जलशायिचतुम्मांस्यमशून्यशयनव्रतम् ॥ मंकणेशः शिवरात्रिस्तुलापुरुषदानकम् । पृथ्वीदानं बाणकेशं कपालं मोचनेश्वरम् ॥ पापपिण्डं साप्तलैङ्गं युगमानादिकीत्तनम् ।</p>
+<p>निम्बेशशाकम्भय्यांख्या रुद्रैकादशकीत्तनम् ॥</p>
+<p>दानमाहात्म्यकथनं द्वादशादित्यकीत्तनम्।</p>
+<p>इत्येष नागरः खण्डः प्रभासाख्योऽधुनोच्यते॥ ( ७म )-सोमेशो यत्र विश्वेशोऽर्कस्थलः पुण्यदो महत् ।</p>
+<p>सिद्धेश्वरादिकाख्यानं पृथगत्र प्रकीत्तितम् ॥ अमितीर्थं कपद्दींशं केदारेशं गतिप्रदम् । भीमभैरवचण्डीश-भास्करांगारकेश्वराः ॥ बुधेज्यभृगुसौरेन्दु-शिखीशा हरविग्रहाः। सिद्धेश्वराद्याः पंचान्य रुद्रास्तत्र व्यवस्थिताः ॥ वरारोहा ह्यजापाला मंगला ललितेश्वरी। लक्ष्मीशो वाडवेशश्वार्घीशः कामेश्वरस्तथा ॥ गौरीशवरुणेशाख्यमुषीशं च गणेश्वरम् । कुमारेशं च शाकल्यं नकुलोत्तंकगौतमम् ॥ दैत्यघ्रेशं चक्रतीर्थं सन्निहत्याह्वयं तथा । भूतेशादीनि लिंगानि आदिनारायणाह्वयम् ॥ ततश्चकधराख्यानं शाम्बादित्यकथानकम् ॥ कथा कण्टकशोधिन्या महिषघ्न्यास्ततः परम् ॥ कपालीश्वरकोटीश-वालब्रह्माह्वसत्कथा । नरकेशसम्वर्त्तेश-निधीश्वरकथा ततः ॥ बलभद्रेश्वरस्याथ गंगाया गणपस्य च। जाम्बवत्याख्यसरितः पाण्डुकूपस्य सत्कथा ॥ शतमेघलक्षमेघकोटिमेघकथा ततः । दुर्वासार्कयदुस्थाने हिरण्यसंगमोत्कथा ॥ नगरार्कस्यकृष्णस्य संकर्षणसमुद्रयोः । कुमार्ग्याः क्षेत्रपालस्य ब्रह्मेशस्य कथा पृथक् ॥ पिंगलासंगमेशस्य शंकरार्कघटेशयोः । ऋषितीर्थस्य नन्दार्कत्रितकूपस्य कीत्तनम् ॥ शशोपानस्यपर्णार्कन्यंकुमत्योः कथाद्धता । वराइस्वामिवृत्तान्तं छायालिंगाख्यगुरूफयोः ॥ कथा कनकनन्दायाः कुन्तीगंगेशयोस्तथा । चमसोद्भेदविदुरत्रिलोकेशकथा ततः ॥ मंकणेशत्रैपुरेशषण्डतीर्थकथा तथा । सूर्य्यप्राचीत्रीक्षद्वयोरुमानाथकथा तथा ॥ भूद्वारञ्चलस्थलयोश्च्यवनार्कंशयोस्तथा । अजापालेशबालार्ककुवेरस्थलजा कथा । ऋषितोयाकथा पुण्या संकालेश्वरकीत्तनम् । नारदादित्यकथनं नारायणनिरूपणम् ॥ तप्तकुण्डस्य माहात्म्यं मूलचण्डी शवणनम् । चतुर्वंक्रगणाध्यक्षकलम्बेश्वरयोः कथा ॥ गोपालस्वामिबकुलस्वामिनोर्मरुती तथा। मोक्षाकोंन्नतविद्वेशजलस्वामिकथा ततः । कालमेघस्य रुक्मिण्या उवर्शीश्वरभद्रयोः । शङ्कावर्तमोक्षतीर्थगोष्पदाच्युतसेवनम् ॥ मालेश्वरस्य हुंकारकूपचण्डीशयोः कथा। आशापुरस्थविद्रेशकलाकुण्डकथाद्धुता ॥ कपिलेशस्य च कथा जरद्ववशिवस्य च। नलक्रीटेश्वरयोईंटिकेश्वरजा कथा ॥ नार्देशमंत्रभूतीदुर्गाकूटगुणेशजा । सुपणैलाख्यभैरव्योभंछतीर्थभवा कथा ॥ कीत्तेनं कईमालस्य गुप्तसोमेश्वरस्य च । बहुस्वर्णेंश-ज्ञुङ्गेश-कोटीश्वरकथा ततः ॥ मार्कण्डेश्वर-कोटीशदामोदरगृहोत्कथा । स्वर्णरेखाब्रह्मकुण्डं कुन्तीभीमेथरौ तथा॥ मृगीकुण्डस्य सर्वुस्वं क्षेत्रे वस्त्रापथे स्मृतम् । दुर्गाबिल्वेशगङ्गेशरेवतानां कथाद्धता ॥ ततोर्बुंदे गुभ्रकथा अचलेश्वरकीत्तनम् । नागतीर्थस्य च कथा वसिष्ठाश्रमवर्णनम् ॥ भद्रकर्णस्य माहात्म्यं त्रिनेत्रस्य ततः परम् । केदारस्य च माहात्म्यं तीर्थागमनकीत्तंनम् ॥ कोटीश्वरं रूपतीर्थह्वीकेशकथास्ततः । सिद्धश्युकेश्वरयोर्मणिकर्णीशकीर्त्तनम् ॥ पङुतीथे यमताथ वाराहीतीर्थवर्णनम् । चन्द्रप्रभासपिण्डोदश्रीमातुः शुक्कतीर्थजम् ॥ कात्यायन्याश्च माहात्म्यं ततः पिण्डारकस्य च ! ततः कनखलस्याथ चक्रमानुषतीर्थयोः ॥ कपिलामितीर्थकथा तथा रक्तानुबन्धजा। गणेश—पाटेश्वरयोर्यात्राया मुद्रलस्य च ॥ चण्डीस्थानं नागभवं शिरः कुण्डमहेशजा । कामेश्वरस्य मार्कण्डेयोत्पत्तेश्च कथा ततः ॥ उद्दालकेशसिद्धेशगर्त्ततीर्थकथा पृथक् ॥ श्रीमद्देवमतोत्पत्तिर्व्यासगौतमतीथयोः । चन्द्रोद्धेदेशानलिंगब्रह्मस्थानोद्धवोहनम् ॥ त्रिपुष्करं रुद्रहृदं गुहेश्वरकथा शुभा । अविमुक्तस्य माहात्म्यमुमामाहेश्वरस्य च ॥ महौजसः प्रभावस्य जम्बूतीर्थस्य वर्णनम् । गङ्गाधरमित्रकयोः कथा चाथ फलस्तुतिः ॥ द्वारकायाश्च माहात्म्ये चन्द्रशम्मेकथानकम् ॥ जागराद्याख्यवतञ्च वतमेकादशीभवम् ॥ महाद्वादशिकाख्यानंप्रह्वादर्षिसमागमः । दुर्वासस उपाख्यानं यात्रोपकमकीत्तनम् ॥ गोमत्युत्पत्तिकथनं तस्यां स्नानादिजं फलम् । चकर्तार्थेस्य माहात्म्यं गोमत्युद्धिसंगमः ॥ सनकादिह्नदाख्यानं नृगतीर्थंकथा ततः ।</p>
+<p>गोप्रचारकथा पुण्या गोपीनां द्वारकागमः ॥</p>
+<p>गोपीश्वरसमाख्यानं ब्रह्मतीर्थादिकीत्तनम् ।</p>
+<p>पञ्चनद्यागमाख्यानं नानाख्यानसमाचितम् ॥</p>
+<p>शिवलिंगमदातीर्थकृष्णपूजादिकीत्तनम् ।</p>
+<p>त्रिवि्कमस्य मृत्यांख्या दुर्वास्ः कृष्णसंकथा ॥</p>
+<p>कुशदेत्यवधोऽचींख्या विशेषार्चनजं फलम् ।</p>
+<p>गोमत्यां द्वारकायाञ्च तीर्थागमनकीत्तनम् ॥</p>
+<p>कृष्णमन्दिरसंप्रेक्षं द्वारवत्यभिषेचनम् ।</p>
+<p>तंत्रतीर्थावासकथा द्वारकापुण्यकीर्त्तनम् ॥</p>
+<p>इत्येष सप्तमः प्रोक्तः खण्डः प्राभासिको द्विज।</p>
+<p>स्कान्दे सर्वोत्तरकथा शिवमाहात्म्यवर्णने ॥ ” 🏶</p>
+<p>हे मरीचे ! सुनो, मैं तुम्हारे निकट स्कन्दनामक पुराण कहता हूं, इसके प्रतिपदमें साक्षात् महादेव वर्तमान हैं । मैंने शतकोटि पुराणमें जो शैव वर्णन किया था, उस लक्षित अर्थ समूहका सार व्यासने कीर्तन किया है। यह स्कन्द नामक पुराण सात खण्डोंमें विभक्त है। यह इक्यासी सहस्रश्टोकोंमें पारेपूर्ण और सम्पूर्ण पापोंके नाश करनेमें समर्थ है। जो व्यक्ति इसका अवण वा पाठ करता है, वह साक्षात् शिवरूपमें अवस्थान करता है । इसमें षण्मुखकर्तृक तत्पुरुषकल्पमें सर्वसिद्धि विधा- यक मोहश्वरके सम्पूर्ण धर्म्भ प्रकाशित हुए हैं.</p>
+<p>(१ म माहेश्वरखण्डमें ) बृहत् कथायुक्त माहेश्वरखण्डही इस पुराणका आदि और सर्वपापनाशक है। यह माहेश्वर खण्ड पुण्यजनक और कुछ कम बारह सहस्र श्ठोकोंमें परिपूर्ण है। यह स्कन्दमाहातम्य सुचक है। इसके केदारमाहात्म्यके आदिमें पुराणीपकम हुआ है । पश्चात दृश्चयज्ञ कथा, शिवछिंगार्चनमें फल, समुद्रमंथनाख्यान, देवेन्द्रचारेत, पार्वतीका उपाख्यान और विवाह, कुमारोत्पत्ति, तारकायुद्ध, पाशुपतिका आख्यान, चण्डीका आख्यान, दूतप्रवर्तनाख्यान, नारदका समागम, कुमारमाहात्म्यमे<sup id="fnref:p322-1"><a class="footnote-ref" href="#fn:p322-1">1</a></sup> पंचतीर्थ कथा, धर्म्मवर्म्मनू शाख्यान, महीसागर कीर्त्तन, इन्द्रयुद्ध कथा, नाडीजंवकथा, महीप्रादुर्भाव, दमनकथा, महीसागरसंयोग, कुमारशकथा, तारकयुद्ध, तारकवध, पंचलिंग निवेशन, दीपाख्यान त्रसाण्डस्थितिमान, वर्करेशकथा, वासुदेव माहात्म्य कोटितीर्थ, नानातीर्थ समाख्यान,पाण्डवोंकी कथा,महाविद्याप्रसाधन, तीर्थयात्रासमाप्ति, अरुणा- चलमाहात्म्य, सनक ब्रह्म सम्वाद, गौरीतपोवृत्तान्त, और उस २ तीर्थका निरूपण, महिषासुरजाख्यान और वध तथा शोणाचलमें शिवावस्थान वर्णित हुआ है.</p>
+<p>( २ य वैष्णवखण्डमें )-इसके प्रथममें भूमिवराहसमारूयान, रोचक- कुधका माहात्म्य, कमलाकी कथा और श्रीनिवामस्थिति, फिर कुलाल आख्यान, सुवर्णमुखरी कथा, नानाख्यानयुक्त भरद्वाज कथा, मतंगाजन सम्वाद,पुरुषोत्तममाहाम्त्य, मार्कण्डेय और अम्बरीष आदिका ममाख्यान, इन्द्रयुम्नाख्यान, विद्यापतिकथा, जैमिनीय उपाख्यान, नारदोपाख्यान, नरासेंह उपाख्यानवर्णन,अश्वमेधकथा, त्रसलाकगात,रथयात्राविधि,जन्म- स्थानविधि,दक्षिणामृर्तिका उपाख्यान,गुण्डिचा आख्यान, रथरक्षाविधान, वह्नचुत्सवनिरूपण, भगवान्का दोलोत्सव, सम्वत्सरनामकवत, कामियोंकी विष्णुपूजा, उद्दालकनियोंग, मोक्षसाधन, नानायोगनिरूपण, दशावतार कथन, स्नानादिकीर्त्तन, पापनाशन बदरिकामाहात्म्य, अग्निआदि तीर्थमाहात्म्य, वैनतेयशिलाभव, भगवट्वासका कारण, कपालमोचनतीर्थ,पञ्चधारानामक तीर्थ, मेरुसंस्थापन, मदनालसमाहात्म्य,धूम्रकोशसमाख्यान,कार्त्तिकमासीय दिनछत्य,पञ्चभीष्मवताख्यान और वतमाहात्म्यमें स्नानविधि,पुंड्रादिकीतन, माळाधारण,पुण्यापञ्चामृतस्नानपुण्य,वटानाद आदिके निभित्तफल, नानापुष्प और तुल्सीदलार्चन फल, नैवेयमाहातम्य,हरिवासरकीर्त्तन,अखण्डैकादशी षुण्य, जागरणषुण्य, मत्स्योरतव विधान, नाममाहात्म्यकार्तन, ध्यानादिपुण्य- कथा, मथुरामाहात्म्य, मथुरातीर्थमाहात्म्य, द्वादशवनमाहात्म्य, श्रीमद्रागवत- माहात्म्य, व्रजशाण्डिल्यमाहात्म्य,स्नानदान, और जपका फल, जलदानादि विषय,कामाख्यान,श्रुतदेवचरित, व्याधोपाख्यान,अक्षय्यतृतीयादिकी कथा और विशेषपुण्यकी त्तन, चन्द्रहरि और धर्महारे वर्णन, स्वर्णवृष्टिका उपाल्यान, तिलोदा सरयू सङ्गममें सीताकुण्ड, गुप्तहारे-गोपचार,दुग्धोद,गुरुकुण्डादि- पंचक, घोषाकादिक त्रयोदशतीर्थ, सर्वपापनाशक गयाकूप माहातम्य, मांडव्या- अनप्रमुख तीर्थ और मासादितीर्थ, यह संपूर्ण विषय वर्णित हैं.</p>
+<p>( ३ य बसखंडमें)-हे मारेचे ! पुण्यप्रद बसखंडभी अवण करो इसके सेतुमाहारम्य स्नान और दर्शनका फल गालवकी तपश्चर्या, राक्षसाख्यान, चकतीर्थादिमाहात्म्य, वेतालतीर्थ महिमा, मङ्गलादि माहात्म्य, बल्लकुंडादि वर्णन, हनुमत्कुंड महिमा,अगस्त्यतीर्थफल, रामतीर्थादिकथन,लक्ष्मीतीर्थ- निरूपण,शंखादितीर्थमहिमा,धनुष्कोटचादिमाहात्म्य,क्षीरकुंडादिकी महिमा, गायत्र्यादितीर्थमाहात्म्य, रामनाथमहिमा, तत्त्वज्ञानोपदेश यात्रा विधान; धर्मारण्यमाहारम्य,धर्मारण्यसमुद्रव,कर्मसिदि समाख्यान, ऋषिवंशनिरूपण, अप्तरातीर्थका माहात्म्य वर्णन और आश्रम समुदायका धर्मनिरूपण, देवस्नानविभाग बकुलार्ककथा, इन्द्रेश्वरादिमाहात्म्य, द्वारकादिनिरूपण, लोहासुरका आख्यान, गंगाकूपनिरूपण, श्रीरामचरित,सत्यमन्दिरवर्णन, जीणौंद्धारकथन, शासनप्रतिपादन जातिभेद कथन, स्मृतिधर्मनिरूपण, वैष्णवधर्म कथन, चातुर्मास्य सर्वधर्मनिरूपण, दानप्रराँसा, वतमहिमा तपस्या और पूजाका सच्छिद्रकथन, प्रकृतिका भिन्नाख्यान, शाल्यामनिरूपण, तारकवधोपाय, ज्यक्षरार्चनमहिमा, विष्णु वृक्षत्वशाप और पार्वतीय अनु- नय, हरका तांडवनृत्य रामनामनिरूपण, यवनकथाके निमित्त हरका लिङ्गपतन, पार्वती जन्म, तारकाचारित, दक्षयज्ञ समाण्ति, द्वादशाक्षर निरूपण, जन्मयोगसमाख्यान और श्रवणादि पुण्य,यह संपूर्ण वर्णितहुआ है।</p>
+<p>ब्रह्मखण्डके उत्तरभागमें शिवमहिमा, पंचाक्षर महिमा, गोकर्ण माहात्म्य, शिवरात्रमहिमा, पदोष्त्रतकतिन, समाचारव्रत सीमान्तनीकथा, भद्रायूत्पत्तिकथन,सदाचारनिरूपण,शिववर्म्भसमुदेश,भद्रायुका विवाह वर्णन, भद्रायुमहिमा, भरममाहात्म्यकीतन, शबराख्यान, उमामहिश्वरवत, रुद्राक्ष माहात्म्य, रुद्राध्याय और अवणादिक पुण्य, यह सम्पूर्ण कीर्त्तित हुआ है.</p>
+<p>इसके अनन्तर अनुत्तम चतुर्थ काशाखण्ड कहा जाता है। इसमें प्रथमतः विन्ध्य और नारदका सम्वाद, सत्यलोकप्रभाव, अगस्त्यावासमें सुरागमन, पतिवताचरित्र और तीर्थचय्याप्रशंसा, पश्चात् सप्तपुरी, संय- मनी निरूपण, शिवशम्मीको मूर्य्य इन्द्र और अग्निलोकप्राप्ति, अग्निकी उत्पत्ति, वरुणोत्पात्ति, गन्धवती, अलकापुरी और ईश्वरीकी समुत्पति क्रममें चन्द्र, बुध, कुज, बृहस्पति और सूय्येंछोक, सप्तर्षि, धुव, तथा तपोलोकका वर्णन, पवित्रधुवलोककथा, सत्यलोकवर्णन, स्कन्ध और अगस्त्यका आलापन, मणिकर्णिकासमुद्धव, गंगाका प्रभाव, गंगाके सहस्रनाम, वाराणसीप्रशंसा, भैरवाविभीव, दण्डपाणि और ज्ञानवापीका उद्भव, कलावतीका आख्यान, सदाचारानिरूपण, बह्वचारी आख्यान, स्रीलक्षण, कत्याकत्यनिद्देश, अविमुक्तेश्वरवर्णन, गृहस्थ और योगियोंका धर्म्म कालज्ञान, दिवोदासकथा, काशीवर्णन, योगाचर्य्या, लोलार्क और शाल्वार्ककी कथा, द्रुपदार्क, तार्क्ष्यांख्य, अरुणार्कका उदय, दशाश्वमेधतीर्थाख्यान, मन्दरसे यातायात, पिशाचमोचनाख्यान, गणे- शप्रेरण, मायागणपतिका पृथिवीमें पादुर्भाव, विष्णुमायाप्रपञ्च, दिवो- दासाविमोक्षण, पञ्चनदोत्पात्ति, बिन्दुमाधवसम्भव, वैष्णवतीथारूयान, श्रांगिका फौशिकागम, ज्येष्ठेश जैगषिव्यके साथ सम्वाद क्षेत्राख्यान, कुन्दकेश और व्याघ्रेश्वरात्पात्ते, शैळेश, रत्नेश और छात्तिवसाका सम्वाद, देवताओंका अधिष्ठान, दुर्गासुरका पराक्रम, दुर्गाकी विजय, ओंकारेशवणन, ओंकारमाहात्म्य, त्रिलोचन समुद्रव, केदाराख्यान, धर्म्मेशकथा, बिल्वभुजकथा, वीरेश्वरसमाख्यान, गंगामाहात्म्य कीर्त्तन, सत्येश और अमृतेशादि पाराशरका भुजस्तम्भ, क्षेत्रतीर्थसमूह, मुक्तिमण्डपकथा,विश्वेशविभव और यात्रा,यह सम्पूर्णविषय निरूपित हुए हैं.</p>
+<p>इसके अनन्तर अवन्तीनामक पश्चमखण्ड सुनो । इसमें महाकाला- ख्यान, ब्रह्मशीर्षच्छेद, प्रायश्चित्तविधि, अविरउत्पत्ति, सुरागमन, देवदीक्षा शिवस्तोत्र, कपालमोचनाख्यान, महाकालवनस्थिति, कलकलेशतीर्थ. अप्सरानामक कुण्ड, मर्कटेश्वरतीर्थ, स्वर्गद्वार, चतुःसिन्धुतीर्थ, शंकर वापिका, सकरार्कगन्धर्वतीर्थ, दशाश्वमेधतीर्थ, पिशाचकादि यात्रा, महाकालेश यात्रा, वाल्मीकेश्वरतीर्थ, शुकेश और नक्षत्रेशका उपाख्यान, कुशस्थछीप्रदक्षिण और अक्रूरमन्दाकिनी, अक्षपाद, चन्द्रसूर्यका वैभव,करभेश,कुक्कुटेश और लड्डुकेशआदि तीर्थ, मार्कण्डेयेश, यज्ञवापी, सोमेश, नरकान्तक, केदारेश्वर, रामेश, सौभाग्येश नरार्क, केशार्क और शक्तिभेद आदि तीर्थ, अन्धकस्तुतिकीर्त्तन, क्षिप्रास्नानादि फल, शिवस्तुति, हिरण्याक्षवधाख्यान, सुन्दरकुण्ड, अघनाशन, पुरुषेात्तमतीर्थ, विष्णुके सहस्रनाम, वीरेश्वर सरोवर, काल्मेरवतीर्थ, नांगपंचमी महिमा, नृसिंह, जयन्तिका मुकुटेश्वर यात्रा, देवसाधककीर्त्तन, कर्कराजतीर्थ, रुद्रकुण्ड आदिमें बहुतीर्थ निरूपण, रेवामाहात्म्य, धम्मपुण्यका मार्कण्डेयके साथ मिलन पूर्वलयानुभवाख्यान अमृतकीर्त्तन, कल्प २ में नर्मदाके नाम का पृथक्तव ऋषि और नम्मदाका स्तव कालरात्रिकथा, महादेवस्तुति, ष्थक् कल्पकथा, विशल्याख्यान, त्रिपुरदहन देहपातविधान, कावेरीसगम, दारुतीर्थ, अग्नितीर्थ, रवितीर्थ, नम्मदेशआदि शचीहरण, अन्धकासुरवध, शूलमेदोद्रव, भिन्न २ दानकम्म, दीर्घतपाका आख्यान, ऋष्यश्रंगकथा, चित्रसेन्कथा, काशिराजाका मोक्षण,देवाशिलाख्यान, शबरीचारेत्र, व्याधा- स्यान, पुण्कारेण्यर्कतीर्थ, आदित्येश्वरतीर्थ शकतीर्थ, करोटिक, कुमारेश, अगस्त्येश, च्यवनेश मातृज छोकेश, धनेश, मंगळेश कामज, नारदेश, नन्दिकेश और वरुणेश्वर आदि तीर्थ, दधिस्कन्दादितीर्थ, रामश्वरादि तीर्थ सोमेश, पिंगलेश्वर ऋणमोक्ष कापिलेश पूर्तिकेश जले- शय, और चण्डार्कादितीर्थ, कह्वांडीष, नान्दिक, नारायण, कोटिश और व्या- सतीर्थ, प्रभासिक, नागेश, संकर्षणक और मन्मथेश्वरतीर्थ, एरंडीसंगम, सुवर्ण- शिला,करआ और कामहतीर्थ, भाण्डीरतीर्थ, चकतीर्थ, स्कान्द आंगिरस, अंगराख्य, त्रिलोचन,इन्द्रश,कंबुकेश सोमेश,कोहलेश, नार्माद, देवभागेश, आदिवाराह, रामेश, सिद्धेश, अहल्य,कंकटश्वर शात्रु,सौम, नान्देश, तापेश, रुक्मिणीभव, योजनेश, वराहेश, मंगलेश और लिंग वराह आदितीर्थ कुण्डंश,श्वेतवाराह, भार्गवेश, रवीश्वर और शुक्रुआाद तीर्थ, हुंकारस्वामितीर्थ, संगमेश,नारकेश माक्ष, सार्प,गोप,नाग, शाम्ब, सिद्धेश, मार्कण्ड और अकूर आदितार्थ कामोद श्रूलारोप,मांडव्य गोपकेश्वर,कापिलेश, भूतश,गांग गौतम, अश्वेमध,भृगुकच्छ, केदोरश, कनखठेश,जाठेश,शालयाम वराह,चन्द्रप्रभा श्रीगत्याख्य हंसक मूलस्थान शूलेश, चित्रदेवक शिल्पीशकोटि तीर्थ, दश- कन्या, सुवर्णक ऋणमेक्ष आदितीर्थ रुमिजंगलमाहात्म्य, राहिताश्वकथा, धुन्धुमारसमाख्यान,धुन्धुमारवधोपाख्यान, चित्रमहोद्रव, चण्डीशप्रभाव और केदारेश लक्षतीर्थ, विष्णुपदीतीर्थ, च्यवन, अन्धाख्य ब्रह्मसरोवर,चकाख्य, ललिताख्यान,बहुगोमय, रुदावर्त्त, मार्कण्डेय रावणेश शुद्धपट देवान्धु प्रेत- तीर्थ जिह्वोदतीर्थोंद्रव और शिवोद्रवआदि तीर्थ यह संपूर्ण वर्णितहुए हैं इसके अवण करनेसे सम्पूर्ण पाप नष्ट होते हैं.</p>
+<p>( ६ ष्ठ नागरखण्ड ) इसमें छिंगोत्पत्ति, हारेश्वन्द्रकथा, विश्वामित्रमा- हात्म्य, त्रिशंकुकी स्वर्गगति, हाटकेश्वरमाहात्म्य, वृत्रासुरवध, नागविल शंखतीर्थ अचलेश्वरवर्णन, चमत्कारपुराख्यान, गयशीर्ष, बालशाख्य, बालमण्ड, मृगाह्वय, विष्णुपाद, गोकर्ण, युगरूप, सिद्धेश्वर, नागसर, सप्तार्षेय अगस्त्यकथा, भ्रूणगर्त, नलेश शार्म्भिष्ठ, शोभनाथ और जम- द्विवधोपाख्यान, निःक्षत्रियकथा, रामह्रद, नागपुर, जडार्लंग, मुण्डी- रादित्रिकार्क, सतीपरिणय, बालखिल्य, योगेश, गारुड, लक्ष्मीशाप सोमप्रसाद अम्बावृद्ध पादुकाख्य आग्नेय बह्तकुण्ड गोमुख्य छोहराष्ट आख्य, अजापाळेश्वरी, शानैश्वर, राजवापा, रामेश, लक्ष्मणेश,कुशेश और छवेशालिंग, रेवती आदितीथ, सत्यसन्धेश्वराख्यान, कर्णोत्पलकथा अटेश्वर, याज्ञवल्क्य, गौर्घ्य, गणेश और वास्तुसमाख्यान अजागहकथा मिष्टान्नदेश्वराख्यान, और गाणपत्यत्रय, वाजिलचारेत, मकरेशकथा कालेश्वरी, अन्धकारूयान, अप्सराकुण्ड, पुष्पादित्य, रोहिताश्व और नागरो त्पात्ते कीर्त्तन,भार्भव और विश्वामित्रचरित सारस्वत पैष्पछाद, कंसारीश पैण्डिक और ब्रह्माकी यज्ञकथा सावित्र्याख्यान रैवत भर्तृयज्ञमुख्य ती निरूपण कौरव हाटकेश और प्रभासक्षेत्र पौष्कर नैमिष और धम्मरिण्य बारा- णसी द्वारका और अवन्त्याख्य तीन पुरी वृन्दावन खाण्ड और अद्वैतारण्य तीनवन कल्पशाच्य और नन्दाख्य तीनग्राम, असिशुका और पितृसंज्ञक तीनतीर्थ, श्री अर्बुद और रैवतनामकतीनपर्वत, गंगा नर्मदा और सरस्वती- नामक तीन नदी, कूपिका शंखतीर्थ अमरक और बालमण्डनतीर्थ, साम्बा- दित्य, आद्धकल्प यौषिष्ठिर सम्वाद, अन्धक, जल्शायी, चातुर्मास्य अशून्य- शयनवत, मंकणेश शिवरात्रि तुळापुरुषदान,पृथ्वीदान,बालकेश कपालमो- चनेश्वर पापिण्डप साप्तछिंग और युगमानादिकीर्त्तन शाकम्भय्यांख्यान एकादशरुद्रकीर्त्तन दानमाहात्म्य और द्वादशादित्य कीर्त्तन यह सम्पूण वार्णित हुए हैं। अब प्रभासाख्य सातवाँ खण्ड कहा जाता है.</p>
+<p>( ७ म प्रभासखण्डमें ) सोमेश विश्वेश अर्कस्थल, सिद्धश्वरादिका- आख्यान, अग्नितीथ, कपर्दीश, केदोरेश तीर्थ, भीम, भैरव, चक्रीश भास्कर और अंगारकेश्वर आदि हरविग्रह उस स्थानमें सिद्धश्वरादिके निमित्त औरभी पंचरुद्रका अवस्थान, वरारोहा, अजपाला, मंगला, और ललितेश्वरी, लक्ष्मीश, वाडवेश, अंध्येंश, कामेश्वर, गौरीश, वरुणेश गणेश्वर कुमारेश, साकल्य, शकुन, ऊत्तंक, गौतम, दैत्यघ्नेश आर चक्र तीर्थ्य भूतेशादि छिंग आदिनारायण चन्द्रधराख्यान शाम्बादित्य- कथा, कण्टक शोधिनी कथा, महिषत्रीकी कथा, कपार्छाश्वर कोटीश और बालब्रह्म नामक कथा, नरकेश, सम्वर्तेश और निधीश्वरकथा, बलभदेश्वर कथा, गंगा, गणपति, जाम्बवती नामक नदी और पाण्डु-कूपकी कथा, शतमध, लक्षमेध और कोटिमेध कथा, दुर्वासादिकी कथा, नगरार्क, रूष्ण, संकर्षण, समुद्र, कुमारी, मोक्षपाल और ब्रह्म-राकी कथा, पिंगला, संगमेश, संकरार्क, घटश, ऋषितीर्थ और नन्दार्क त्रित कूपकत्तिन, शाशोपान, पर्णार्क और न्यंकुमतीकी कथा, वाराह स्वामी वृत्तान्त, छाया लिंगाख्य और गुल्फ कथा, कनक नन्दी, कुम्भी और गंगेश कथा, चमसोझेद, विदुर और त्रिलोकेश कथा मंकणेश, त्रिपुरेश और षण्डतीर्थ कथा, सूर्य्य, पाची, त्रीक्षण, औरउमानाथ कथा, शृंगार, शूलस्थल, च्यवन और अर्केशकी कथा अजापालेश, बालार्क और कुबेरस्थल कथा, पवित्र ऋषिताया कथा, संगमेश्वर कीर्त्तन, नारदादित्य कथन, न रायण निरूपण, तप्तकुण्डमाहातम्य, मूळचण्डीश वर्णन, चतुर्वक्र, गणाध्यक्ष और कलम्बेश्वर कथा, गोपालस्वामी और बकुलस्वामी, मरुती कथा, क्षेमार्क, विद्वेश, और जलस्वामी कथा, कालमेध, रुक्मिणी, उर्वशीश्वर, भद्र, शंखावर्त्त, मोक्षतीर्थ, गोष्पद, अच्युत गृह, मालेश्वर, हुंकार और कृपचण्डीश कथा, कापिलेश कथा, जरद्रव शिवकथा, नल, कर्कटेश्वर और हाट- केश्वर, जरद्ववेशा आदिकी कथा,सुपणश, भैरवी और भछतीथ कईमालऔर गुप्तसोमश्वरका कीर्त्तन, बहु स्वर्णेश, श्वंगेश और कोटीश्वर कथा, मार्कण्डेश, कोर्टाश दामोदर कथा, स्वर्णरेखा, बह्मकुण्ड, कुन्तीश,भीमेश, मृगीकुण्ड; मर्वस्व क्षेत्र, छत्रा बिल्वेथ, गंगेश, रैवतादिकीकथा, स्वश्रकथा, अचलेश्वर कीर्त्तन, नागतीर्थ कथा, वसिष्ठाश्रमवर्णन, कर्ण माहात्म्य, त्रिने और मणिकणींश कीत्तन, पंकुवीर्थ, यमतीर्थ और वाराही तीर्थ- वर्णन, चन्द्रप्रभा, सपिण्डोद, स्त्री माहात्म्य और शुक्रतीर्थ माहात्म्य, कात्यायनी माहात्म्य, पिण्डारक, कनखल, चक, मानुष और कपिलाग्नि तीर्थ कथा, चण्डीस्थानादि कथा, कामेश्वर और मार्कण्डेयोत्पत्ति कथा, उद्दालकेश और सिद्धेशवीर्थ कथा, श्रीदेव माता- की उत्पत्ति, व्यास और गौतमतीर्थकी कथा, कुलसन्ताका माहात्म्य, चन्द्रोद्धेदादि कथा, काशीक्षेत्र, उमा और महेश्वरका माहात्म्य, महौजा- का प्रभाव, जंबूतीर्थवर्णन,गंगाधर और मिश्रककी कथा, द्वारकामाहात्म्य चन्द्रशर्म कथा, जागरायाख्यवत, एकादशीव्रत, महाद्वादशी आख्यान, प्रह्वादर्षिंसमागम, दुर्वांसाका उपाख्यान, यात्रोपकमकी त्तेन, गोमतीकी उत्पत्ति कीर्त्तन, चक्रतीर्थमाहात्म्य, गोमतीका समुद्रसंगम, सनकादि- ह्रदाख्यान चृपतीर्थकथा, गोप्रचारकथा, गोपियोंका द्वारकागमन, गोपि- योंका समाख्यान, बस्नतीर्थादि कीर्त्तन, पंचनयागमाख्यान, शिवर्टिंग, महातीर्थ और छष्णपूजादि कर्तिन, त्रिविकममूत्त्यांख्यान, दुर्वासा और रुष्णकथा, कुशदैत्यवध, विशेषार्चनमें फल, गोमती और द्वारकामें तीर्थ गमनकीर्त्तन, श्रीछष्णमंदिरसंप्रेक्षण, द्वारवत्यभिषेचन, उन स्थानम तीर्थवासकथा, एवं द्वारका पुण्यकीर्त्तन, हे द्विज ! यह प्रभासनामक सप्तमखण्ड कहा गया.</p>
+<p>ऊपर जितने प्रमाण उद्धत हुए हैं उनसे स्कन्दपुराणको प्रधानतः संहिता और खण्ड इन दो प्रधानभागोंमें विभक्त किया जासकता है, उनमें संहिता, ६ और खण्ड ७ हैं, संहिता और खण्डमें कोई २ अनेक भागोंमें विभक्त हैं, स्कन्दपुराण ८१००० श्लोक यथित होने परभी इन संपूर्ण संहिता और खण्डोंके एकत्र करनेसे लक्षश्लोकोंसे भी अधिक होता है,</p>
+<p>संहिताओंमें अनेक शैवदार्शनिकमत और शैवसंप्रदायके आचार व्यवहार तथा अनुष्ठानादिका परिचय है, छः संहिताओंमेंसे सनत्कुमार सत शंकर और सौरसंहिता तथा शंकर संहिताके कितनेही अंश पाये गए हैं विष्णु और बह्मसांहताका टीकाके सहित उत्तर पश्चिमा- चलमें विरलप्रचार है.</p>
+<p>जितनी संहिताओंका सन्धान पाया गया है, नीचे उनकी विषयानुक्र- मणिका दी जाती है-</p>
+<p>१म सनत्कुमार संहिता ।</p>
+<p>१ विश्वेश्वर गणानुवर्णन, २ काश्यपवर्णन, ३ मोक्षोपायनिरूपण, ४ विश्वेश्वर छिंगाविर्भावकथन, ५ पापहरणोपायवर्णन, ६ भवानीवर्णन, ७ यात्रावर्णन और प्रशंसा, ८देवगणोंका अविमुक्तक्षेत्र प्रवेशवर्णन, ९ तीर्थावली परिवृत भागीरथी प्रवेश वर्णन, ३० शिवनृत्यकथा, ११ हिरण्यप्रशंसा, १२ प्रभाकरका काशीप्रवेश, १३ परशुपतवतापदेश १४ प्रभाकरका काशीवास प्रदान, १५ गरुडेश्वरयात्रावर्णन, १६ कलिव्याकुलव्यासका वाराणसी प्रवेश कथन, १७ व्यासभिक्षाटनवर्णन, १८ व्यासक्षेत्र कथा, १९ अदाध्येश्वरमाहात्म्य वर्णन,२० काशीधर्म्म- निरूपण, २१ व्यासचारेत्रवर्णन ।</p>
+<p>२ य सूतसंहिता ।</p>
+<p>शिवमाहात्म्यखण्डमें-१ यन्थावतार, २ पाशुपतवत, ३ नन्दीश्वर- विष्णु संवादमें ईश्वरप्रतिपादन, ४ ईश्वरपूजाविधान, और तप्तपूजाफल कथन, ५ शक्तिपूजाविधि, ६ शिवभक्तपूजा, ७ मुक्तिसाधन, ८ कालपारेमाण तदवच्छिन्न स्वरूपकथन, ९ पृथिवीका उद्धरण, १०<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">2</a></sup><sup id="fnref:p331-2"><a class="footnote-ref" href="#fn:p331-2">3</a></sup><sup id="fnref:p331-3"><a class="footnote-ref" href="#fn:p331-3">4</a></sup><sup id="fnref:p331-4"><a class="footnote-ref" href="#fn:p331-4">5</a></sup> विधि, १४ नियमविधि, १५ आसनविधान, १६ प्राणायामविधि, १७ प्रत्याहारविधान, १८ धारणविधि, १९ ध्यानविधि, २० समाधि.</p>
+<p>३ य मुक्तिखण्डमें-१ मुक्ति, मुक्त्युपाय मोचक और मुक्तिप्रदच तुर्विधप्रश्न, २ मुक्तिभेदकथन, ३ मुक्त्युपायकथन, ४ मोक्षकथन, ५मोचनप्रदकथन,६ ज्ञानोत्पत्तिकथन, ७ गुरुप्रसादन और शुश्रूषणमहिमा, ८ व्याघपुरमें देवगणोंका उपदेश, ईश्वरका नृत्यदर्शन.</p>
+<p>४ थे यज्ञवैभवखण्डके अधोमागमें-१ वेदार्थप्रश्न, परापर वेदार्थ विचार, ३ कम्मेयज्ञ वैभव, ४ वाचिकयज्ञ, ५ प्रणवविचार, ६ गायत्री वपञ्च, ७ आत्ममंत्र, ८ षडक्षर विचार, ९ ध्यानयज्ञ, १० ज्ञानयज्ञ, ११–१५ ज्ञानयज्ञविशेषादि, १६ ज्ञानोत्पत्तिकारण, १७ वैराग्यविचार,१८ अनित्यवस्तु विचार, १९ नित्यवस्तुविचार, २० विशिष्ट धर्म्भ विचार; २१ मुक्तिसाधन विचार; २२ मार्गप्रामाण्य; २३ शंकर प्रसाद, २४-२५ प्रसादवैभव, शिवभाक्तिविचार, २७ परपद स्वरूपविचार, २८ शिवर्छिंग स्वरूपकथन, २९ शिवस्थान विचार, ३० भस्मधारण वैभव, ३१ शिवप्रीतिकर ब्रह्मेक्य विज्ञान, ३२ भक्ताभाव कारण, ३३ परतत्त्व नाम विचार, ३४ महादेवप्रसादकारण ३५ संप्रदाय परंपरा विचार, ३६सयो मुक्तिकर क्षेत्र महिमा, ३७ मुक्त्युपायाविचार, ३८ मुक्तिसाधन विचार, ३९ वेदादिका अविरोध, ४० सर्वसिद्धकर कर्म्म विंचार, ४९ पातक विचार, ४२ प्रायश्वित्त</p>
+<p>विचार, ४३ पापशुद्दचुपाय, ५४ द्रव्यशुद्धचुपाय, ४५ अभक्ष्यानिवृत्ति, ४६ मृत्युसचक, ४७ अवशिष्ट पापस्वरूप कथन.</p>
+<p>उपरिभागमें- १ ब्रह्मगीता, २ वेदार्थविचार, ३ साक्षिस्वरूपकथन, ४ साक्ष्यस्तित्वकथन, 🤒 आदेशकथन, ६ हरोपासन, ७ वस्तुस्वरूप विचार, ८ तत्त्ववेदविधि, ९ आनन्दस्वरूपकथन, १० आत्माका ब्रह्म तत्त्वप्रतिपादन, ११ ब्रह्माकी सर्वशरीरमें स्थितिकथा, शिवका अंह प्रत्ययाश्रयत्व ३३ सूतगीता, १४ आत्माकर्तृक सृष्टि, १५ सामान्य, सृष्टि, १६ विशेषसृष्टि, १७ आत्मस्वरूपकथन, १८ सर्वशास्रार्थसंयह, १९ रहस्यविचार, २० सर्ववेदान्तसंग्रह.</p>
+<p>३ य शंकरसंहिता ।</p>
+<p>यह शंकरसंहिता अनेकखण्डोंमें विभक्त है, उसमें शिवरहरूय खण्डही प्रधान है। इस शिवरहस्यखण्डमें लिखा है.</p>
+<p>“ तत्र या संहिता श्रोक्ता शांकरी वेदसम्मिता ।</p>
+<p>त्रिंशत्सहस्रैर्भन्थानां विस्तरेण सुविस्तृता ॥ ६० ॥</p>
+<p>आदौ शिवरहस्याख्यं खण्डमद्य वदामि वः ।</p>
+<p>तत्रयोदशसाहसैः सप्तकाण्डैरलंकृतम् ॥ ६१ ॥</p>
+<p>पूर्वः सम्भवकाण्डाख्यो द्वितीयस्त्वासुरः स्मृतः ।</p>
+<p>माहेन्द्रस्तु तृतीयो हि युद्धकाण्डस्ततः स्मृतः ॥ ६२ ॥</p>
+<p>पञ्चमो देवकाण्डाख्यो दक्षकाण्डस्ततः परम् ।</p>
+<p>सप्तमस्तु मुनिश्रेष्ठा उपदेश इति स्मृतः ॥ ६३ ॥ ”</p>
+<p>इस स्कन्दपुराणमें वेदसम्मित शकरसंहिता ३०००० यन्थमें सविस्तर वर्णित हुई है। इसके प्रथमखण्डका नाम शिवरहस्य है उनकी श्लोकसंख्या १३००० और सातकांडोंमें विभक्त है । प्रथम संभवकांड, द्वितीय आसु- रकांड, तृतीय माहेन्द्रकांड, चतुर्थ युद्धकांड, पश्चम देवकांड, षष्ठ दक्षकांड और सप्तम उपदेशकांड है.</p>
+<p>१ म संभवकांडमें-१ सतशौनकसंवाद, शिवकी आज्ञासे विष्णुका व्यासरूपमें अवतार और अष्टादश पुराणसंकलन, जिस २ पुराणमें ब्रह्मादि देवगणोंके अन्यतमका माहात्म्य कथित हुआ है उस २ पुराणका नामकी चन स्कन्दपुराणान्तर्गत षट्संहिताके नामकथन, २-३दाक्षायणीका शिवनिन्दाश्रवणसे निज देहत्याग और मायामयी हिमालयकन्यारूपमें आविर्भाव, ४ शूरपद्म आदि असुरोंके उपद्रवसे पीड़ित इन्द्रादि देवग- णोंकी ब्रह्माके निकट गमनकथा, 's ब्रह्माके निकट शुरपद्म सिंहवक और तारकासुर आदिका पराकम और इंद्रादिका क्वेशविज्ञापन, ६ इंद्रादि देवा. णके साथ ब्रह्माका वैकुंठमें गमन, और विष्णुके निकट असुरोंका उप- इव कथन, ७ ब्रह्मादिके साथ नारायणका कैलासमें गमन, और शिवके निकट असुरकर्तृक देवपराभववर्णन; ८ कार्तिक उत्पादनपूर्वक असुरसं- हार करूंगा इत्यादि वाक्यसे विष्णुआदिको आश्वासन देकर शिवका समाधि अवलंबन, ९-१० शिवकी समाधि भंग करनेके निमित्त देवा- देशसे मदनका कैलासमें गमन और समाधिभंगका उपाय चिन्तन; ११-१२ शिवकी समाधिभंग और मदनभस्म, मदनके पुनर्जीवनके निभित्त रतिकी प्राथना, पार्वतीको छलना करनेके निमित्त वृद्धबाह्मणरूपमें शिवका हिमालयगमन, १३–१४ वृद्धबाह्मणरूपी शिवकी पावतीके निकट शिवनिन्दा, उसके सुननेसे पार्वतीका कोध, तथा उनको प्रसन्न करके शिवका कैळासमें गमन, १५ महोदवका सप्तर्षियोंको स्मरण करना औरपार्वतीका विवाह करनेके ानीमित्त उनको हिमालयके निकट भेजना, १६ सप्तर्षि हिमालय सम्वाद, १७ सपत्नी हिमालयकी गौरी दानम सम्मति, सप्तर्षिका शिवके निकट आगमन, १८-२२ हरपावतीके विवाहांग कर्म्मका अनुष्ठान और हरपार्वतीका मिलन, २३ पार्वतीके साथ शिवका कैळासमें गमन, २४-२६ गणेशकी उत्पात्त विवरण, २७ वीरबाहु वीरकेशरी, वीरमहेन्द्र, वीरचन्द्र, वीरमात्तण्ड, वीरान्तक और बीरनामक शिवपुत्र गणका जन्मवृत्त, २८ शरवनमें कर्त्तिकेयका जन्म और उनको कैलासमें लाना, २९ कीडाच्छलसे कर्त्तिकेयका विकमवर्णन, ३० इन्द्रादि देवगणका कार्त्तिकेयके साथ युद्ध और इन्द्रादिका पराभव, ३१ बृहस्पतिकी प्रार्थनासे कार्त्तिकेयकर्तृक देवगणको पुनर्जीवदान और आत्माका विश्वात्मकरूपप्रदर्शन, ३२ कार्त्तिक यका देवसेनापतित्वमें अभिषेक, नारदानुष्ठितयज्ञमें प्राप्तपश्वंगसम्भूत एक छागद्वारा त्रिलोकव्याकुलीकरण और उस छागको कार्त्तिकेयके चाहनत्वमें वरण, ३३ कार्त्तिकेयद्वारा ब्रह्माका कारागारावरोधकथन, ३४ शिवकर्तृक ब्रह्मका काराराध मोचन, ३५-३६ कार्तिकेयकी रूप बीर्घ्य और बिभूति कथन, ३७ शूरपद्म आदि असुरोंका विनाशकरनेके निमित्त कार्तिकेयकी और वीरबाहु आदिकी युद्धयात्रा, ३८-३९ तारकासुरके साथ वीरवाहु आदिका युद्धवर्णन,४० वीरबाहुकी पराजय, ४१-४२ कार्तिकेय और तारासुरका युद्धवर्णन, ४४ कौञ्च और तारकासुरका वध कथन, ४५ कौंचतारकासुरवध दिवसम ब्रह्मा विष्णु आदि देवगणके साथ कार्तिकेयकी हिमालय पर्वतमें अवस्थिति कथन, ४६ तारकासुरकी पत्नियोंका विछाप,तारकासुर पुत्र असुरेन्द्रका पिताकी अन्त्येष्टि कियाशेषकरके पितृव्यश्ररपद्मके निकट जाकर कार्त्तिकेयक हाथमें पितृवृत्तान्तकथन, ४७ कार्तिकेयका बलविकमादि जाननेके निमित्त उनके निकट शूरपद्मासुरद्वारा गुप्तचरप्रेरण, ४८-५० कार्तिके- यादि देवगणोंका वाराणसी तीर्थादिगमन वृत्तान्त.</p>
+<p>२ आसुर काण्डमें-१ शूरपद्म, सिंहास्य, तारकतारक,गजवकादिकी उत्पत्ति कथन, २ शूरपद्म, सिंहवक्र और तारकासुरकी तपस्या कथन, ३ महादेवके निकट उनको वरप्राप्ति, ४-७ शूरपद्मादि असुर द्वारा देवगणका पराजय, ८ इन्द्रादिकर्तृकश्वरपद्मका राज्याभिषेक वर्णन, ९ श्वरपद्मादिका विवाह और वंशाविस्तार कथन, १० श्वरपद्मका दौरात्म्य- वर्णन, 99 विन्ध्यपर्वतका पतन और वातापिवध, १२ शूरपद्म भयसे श्रीकोशानगरमें शचीके साथ इन्द्रका पछायन और देवगणका उनके समीपमें आगमन, १ ३गण्डकीकी उत्पत्ति, महामल कर्तृकशूर पद्मभगिनीका<sup id="fnref:p335-1"><a class="footnote-ref" href="#fn:p335-1">6</a></sup><sup id="fnref:p335-2"><a class="footnote-ref" href="#fn:p335-2">7</a></sup></p>
+<p>४गुद्धकाण्डमें-१-२ अविस्तार पूर्वक कार्त्तिकेय वीरबाहु आदिके साथ शूरपद्म भानुकोपादिकका युद्धवृत्तान्त,शूरपद्म भानुकोपादिका निधन कीर्त्तन.</p>
+<p>भ म देवकाण्डमें-१-१६ कार्तिकेयका विवाह वर्णन,मुचकुन्दनूपति- चार्रताख्यान, प्रसङ्गर्भे कार्त्तिकेयका माहात्म्य कीर्त्तन.</p>
+<p>दुक्षखण्डमें-१-४ ब्रह्मादक्षसम्बादमें शम्भुको जगत् कारणत्व कथन, शिवको सर्वव्यापित्वादि निरूपण, जगत्को ब्रह्मात्मत्व कथन, शिवको पतित्व और ब्रह्मादि सम्पूर्ण जीवोंको पशुत्व कथन,शिवाराधनार्थ दक्षका मानसंसरोवरादि गमन वृत्तान्त,शिवलब्धवरमें दक्षका पुरीनिम्माण विवरण, दक्षपुत्रोंकी सृष्टित्व प्राप्तिकी इच्छासे मानससरोवरमें तपस्यादि, नारद समागममें विवेकोदयके कारण उनका मोक्षाभिछाषादि विवरण,इस बातके सुननेसे दक्षकी पुनर्वार शतपुत्रसृष्टि, मोक्षकामनासे शतपुत्रोंकी नारदो- पदेशसे तपश्चारणा, दक्षका कोध और तेईस कन्यासृष्टि, वसिष्ठात्रिप्रमुख ऋषियोंको वह कन्या प्रदान, फिर सत्ताईस कन्यासृष्टि और चन्द्रको सम्प्र- दान ऋत्तिकाके प्रति निरन्तर अनुरक्तिके कारण दक्षद्वारा चन्द्रको आभिशाप और क्षयरोगप्राप्ति कथा, चन्द्रका शिवाराधनादि वृत्तान्त, ५-९ हरपार्वती सम्वादमें जगत् कारणादि कथा, शिवके उपदेशसे देवीका कन्यारूपसे पद्मवनमें अवस्थान, दक्षद्वारा कन्यात्वमें उनका ग्रहण, पशुपतिको पतिरूपमें पानेकी आशासे गौरीकी दक्षगृहमें रहकर तपश्चर्य्या, वृद्धबाह्मण वेषमें शिवका तपोरता गौरीके समीपमें आगमन, शिवदुर्गीका विवाहोत्सववर्णन, अन्धकरिपुकी अक- स्मात अन्तर्धानमें देवीकी पुनर्वारनपस्या, शिवसमागम वर्णन, दुहितृ- जामातृ दर्शनाभिलाषसे दक्षका कैलासगिरिमें आगमन, शिवनिन्दादि वृंत्तान्त, ब्रह्माकर्तृक यज्ञानुष्ठान विवरण, नन्दीके साथ दक्षका विवाह वर्णन, १०-१४ दक्षयज्ञ, यज्ञसभामें शिवभक्तोंके न आनेमें दक्षकी चेंधा, दक्षदधीचिसम्वाद, उस प्रसङ्घमें शिवको परब्रह्मत्वकीर्त्तन, रुद्रनाम- विवरण, दक्षद्वारा शिवचरित्रों दोषारोपण, महोदेवक दिगम्बरत्वका कारण निर्देश, तपास्वियोंके मोहनार्थ मोहनीवेषमें श्रीधरका और योगी- वेषमें महेश्वरका दारुकवनमें प्रवेश, व्याघचम्मीदि और पशुमृगादिभगवद्भूषण धारणका कारण निर्देश । १५-२० विधातृळब्धवरण- प्रभावसे गजासुरकर्तृक देवगणकी दुरवस्थावर्णन, निरूपाक्षकर्तृक गजनिपात और उसका धर्म्भधारणादि वृत्तान्त, वराहरूपसे विष्णुकर्तृक हिरण्याक्षनाश और दुन्तवातमें चराचर विनाश, ब्रह्मादिकी प्रार्थनासे महादेवद्वारा तद्दन्तोत्पाटन और निजहस्तमें धारण विवरण,समुद्रमन्थन- कालमें शिवकर्तृक मन्दराघातमें चञ्चल कूर्म्भका पृष्ठास्थियहणादि विवरण, विषाग्निदग्ध विष्णुरूष्ण स्वकथनसे शिवक्ठतविषपान, देवग- णकृत नीलकण्ठस्तोत्र, शिवकी भिक्षा वृत्ति कारण निर्देश,पद्मनाभ और ब्रह्माका जगत्कर्तृत्व टेकर परस्परमें विवाद और शिवसमीपमें आवि- भीवादि, काल्जेरवोत्पत्ति, तत्कर्तृकत्रसाका शिरच्छेदन विष्णुआदिका रुधिरयहणवृत्तांत, २१-२५ वृषरूपधारी हरिका हरवाहनत्व प्राप्तिकारण, शिवका कपालभस्म धारणादि विवरण, हररोषानलमें जालन्धरकी उत्प- त्तिकथा, तदुपद्रतकेशवादि देवगणकी प्रार्थनासे महादेवकर्तृक जालन्धर वधवृत्तान्तकथन, जालंधर कामिनी वुन्दाके श्रति कामयमान विष्णुकर्तुक जालन्धरके मृतशरीरमें प्रवेश और वृन्दाके साथ सम्भोगादि ब्रह्मवा- क्यमें वृन्दाबीजसे श्मशाने।परभूमिमें (उत्पन्न) तुल्सीका आधिक्यविवरण पार्वतीकरतळजातस्वेदसळिळसे गङ्गाका उत्पत्तिवृत्तान्त, २६-३४ शुक्राचार्य्योपदिष्ट मृतसेनके आदेशसे मागधारूययोगिवरके मोहनार्थ विभूति नाम्नी असुरकामिनीका मेरु प्रदेशमें गमन, कारेणीरूपधारिणी विभूतिके साथ करिरूपधारी मागधका विहार, गजमुखदैत्यकी उत्पत्ति कथन, पार्वतीपरमेश्वरको अक्षकीडामें विष्णुका साक्षिरूपमें अवस्थान- कथन, पार्वतीशापसे विष्णुको अजगररूप प्राप्ति और वटद्वीपमें अवस्थान, गणेशके साथ गजमुखामित्र मृतसेनका युद्ध, गणेशबाणविद्ध गजमुखका मूषिकरूपग्रहण विवरण, गणेशद्वारा उसका वाहनत्वमें ग्रहण और तदारोहणादिकर्तिन,शुकाचार्य्य मृतसेन आदिका पक्षिरूपमें पछायन. गणशदर्शनसे अजगररूपी हरिको स्वरूपत्वप्राप्ति, ३५-४० शिवमाहात्म्य अवणसे दक्षको सुमति उत्पन्न होते न देखकर दधीचिका प्रस्थान,नारदमुखमें पितृगृहसे यज्ञानुष्ठान सुनकर शिवकी आज्ञासे दाक्षायणी का पितृभवनमंगमन, दक्षसे शिवकी निन्दा सुनकर विमानारोहणद्वारा देवीका फिर कैलासमें गमन और शिवसमीपमें तडूतान्तकथन, शिव और शिवाके कोधसे भद्रकाली और वीरका आविर्भाव</p>
+<p>पार्वतीकी</p>
+<p>प्रस्ताव, आज्ञासे डाकिनी, शाकिनी, हाकिनी आदिके साथ वीरभदादिका दक्षालयमें गमन, दक्षका शिरश्छेद, वीरभद्रक्ठत ब्रह्मा और इन्द्रादिकी दुरवस्था, विष्णुके साथ उनका समरसम्भव, विष्णुकृत उनका स्तोत्र,देव- गणको जीवन प्राप्ति, दक्षका पुनरुज्जीवन, दक्षसमीपमें बह्याद्वारा शिवमा- हात्म्यकीर्त्तन, पृथिवीस्थापनादिकथन भूगोलकथन.</p>
+<p>उपदेशकाण्डमें-१-२-कैछास वर्णन, ३-५ असुरादिका देषोत्पात्ति कारण निर्देश, ६-७ अजमुखकी आसुरदेहोत्पत्तिका कारण और पूर्वजन्मकर्म्म कथन,८-१२ भस्ममाहात्म्यकीर्त्तन, १३-१९ रुद्रा- क्षमाहारम्य कीर्तन,२०--२६ शिवनाममाहात्म्य कथन,२७सोमवारव्रतवि- धि और उसका माहात्म्यकीर्त्तन, २८ आर्ड्रावतविधि,२९-३० उमामाहे- श्वर वतविधि, ३१ केदारवतविधि,३२कल्याणवताविधि,३३श्र खवतविधि, ३४ ऋषभवतविधि, ३५ शुक्रवार विधि, ३६ विघ्नेश्वरवतविधि, ३७ क्रत्तिकादिव्रतमाहात्म्यकथन, ३८ माघमासके प्रथमदिवसमें</p>
+<p>39-80 और चत्राश्विनमासके भरणी नक्षत्रमें शिववतविधान, शिवभक्तके लक्षणादि, ४८ शिवपुराणश्रवणफल, ४९-५७ शिवद्रोहफलकर्त्तिन, ५८-६० शिवानिन्दाफलकर्त्तिन, ६१-८४ शिवपूजामाहात्म्य कथन, ८५ शिवकी पंचविंशति मूर्तिकथन,</p>
+<p>६ ष्ठ सौरसंहिता ।</p>
+<p>१ सतके साथ ऋषियोंके सम्वादमें अष्टादशपुराणकीर्त्तन, उपपुराण- कथन, ध्यासकत शिवाराधनविवरणकथन. तत्कर्तृकवेद-विभागकथन, ऋग्वेदकी इक्रीसशाखाका विवरण,यजुर्वेदकी एकसौ एक शाखाका विवरण, सामवेदकी सहस्रशाखाका विवरण, विभागपूर्वक जैमिनी आदिको वेददान- विवरणकथन, मुनियोंके निकट रूष्णद्वैपायनका परब्रह्मका रूपवर्णन,उनके शिव शम्भु महादेवआदिनामकथन,धर्म्भके प्रेरणलक्षणत्वकथन,प्रेरणा प्रामा- ण्य निरूपण, पुराणलक्षणकथन, २-४ याज्ञवल्क्यकत स्प्र्यकी उपासना- विवरण कथन, उनको सूर्य्यका तत्त्वज्ञानोपदेशकथन, अभेदवादकथन, जगत् सृष्टिकथन, हिरण्यगर्भकं उपाधिभेदसे सप्त पातालका स्वरूपकथन,स्वर्गका संस्थानादिकथन, प्रश्नद्वीपका निरूपण, प्रवहादि सप्तवायु नेमिनिरूपण नक्ष- त्रमण्डल, सप्तर्षिमण्डल, ध्रुवमण्डल और सुरत्वादिकथन, सूर्य्यचन्द्रमण्डल- आदिका मण्डल विस्तारादि प्रमाणकथन, सदाशिवलोकसंस्थानकथनपूर्वक विस्तृतरूपसे सदाशिव रूपवर्णन, जगत्कारणनिरूपणप्रसङ्गर्भे मायावाद- निरूपण,वेदान्तप्रशंसा, बल्लकारणतावादका अभ्यहितत्वकथन,अईण,बौद, पाञ्चरात्र, विनायकआदितंत्रोंकी निन्दाकीर्त्तन, ६-१० भस्मत्रिंपुड्रादि- धारणमाहात्म्य कथन, शापक्षयोपायकथन, अविमुक्तमाहात्म्यकथन, विश्वे- श्वरमहिमा, वाराणसीवर्णन, शिवगङ्गामाहात्म्यवर्णन, गंगादिनानातीर्थ- माहात्म्यकथन, अध्यारोपादिस्वरूपनिरूपण, अज्ञानलक्षणादिकथन, आत्मस्वरूपादिकथन, परमात्मा और जीवात्माका उपाधिभेदनिरूपण, विज्ञानमाहात्म्यकथन, उसका उपायकथन, उसका स्वरूपकीर्त्तन, ज्ञानका- रणनिरूपण, ११-१६ सत्त्व रज तमोगुणादिकी प्रकृतिनिरूपण, जीवस्व- रूपविवेचना, निर्गुणआत्माका बन्धहेतुनिरूपण, देह, इन्द्रिय, मन, प्राण, विज्ञान और शून्यादिका आत्मकत्ववादकथन,</p>
+<p>मोक्षोपायकथन, मोक्षस्वरूपनिरूपण,श्रुतिकल्पनायोग्यविषयानिरूपण,याज्ञवक्ल्यकृतृक मूर्य्यः स्तोत्रकीर्त्तन ।</p>
+<p>प्रभासखण्ड और नारदपुराणमें जिस प्रकार सात खण्डके पीछे२ विवरण दियागया है, उसीके अनुसार सप्तखण्डकी सूची दीगई ।</p>
+<p>अम्बिकाखण्ड ।</p>
+<p>१ कार्त्तिकेयका जन्म,२ अनुक्रमणिका,३ नैमिषारण्यकी उत्पत्ति विव रण, ४ ब्रह्मका प्राजापत्याभिषेक, ५ रुद्रका जन्म, ६ ब्रह्माका शिरश्छेद, ७ कपालसंस्थापन, ८ देवगणकर्तृक रुद्रदर्शनवृत्तांत, ९ सुवर्णाक्षोत्पत्तिवर्णन, १० दक्षशापकथा, ११ उमातपस्यावर्णन, १२ ग्रहकर्तृक बालमोक्षण, १३ उमाका विवाह, १४ उमाविवाहस्तव, १५ वसिष्ठवरपदान, १६ शक्तिनामक वसिष्ठपुत्रोत्पत्तिकथा, १७ कल्माषपादशापविवरण, १८ राक्षससत्रानिरूपण, १९विश्वामित्रकर्तृक वसिष्ठके प्रति वैर निवर्त्तन,२०नन्दीका तपस्याप्रवेश, २१ नन्दीकर्तृक महादेवकी स्तुति, २२ जायेश्वरक्षेत्रमाहात्म्यकथन, २३ नन्दीश्वरके अभिषेकाथ महादेवका इन्द्रादिदेवताह्वान,२४ नन्दीश्वराभिषेक स्तुतिकथन,२५ नन्दीश्वरविवाहकथन,२६ मेनकाकथितपतिनिन्दा, अवता- रसे दुःखिता पार्वतीका शिवतमीपमें आगमनवृत्तांत, २७ शिवका गोहिर- ण्यादिदान फल, २८ शिवपूजाविधि, २९ कुवेरचूडावरप्रदान, ३० वाराण- सीमाहात्म्य, ३१ दधीचमाहात्म्य, ३२ दक्षयज्ञविनाशवर्णन, ३३ वृषोत्पत्ति- वर्णन ३४ उपमन्युवरप्रदान, ३५ सुकेशवरप्रदान,३६ पितृप्रश्न,३७नरक- की संख्याकीर्त्तन, नरकभीतिवर्णन, ३८ शाल्मलीनामक नरकवर्णन, ३९ कालसूत्रनरक कथन, ४० कुम्मीपाकनरकवर्णन, ४१ असिपत्रवनारूपान</p>
+<p>नरकवर्णन, ४२ वैतरणीनरक वर्णन, ४३ अमोघनरकवर्णन, ४४ पद्मा- ख्यनरक वर्णन, ४५ महापद्माख्यनरकवर्णन, ४६ महारोरव नरकवणन,</p>
+<p>४७ तमोनाम नरकवर्णन, ४८ तमस्तमोनाम नरकवर्णन, ४९ यमगीता</p>
+<p>कथन, ५० संसारपारेवर्त्तनकथन, ५१ सुकेशमाहात्म्य, ५२ काष्ठकूट- कथा, ५३ दुर्गातपोवर्णन, ५४ब्रह्माप्रयाणवृत्तान्त, ५५ब्रह्मागमन वृत्तान्त, ९६ दुर्गावरप्रदान, ५७सप्तव्याधोपाख्यान, ५८व्रसदत्तराजाका उपाख्यान, ५९ कोशिकीसम्भववृत्तान्त, ६० कोशिकीका विन्ध्यागीरंगमनवृत्तान्त, ६१ दैत्योद्योगवर्णन,६२सुन्दरदैत्यवधवर्णन,६३ असुरविजयवर्णन, ६४ असु- रोचमवर्णन, ६ ५-६६ दवीकौशिककि साथ असुरोंका युद्धवृत्तान्त, ६७ कौशिर्काका अभिषेचन,६८ कौशिकीदेहसम्भवा देवियोंक देश और नगरा- दिमें अवस्थानवृत्तान्त, ६९ पार्वतीके साथ हरका मन्दरगमन, ७०-७१ नरसिंहकर्तृक हिरण्यकशिपु वथवृत्तान्त,७२स्कन्दोत्पत्तिवर्णन, ७३ अन्धो- त्पत्तिविवरण, ७४अन्धकवरपदान, ७५ हिरण्याक्षका स्वपुरप्रवेश वृत्तान्त, ७६ हिरण्याक्षका सभाषवेशवृत्तान्त, ७७ असुरयाग वर्णन, ७८-१०६ देवासुर युद्ध वर्णन, १०७ वराहोत्सववर्णन, १०८वराहप्रयाणवृत्तान्त, १०९ महादेवका सुमेरुगमन, ११०दानफलनिरूपण, १११ उमासावित्रीसम्वादमें छच्छ्रादिवतफलकथन, ११२ स्रीधम्मे निरूपण,११३ अमृताक्षेप वर्णन, ११४अमृतमन्थनप्रसंगमें नीलकण्ठोपाल्यान,११५विष्णुकर्तृक अमृताप- हरण और देवासुरयुद्ध, ११६-११ ७वामनप्रादुर्भाव, ११८ शुक्वासव संवाद, ११९-१२१ वामनप्रादुर्भावमें तीर्थ यात्रावर्णन, १२२ सैंहिकेयवधवर्णन, १२३ हारश्वन्द्रनिर्देश, १२४महादेवनिकटसे परशुरामको वरपानि, १२५ वसुधाप्रतिष्ठा वर्णन, १२६-१२८ गंगावतरण वृत्तान्त, १२९-१४८ अन्धकादि असुरपराजयकीत्तन, १४९-१५१ पार्वतीद्वारा अशोकवृक्षको पुत्रत्वपरिग्रहण,१५२ श्रूलीकर्तृकधर्म्भेपद्धतिब्याख्या, १५३ विषके कारण महादेवके कण्ठमें नीऌत्वकथन, १५४पार्वतीकर्तृक भस्मरजसादिका विलेप- त्वप्रश्न और महादेवका उत्तरदेना, १ ५ ५ जगत् प्रभुके श्मशानवासित्व संबन्ध- में पार्वतीका प्रश्न और शिवोत्तर, १५६ सुगंधजलादिद्वारा शिव स्ना- नका फल, १५७-१५९ पुण्यायतनफल, १६० भैरवोत्सवकथा, १६१ विनायकोत्पत्ति, १६२ स्कंदोत्पत्ति, १६३ स्कंददर्शनार्थ देवगणका आगमन, १६४ स्कंदविनाशार्थ इंद्रद्वारा मातृगणका प्रेरण, १६५ स्कंदके साथ इंद्रयुद्ध वृत्तांत, १६६—१६७ स्कंदको देवसेनाफ तित्व कथन, १६८-१६९ स्कंदाभिषेक वर्णन, १७०-१७३ तारका- सुरवध विवरण, १७४ स्कंदके प्रति इंद्र वाक्य, १७५ महिषा- सुर वध, १७६ महेश्वर नाम कथन, १७७ महेश्वर स्तुति, १७८ शंख कर्णकर्तृक यमदूतोंका प्रत्याख्यान, १७९-१८१ कालअरायतन बृत्तांत, ९८२ देवायतनोद्देश, ९८३ भद्रेश्वराख्यान, १८४ देवदाह वनमें महादेवस्थान माहात्म्य, १८५ आयतन वर्णन, १८६ मय वर- दान, १८७ त्रिपुर वर्णन, १८८-१९५ त्रिपुर वध, वृत्तान्त, १९६ कौंच वध, १९७ कौंच सञ्जीवन, १९८-१९९ प्रह्लाद युद्ध, २०० प्रह्लाद विजय, २०१ हिमवत् संभाषण, २०२ गिरिवाक्य, २०३ -२०४ गिरि पक्षच्छेद वृत्तांत, २०५ मेघोत्पात्ति, २०६ पक्षच्छेद्न अवण फल, २०७-२०८ नारायणके साथ प्रह्वादका युद्धोधोंग, २०९ अनुह्लाद वध, २१० नारायण कर्तृक चकसृष्टि, २११ प्रह्लादामरसंगम, २१२ परम दैवत वचन, २१३ देवदानव युद्ध,२१४ प्रहादका तपश्च- रण, २१५ असुर प्रयाणोत्पात्ते विवरण, २१६ प्रह्वाद नारायण युद्धमें इंद्रागमन.</p>
+<p>१ माहेश्वर खण्ड ।</p>
+<p>केदार खण्डमें 3 –१ लोमश शौनकादि सम्वाद, २-३ दक्षका शिवरहित यज्ञानुष्ठान, सती देहत्याग और वीरभद्र कर्तृक दक्ष यज्ञ विनाश, ४-५ बीरभद्रके साथ इंद्रोपेंद्रादि देवगणका युद्ध वर्णन, दक्षको छाग मुण्डपाप्ति, शिव पूजा और शिवालय निम्मीण फल, त्रिपु-<sup id="fnref:p342-1"><a class="footnote-ref" href="#fn:p342-1">8</a></sup> ण्ड्र और विभूति माहात्म्य, इद्रसेन राजाका उपाख्यान, अवन्ती पुर- वासी नन्दिनामक वैश्यका उपाख्यान, और नन्द तथा किरातका शिव- लोकमें आगमन, ६-७ ऋषिशापसे शिवको खण्डत्व पाप्ति और लिङ्ग- पतन, तत् स्वरूप कथन और अचन माहात्म्य कीर्त्तन, पाशुपत धर्म्भ कीर्त्तन और काशिराज दुहिता सुन्दरीके साथ उद्दालक ऋषिका सप- र्य्याकरण, ८ रत्न मुक्ता ताम्रमयादि छिङ्गपूजा कथन, गोकर्ण पर्वतमें रावणकी लिङ्गपूजा, नन्दिके साथ रावणका विराध और शाप प्राप्ति; देवगणका वानररूपमें जन्म ग्रहण, रामावतार कथन, ९-११ बलिक- र्तृक शुक्रैश्वर्य्य हरण, समुद्र मन्थन कालकूटोत्पत्ति, उनके द्वारा ब्रह्माण्ड भरम, गणेशकी उत्पत्ति और पूजाविधि, समुद्रमन्थनमें चन्द्रादिका उद्भव और नाना रत्नोत्पत्ति, १२ छेक्ष्मी और अमृतोत्पत्ति, विष्णुका मोहिनी रूप धारण, १३ देवासुर युद्ध, १४ बलिमुख सर्व दैत्योपस्थापन दैत्यको जय लाभ, राहुभयसे चन्द्रका शिवसमीपमें गमन, विष्णु कर्तृक कालनेमि वंध, इन्द्र बृहस्पतिका विरोध, इन्द्रकर्तृक विश्वकम्म सत्रमें विश्वरूपका मस्तक च्छेद, विश्वरूपके मुखसे कपिअलकी उत्पत्ति, १५ नहुष और ययाति राजाका उपाख्यान, ३६ वृत्रासुरका जन्म, दधीचिका उपाख्यान, पिष्पछादकी उत्पत्ति, १७ वृत्रासुर वध, १८ बलिदारा अमरावती रोध और इन्द्रादि देवगणका मयूरादि रूपमें पलायन, वामनावतार कथन, बलिका यज्ञ, १९ वामनरूपी विष्णुकी छलना, त्रिपाद भूमि भिक्षा और बलिका पातालमें गमन; १० गिरि- जोत्पत्ति, २१ गिरिराज शिव शुश्रूषा और मदन दाहनादि उपाख्यान,२२ पार्वती तपःफल कथन, २३-२५ शिव विवाह वर्णन और चण्डीके आविभीवकी कथा, २६ गन्धमादन पर्वतमें शिव दुर्गांका विहार, अग्निका हंसरूपमें वहां आना, नारदवाक्यसे वालखिल्यका जन्म,२७-२८कार्ति- केयकी जन्म कथा और सेनापतित्वमें वरण, कार्तिकेयका तारकासुर, युद्ध वृत्तान्त, २९ तारकासुर संयाम, ३० तारकासुर वध और कार्कि केयका माहात्म्य कथन, ३१ यमकर्तृक शिवकी ज्ञानयोग स्वस्प जिज्ञासा और अध्यात्म निरूपण, ३२ श्वेतराजोपाख्यान, ३३ शिवरात्रि त्रत माहातम्य और पुक्कस वृत्तान्त कथन, ३४ तिथ्यादि निरूपण, शिव पार्वतीकी यूत कीडा, पराजित शिवका कौपीन यहण रहस्य, पश्चात कैलास त्याग और वन गमन, ३५ पार्वतीका शबरीरूप धारण पूर्वक शिव समीपमें गमन.</p>
+<p>कुमारिकाखंड-१ उग्रश्रवा मुनिगण सम्वादमें दक्षिण समुद्र तीरवासी कुमारेश, स्तंभेश; चर्करेश्वर, महाकाल और सिद्धेश आदि पञ्चशिव तीर्थ माहात्म्य और स्नानादि फल कथन, सौभद्र मासादि तीर्थ माहात्म्य वर्णन, धनआयकृत तीर्थ भ्रमण प्रसंगमें स्नान समय जलसे बाहका उत्तोलन, दोनोंका युद्ध और बाह विस्फुरण, कल्याणी नारीका आवि- र्भाव, जलचारिणी कामिनीका पूर्वशाप और प्रशंसा जन्मादि कथन, हंसतीर्थ और काकादि तीर्थ प्रसङ्ग, अप्सराकी शापमुक्ति और स्वर्ग- छोक गमन, २ अप्सरा प्रश्नमें अर्जुनका नारदके निकट गमन, दादश वार्षिकी महायात्रा कथा, फाल्गुन तीर्थ यात्रा माहातम्य कथा, सरस्वती तटपर कात्यायन मुनिके प्रश्नमें सारस्वत मुनि कर्तृक सारस्वत धर्म कथा प्रसंगमें वृषभ वाहन, महादेव पूजाका श्रेष्ठत्व कथन, दान माहात्म्य कीर्तन, काशीपति पतईनकी दाननिष्ठा, बाह्मणको दान करनेसे रुइलोक गति, ३-४ पार्थद्वारा बहुदेशनगरादि पर्य्वटन और कल्पस्मरा वरा रेक्तीका समागम, तदुत्तर तीरवर्ती मृग मुनिका आश्रम समाख्यान, मृगाश्रममें भृगुसमागम, भृगुकर्तृक विषयोग्य स्थान कथन. भृगुनारद सम्बाद, महीनदी तटवर्ती तीर्थ समाख्यान और मही सागर संगम माहात्म्य कथा,देवशम्मी और सुभद्र मुनि सम्वाद, 'अ सविस्तर महीसागर संगम माहा- रम्य कथन, दानमाहात्म्य कथन प्रसंगमें द्वौपाक दान, चतुर्द्ध वैदिक दान गृहादिदान अन्न और हब्य वाहनादि दान फल कर्तिन, अर्जुन नारद सम्वार्देम ब्राह्मण स्थानप्रतिष्ठा कथन, संसारवर्णन, कलापयाम माहात्म्य कीर्तन, ४ बाह्मण प्रशंसा, ॐकारवर्णन, स्वायम्भुव स्वारोचिषादि चौदा मनुआदित्य और रुद्रादि कथन, शुक्र शोणित सङ्गममें जीवोत्पत्ति कारण और गर्भावस्थादि निर्देश, लोभ निन्दा ब्राह्मणको ओत्रियत्व कथन मासादि कमसे भारकरपूजा, पुण्यदिन निर्णय, ६ नारद शातातप सम्वादमें स्तम्भतीर्थ प्रशंसा, कलापयामकथा, कोलम्वाकूप दान प्रसङ्गमें पितृ और मातृकामाहात्म्य, ७ महीसागर माहात्म्य प्रसंगमें इन्द्रयुद्ध राजाख्यान, ८ इन्द्रग्रम नाडीजंघ संवाद, ९ उऌूकको निशाचरत्व प्राप्ति कथा, १० शिवका दमनकोत्सव और शिवकी दोलायात्रा कथन. अमिवेश्या कन्याका आख्यान, १९ इन्द्रगुम्न और देवदूत संवाद, १२ इन्द्रगुम्न कूम्म संवादमें शाण्डिल्या विप्राख्यान, शिवपूजा माहात्म्य कथन, दशयोजन विस्तृत कूर्मोत्पत्ति कथा, १३ इन्द्रयुम्न और लोमश संवादमें वैष्णवीमाया कथन, शरीरक्षय कथन, लोमशका शुद्ररूप पूर्व जन्माख्यान और शिवपूजा प्रभावसे उनको जातिस्मरत्व कथन, शिव- भक्ति प्रशंसा, १४ बक, गृध, कच्छप,उलूक और इन्द्रगुम्नकी लोमशके निकट शिवदीक्षाविधानमें छिंगपुजा कथन, सम्वर्त मार्कण्डेय सम्वाद, मालवदेशमें महीनदीकी उत्पत्ति और उसमें सर्व तीर्थका आविर्भाव कथन, महीसागर सङ्गममें शिवपूजा माहात्म्य,कापिल वालुकादिका बहुतसे छिंग नाम कथन, १५ कुमारेश्वर माहातम्य प्रसंगमें काश्यपीयसर्ग, मारुतोत्पात्त, वज्ञांगोत्पत्ति, १६-१८ वारांगी और वज्रांग सम्वाद,तार. कारूयान, तारकासुरके साथ इंद्रादिका संग्राम, १९ देवगणका विष्णुकेनिकट आगमन और साहाय्य प्रार्थना, २० इंद्रद्वारा जम्भासुर वध,तारकके युद्धमें देवगणका पराजय, देवगणके रक्षणार्थ विष्णुका मर्कट- रूप धारण और दैत्यपुरमें गमन, २१ देवगणका मर्कटरूप धारण पूर्वक ब्रह्मलोकमें गमन, और देवगण कर्तृक ब्रह्मस्तव,पार्वतीगर्भमें कुमारोत्पत्ति- प्रसंग, २२ तारक प्रभाव वर्णन, २३ हरगौरीकी विवाह छीला, २४ हरपार्वतीका विवाह, वीरनामक पुत्र जन्म,२५ दैत्यराजका पार्वती रूप शिवके निकट आगमन, शिवका क्रोध, “शिल हो जाओ” कहक माताके प्रति गणेशका अभिशाप, कौशिकीका सिंहवाहिनी रूप प्रसंग विश्वामित्रद्वारा शिवके अष्टोत्तर शत नाम, कुमारोत्पत्ति, २६ कार्त्तिके यका देवसेनापतित्वमें अभिषेक, महीसागर स्नान फल और कार्त्तिकेयकेपार्षद गणका वर्णन, २७ दैत्यसनापतिका और तारकासुरके साथ कार्त्तिकेयका युद्ध, तारकवध, २८ लिङ्गनाम निरुक्ति, लिंगस्थापन फल कपालेश और छिड़माहात्म्य, २९ कुमारेश्वर माहात्म्य, ३० स्तम्भेश्व माहात्म्य, ३१ पञ्चलिंगोपाख्यान, ३२ शतश्रंग, नृपात्मजा कुमारीके चरित प्रसंगमें सप्तद्वीपादि वर्णन, ३३ सूर्य्यमण्डलादि व्योमलोक कथन, ३४ सप्तपाताल वर्णन, ३५ शतश्यंग राजकन्या कुमारीचारेत, भारतखण्डके कुछाचल और नद नयादिका विवरण, ३६ बगरेश्वर माहात्म्य, ३७ महाकाल प्रादुर्भाव, ३८ अष्टादश पुराण नाम वराह कल्पके धर्म्मशास्त्रकार व्यासगणका नाम, विकमादित्य, श्रहक, बुद आदिका आविर्भावकाल निर्णय, युग व्यवस्था, ३९ करन्यास सम्वादमें पापकार्य्य निणय, युगव्यवस्था, करन्धम महाकाल सम्वादमें पाप कार्घ्य निर्णय, लिंगपूजा और पूजामंत्रादि कथन, महाकाल माहात्म्य, ४० मृत्यु कथन, वासुदेवमंत्र, वासुदेव माहात्म्य, ४१ आदित्य माहात्म्य, ४२ दिव्य वर्णन, ४३ कपीश्वर प्रतिष्ठा, स्तम्भतीर्थमें कार्त्तिकेय कर्तृक कुमारेश टिंगस्थापन कथा, ४४ बहूदक कुण्ड, और नन्दभझ दित्य माहात्म्य, ४५ देच्युपाख्यान, ४६ सोमनाथोत्पत्ति, ४७ मही नगरस्थ जयादित्यादि तीर्थ कथन, ४८ क्षेत्र और क्षेत्रज्ञ परलोकादि निर्णय, ४९ कम्मेफल निर्णय, कमठ रूत जयादित्य स्तोत्र, ५०बर्बरीकाख्यान, ५१ प्राग्ज्योतिष प्रसंगमें घटोत्कचके साथ भगदत्त कन्या विवाह, बर्बरीका नाम निरुक्ति, ७२ घटोत्कच और उसके पुत्रकं द्वारका यात्रा, श्रीऋष्णकर्तृक वर्ण धर्म्म और महाविद्या साधन, ५३ क्षेत्रनाथ माहात्म्य प्रसगंमें कालिका चरित, ५४ घटोत्कच पुत्र वर्बरीकाख्यानमें अपराजिता स्तोत्र, अंग सिद्धि कथन, ५५ भामे-श्वर माहात्म्य, ५६ पद्माक्षी स्तोत्र, देवीका नन्दगोप कन्यारूपमें आविर्भाव प्रसंग,देव कर्तृक निजभावी अवतार कथन,कालेश्वरी वत्सेश्वरी और गायत्री माहात्म्य, ५७ मुप्तक्षेत्र माहात्म्य, ५८ कपिछा माहात्म्ब.</p>
+<p>नारद पुराणके मतसे मोहेश्वर-खण्डका शेषांश अरुणाचलमाहातम्य है, किन्तु इस समय वह माहात्म्य दृष्टिगोचर नहीं होता.</p>
+<p>२ वैष्णवखण्ड ।</p>
+<p>नारद वैष्णव खण्ड स्वतंत्र नहीं पाया जाता । नारदीय विवरणके अनुसार भूमिखण्ड, उत्कल खण्ड, बदीरका माहात्म्य, कार्त्तिकमाहात्म्यमथुरा माहात्म्य, माघ माहात्म्य, वैशाख माहात्म्य, अयोध्या माहात्म्य और गयाकूप माहात्म्य वैष्णव खण्डमें विवृत हुआ है । यह उपखण्ड स्वतंत्र पायां जाता है उत्कल खण्डके अतिरिक्त और कोई उपखण्ड वैष्णव खण्डके अन्तर्गत कहकर प्रचलित नहीं देखा जाता, अधिक क्या बदारेका माहात्म्य और कार्त्तिक माहात्म्य स्पष्टही स्कन्द पुराणीय सन- त्कुमार संहिताके अन्तर्गत कहकर प्रत्येक पोथीमेंही निर्दिष्ट हुआ है, इस कारण केवछ उत्कल खण्डके अध्याय कमानुसार स्ची दी गई.</p>
+<p>उत्कल खण्डमें 🤉 जैमिनी आदि मुनियोंके सम्वादमें जगन्नाथ भसंग, ब्रह्मा विष्णु सम्वाद, सागरके उत्तरम और महानदीके दक्षिण- में भगवत् क्षेत्र निर्णय, २ नीलमाधव व्याख्यान यमकर्तृक नीलमाधव स्तव, ३ मार्कण्डेय आख्यान, ४ यमेश्वर नीलकण्ठ कामल्यान, विमला नृसिंह, अष्टशक्ति और अष्टलिंगमाहात्म्य इन्द्रयुम्नाख्यान, इन्द्रयुम्नका नीलाचल माहातम्य अवण और उस स्थानमें बाह्यण प्रेरण, ५ बाह्यण क्षत्रियका नीलाचल दर्शन, पुण्डरीक कर्तृकपुरुषोत्तम स्तोत्र, अम्बरीष कर्तुक स्तव, भगवानकी विभूति वर्णन, ६ उत्कल प्रशंसा, ७ इन्द्रयुम्नका आख्यान आरम्भ, इन्युम्नके नील गिरिका माहात्म्य श्रवण कर्तृक नीलाच लमें निज पुरोहित प्रेरण विश्वावसु शबर और पुरोहित सम्बाद, ८शिवद्वार- करोहिण्यादि तीर्थ प्रदर्शन, पुरोहितका अवन्तिपुरमें इन्द्रयुम्नके निकट आगमन, ९ पुरोहित द्वारा इन्द्रगुम्नके नीलमाधवका वर्णन, इन्द्रचम्न कर्तुक नीलमाधवादिका स्तव, विद्यापति कर्तृक नीलमाधवका रूप वर्णन, ९० विद्यापति कर्तृक क्षेत्र और देवताका मान कथन, इन्द्रगुम्न नारद सम्वाद, नारद कर्तृ विष्णुभाक्ते कथन, १३ नारदके साथ इन्द्रयुम्नका नीलाचल यात्रा प्रसंग, इन्द्रयुम्नका नीलाचलमें आगमन और उत्कलाधिपके साथ सम्भाषण, १२ नारदद्वारा एकाम्र कानन माहात्म्य कथन, १३ इन्द्रयुम्न और नारदका एकाम्रवनमें आगमन, बिन्दुतीर्थमें और छिंगादि दर्शन, 38 कपोतेशस्थळी और बिल्वेश माहात्म्य, 94 विद्यापतिके द्वारा नील माधवका अन्तर्द्धान सुनकर इन्द्रयुम्नका मोह, नारदका आश्वास श्वेतद्वीपसे नारदकी मूर्ति छानेका प्रसंग, १६ इन्द्र- गुम्नकृत पुरुषोत्तमस्तव, १७ राजाभिप्रायसे विश्वकम्मी कर्तृक नरसिंह प्रासाद निर्माण, इन्द्रयुम्न द्वारा नरसिंह स्तव और नरसिंह क्षेत्र- माहात्म्य, १८ इन्द्रयुम्नका अश्वमेध, सहस्र अश्वमेधके अन्तम ध्यानसे इन्द्रगुम्नका पुरुषोत्तमादि मूर्ति दर्शन और तत्कर्तृक स्तोत्र, १९ समुद्र तटपर महावृक्ष दर्शन पूर्वक राजाके प्रति सेवकका निवेदन, नारद कर्तृक श्वेतद्वीपस्थ विष्णुके सेमसे वृक्षोत्पत्ति कथन, इन्द्रगुम्नका चतुर्भुज रूप वृक्ष दर्शन और महोत्सव पूर्वक दीवेमेंलाकर स्थापन, वृद्धबाह्मण वेषमें विष्णुकी मूर्ति निर्माणार्थ आगमन जगन्नाथ, बलराम, सुभदा और सुदर्शनकी मूर्ति वर्णन, २० इन्द्रयु- म्नरुत स्तव, नारदके उपदेशसे इन्द्रग्रम्भी वासुदेव, बलभद्र और सुभ- डाकी पूजा, २१ तारद कर्तुक तारक ब्रह्मकी अपीरुषेय मूर्ति और ाति प्रमाणता कथन, इन्द्रयुम्न कर्तृक जगन्नाथका प्रासादनिम्माण, और सकी श्रतिष्ठा करनेके निमित्त ब्रह्म छोकमें जानेका उद्योग, २२इन्द्रयुष्नका सिलोकमें गमन,२३ नारदके साथ इन्द्रयुम्नका ब्रसदर्शन और दारु ब्रस तिष्ठा करनेके निमित्त राजाका निवेदन, देवगण कर्तृक ब्रह्माके निकट छिमाधवका दारु ब्रह्मरूपत्वका कारण पूछना, २४ देवगण और इन्द्रयुद्व ाम्वाद, २५ तीन रथेंाका निम्मीण, विभिन्न रथ लक्षण और रथ प्रतिष्ठा- वेधि, २६ गाळनामक राजा और तत्कर्तृक माधवका प्रस्तरमय प्रासाद नेम्माण कथन, गाल और इन्द्रयुम्नका सम्भाषण, २७ वासुदेवादिकी थयात्रा और तीन मूर्तियोंका स्तव, भरदाज कर्तृक प्रासादमें देवप्रतिष्ठा, ८ बसकर्तृक नृसिंह स्तोत्र, बसकर्तृक नृसिंह प्रशंसा, २९ दारु बसकर्तृक ीलाचलक्षेत्रमें अवस्थान काल और गुण्डिआदि चांदिकी महायात्रा कथन, १० भगवान्की ज्येष्ठ स्नान विधि, ३१ नरसिंह स्नान विधि, स्नान यात्रा ाछ, ३२ दक्षिणा मूर्ति विधि, ३३ विाभन्नरथ प्रतिष्ठा विधि,३४अश्व- ध सरोमाहातम्य, महावेदी माहातम्य, ३५ रथ रक्षा विधि, ३६ शयनोत्सव, क्षिणायन विधि,श्वेतराजोयाख्यान, ३७ भगवान्के निम्माल्यका माहात्म्य, १८ युगधर्म्भ, ३९ यात्रान्तर फूळ निर्णय, ४० प्रावरणोत्सव, उत्तरायणो- सव, ४१ वैष्णव अग्निसंस्कार विधि, ४२ दोलारोहण विधि, ४३ साम्वत्सर त कथन, ४४ दमन भञ्जिका, अक्षय यात्रा, दक्षाख्यान, जगक्ठत जगन्ना- ास्तव, ४५ भगवान्की भूति और महाभूतिका उपाय निर्णय, ४६ क्षेत्र- महातम्य, ४७ मोक्ष स्वरूप निर्णय, ४८ मुक्ति द्वारा माहात्म्य, ४९ दुर्वा- ाका क्षेत्रमें गमन, ७० दुर्वासाका विस्मय, ७३ नाम और स्नान माहा- ध्य, ५२ महामाची स्नान विधि, ५३ महामाचीस्नान माहात्म्य, ५४ र्ज़ुनामक मुनिकी कथा, महादेवोक्त अर्द्धोदय और महादान माहात्म्य,<sup id="fnref:p349-1"><a class="footnote-ref" href="#fn:p349-1">9</a></sup></p>
+<p>३ ब्रह्म खण्ड । 🏶</p>
+<p>२ य धर्म्मारण्य माहात्म्यमें-१ धर्म्मारण्य कथन विषयक सत नारदादि त्रसंग धम्मीरण्य कथा प्रसंग त्रोद्धाटन,२धम्मीरण्य वर्णन, तन्माहात्म्य और नामार्थकथन, ३धम्मारण्यमें धम्मराजकीतपश्चय्यां, धम्मराज तपोभीत ब्रह्मा. दि देवछत महादेव स्तुति, धर्म्भराजके तपमें विधन करनेके निमित्त इन्द्रका अप्सरा बेरण, अनेक भूषणोंसे भूषित वर्द्धिनी अप्सराका वीणा हाथमें छेकर धर्म्भराजके निकट गमन, स्त्री माहात्म्य वर्णनादि, ४ वर्डिनी अप्सराका यम सम्वाद, धर्म्भराजाका फिर तपकरना, महादेवसे धर्म्मराजकी वरप्राप्ति, धर्म कत महादेव स्तुति,धर्म्भारण्य माहात्म्यादि, ५-६ धर्म्भारण्य निवासि जन- कर्त्तव्य, धर्म्मवापीमें आद्दकी कर्त्तव्यता, युगधर्म्म कथनादि, ७ ब्रह्माकी उत्पत्ति,तत्कृत सृष्टि,८विष्णुके सहित देवता सम्वाद,आत्रेय वासेष्ठ-कौशि- कादिके गोत्र और प्रवरादिकी उक्ति, ९ विश्वावसु गन्धर्वकी कन्यागणका धम्मारण्यस्थ वणिकोंके साथ विवाह, १० लोलजिह्वाख्य राक्षसका धम्मीरण्यमें उपद्रव, विष्णुकृत तच्छान्ति, तथाकार सत्यमन्दिरमें धम्मेंश्वर स्थापन वृत्तान्त, ११ सत्यमन्दिर रक्षार्थ दक्षिणद्वारमें गणेश स्थापन, १२ सत्यमन्दिर पश्चिममें बकुछाप्यर्क स्थापन और रविकुण्डो- त्पत्ति, १३ हययीवको हयमुखकी रमणीयता सम्पादनार्थ धम्भीरण्यमें तपश्चरण, हयमुखोत्पत्ति कथन, १४-१५ हयग्रीवोपाख्यान, राक्षसादिके भयके नाशार्थ आनन्दा देवी स्थापन, १६ श्रीमातृदेवी माहात्म्य<sup id="fnref:p350-1"><a class="footnote-ref" href="#fn:p350-1">10</a></sup><sup id="fnref:p350-2"><a class="footnote-ref" href="#fn:p350-2">11</a></sup> २१ धम्मीरण्य दिग्देवता स्थापन, २२देवासुर युद्ध, देवपराजय, धम्मीरण्य- स्थ बाह्यणादिका पलायन, धर्म्भारण्यमें लोहासुरादि दैत्योंका प्रवेश कथन, २३ रामचारेत वर्णन,२४रामकी तीर्थ यात्रा,तत्तीर्थ स्नान फलादि कथन, २५ धम्मारण्यस्थ देवमन्दिरादि जीणौंद्धारकरणार्थ रामके प्रति देवीका आदेश, २६ ताम्रपत्रमें धर्म शासन पत्र छिखनादि, २७ धर्मारण्यमें राम कर्तृक दान यज्ञादि करण, २८ कलिधर्म्भ कथन,रामदत्त ब्रह्मस्वहरणोयत कुमारपाल राजाके साथ वित्र सम्भाषण, सेतुबन्धमें वित्रका गमन, उस स्थानमें हनूमानका समागम, हनूमानके साथ दिजका कथोषकथन, २९ बासण वृत्तिके उद्धारार्थ हनूमानका उपाय, २० बासण वृत्ति प्राप्ति,३१ रामदत्त वृत्ति भोगी बाह्यणोंकी परस्पर विरोधोत्पत्ति कथनादि, ३२ उन बासणोंका अतिवृत्तान्त कथन, इस यन्थके श्रवणादिका फल.</p>
+<p>३ य ब्रह्मोत्तर खण्डमें-१-२ सन्त और ऋषियोंके सम्वादमें शिव माहात्म्य कीर्त्तन, शिव पञ्चाक्षर मंत्र, रिरंसकी सहधर्मिमणी कलावतीके प्रार्थनाकारी दनोहमादक यादवके उपाख्यान प्रसंगमें शैव मंत्र माहात्म्य कथन, शान्त चतुर्दशीमें शिवार्चन माहात्म्य कथन प्रसंगमें इक्ष्वाकु कुलमें उत्पन्न हुए मित्रके साथ राजाका उपाच्च्यान, नर- मांस दानके कारण वमिष्ठका कोप, उनके शापसे राजाको राक्षस योनित्व प्राप्ति, स्वस्थान गमन कथन, राजाको कल्माषपदत्व प्राप्ति- कथन, तत्कत मुनि किशोर भक्षणादि वृत्तान्त, ३-४ गोकर्ण माहातम्य कीर्त्तन,गोकर्णसे छौटते समय महर्षि शौनक कर्तृक कुष्ठारोगिणी काञ्चन चण्डाली दर्शन और तद्विवरण कथन, शिवपूजा माहात्म्य, विमर्षण राजाका उपाख्यान और उसकी पत्नीके निकट पूर्व जन्ममें अपना सारमेयत्व विवरण कथन, और राजाकाभी पूर्वजन्ममें कपोतीत्व वृत्तान्त कीर्तन, ५-६ उज्जयिनी देशस्थ महाकाल शिव- ळिंगका माहात्म्य,उज्जविनीनाथचन्द्रसेन राजाकेराज्यमें मणिलुब्ध प्रतिकृल राजगणका युद्धार्थ आगमन वृत्तान्त,शिवभक्त पाँच वर्षके गोपाल बालकका वृत्तांत,प्रदोषकाल्टमें गिरिशार्चन माहात्म्य,विदर्भाधिपति सत्यरथ राजाका उपाख्यान,समर संरम्भमें पुत्र प्रसवान्तर सत्यरथपत्नी विद्रुताका जलपान करनेके निमित्त जलावतरण और बाहोदरमें प्रवेशादि वर्णन,७-८शाण्डि- ल्योक्त शिवपूजा विधि,शिवको तुल्सीपत्र दानमें अनावश्यकता,शिवस्तोत्र कीर्त्तन,द्विजनन्दन और राज नन्दनको निधान कल्लश प्राप्ति कथन,गन्धर्व- कुमार्राके साथ धर्म्भगुप्त नामक राजकुमारका विवाहादि कथन, उपोष्य सोम- वारमें शिवपूजा फल श्रुति,चित्रवम्में दुहिताके साथ नल्पौत्र चित्रांगदका विवाह वर्णन, सोमवार ञत माहात्म्य,नौकामें चढकर चित्रांगदका नौका- विहार,राजाका जल निमज्जन और नागराजके साथ साक्षात्कार,९-१० विदर्भवासी सामविद और वेदविदनामक दो बाह्मणकुमारोंका धनलाभार्थ द्पतिवेषमें निषेध राजपत्नीके निकट जाना और एकको स्नीत्वप्राप्ति विव- रण, सीमन्तिनीका प्रस्तावकीत्तेन पिंगळानाम्नीवेश्याके अनुरक्त नन्दनना. मक दिजपुत्रका उपाख्यान,चन्द्रकी कन्यारूपमें पिंगलका जन्मग्रहणवृत्तान्त, ११-१६शिवचिन्तन प्रकार कथन,शिवकवचकीर्त्तन,ऋषभकर्तृक भद्रायुको शंखादिदान, भदायुके साथ मगधोंका युद्ध, कीर्तिमालिनीके साथ उनका विवाह, भद्रायुका जन्मवृत्तांत,उनका माहात्म्यकीर्त्तन,वामदेवमुनिका कौंचा- रण्यप्रवेश वृत्तान्त, वामदेव ब्रह्मराक्षस संवादमें भरममाहात्म्यकीर्त्तन,सनत्कु. मारके निकट शिवका त्रिपुण्ड्रधारणविधिकथन और तीन रेखामें प्रत्येककोही नारदत्त कथन, १७-१९ अभ्यहिंतत्वकथन,सिंहकेतु कर्तृक वनमें जीर्ण देवालय दर्शन और उसके भीतर प्रबिष्ट गृहीत शिवलिङ्ग शबरराज संवादमें शिवपूजा विधिकथन, उमामहेश्वरवतविधान, सर्प- शनमें मृतभर्तृका देवरथ दुहिता शबरदाके साथ अन्धमुनिसंवादादि कथन, पार्वतीकर्तृक उसको वरदान, २०-२२ रुद्राश्नमाहात्म्य अंग- विशेषमें रुद्राक्ष धारणमाहात्म्य, एकमुखादिरुद्राभेदकयन, काश्मीरस्थ सुधम्मेतारकनामक राजा सत्यकुमारका उपाख्यान, शिववतवैश्यका उपाख्यान, रुद्राध्याय माहात्म्य, काश्मीरराजाका उपाख्यान, शिवमाहा- रम्य प्रधान पुराण श्रवणमाहात्म्य, पुराणज्ञकी प्रशंसा,पुराण निन्दाकरणमें दोषकथन, दानमाहात्म्य कथन, विदुरनामकबाह्मण वेश्यापतिका उपाख्पान तुम्बुरु पिशाचका सम्वाद, ब्रह्माण्डखण्ड माहात्म्यकथन, पुराणश्रवणफलानुवणन.</p>
+<p>४ काशीखण्ड ।</p>
+<p>पूर्वार्ड्समें- १ विन्ध्यवर्णन, विन्ध्यनारद सम्वाद और विन्ध्यवर्द्धन, २ सूर्य्यगतिरोध और देवगणका सत्यलोकमें गमन, ३ अगस्त्यके आश्रममें देवगणका आगमन और आश्रमवर्णन, ४ पतित्रताख्यान, ५ काशीसे अगस्त्यका प्रस्थान, ६ तीर्थप्रशंसा, ७ शिवशम्मीनामक बाह्मणकी उत्पत्ति कथन, और सन्नपुरीवर्णन, ८यमलोकवर्णन, ९-१० अप्सरा और स्पर्यलोकवर्णन, ११-१२ इन्द्र और अग्निलोक वर्णन, १३वायु और अल- कापुरी वर्णन, १४-१५ चन्द्रलोक वर्णन, नक्षत्र और बुधलोकवर्णन, १६ शुकलोकवर्णन, १७ मंगल, गुरु और शानिलोकवर्णन, १८ सप्तर्षिलोकवर्णन, १९धुवोपदेशकथन,२०धुवोपाख्यान और धुनका भगव- दर्शन, २१ ध्रवस्तुति,२२ काशी प्रशंसा, २३ चतुर्भुजाभिषेक कथन, २४ शिवशम्मीको निर्वाणप्राप्ति, २५ स्कन्द और अगस्त्यका दर्शन, २६ मणिकर्णिकाख्यान कथन, २७ गंगामहिमावर्णन और दशहरास्तोत्र, २८ गंगामहिमा, २९ गंगाके सहस्रनाम, ३० वाराणसीमहिमा, ३१ कालभैरवप्रादुर्भाव, ३२ दण्डपाणिप्रादुर्भाव, ३३ ज्ञानवाधीवर्णन, ३४ ज्ञानवापीप्रशंसा, ३५ सदाचारकथन, ३६ सदाचारानेरूपण, ३७ ञ्ची- लक्षणवर्णन, ३८ सदाचार प्रसंगमें विवाहादिकथन, ३९-४० अविमुक्ते- श्वर धर्म्भवर्णन और गृहस्थ धर्म्भकथन, ४१ योगकथन, ४२ मृत्युलक्षण कथन, ४३ दिवोदासराजका प्रतापवर्णन, ४४ मृत्युलक्षणकथन, ४५ काशीमें चौसठ योगिानियोंका आगमन, ४६ लोलार्क वर्णन, ४७ उत्तरार्कवर्णन, ४८ शाम्बादित्य माहात्म्यंकथन, ४९ द्रौपदादित्य और मयूखादित्यवर्णन, ५० गरुडे़श्वर और खखोल्कादित्यवर्णन.</p>
+<p>पराईमें ५१ अरुणादित्य वृद्धादित्य केशवादित्य विमलादि,गंगा- दित्य और समादित्यर्णन, ५२ दशाश्वमेधवर्णन, ५३ वाराणसीवर्णन और काशीमें गणप्रेरण, ५४ पिशाच मोचन माहात्म्यकीर्त्तन, ५५ काशी वर्णन और गणेशप्रेषण, ५६ गणेशमायाकथन, ५७ डुण्टिविनायक प्रादुर्भाव, ५८ विष्णुमाया और दिवोदासराजाको निर्वाणपाप्तिकथन, ५९ पञ्चनदोत्पत्तिकथन, ६० बिन्दुमाधवप्रादुर्भावकथन, ६१ बिन्दुमा-धवाविभाव और माधवाग्निबिन्दुसम्वाद तथा वैष्णवतीर्थमाहात्म्य कथन, ६२ मन्दर पर्वतसे विश्वेश्वरका काशीमें आगमन और वृषभध्वज माहात्म्य कथन, ६३ जैगीषव्यासम्वाद और ज्येष्ठसाख्यान कथन, ६४ वाराणसीक्षेत्र रहस्य कथन, ६५ पराशरेश्वरादि लिंग और बिन्दु- केश तथा व्याघेश्वर लिङ्गकथन, ६६ शिलेश्वर लिङ्ग कथन ६७ रत्नेश्वर छिंग कथन, ६८ रुत्तिवास समुद्धव ६९ अडसठ आयतन समागमकथन, ७० वाराणसीमें देवगणका अधिष्ठान, ७१ दुर्गविनामक असुरका पराक्रम, ७२ दुर्गविजय कथन, ७३ ओंकारेश्वर महिमा वर्णन, ७४ ओंकारेश्वर लिंगमाहात्म्य कथन, ७५ त्रिलोचनमाहात्म्य कथन, ७६ त्रिलोचन प्रादुभावकथन, ७७ केदारेश्वर माहात्म्य कथन,<sup id="fnref:p354-1"><a class="footnote-ref" href="#fn:p354-1">12</a></sup> ८५ दुर्वासाको वरप्रदान कथन, ८६ विश्वकर्मेश्वर प्रादुर्भाव कथन, ८४ दक्षयज्ञप्रादुर्भावकथन, ८८ सतीदेह विसर्जन कथन,८९दक्षेश्वर प्रादुर्भा- वकथन, ९० पार्वतीश्वर वर्णन, ९१ गंगेश्वर महिमा, ९२ नम्मेदे- श्वराख्यान, ९३ सतीश्वराविर्भाव कथन, ९४ अमृतेशादिर्छिंग प्रादु- र्भावकथन, ९५ व्यासदेवका मुजस्तम्भकथन, ९६ व्यासदेवका शाप विमोक्षण, ९७ क्षेत्रतीर्थवर्णन ९८ विश्वेवरका मुक्तिमण्डपमें गमन, ९९ विश्वेश्वर लिंगमहिमाख्यान, १०० अनुकमणिकाख्यान, पंचतीर्थादि यात्राकथन.</p>
+<p>५ रेवाखण्ड ।</p>
+<p>१-२कथारम्भ, आदिकल्प, ३-४अवतार वर्णन, ५-६नर्मदामाहात्म्य कथन, ७ अश्वतीर्थ, ८ त्रिपुरी, ९ मर्कटीतीर्थ, १०-११ मतङ्ग ( ऋषि) व्याख्यान, १२ गङ्गाजलतीर्थ, १३-१७ मत्स्येश्वर तीर्थ, १८ जनकयज्ञ, १९ सप्तसारस्वततीर्थकथा, २० अह्महत्यापारच्छेद, २९ कुञ्जा, २२ बिल्वाम्रकोत्पत्ति, २३ हारकेश कथन, २४ रेवाकुञ्जा संगम, २५ माहेश्वरतीर्थ, २६ गईभेश्वरतीर्थ, २७ करमईंश्वर तीर्थ, २८ मान्धाताका उपाख्यान, २९ अमरेश्वर तीर्थ, ३० चतुःसंगम, ३१ पंचलिंगतीर्थ, ३२ जाबालीबाझणका सम्राक स्वर्गाराहण, ३३ पातालेश्वर तीर्थ, ३४ इन्द्रयुम्नयज्ञमें नीलगंगावतार,३७वेडूर्य्यपर्वत, ३६ कपिलावतार, ३७ कल्पान्तदर्शन ३८ चक्रस्वामिवर्णन, ३९ विम- टेश्वर तीर्थ, ४० सत्रयागवर्णन ४१ कावेरीमाहात्म्य, ४२ चण्डवे- गामाहात्म्य, ४३ एरण्डीसंगम, ४४ दुर्वासाचरित, ४५ शल्योविश- ल्यानदी, ४६ भृगुपतन, ४७ ओंकारमहिमा कथन, ४८ पंचनझात्म- कस्तव, ४९ वाराहस्वर्गारोहण, ५० कपिलासंगममें धुन्धुमारोपाख्यान,<sup id="fnref:p355-1"><a class="footnote-ref" href="#fn:p355-1">13</a></sup> . भूत्र मुचुकुन्द कुवल्याश्व आदिका स्वर्गारोहण, ५२ नरकवर्णन, ५३ नरकल्क्षण, ५४ यमकर्तृककम्मंगतिवर्णन ५५ गोदानमाहिमा, ५६ मतंगाश्रमतीर्थ, ४७ नम्मेदामाहात्म्य, ४८ शिवलोकवर्णन, ५९ शिव- महिमाकीर्तन, ६० वानर हेमदेह, ६१ रन्तिदेवराजोपाख्यान, ६२ मातृस्तुति, ६३ कुब्जकानन, ६४ विष्णुकीर्त्तन, ६५ नम्मदामाहात्मा, ६६ अशोकवनिका, ६७ वागीश्वरपुर, ६८ वाराइ महिमा, ६९ शम्मु- स्तुति, ७० ययातिशुक्ठतीर्थ, ७१ द्वीपेश्वरतीर्थ, ७२ विष्णुस्तुति, ७३ मेघनादालिंग, ७४ दारुतीर्थ, ७५ देवतीर्थ, ७६ दारुवचनप्रसंगमें नर्म्भदेश्वर माहात्म्यकीत्तन, ७७ करझेश्वर तीर्थ,७८ कुण्डलेश्वर तीर्थ, ७९ पिष्पलेश्वर तीर्थ,८० गुह्यावतीर्थ, ८१ पंचलिंगमहिमा, ८२मृकण्डा- श्रम, ८३ हारेणेश्वर, बाणेश्वर, लुब्धकेश्वर, धनुरीश्वर और रामेश्वर पञ्चलिंगमहिमाकथन, ८४ अन्धकवध, ८५ अन्धकवधवर- प्रदान, ८६ श्रूलभेदोत्पत्ति, ८७ शूलभेदमहिमा, ८८ दीर्धतपाऋषि चरितवर्णन ८९ चित्रसेनमाहात्म्य, नन्दिगणकथा, ९० शबर स्वर्गारो- हण, ९१ भानुमवीका स्वर्गारोहण, ९२ अर्कतीर्थ, ९३ आदित्येश्वर- तीर्थ ९४ अगस्त्यतीर्थ, ९५ भरमाक्षवध, ९६ मणिनागतीर्थ, ९७ गोपालेश्वरतीर्थ, ९८ शंखचुडातीर्थ ९९ पराशरेश्वग्तीर्थ, १०० नन्दी तीर्थ, १०१ हनूमदीश्वर, १०२ उरसंगममें सोमनाथ तीर्थवर्णन १०३ कर्राश्वरतर्थि, १० छचकतीर्थ, १० ५ चन्द्रादित्येश्वरतीर्थ, १०६यमहासतीर्थ, १०७ व्यासतर्थि, १०८प्रभासतीर्थ, १०९ मार्कडेयेश्वरछिंग, ११०मन्मथे- श्वरतीर्थ, १९१ एरण्डतीर्थ, ११२ चकतीर्थ, ११३ रेवाचारेत्रकथा।</p>
+<p>अवन्तीखण्ड ।</p>
+<p>१-२ ईश्वरसिम्वादमें आखदानयोग्य पुण्यनदी बनआदि निरूपणप्रसं- गमें अस्सीसंख्यकलिंगमाहातम्यकीर्त्तन, अवन्तीदेंशस्थमहाकालवर्णन, ३ अगस्त्येश्वर माहारम्यादिवर्णन, असुरोंसे पीडितदेवगणके मुखमाछिन्य र्शनसे सन्तप्तहृदय, अगस्त्यकर्तृक निजतेजसे दानवकुछभस्मीकरण, अगस्त्येश्वर लिंगप्रतिष्ठाविवरण, ४ गुद्येश्वर लिंगमाहात्म्यकीत्तेन, मक- रमहर्षिका वृत्तांत, ५ ढुण्ढेश्वर लिंग माहात्म्य, गणनायक ढुण्ढेश्वरवृत्तांत, ६ ढमरुकेश्वर लिंगमाहात्म्य, रुरुपुत्रकर्तृक सुरपुरसे निकाले हुए इंदादिदेवगणका खेद और महाकालवनमें उनका पलायन, ७ अनादिकल्पेश्वर छिंगमाहात्म्य, पद्मनाम और पद्मयोनिका विवाद और परस्परका ऊर्घ्व और अधोलोकमें गमनादिकथन, ८ स्वर्गदारेश्वर माहात्म्यकीर्त्तन, वह्विमुखनिहित सुवर्णकी उत्पत्तिआदिकथन, उसकी प्राप्तिके निमित्त दैत्यदानवोंका परस्परप्रहार और निधनादि, ९ विष्ट- पेश्वरलिंगमाहात्म्य, नारदके साथ इन्द्रका महाकालवनमें गमन, १० क्पांळेश्वरमाहात्म्य, महाकाऌवनमें कापालिकवेषमें प्रविष्ट कपालीके प्रति बाह्यणोंका लोष्ठादि फेंकना, ११ स्वर्गदारेश्वर लिंगमाहात्म्यकर्त्तिन,१२ विष्णुकर्तृक सुदर्शनदारा ताडित वीरभद्रके मृत्यु वृत्तांतअवणसे शुल हाथमें छेकर शिवका दक्षयज्ञमें प्रवेश, १३ उपेन्द्रादिका अंतर्द्धान, महेश्वरक- र्तृकस्वर्भद्वारनिरोध, १४ कर्कोटेश्वर छिंगमाहात्म्य, १५ महाकाळवर्नमप्रवेशपूर्वक सिद्धोंका तपश्चरण, १६ ठोकपाछेश्वर छिंगमाहात्म्यदानवकुछसे पीडित ठोकपाठोंका विष्णुके उपदेशसे महाकाछ- वनमें गमन, १७ कामेश्वर लिंगकीर्त्तन, ब्रह्मशरीरसे कामकीउत्पत्ति कथन, कामके प्रति ब्रह्माका शापदानादि, १८ कुटुम्बेश्वर छिंगमाहात्म्य, भगवान् नीलकण्ठकर्तृक समुद्रेस निकले कालक्ट्रका पान और महाकाळवन प्रवाहित क्षिप्राजढमें उसके प्रक्षेपादिका विवरण, १९ इंद्रग्रेन्नेश्वर लिंगमाहात्म्य कथन, इंद्रग्रम्रराजाकी हिमाल्यपार्श्वमेंतपस्यादि, २० ईशानेश्वर लिंगमाहात्म्य, कुकुण्डदानवकर्तृक ताडित देवगणका नारदोपदेशसे महाकालवनमें प्रवेश, २१ अप्सरेश्वर लिंगमा- हात्म्यकीर्त्तन, इंड्रका रंभाके प्रति अभिशाप, नारदोपदेशसे अभिशप्ता रंभाका महाकालवनमें प्रवेश, २२ कलकलेश्वर लिंगमाहात्म्यकीर्तन, पार्वतींके साथ शिवका कलहवृत्तांत, २३ चण्डेश्वर लिंगमाहात्म्य, नारदके साथ देवगणका महाकालउद्देशसे गमन और मार्गमें नागचण्डा, ख्य गणनायकके साथ सम्वादकथन, २४ प्रतिहारोपछिंगमाहातम्य, हंसरूपधारी जातवेदाका द्वारपाछनन्दीको ठगना और रमण करते हुए शिवपार्वतीके समीपमें उपस्थापन, विरूपाक्षका नंदीको शाप देना,२५ कुक्कुटेश्वर ढिंगमाहात्म्यकथन,रातमें कुक्कुटरूपधारी कौशिकाख्यराजाका वृत्तांत, २६ कर्कटेश्वरमाहात्म्य, धर्म्ममूर्तिनामक राजाके निकर वसिष्ठकर्त्वक राजाका पूर्वजन्म और श्रदत्वजाति कीत्तेन, २७ मेघनादे श्वर लिंगमाहात्म्य, मदान्धनामक असुरकर्तृक उपद्रतद्रोहिगणकी भगवद्दर्शनार्थं श्वेतद्वीपगमनादि कथा, २८ महालयेश्वर लिंगमाहात्म्य कर्तिन, २९ मुक्तीश्वर छिंगमाहात्म्यकीर्त्तन, मुक्तिनामक बाह्मणकेसाथ उसका वधोद्यतव्याधसम्वाद, ३० सोमेश्वर छिंगमाहात्म्यकीर्त्तन, दक्षकन्याको परित्यागपूर्वक चंद्रकी रोहिणीमें अनुराक्त देखकर दक्षका शापदान, ३१ नरकेश्वर माहात्म्यकीत्तन, पुराकल्पीय कल्पियुगेंभ जीवोंकी नरकयंत्रणावर्णन, प्रसंगऋमसे निमिनामक राजाके साथ यम- किकरका संवादकथन, ३२ जटेश्वर लिंगमाहात्म्यकतिन, रथन्तर कल्पीय वीरधन्वानामक राजाका उपाख्यान, ३३ परशुरामेश्वर लिंगमाहातम्य, परशुरामकर्ट्वक अश्वमेधयज्ञानुष्ठान और नारदसम्वाद, ३४ च्यबनेश्वर माहात्म्यकथन, वितस्ताके किनारे तपश्चर्य्यक्रत और रल्मीकभावसे प्राप्त च्यवन और शर्घ्याति कामिनियोंका वृत्तान्त, ३५ षण्डेश्वर लिंगमाहात्म्य, भद्राश्व अगस्त्य सम्वाद, ३६ पतनेश्वर लिंग- माहात्म्य, देवदेव देवर्षि सम्वाद, ३७ आनन्देश्वर छिंगमाहात्म्य, रथ- न्तरकल्पीय अनमित्रपुत्र आनन्दराजाका उपाख्यान, ३८ कंकटेश्वर छिंग- माहात्म्य, प्रेतराजको जीतनेके अभिप्रायसे दारेद्र द्विजशिशुकी तपस्या, ३९ इन्द्रेश्वर लिंगमाहात्म्य, पुत्रनिपात सुनकर शतकतुका कोध और जटा तोड़कर अग्निमें निक्षेप, उसके प्रभावसे वृत्रकी उत्पत्ति- व्थन,४०-४१मार्कण्डेयेश्वर लिंगमाहात्म्य,बाह्यकर्ल्पीय रिषुआय राजाका उपाख्यान, ४२ कुसुमेश्वर लिङ्गमाहात्म्य, गणेशकी कुसुमकीढाटिकथन ४३ अऋरेश्वर लिंगमाहात्म्य, भृगिरीटके निकट अर्चना न जानमकनेकेकारण पार्वतीका कोध, उनके समीप उसका अपने शरीरसे मातृभागरूप मांसशोाणितादि परित्यागकथन, ४४ कुण्डेश्वर छिंगमाहात्म्यकथन, पुत्रवीरको महाकालवनमें तपोरतसुनकर दर्शनार्थ पार्वती परमेश्वरके उस देशमें गमन और गणाध्यक्ष कुण्डके साथ सम्वाद, ४५ लुप्सेश्वर लिंग माहात्म्यकीर्त्तन, म्लेच्छराजलुम्पकर्तृक बलात्कारपूर्वक होमधेनुबहण, ४६ गणेश्वर माहात्म्यकथन, गंगाके प्रति समुद्रका शापदान, ४७ अंगारकेश्वर माहात्म्य, शिवशरीरसे अंगारककी उत्पत्तिकथा, अंगार- कको मंत्रमालादिक नामप्राप्तिकथन, ४८ उत्तरेश्वर लिंगमाहातम्य इन्द्रा- ज्ञासे मेघादिका वर्षणकालकथन, ४९-५० नूपुरेश्वरमाहात्म्य, कमलजके अश्रुबिन्दुसे हेरम्बकालाख्यदानवकी उत्पत्ति, ५१ पृथुकश्वर लिंगमाहात्म्य वेणशरीरसे पृथुकी उत्पत्ति, तत्कृतघरादोहन, ५२ स्थावरेश्वर माहात्म्यकीर्त्तन, छायाके गर्भसे शनिकी उत्यत्तिकथा शानिभयसे देवग- णका महादेवसमीपमें गमन, ५३ श्र्लेश्वर लिंगमाहात्म्य, जंभासुरकर्चृक वासवादिका पराजय, गौरीपार्थनासे गिरीशसमीवमें अंधककी दूतप्रेषणा- दिकथा, ५४ ओंकारेश्वर छिंगमाहात्म्य, ओंकारनामककापिछापतिका उपाख्यान, ५५ विश्वेइवर छिंगमाहात्म्य, ५६ कण्टकेइवर छिंगमाहात्म्य स्पर्यवंशी सत्याविकमराजाका महाकाळवनमें गमन, उस स्थानमें हुंकार- द्वारा अलौकिकमुष्टिसमर्थ मित्रचरनामक बाह्मणका उपाख्यान, ५७ सिंहे- श्वराह्णिंगमाहात्म्य, पशुपतिको पतिरूपमें पानेकी आशासे पार्वतीकी तपस्या, पार्वतीके निकट ब्रह्माइत शिवनिन्दा और पार्वतीके कोपसे सिंहादिकी उत्त्पत्ति, ५८ रेवन्तेश्वर लिंगमाहात्म्य वडवारूपधारिणी संज्ञाके गर्भसे दो अहिवनीकुमार और रेवन्तका जन्म यहण वृत्तान्त, ७९ घण्टेइवर माहातम्य, घंटाख्यगणका विधातृद्वारा देशमें सम्वत्सर अवस्थान कथन् ६० प्रयागेश्वर माहात्म्य, नारदकर्तृक प्रियत्रत समीपमें श्वेतद्वीपस्य सरोवरोदरस्थ किसी कामिनीका वृत्तान्त, ६१ सिद्धेश्वर लिंगमाहात्म अश्वशिरनामक राजाके साथ जैगीषव्य कपिलादिका सम्वाद, ६२ मातंगेइवर छिंग माहातम्य, गर्डभी कर्तृक मातंगनामक किसी दिजपुत्रका पूर्वजन्म वृत्तांत कथन, ६३ सौभाग्य हवर छिंग माहात्म्य, प्राग्ज्योतिष पुराधिपतिकी कन्या दुभगा अनंगमञ्जरीको स्वामी सौभाग्य प्राप्ति विवरण, ६४ रूपेइवर लिंग माहात्म्य, पद्मकल्पमें पद्मनामकराजाक मृगयार्थं वनप्रवेश और कण्वदुहिताके साथ पारेणयादि कथन, ६५ धनुःसहस्रेश्वर छिंग माहात्म्य, वनमें कुजम्भदानवका गृह विवर देखकर अंकित हृदय, विदूरथराजाके साथ बाह्मणका सम्वाद, ६६ पशुपालेश्वर लिंगमाहात्म्य, पशुपालनामक दस्युकर्तृक आक्रमणवृ त्तान्त, ६७ ब्रह्मश्वर लिंगमाहात्म्य, पुलोभेदैत्यकर्तृक क्षीरसागरशायी पद्मनाभस्थित पद्मोद्धवका आक्रमण और तपस्यार्थ महाकालवनमें गमन, ६८ जल्पेश्वर छिंगमाहात्म्य, जल्पराजकुमार सुबाहु शत्रुपईन, जय विजय और विकान्तादिका विवरण, ६९ केदारेश्वर लिंगमाहात्म्य ब्रह्मपुरःसर शीतजर्ज्जारेत देवगणका पुरारि समीपमें गमन, ७० पिशा- चेश्वर माहात्म्य, जन्मान्तरमें नास्तिकताके कारण पिशाचल प्राप्ति, लोमशनामक किसी शुद्रका शाकटायनके साथ सम्वादकथनादि, ७१ संगमेश्वर माहात्म्य, कछिंगविषयमें सुवाहुनामक किसी राजाका रानीके निकट अपना पूर्ववृत्तान्त कहना , ७२ दुर्द्धर्षनामक राजाका मृगयार्थ वन भवेश और उनको भर्तृरूप जानकर किसी द्विजकन्याका उपस्ताना- दिविवरण, ७३ प्रयागेश्वर छिंगमाहात्म्य, शत्रुआयनामक हास्तिनापुररा- जका वनम मनुष्यरूपधारी गंगाका पाणियहण, ७४ चन्द्रादित्वेश्वरछिंगमाहात्म्य, शम्बरासुर कर्तृक करुभुक् देवगणका रणभूमिमे जाना, राहुभयसे पीडित स्पर्धचन्द्रका विष्णुके निकट गमन वृत्तान्त, ७५ करमे- श्वर लिंग माहात्म्य, मृगयार्थ वनमें प्राप्तहुए अयोध्याधिपति वीरकेतु- कर्तृक बाणनिक्षेपद्वारा करभरूपी ऋषभदेववधवृत्तांत, ७६ राजस्थलेश्वर छिंगमाहात्म्य,ब्रह्माज्ञासे अवंतीदेशमें गायकत्वप्राप्ति, रिपुअयके पृथिवी पालनसमयमें पृथिवीमें वह्नचभावादि कथन, ७७ वडवेश्वरलिंगमाहा- त्म्य, नरवाहनायानमें विरहमाण मणिभद्रसुत बडलका उपाख्यान, ७८ अरुणेश्वर लिंगमाहात्म्य, अरुणेश्वर प्रति विनताका शापदान,७९ पुष्प- दन्तेश्वर छिंगमाहात्म्य, निमिनामक बाह्मणकी पुत्रलाभार्थ तपस्या, शिवपार्षद पुष्पदंतकी अधोगति, ८० अविमुक्तेश्वर लिंगमाहात्म्य, शाकलनगरके राजा चित्रसेनका उपाख्यान, ८१ हनूमंतेश्वर लिंगमा- हात्म्य, रावणवधानंतर राजपदमें प्रतिष्ठित रामचंद्रकी सभामें आएहए पुलस्त्यादि ऋषियोंका अअनीनंदनकी प्रशंसा करना और बालकपनमें रविधारणार्थ हनूमानका रुतोचम तथा इन्द्रके वज्रपातसे म्रियमाण- हनूमानको वरलाभादि,८२ स्वमेश्वर लिंगमाहात्म्य,इक्ष्वाकुवंशीय कल्माव- राजाके प्रति राक्षस होजाओं कहकर वासेष्ठका शापदान, ८३पिंगलेश्वरमाहा- त्म्य, पिंगलेश्वर उपाख्यान, ८४ बिल्वेश्वर माहात्म्य, कपिल बिल्व दृक्षसंवाद, ८५ कायावरोहणेश्वर छिंगमाहात्म्य, चन्द्रके प्रति दक्षको कायाहीन होजाओ कहकर अभिशाप, ८६ पिण्डेश्वर लिंगमाहात्म्य, इक्ष्वाकुकु- छतिलक अयोध्यापति परीक्षित कर्तृक मृगयार्थ गहन वनमें प्रवेश और<sup id="fnref:p361-1"><a class="footnote-ref" href="#fn:p361-1">14</a></sup><sup id="fnref:p361-2"><a class="footnote-ref" href="#fn:p361-2">15</a></sup><sup id="fnref:p361-3"><a class="footnote-ref" href="#fn:p361-3">16</a></sup><sup id="fnref:p361-4"><a class="footnote-ref" href="#fn:p361-4">17</a></sup> गोलनदीमाहिमा, ४ सनंदतीर्थ, ५ उच्चैः अवेश्वरक्षेत्र,६ स्थानेश्वर लिंग,७ प्रकाशकक्षेत्र, ८गौतमेश्वर, ९गौतमेश्वर और अक्षमालातीर्थ, १० करस्काः वनतीर्थ, १ १ खञ्जनमुनिका आश्रमवर्णन, १२ बह्नेश्वरछिंग, १३ भीमेशा छिंग, १४ शिवतीर्थ, १५ चक्रतीर्थ, काश्यपीसारित और अक्षरेश्वरतीर्थ १६ शाम्बादित्यतीर्थ, १७ गंगेश्वरतीर्थ, १८अर्जुनेश्वर तीर्थ, १९ वासके श्वर, २० महिषेश्वर, २१ धारेश्वर, २२ अम्बिकेश्वर, २३ आर्म्स केश्वर, २४ रामक्षेत्र, २५ कपिलेश्वर, २६ बधिरेश्वर, २७ व्याक्रे इवर, २८ विरहानदी, २९ पिंगलप्रस्थमें वैद्यनाथतीर्थ आर धन्वन्तार- तीर्थ, ३० रामेश्वरतीर्थ, ३१ गौतमेश्वरतीर्थ, ३२ गलितेश्वर, और नारदेश्वर तीर्थ, ३३ सोमेश्वरतीर्थ, ३४ रत्नेश्वरतीर्थ, ३५ उल्के श्वरतर्थि, ३६ वरुणेश्वरतीर्थ ३७ शंखतीर्थ, ३८ काश्यपेश्वर, ३९ शाम्बतीर्थ, ४० मोक्षेश्वरतीर्थ, ४१ भैरवीभुवनेश्वरीक्षेत्र, ४२ कप लेश्वरतीर्थ, ४२ चन्द्रेश्वरतीर्थ, ४४ कोटीश्वर, और एकवीरातीर्थ,४५ भवमोचनलिंगमाहात्म्य, ४६ हारहर क्षेत्र, ४७ अम्बरीषेश्वर, ४८ अश्वतीर्थ, ४९ भरतेश्वर, ४० गुप्तेश्वर, ५१ वारीताप्यक्षेत्र ,५२ कुरु क्षेत्र, ५३ अटव्येश्वर, ५४ सिद्धेश्वर, ५५शीतलेश्वर, ५६ नागेश्वर, ५७ जगत्कारेश्वर, पातालबिल और तापीसागरसंगमेत्यादिमाहात्म्य.</p>
+<p>६ छ नागर खण्ड ।</p>
+<p>प्रचलित नागर खण्ड, ३ पारेच्छेदोंमें विभक्त है-3-विश्वकम्में: पाख्यान, २ य विश्वकर्म्म वंशाख्यान और ३ य हाटकेश्वर माहात्म्य.</p>
+<p>१ म विश्वकम्मौपाख्यानम १म शिव षण्मुख सम्वादमें देवीप्रणयकथा २यविश्वकर्म्भ प्रपञ्चसृष्टि, ३ य जगदुत्पत्ति प्रकरण; बाह्मण्यगायत्रीनिर्णय;</p>
+<p>५ उपनयनसंस्कार, ६उषनयनविधि, ७ समस्तप्राणियोंकी उत्पत्ति, ८ विश्वकम्मकि पुत्रकी उत्पत्ति, ९ जगदुत्पत्तिनिर्णय, १० ज्योतिषग्रह नक्षत्र राशिनिर्णय, ११ हनूमत्त्रभाव, १२ विश्वकम्मोंपाख्यान,</p>
+<p>२ य विश्वकर्म्मवंशवर्णनमें-१ गायत्रीमहिमावर्णन, २ विश्वकर्म्भ- कुलाचार ३-४ विश्वकर्म्मकुलाचारावेधि, ५ विश्वकर्म्मवंशानुवर्णन, ६ षण्मतस्थापन.<sup id="fnref:p363-1"><a class="footnote-ref" href="#fn:p363-1">18</a></sup><sup id="fnref:p363-2"><a class="footnote-ref" href="#fn:p363-2">19</a></sup><sup id="fnref:p363-3"><a class="footnote-ref" href="#fn:p363-3">20</a></sup> ५२ नलकतचर्म्ममुण्डास्तुति, ५३ नलेश्वरमाहातम्य, ५४ सांबादित. माहातम्य, ७५ गांगेयोपाख्यान, ५६ शिवगंगामाहात्म्य, ५७ विद्यु- गमनोत्पात्ते ५८ नगरादित्यमाहात्म्य, ५९ कम्मेव्राद्धेसे मानवादिका जन और कम्मेक्षयसे जीदको निर्वाणप्राप्ति कथन, ६० शार्म्मष्ठातीर्थ माहात्म्य, ६१ सोमनाथोत्पत्ति, ६२ दुर्गामाहात्म्य, ६३ आनर्त्तकेश्वर और श्रद्रकेश्वर माहात्म्य, ६४जमदमिवधाख्यान, ६५ सहस्रार्जुनवध, ६६परशु- रामोपारूयनमें समुद्रके निकट स्थानप्रार्थना, ६७ रामह्रदोत्पत्ति, ६८ तारक् सुरकी उत्पत्ति देवदानवयुद्ध, कार्त्तिकेयोद्धवप्रसंग, ६९ शक्तिमाहात्म्य,७० तिलतर्पण, और दानमाहात्म्य,७१आनर्तविषयमें हाटकेश्वरक्षेत्रोद्रवकथन, क्षेत्रस्थप्रासादपद्धतिकथन, ७२ यादवलिंगप्रतिष्ठा, ७३ यज्ञभूमिमाहात्म्य, ७४हाराश्रय वेदिका माहात्म्य,७५ रुद्रशिरजागेश्वरमाहात्म्य, ७६ बालाल- ल्याश्रमकथन७७सुपर्णाख्यमाहात्म्यमें गरुडनारद विष्णुदर्शनसम्वाद, ७८ सुपर्णाख्योत्पत्तिमाहातम्य, ७९-८०श्रीछष्णचरिताख्यान, और हाटकेश्वर माहात्म्य,८१ महालक्ष्मीमाहात्म्य,८२ सप्तविंशतिका माहात्म्य,८३सोमप्रा- साद माहात्म्य, ८४ आम्रवृद्धमाहात्म्यमें कालादियवनका अभ्युत्थान और देवगणकर्तृकहनन, श्रीमाताका पादुकामाहात्म्य,</p>
+<p>प्रथम और द्वितीयखण्डसमाप्ति, ८५ वसोर्द्धारामाहात्म्य, ८६ अग्नितोयोत्पत्ति, ८७ ब्रह्मकुण्डमाहात्म्य, ८८ गोमुखमाहात्म्य, ८९ मोहयष्टिमाहात्म्य, ९० अजपालीश्वरमाहात्म्यमें शंकको व्याधरूपत्वकथन, ९१ दशरथ शनैश्वर सम्वाद, ९२ राजवापीमाहात्म्यनें रामेश्वर लक्ष्मणेश्वर और सीतादेवीकी मूर्तिप्रतिष्ठाकथन, ९३ रामका दुर्वासाको अर्घ्यदान और चातुर्मास्यवतान्तमें दुर्वासाका पारणकथन, ९४ कुशको राज्यदान पूर्वक रामाकिष्किन्धागमन, और सुत्रीवादिवानराकें साथ सम्भाषण, ९ ५ रामका पुष्पकमें चढकर छंकागमन और बिभीषणसम्वाद रामकर्तृक सेतुप्रांतमें रामेश्वर लिंगप्रातेष्ठा, ९६ रामचरितप्रसंगमें ढक्ष्मणेश्वर- माहात्म्य, ९७ आनर्तमाहात्म्यमें विष्णुकुशिका प्रशंसा, ९८ कुशलवच- रितप्रसंगमें कुरोश्वर और छवेश्वर छिंगमाहात्म्य, ९९ राक्षसार्छंगच्छेदन, १०० लुप्ततीर्थ कथा, १०१ चित्रशम्मीका लिंगस्थापन, १०२ अडसठ तीर्थोंके नाम, १०२ अडसठतीर्थस्थलिंगनाम और उनका माहात्म्य कथन, १०४ अडसठ तीर्थ स्नानमाहात्म्य, १०५ दमयन्तीका उपाख्यान, १०६ दमयन्ती चरितमें ऊषरोत्पत्ति, १०७ आनर्त्ताधिपका पुरनिम्मीण, चौसठगोत्रज बाह्णणस्थापन, पुरमें महाव्याधिका प्रकोप, राज्यध्वंस होनेका उपऋम, बाह्यणगणकर्तृक शान्तिकार्य, त्रिजात- नामक बाह्मणकर्तृक द्रव्यदूषणकी कथा, अभिकुण्डमाहात्म्य, यज्ञकुण्ड- स्पर्शसे त्रिजातके शरीरमें विस्फोटक उत्पत्ति, १०८ त्रिजातका वनगमन और महेश्वरप्रसाद लाभ, मौद्रल्यगोत्र देवराज पुत्र काथकी नागपञ्चमीमें नागहत्या, कुद्धनागगणका चमत्कारपुरमें आगमन,बाह्णणगणका चमत्कार- पुरत्याग, चमत्कारपुरवासी एक बाह्मणका वनमें त्रिजातके साथ साक्षात् और नागहाथसे चमत्कारपुरकी दुर्दशा वर्णन, शिवके निकट त्रिजातका नागहरमंत्रलाभ, त्रिजातका चमत्कारपुरमें आगमन नगर मंत्रप्रभावसे सर्पगणकी निर्विषता, चमत्कारपुरका नगर नाम वहांके बाह्मणेंकी नागर संज्ञा, १०९ नागर बाह्यणेंका गोत्रनिणय, ११० अन्वारेवतीमाहात्म्य, १११ भट्टिकातीथार्देपत्ति, ११२ क्षेमंकरी और रैवतेश्वरोत्पत्ति, ११३ देवीसैन्यपराजय, महिषासुरप्रभाव, १९४ कात्यायनी उत्पत्ति, १९४ महिषासुर पराजयसे कात्यायनी माहात्म्य, ११६ केदारोत्पत्ति, ११७ शुक्वीर्थमाहात्म्य, ११८ वाल्मीकिनाग निरुक्ति, मुखारतीर्थोत्पत्ति, ११९ कर्णोत्पलावीर्थ प्रसंगमें सत्यसन्धकथा, १२० सत्यसन्धेश्वर माहातम्य, १२१ कर्णोत्पलातीथ माहात्म्य, १२२ हाटकेश्वरोत्पत्ति, १२३ याज्ञव- ल्क्याश्रममाहात्म्य, १२४ पञ्चपिंडिका गौरीकी उत्पत्तिकथा, १२५ पञ्च- पिण्डिकागौरीमाहात्म्य, ईशानोत्पत्ति, १२६ वास्तुपदोत्पत्ति, १२७ अजागृहोत्पत्ति, १२८ खण्डशिला सौभाग्यकूपिकोत्पत्ति, १२९ वर्द्धमान पुरीयपतिव्रतावरलाभ, १३० दीर्घिकामाहात्म्य, १३१ धर्म राजेश्वरोत्पत्ति, १३२ धर्म्मराजेश्वर माहात्म्य, १३३ धर्म- राजसुतोत्सवकथा, १३४ आनासुधिपवसुसेन चरित प्रसंगमें मिष्टान्न- देश्वरमाहात्म्य, १३५ गणपतिवतमाहात्म्य, १३६ जाबालिआख्यानमें जाबालिक्षाभ, १३७, जांबालि फल्वती आरुयानमें चित्रांगदेश्वर माहात्म्य, १३८ अमरकेश्वर माहात्म्य, १३९ अमरकण्डमाहात्म्य,१४० ब्यासशुकसम्वाद, १४१ वटेश्वरमाहात्म्य, १४२ अन्धकाख्यान, १४३ अन्धकांख्यानमें कर्छाश्वरमाहात्म्य, १४४ अन्धकाख्यानमें भैरवमाहात्म्य, १४५ युधिष्ठिरार्जुन सम्वादमें चक्रपाणि माहात्म्य, १४६ अप्सरस कुंडोत्पत्ति, १४७ आनन्देश्वर माहात्म्य, १४८ पुष्पादित्योत्पत्ति, १४९ पुष्पादित्यमाहात्म्य, १५० पुष्पवरलाभ कथन, १५१ मणिभद्रोपाख्यान, १५२ पुष्पाविभवप्राप्ति, १५३ पुष्पागमन, १५४ पुष्पादित्यमाहात्म्य, १५५ पुरश्वरण सप्तमी, १५६ बाह्यनागर संज्ञक बाह्यणोत्पत्ति, 9 ५७ नगरादित्य, नगरेश्वर और शाकम्भरीकी उत्पत्ति, १५८ अश्वतीर्थोत्पात्ति, १५९ परशुरामोत्पात्ति, १६० विश्वामित्र राज्यपारित्याग, १६१ धारोत्पत्ति, १६२ धारामाहात्म्य, १६३ नागर बालणोंकेकुछदेवतावर्णन, १६४ सरस्वतीका अभिशाप, १६५ सरस्वत्युपाख्यान, १६६ पिष्पछादोत्पत्ति, १६७ याज्ञवल्क्येश्वरोत्पत्ति, १६८ कंसारीश्वरोत्पात्ति, १६९ पञ्चपिण्डिकोत्पात्ति, १७० पञ्चपिण्डिकागौरी- डत्पत्ति, १७१ पुष्करोत्पत्ति, और यज्ञसमारम्भ, १७२ ब्रह्मयज्ञारम्भ,१७३ नागरब्राह्मणोंको गर्ततीर्थमें प्रेरण, गायत्री विवाह और गायत्रीतीर्थोत्पत्ति, १७४ प्रथमयज्ञदिवसमें रूपतीर्थोत्पत्ति, १७५ नागतीथोंत्पात्ति, १७६ द्वतीयदिवसमें पिंगलाख्यान, तृतीयदिवसमें अतिथितीथोंत्पात्ति, १७७ अतिथिमाहात्म्य, १७८ राक्षसंश्राद्धकथन, भुर्छ मातृगणागमन, १८० उदुम्बरीकी उत्पति, १८१ बसयज्ञावभूथ यक्षीतीर्थोत्पत्ति, १८२ सावित्री माहात्म्य, १८३ गायत्रीवरप्रदान, १८४ बस्नज्ञानसूचना, १८५ आनर्तराजकन्या रत्नवतीकी कथा, ३८६ रत्नवतीआल्यानमें बृहद्दलराजसम्वाद, १८०परावसुनामक नागर त्राह्मण सम्वाद, भर्तृयज्ञ, १८८ रत्नवतीके पाणित्रहणलाभाशासे दशाणीधि- पतिका आगमन, रत्नवतीकी विवाहमें अनिच्छा और तपस्यामें इच्छा, शूद्रात्राह्मणीमाहात्म्य, १८९ कुरुक्षेत्र,हाटकेश्वर, प्रभास, पुष्कर, नैमिष, धम्मीरण्य, वाराणसी, द्वारका और अवन्ती आदि क्षेत्रान्तर्गत पुण्यतीर्थ निरूषण, विशेषदिनमें तीर्थस्नानफल,कुशका शासनवर्णन, भर्तृयज्ञप्रसंगमें विश्वामित्रकाथित कुम्भकयज्ञाख्यान, १९० अन्त्यजप्रभाववणन, भर्तृ- यज्ञमय्यादाकथन, १९१ शुद्धनागर और देशान्तर्गतनागरकी शुद्धि और आद्धकथन, विश्वामित्रका नागरप्रश्न निर्णय, १९२ भर्तृयज्ञप्रसंगर्मे नागर बाह्मणोंका अथर्वणवेद निर्णय, १९३ नागर विशुद्धिकथन, १९४ नागर ब्राह्मणोंका प्रेतश्राद्वादि कथन, १९५ इन्द्र विष्णु सम्वादमें ष्रेतकत्य, १९६-१९८ बालमण्डमाहात्म्य, १९९ नागरखेद और शंखादि- त्योत्पत्ति, २०० शंखतीर्थमाहात्म्य, २०१ रत्नादित्यमाहात्म्य, २०२ विश्वामित्रप्रभावमें शाम्बादित्यप्रभाव, २०३ गणपतिपूजामाहात्म्य, २०४ आद्धकल्प, २०५ आद्धोत्सव, २०६ आद्धकालनिर्णय, २०७ नागर शाखा और आद्दमें भोज्यनिर्णय, २०८ काम्यआदानिर्णय, २०९ गजच्छायामाहात्म्य, २१० आद्दकल्पपरीक्षा, २११ आद्दकल्पमें चतुईशीशस्त्रहत निर्णय,२१२ बारहप्रकारके पुत्र, श्राइमें अधिकारी और अनधिकारी पुत्रनिर्णय, २३३ पितृपारेतोषार्थ मंत्रकथन,२१४ एकोद्दिष्ट और सपिण्डीकरणविधि, २१५ भीष्मयुधिष्ठिरसम्बादमें नरकगतिकथन, २१६ भाष्मयुधिष्ठिरसम्बादमें नरकवारणकार्य्य, २१७ जलशायिमाहा- त्म्य, २३८ भृङ्गरीटकी उत्पत्ति, २१९ अन्धकपुत्रवृकको इन्द्रराज्य-</p>
+<p>लाभ, २२० वृकासुरप्रभाव, अशून्यशयनवत प्रसंगमें जलशायीकी</p>
+<p>उत्पत्ति, २२१ चातुर्मास्यवतानियम, २२२ अशून्यशयनवत्रभ्था, २२३ हाटकेश्वरान्तर्गत मंकणकशुकेश्वरादि मुख्यतीर्थकथन, २२४ शिवरात्रि माहात्म्य, २२५ तुऌापुरुषदान माहात्म्य, २२६ पृथ्वीदान माहातम्य, २२७ वाताच्यश्वर और कपालमाचनेश्वरोत्पत्ति, २२८ इन्द्र- बुझाख्यानमें सप्तछिंगोत्पत्ति विवरण, २२९ युगस्वरूपकथन, २३०दुःशीछोपाख्यानमें मासकमसे देवदर्शनफल, २३१ एकादशरुद्रोत्पत्ति और उनका माहात्म्य, २३२ द्वादशार्क तथा रत्नादित्योत्पत्तिकथा. हाटकेश्वरमाहात्म्य समाप्ति, पुराणश्रवणफलु.</p>
+<p>७ प्रभासखण्ड ।</p>
+<p>३ लोमईषणमुनिगणसम्वाद, ओंकार प्रशंसा, पुराण और उपपुराण- की संख्यानिर्णय, प्रत्येकपुराणका उक्षण और दानविधिकथन, सात्त्विकरा- जसादि पुराणनिर्णय,स्कन्दपुराणके खण्डनिर्णय, २ सूतार्षसम्वादमें कैलास- वर्णन, देवीकत शिवस्तव, शिवका निजस्वरूपकथन, ३ शिवपा. र्वती सम्बादमें तीर्थसंख्या, तीर्थियात्रा, और तीर्थमाहात्म्य वर्णन प्रभासक्षेत्र प्रशंसा, ४ प्रभासक्षेत्रकी सीमा, पारेमाण और संक्षेपसे तन्म- ध्यगत प्रधान २ तीर्थ, भैरव और विनायकादि कथन, ५ सोमेश्वर वर्णन, ६ सोमेश्वर माहात्म्य, ७ प्रभासका पीठस्थान निर्णय, शिवक- थित प्रधान, २ तीर्थस्थान निर्णय, रुद्र विभाग, ८ जम्बूद्वीप और तद- न्तर्गतवर्ष विवरण, कूम्मीलक्षण, प्रभास नाम निरुक्ति कथन, वसिष्ठादिऋषि कथित ईश्वरस्तव, अर्कस्थल माहात्म्य, राजभद्वारकोत्पत्ति कथन, ९ परमेश्वरोत्पत्ति, १० पवित्रनाम करण और अर्कस्थल उत्पत्ति, ११ सिद्धेश्वरोत्पत्ति, १२ पापनाशनोत्पत्ति, १३ पातालविवरण और सुनन्दा- दिमातृगणोत्पत्ति, १४ अर्कस्थलमाहात्म्य समाप्ति, १५ विष्णुका अव- तार कथन, १६ चन्द्रोत्पत्तिकथन, १७ सोमेश्वरोत्पत्ति कथन, १८ सोमनाथमाहात्म्य, १९ सोमेश्वरप्रतिष्ठाकथन, २० सोमेश्वर महिमा वर्णन, २१ सोमेश्वरव्रत, २२ गन्धर्वेश्वरमाहात्म्य और यात्रा विधान, २३ सामरके प्रति अभिशाप वर्णन, २४ सोमेशयात्रा और तीथस्नान कथन, २५ वडवानलोत्पत्ति, २६ वडवानलवर्णन, वडवानल प्रभाव,२७ सरस्वत्यवतार, २८ सरस्वती नदी महिमा, २९ सरस्वती सागर संगममें अग्नितीर्थ माहात्म्य, ३०पाची सरस्वती माहात्म्य, ३१ कंकणमाहात्म्य, ३२ कपद्दींशमाहात्म्य, ३३ केदारेश्वरमाहात्म्य,३४ भीमेश्वरमाहात्म्य,३ ५भेर- वेश्वर, ३६ चर्ण्डाश, ३७ भास्करेश्वर,३८अनरकेश्वर,३९बुधेश्वर,४० बृहस्पतीश्वर, ४१, शुक्रेश्वर, ४२शनीश्वर, ४३ राह्वीश्वर, ४४ केत्वीश्वर, ४५ सिद्धेश्वर, ४६ कपिलेश्वर, ४७ विमलेश्वर आदि पंचालिंगमाहात्म्य, ४८ वरारोहमाहात्म्य,४९अजपालेश्वरीमाहात्म्य, ५० तीनरुद्रशाक्तियोंका संकेत, ४१ मंगलामाहात्म्य, ४२ ललितामाहात्म्य, ५३ चतुर्देवीमाहात्म्य, 38 लक्ष्मीश्वर, अथवाडवेश्वर, अद अटेश्वर, अ७ कामेश्वरमाहात्म्य, अ८ गौरीतपोवनमाहात्म्य, ५९ गौरीश्वर,६० वरुणेश्वर,६९ऊषेश्वर,६२जल- वासगणेइवर, ६३ कुमारेइवर, ६४ साकल्येइवर, ६ ७कल्कलेइवर, ६६ नकु- छेइवर,६७ उत्तंकेइवर,६८वैंश्वानरेश्वर, ६९ गौतमेश्वर,७०दैत्यव्नेश्वरमा- हात्म्य,७१चक्रतीर्थ, ७२ योगेशादि लिंगमाहात्म्य, ७३ आदिनारायण, ७४ सन्निहत्या, ७५ पाण्डवेश्वर, ७६ एकादशरुद्रमाहात्म्य भूतेश्वर,७७ नीलरुद्र,७८ कृपालेइवर, ७९वृषभेइवर, ८०व्यम्बकेश्वर,८१अघोरेश्वर, ८२ भैरवेइवर,८३मृत्युअयेइवर, कामेइवर, ८४योगेइवर,८५ चन्द्रेश्वर,<sup id="fnref:p369-1"><a class="footnote-ref" href="#fn:p369-1">21</a></sup><sup id="fnref:p369-2"><a class="footnote-ref" href="#fn:p369-2">22</a></sup><sup id="fnref:p369-3"><a class="footnote-ref" href="#fn:p369-3">23</a></sup> गोपीश्वर, १०७ जामदर्र्यश्वर, १०८ चित्रांगदेश्वर, १०९ रावणेश्वर, १९० सौभाग्येश्वर, १११ पौलोमीश्वरी, ९९२ शाण्डिल्येश्वर, ११३ सागरादित्य, ११४ उग्रसेनेश्वर, ११५ पाशुपतेश्वर, ११६ धुवेश्वर, ११७ महालक्ष्मी, ११८ महाकाली, ११९ पुष्करावर्त्त. नदी, १२० दुःखान्तगौरी, १२९ लोमेश्वर, १२२ कंकालमेरवक्षेत्र- पाल, १२३ चित्रादित्य, १२४ चित्रपथानदी, १२५ चित्रेश्वर, १२६ कानिष्ठपुष्कर, १२७ ब्रह्मकुण्ड, १२८ रूपकुण्डल, १२९ भैरवेश्वर, १३० सावित्रीश्वर, १३१ नारदेश्वर, १३२ हिरण्येश्वर भैरवमाहात्म्य, बह्लकुण्डमाहात्म्यसमाप्ति, १३३ गायत्रीश्वर, १३४ रत्नेश्वर, १३५ सत्यभामेश्वर, १३६ अनङ्गेश्वर १३७ रत्नकुण्ड, १३८ रेवन्त, १३९ अनन्तेश्वरमाहात्म्य, १४० अष्टकुलेश्वर, १४१ नासत्येश्वर, १४२ सावित्री माहात्म्यआरम्भ, १४३ सावित्रीका प्रभासमें आगमन, १४४ सावित्रीमाहात्म्यसमाप्ति, १४५ भूतमातृका, १४६ शालकंकरा, १४७ वैवस्वतेश्वर, १४८ मातृगणबल, १४९ दशरथेश्वर, १५० भारतेश्वर, १५९ कुशकेश्वरादिचारालिंग, १५२ कुन्तीश्वर, अर्कस्थल, सिद्धेश्वर, नकुळीश, भार्गवेश्वर, माण्डवेश्वर, पुष्पदन्तेश्वर, क्षेत्रपाल, वस्तु नन्दामातृगण मुखविवरण, त्रिसंगम, महीश्वर, देवपातागौरी, नागस्थान, प्रभासेइवर, १५३ रुद्रेश्वर, मोक्षस्वामी अजीगर्तेश्वर, विश्व- कमेंश्वर, अनरेश्वर, वृद्धप्रभास ९५४ जलप्रभास, जमदग्नीश्वर महा- प्रभास, १५५ दक्षयज्ञविध्वंस, १५६ कामकुण्ठ, काल्भेरव, रामेश्वर, १९७ मंकीश्वर, १९८ सरस्वतीसंगम; १९९ आद्धकल्प, १६० सरस्वतीसागरसंगमें श्राद्धविधि, १६९ बाह्यधम्भेमें पात्रापात्रविभेद, १६२ आद्धकल्पसमाप्ति, १६३ मार्कण्डेये इवर, पुछहेश्वर, कर्त्वश्विर, काश्यपेश्वर, कौशिकेइवर, कुमारेश्वर, गौतमेइवर, देवराजेश्वर,मानवेइवर मार्कण्डेयेश्वर माहात्म्यसमाप्ति, १६४ वृषध्वजेइवर ऋणमोचन पुरुषोत्तम् १६५ सम्वर्त्तेश्वर, १६६ बलमदेश्वर, गंगा गंगागणपति, १६७ जाम्बवती, पाण्डवकूप, १६८ दशाश्वमेधिक मेघादि तीन छिंग, १६९ यादवस्थलोत्पत्ति,वज्रश्वरमाहात्म्य, १७० हिरण्यानदी, नगरार्क, १७१ बलभद, रुप्ण, शेष, १७२ कुमारी, १७३ बह्रश्वर, पिंगानदी दिव्यसुखेश्वर, ब्रह्मेश्वर, संगमेश्वर, गंगेश्वर, शंकराादित्य, शंकरनाथ, वण्टेश्वर, ऋषितीर्थ, १७४नन्दादित्य त्रितकूप, शाशोपान, कर्णादित्य, सिद्धेश्वर न्यंकु- मती, वाराह, कनकनन्दा, गंगेश्वर, चमसोद्धेद, प्राचीसरस्वती, न्यंकीश्वर, १७५ जालेश्वर,तीन लिंग षड्तीर्थ त्रिनेत्रेश्वर,१७६देविका,उमापति,भूधर,मूल- स्थान और देवीमाहात्म्य सम्पूर्ण, १७७यवनादित्य माहात्म्यमें स्य्योष्टात्तर- शतस्तोत्र, १७८च्यवनेश्वर माहात्म्यमें च्यवनाख्यान, १७९ च्यवनशर्घ्या- तिसम्वाद, १८० शर्च्यातिका यज्ञ, १८१च्यवनद्वारा च्यवनेश्वरप्रतिष्ठा, सुक- न्यामरमाहात्म्य,च्यवनेश्वरमाहात्म्यसमाप्ति, १८२न्यंकुमतीमाहात्म्यआरम्भ, अगस्त्याक्षेत्र,गंगेश्वर, बालार्क, बालादित्य और कुबरोत्पत्ति, १८३ भद्र- काली, कौबेर और न्यंकुमती माहातम्यसम्पूर्ण, १८४ त्रिपुष्कर,चन्द्रोदक और ऋषितोया माहात्म्यसम्पूर्ण, १८५ गुप्तप्रयाग, संगालेश्वर, सिद्धेश्वर, १८६ गन्धर्वेश्वर, उरगेश्वर, और गंगा, संगालेश्वरमाहात्म्य सम्पूर्ण, १८७ नारदादित्य साम्बादित्य, तप्तोदककुण्ड, मूलचण्डीश, चतुर्मुख विनायक, कलकेश्वर, गोपालस्वामी, बकुलस्वामी ऋषितीर्थ, क्षोभादित्य, कण्टकशो- धिनी, ब्रह्मेश्वर, १८८ स्थलकेश्वर, दुर्गादित्य, गणनाम, उन्नतस्थान, तलस्वामी, रुक्मिणी, तप्तोदकस्वामी, मधुमतीमें पिण्डेश्वर और भदा-१८९ नलस्वामी, १९० गोष्पतितीर्थ, न्यंकुमती, नारायणगृह, १९३ देविका, जालेश्वर,हुंकारकूप, १९२ आशापुर, विघ्नराज,१९३ कपि- छघारा और कपिलेश्वरमाहात्म्य, कपिलाषष्ठीमाहात्म्य, अंशुमती, जल- न्धरेश्वर १९४ नलेश्वर, कर्कोटकार्क, अगस्त्याश्रम हाटकेश्वर नारदे- श्वर, दुर्गाकूटगणपति, १९५ भञ्चातीर्थ, गुप्तेश्वर, सुवर्णेश्वर, शंगेश्वर, शंगारेश्वर, प्रकीर्णस्थानलिंग, १९६ दामोदर वस्त्र पथक्षेत्र, गंगेश्वरभव, १९७ वस्त्रापथक्षेत्रमाहात्म्य, १९८ अन्धकासुर, दक्षयज्ञविध्वंस, १९९ स्वर्णरेखा २०० रेवत, २०९ सोमेश्वरोत्पात्ति, २०२ सरस्वतीतीर्थयात्रा, २०३ शिवरात्रिमहिमा, २०४ वस्त्रापथक्षेत्रमाहात्म्यमें बलिनिग्रह, वस्तापथ क्षेत्रमाहात्म्यसमाप्ति, २०५ प्रभासक्षेत्रयात्रा प्रशंसा और प्रभासखण्ड समाण्ति.</p>
+<p>प्रचलित स्कन्दपुराणीय सप्तमखण्डसे अध्यायके अनुसार जो विष- यानुक्रमणिका दीगई है, उसके अनुसार नारदीय पुराण वर्णित ब्रह्मखण्ड और वैष्णव खण्डका प्रथमांश छोडकर स्कन्दपुराणका प्रायः सब अंशही पाया जाता है। नारदपुराणमें स्कन्दपुराणका जो रूप विचित्रित हुआ है, प्रचलित स्कन्दमें उपरोक्त सप्तम खण्डमें उसका अभाव नहीं है । ऐसे स्थलमें कहा जा सकता है कि, नारद पुराणकी पुराणानुकमणिका जिस समयमें संकलित हुई थी उस समय सात खण्ड युक्त स्कन्द पुराण प्रचलित था इसमें सन्देह नहीं है । अध्यापक विलसनसाहब आदि जो उत्कल खण्डको और काशीखण्डको, 99 वीं शताब्दीका कहते हैं और जग- न्नाथ माहात्म्य होनेसे अर्वाचीन कहते हैं उनको इस बातका ध्यान रखना चाहिये कि ऋग्वेद अष्टक, ८ अदो यदारु प्रुवते०इस मंत्रमें जगन्नाथजीका प्रसंग है और जब कि नारदपुराणमें इसकी अनुऋमणिका वियमान है तब व्यासको रचनम सन्देह क्या और आधुनिक गवेषणा करनेवालोंका मन इसीसे खण्डित होता है कि स्कन्दपुराणीय काशि- खण्डकी एक ९३० शककी हस्तलिपि विश्वकोष कार्य्यालयमें रक्सी है, उसके साथ प्रचलित काशीखण्डका किसी विषयमेंही पायः अनैक्य नहीं है, इस कारण जब १००८ खृष्टाब्दकी पोथी पाई जाती है; तब काशी- खण्डका रचना काल उसक बहुत वर्ष पहले हुआ है, यह सहजमेंही स्वीकार किया जासकता है.</p>
+<p>महामहोपाध्याय हर प्रसाद शास्त्री महाशय और वेनडल साहेब नेपालके राजपुस्तकागारमें खृष्टीय ७ म शताब्दीकी हाथकी लिखी एक स्कन्दपुराणकी पाथी देख आये हैं । शास्त्री महाशयने नेपालके राज- पुस्तकालयकी प्राचीन पोथियोंकी जो सूची प्रकाश की है उसमें उक्त स्कन्द पुराणकी पोथींके प्रत्येक अध्यायकी पुष्पिका उद्धत हुई है किन्तु यह पोथी स्कन्दपुराणके किस खण्डक अन्तर्गत है इस विषयमें कोई बात नहीं लिखी,तथापि हमने उक्त अध्यायपुष्पिकाकी आलोचना करके उसको स्कन्द पुराणका अम्बिका खण्ड स्थिर किया है अम्बिका खण्डकी विषयानुक्रमणिका और उक्त नेपालकी पोथीकी अध्याय पुष्पिका परस्पर मिळाकर देखनेसे इस विषयमें फिर कोई भी सन्देह नहीं रहेगा । बढेही आश्वर्य्यका विषय है नारदीय पुराणमें यह अम्त्रिका खण्ड सप्तम खण्डमें नहीं गिना है किन्तु अम्बिका खण्डकी पोथी और शंकर संहिता निर्दिष्ट खण्डादिका विषय आलोचना करन- से इस खण्डको स्कन्द पुराणके अन्तर्गत कहकर ग्रहण करनेमें आपात्त नहीं रहती । अबतक जितनी पौराणिक पोथी आविष्ठत हुई हैं उनमें नेपालकी उक्त पोथीही सबसे प्राचीन हैं जो लोग प्रचलित पुरा- णोंको आधुनिक समझते हैं उनकी शंका निवृत्त करनेके निमित्त अपने संगृहीत अम्बिका खण्डके दूसरे अध्यायसे इसकी अनुक्रमणिका उद्धत करते हैं-</p>
+<p>सनत्कुमार उवाच।</p>
+<p>प्रपद्ये देवमीशानं सर्वज्ञमपराजितम् ।</p>
+<p>महादेवं महात्मानं विश्वस्य जगतः पतिम् ॥</p>
+<p>शक्तिरमतिघातस्य ऐश्वर्य्य चैव सर्वगम् ।</p>
+<p>स्वामित्वञ्च विसुत्वञ्च सुनिश्चापि प्रचक्ष्यते ॥</p>
+<p>तस्मै देवाय सोमाय प्रणम्य प्रयतः शुचिः । पुराणाख्यानजिज्ञासोर्वक्ष्ये स्कन्दोद्धवं शुभम् ॥ देहावतारो देवस्य रुद्रस्य परमात्मनः । प्रजापत्यभिषेकश्च हरणं शिरसस्तथा ॥ दर्शनं षट्कुलीयानि चक्रस्य च विसर्जनम् । नैमिषस्योद्भवश्चैव सत्रस्य च समापनम् ॥ ब्रह्मणश्चागमस्तत्र तपसश्चरणं तथा। सर्वस्य दर्शनं चैव देव्याश्चेव समुद्रवम् ॥ सत्याविवादश्च तथा दक्षशापस्तथैव च । मुनयोश्च समुत्पत्तिस्तथा देव्याः स्वयम्वरः ॥ देवानां वरदानञ्च वसिष्ठस्य च धीमतः । पाराशय्येसुतोत्पत्तिव्यांसस्य च महात्मनः ॥ वसिष्ठकोशिकाभ्याञ्च वैराद्रवसमापनम् । वाराणस्याश्च शून्यत्वं क्षेत्रमाहात्म्यवर्चसम् ॥ रुद्रस्य चात्र सान्निध्यं नन्दिनश्चाप्यथ ग्रहः । गणानां दुर्शनं चैव कथनं चाप्यशेषतः ॥ कलिब्याहरणं चैव तपश्चरणमेवच । सोमनन्दिसमाख्यानं वरदानं तथेव च॥ गौरीत्वं पुत्रलोभाच देव्या उत्पत्तिरेव च । कौशिक्याभूतमातृत्वं सिंइत्वं रथिनस्तथा ॥ गौर्य्याश्च निलयो विन्ध्ये विन्ध्यसूर्य्यसमागमः । अगस्त्यस्य च माहात्म्यं वधं सुन्दोपसुन्द्योः ॥ निज्ञुम्भज्ञुम्भनिय्याणं महिषस्य वधस्तथा। अभिषेकश्च कौशिक्या वरदानमथापि च ॥ अन्धकस्य तथोत्पत्तिः पृथिव्याश्चेव वर्णनम् । हिण्याक्षवध्रश्चेव हिरण्यकशिपोस्तथा ॥ बलेः संयमनञ्चेव देव्याः समर एव च । देवानामागमश्चेवअग्नर्भूतत्वमेव च ॥ देवानां वरदानं च शकस्य च विसर्जनम्। वतस्य च तथोत्पत्तिर्दैव्याश्चान्धकदर्शनम् ॥ शैलादेश्वापिसम्मर्दोदेव्याश्वाप्यनुरूपता । आर्य्यावरप्रदानञ्च शैलादेश्चापि वर्णनम् ॥ देवस्यागमनं चैव मित्रस्य कथनं तथा। पतिव्रतायाश्चाख्यानं गुरुशुश्चषणस्य च ॥ आख्यानं पञ्चचूडायास्तेजसश्चाप्तधृष्यता । दूतस्यागमनं चैव सम्वादोथविसर्जनम् ॥ अन्धकासुरसम्वादो मन्दरागमनं तथा । गणानामागमञ्चेव संख्यानं अवणी तथा । रुद्रस्य नीलकण्ठत्वं तथायतनवर्णनम् ॥ उत्पत्तिर्यक्षराजस्य कुबेरस्य च धीमतः । नियहोभुजगेन्द्राणां शिखरस्य च पातनम् ॥ त्रैलोक्यस्य सशकस्य वशीकरणमेव च ॥ देवसेनाप्रदानं च सेनापत्यभिषेचनम् ॥ नारदागमनं चैव तारकप्रेषणं तथा। वधश्व तारकस्याजौ यात्रारुद्रजटस्य च ॥ महिषस्य वधश्वेव कोञ्चस्य च निबईणम् । शक्तेरुद्रहणं चैव कालस्य च वधः शुभः ॥ देवासुरभयोत्पत्तिस्त्रिपुरं युद्धमेव च । प्रह्नादविग्रहश्चैव कृतन्नाख्यानमेव च ॥ महाभाग्यं ब्राह्मणानां विस्तरेणानुकीर्तनम् । कूटे किरूपकरणं योग्यस्य च प्ररो विधिः ॥</p>
+<p>एतज्ज्ञात्वायथावद्धिकुमारानुचरो भवेत्।</p>
+<p>बलवान्मतिसम्पन्नं पुत्रमाप्नोतिसम्मतम् ॥ ”</p>
+<p>अब शंका यह है कि, ऊपर जिस स्कन्द पुराणका परिचय दिया है उसीको आदिस्कन्द पुराण कहकर यहण कर सकते हैं या नहीं १ धर्म्म सूत्र रचना कालमें स्कन्द पुराण प्रचलित था अथवा नहीं, इसका स्पष्ट उल्लेख नहीं पाया जाता, तथापि मत्स्यपुराणसे स्कन्दपुराणका इस प्रकार परिचय पाया जाता है कि-</p>
+<p>“ यत्रमाहेश्वरान् धम्मानधिकृत्य च षण्मुखः ।</p>
+<p>कल्पेतत्युरुषेवृत्तं चरितैरुपबृंहितम् ॥</p>
+<p>स्कान्दं नामपुराणं तदेकाशीति निगद्यते ।</p>
+<p>सहस्राणिशतं चैकमितिमत्येषु गद्यते ॥ ”</p>
+<p>जिस पुराणमें षडानन ( स्कन्द ) ने तत्पुरुष करूप प्रसंगमें अनेक चारेत और उपाख्यान तथा माहेश्वर निर्द्दिष्ट धर्म्म प्रकाश किये हैं वही मर्त्य लोकमें ८१९०० स्कन्द पुराण नामसे विख्यात हुआ है.</p>
+<p>मत्स्यपुराणके उक्त वचनपर दृष्टि डालनेसे पूर्ववर्णित छः संहिता और सात खण्डात्मक स्कन्दपुराणको सहसा मात्र्योक्त नहीं कह सकते किन्तु उपरोक्त केदार खण्डमें नन्दिकुमार सम्वाद और-</p>
+<p>“धम्मी नानाविधाः प्रोक्ता नन्दिनं प्रति वै तदा ।</p>
+<p>कुमारेण महाभागाः शिवशास्त्रविशारदाः ”॥</p>
+<p>उक्त श्लोक पाठकरनेसे प्रचलित स्इन्द पुराणमेंभी जो आदि लक्षण समूह है, वह स्पष्टही जाने जाते हैं.</p>
+<p>इस प्रकार अनेक विषयोंसे संयुक्त होनेपर यह स्कन्दपुराण प्राचीन कालका है हां इसमें संदेह नहीं कि एकही कथा पुराणके खण्डोंमें बार २ आई है परन्तु हमको इसका उत्तर यही प्रतीत होता है कि पुराण कर्त्ताकी यह शैली है यदि पुराण खण्डात्मक वा भागात्मक हो तो किसी २ कथाका दोवार आना संभव है, तत्पुरुष कल्प प्रसंगर्मे माहेश्वर धर्म और स्कन्दका चरित्र ही विस्तृत भावसे पूर्व स्कन्दपुराणेंम बाण तथा शिवपुराणके उत्तर खण्डमें भी इसी प्रकार स्कन्द पुराणका परिचय पाया जाता है.</p>
+<p>“ यत्र स्कंदुः स्वयं श्रोता वक्ता साक्षान्महेश्वरः ।</p>
+<p>तत्र स्कान्दं समाख्यातम् ॥ ”</p>
+<p>अर्थात् जिस पुराणमें स्वयं स्कन्द श्रोता और साक्षात महेश्वर वक्ता है वही स्कन्द पुराण नामसे विख्यात है पर इस समय स्कन्द- पुराणमें दूसरा संस्कार हुआ हो तो कुछ आश्वर्य नहीं कारण कि अभौतक यह बहुत यन्थ खण्डात्मकही है और एक स्थलमें इसकी पूर्ण पोथी विरलही है तथापि इसके प्रसंगर्भे हम भेद नहीं पाते तथापि यह बृहत् ग्रंथ सब पुराणोंमें बृहत् और विविध आश्वर्योपाख्यानोंस पूरित और शिवोपासकोंका परम धर्म और वर्णाश्रमधर्मी मनुष्योंको परमादरकी सामग्री है । हमने जो पुराणोंका विचार सर्व साधारणके सामने उपस्थित किया है, इसका यही आशय है कि धर्मात्मा गण उनके विषयोंको विचार कर सनातन धर्म्मपर श्रद्धा करें और प्राचीन पुरुषाओंके धर्मका आदर करें.</p>
+<p>उपरोक्त संहिता और खण्डोंके अतिरिक्त औरभी बहुतसे माहातम्य और खण्ड, स्कन्द पुराणके अन्तर्गत भचलित हैं । यथा-</p>
+<p>सह्याद्रि खण्ड, अर्बुदाचल खण्ड, कनकादि खण्ड, काश्मीर खण्ड, कौशल खण्ड, गणेश खण्ड, उत्तर खंड, पुष्कर खंड, बदारेका खंड, भीम खंड, भू खण्ड, भरव खण्ड, मलयाचल खण्ड,मानस खण्ड, कालिका खण्ड, श्रीमाल खण्ड, पर्वत खंड, सेतु खंड, हालास्य खंड,हिमवत् खंड, महाकाल खंड, अगस्त्यसंहिता, ईशानसंहिता, उमासंहिता, सदाशिव संहिता, प्रह्लाद संहिता इत्यादि । अदुःख नवमी कथा, अधिमास माहात्म्य, अभिलाषाष्टक, अम्बिका माहात्म्य, अयोध्या- माहात्म्य, अरुन्धती वत कथा, अर्डोदय वत, अर्बुद, आदिकालाग, आलम्पुरि, आषाढ, इन्द्रावतार क्षेत्र, इषुपात क्षेत्र, उत्कंठ एकादशी, ओंकारेश्वर, कदम्बवन, कनकादि, कमलालय, कलस क्षेत्र, कात्यायनी, कान्तेश्वर, कालेश्वर, कुमार क्षेत्र, कुरुका पुरी, इष्णनाम, कैवल्य रल. केश्वर क्षेत्र, काटीश्वरीव्रत, गणेश,गरल पुर, गोकर्ण, गो, चन्द्रपाल, परंग श्वरी, चातुर्मास्य, चिदम्बर जगन्नाथ, जयन्ती, तआपुरी, विष्णुस्थले, तपस तीर्थ, तल्प गिरि, तिकनलवाडी, तुंगभद्रा, तुंगराल, तुलजा, त्रिशिरगिरी, त्रिश्रूल पुरी, नन्दी क्षेत्रादि, नन्दीश्वर, पञ्चपार्वती, पराशर क्षेत्र, पाण्डुरंग, पुराण अवण, पावकाचल, पेरलस्थल, प्रबोधिनी, प्रयाण पुरी, पकुलारण्य, बदारिका वन, बिल्ववन, भागवत, भीमेश्वर, भैरव, मथुरा, मन्दाकिनी, धरा- चल, मलारि, महालक्ष्मी, मायाक्षेत्र, मार्गशीर्ष,मौनी,मुनिपुरी, रामशिल, रामायण, रुद्रकोटी, रुद्रगया, छिंग वटतीर्थ, वरलक्ष्मी, वाञ्छेश्वर, वानर वीर, वानवासी,विनायक,विरुजा, वृद्धगिरि, वेदपाद शिव, वैशाख्य,बिल्वा- रण्य, वैशाख, शम्मल, शाम, शम्भु गिरि, शम्भु, महादेवक्षेत्र, शालयाम, शीतला, शुद्धपुरी, श्रंगेवर पुर, शूल्टंकेश्वर, श्रीमाल, श्रीमुण्णि, श्रीशैल,श्रीस्थल, सिंहाचल,सिद्धिविनायक, सुब्रूण्यक्षेत्र, सुरभिक्षेत्र, स्वयम्भुक्षेत्र, हेमेश्वर और हदायल, माहात्म्य इत्यादि बहुसंख्यक माहात्म्य हैं इसके अतिरिक्त दाक्षिणात्यके मन्दिर समूहमें जितने पुराण पाये जाते हैं उनमें अधिकांशही स्कन्द पुराणके अन्तर्गत कहकर प्रचलित हैं जो कुछभी हो इन बहुतसे स्कन्दपुराणके माहात्म्योंसे हमने भारतके प्राचीन कालके भूव- त्तान्तका यथेष्ट परिचय पाया है, इस कारण यह सब भौगोलिकके आदरके पदार्थ हैं.</p>
+<p>वामनपुराण १८.<sup id="fnref:p378-1"><a class="footnote-ref" href="#fn:p378-1">24</a></sup></p>
+<p><em>Scan pages 303–378 of the <a href="https://archive.org/details/wg220">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p322-1">
+<p>हस्तलिपीकी अशुद्धितासे अनेक श्लोकोंमें सन्देह है ।&#160;<a class="footnote-backref" href="#fnref:p322-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-1">
+<p>ब्रह्मकर्तृक सृष्टिकथा, ११ हिरण्यगर्भादि विशेषसृष्टि,१२ जातिनिर्णय,&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-2">
+<p>तीर्थमाहातम्य.&#160;<a class="footnote-backref" href="#fnref:p331-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-3">
+<p>य ज्ञानयोग खण्डमें-१ ज्ञानयोगसंत्रदाय परंपरा, २ आत्मसृष्टि,&#160;<a class="footnote-backref" href="#fnref:p331-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-4">
+<p>ब्रह्मचर्ग्याश्रमविधि, ४ गृहाश्रमविधि, ५ वानप्रस्थाश्रमविधि, ६ संन्या- सविधि, ७ प्रायश्वित्तकथा, ८ दानधर्म्स, ९ पापकर्म्मफूल, १० पिण्डोत्पत्ति, ११ नाडीचन्द्र १२ नाडीशुद्धि, १३ अष्टाङ्गयोगमें यम-&#160;<a class="footnote-backref" href="#fnref:p331-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-1">
+<p>हस्तच्छेद, १४श्ररपद्मासभीपमें अजवक्रद्वारा हस्तच्छेदन विवरण, १ ५इन्द- पुत्रजयन्तादि देवगण और शूरपद्म सुतभानुकोपाख्यान, असुरोंका युद्धवृत्तांत.&#160;<a class="footnote-backref" href="#fnref:p335-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-2">
+<p>य वीरकाण्डमें-१-७,शूरपद्मासुरके बल्बीय्यादि दर्शनार्थ वीरबान हुका प्रत्यागमन, वीरबाहुमुखसे शूरपद्मका बलवीय्य जानकर युद्धार्थ कार्तिकेयका छङ्कागमन.&#160;<a class="footnote-backref" href="#fnref:p335-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-1">
+<p>नाग्द पुराणके मतसे प्रथम है, किन्तु प्रभासके मतसे नहीं।&#160;<a class="footnote-backref" href="#fnref:p342-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p349-1">
+<p>स्कन्द महादेव सम्वादमें दशावतार माहात्म्य, इन्द्रादिकी अवतार कथा. कथन, १७ कर्णीटक नामक दैत्योपाख्यान, १८ इन्द्रेश्वर, जयन्तेश्वरमहिमादि वर्णन, १९ धम्मीरण्यस्थ शिवतीर्थ, धराक्षेत्र तीर्थादि वर्णन&#160;<a class="footnote-backref" href="#fnref:p349-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p350-1">
+<p>भदारिका छत्राम्बिकादि कुलंदेवी गण गणका गोत्र प्रवर कथन,&#160;<a class="footnote-backref" href="#fnref:p350-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p350-2">
+<p>नारदके मतसे सेतु माहात्म्य, धम्मारण्य माहात्म्य और ब्रह्मोत्तर खण्ड लेकर ब्रह्मस- ण्ड, किन्तु ब्रह्मखण्डीय सेतु माहात्म्य नहीं पाया जाता । यह धम्मरिण्य माहात्म्य पातालखण्ड नामसे विख्यात है।&#160;<a class="footnote-backref" href="#fnref:p350-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-1">
+<p>७८धम्मेंश्वर महिमाकथन,७९धम्मेंश्वर कथाप्रसंगमें पक्षियोंको कथा, ८० मनोरथतृतीया वताख्यान, ८१दुईमका धर्म्मेश्वरमें आगमन और धर्म्मे-श्वर छिंगकथन, ८२, वीरेश्वराविर्भावमें अमित्रजित् पराकम- कथन, ८३ वीरेश्वराविर्भावकथन, ८४ वीरेश्वर महिमाकथन,&#160;<a class="footnote-backref" href="#fnref:p354-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-1">
+<p>प्रभासखण्डके मतसे ५ म रेवाखण्ड है, किन्तु नारद पुराणके मतसे ५ म अवन्ती खण्ड है इस कारण प्रश्रम रेवा और पश्चात् अवन्तीखण्डकी सुची दीगई है।&#160;<a class="footnote-backref" href="#fnref:p355-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-1">
+<p>स्मराविर्भूत किसी अपूर्व सुन्दरीकामिनीके साथ रमण, विहारके अन्तमें स्रीका अन्तर्द्धानादि प्रसंग.&#160;<a class="footnote-backref" href="#fnref:p361-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-2">
+<p>तापीखण्ड । 🏶&#160;<a class="footnote-backref" href="#fnref:p361-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-3">
+<p>गोकर्ण मुनिगण संवादमें तापीके उभयतीरवर्ती महाछिंगकथा, तपतकि २१ नामकत्तिन, २ रामेश्वरक्षेत्रमाहात्म्य, ३ शरभंगतीर्थ और&#160;<a class="footnote-backref" href="#fnref:p361-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-4">
+<p>प्रभासखण्डके मतसे ६ ष्ठ तापीखण्ड है, किन्तु नारदपुराणके मतसे६ष्ठ खण्डका नाम नागरखण्ड है, जो कुछभी हो दोनों खण्डकी अध्यायानुकमणिका दीजाती है।&#160;<a class="footnote-backref" href="#fnref:p361-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p363-1">
+<p>य हाटकेश्वरमाहात्म्यमें-१ छिंगोत्पत्ति,२ त्रिशंकुका उपाल्यान,३ हारेश्वंद्रका राज्यत्याग, ४ विश्वामित्रमोह, ५ विश्वामित्र प्रभाव,६ विश्वा- मित्रको वरप्राप्ति, ७ त्रिशंकुको स्वर्गछाभ,८हाटकेश्वर माहात्म्य प्रारम्भ,९ नागबिलपूर्ति विवरण, १० आनत्तीधिपचमत्कार सम्वाद, ११ शंखवीर्था- त्पत्तिकथा, १२ चमत्कारपुरोत्पत्ति; १३ अचछेश्वर माहात्म्य, १४-१५ चमत्कारपुरप्रदक्षिणमाहात्म्य, १६ चमत्कारपुरक्षेत्रमाहात्म्य, १७ गयाशि- रप्रेतमोक्ष, १८ चमत्कारतीर्थस्नानसे लक्ष्मणको विशुद्धितालाभ, १९ बाल- संख्यतीर्थोत्पत्ति, २० बालमंडलमाहात्म्य, २१ मगतीर्थमाहात्म्य, २२ विष्णुपदोत्पत्ति, २३ विष्णुगंगा माहात्म्य, विष्णुपदीगंगामाहात्म्य, २४ गोकर्णतीर्थोत्पत्ति, २५ युगस्वरूपकथन, २६ तीर्थसमाश्रयनामकी र्त्तन२७ षडक्षरमंत्र और सिद्धेश्वरमाहात्म्य, २८ श्रीहाटकेश्वरमाहात्म्य, २९ नारद माहात्म्यकथन, ३० सप्तार्षेगणका आश्रममाहात्म्यकथन, ३१ अगस्त्याश्रम- माहात्म्यकर्त्तिन, ३२देवदानवयुद्धविवरण, ३३अगस्त्यदेवीके सम्वादमें समु- इशोषण और सगरभागीरथादिका जन्म प्रसंग, ३४अगस्त्यनिर्मिमत चित्रेश्व- रीपीठमाहात्म्य, ३५ दुःशील्प्रासादोत्पत्ति, ३६धुन्धुमारेश्वरमाहात्म्य,३७ ययातीश्वरमाहात्म्य,३८ चित्रशिलामाहात्म्य, ३९ जलशायीकी उत्पत्ति,&#160;<a class="footnote-backref" href="#fnref:p363-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p363-2">
+<p>चैत्रतृतीयाको उस जलमें स्नातस्नी पुरुषोंको दिव्यरूपप्राप्ति विवरण, ३१ मेनकातापससम्बादमें पाशुपतव्रतमाहात्म्यकीर्त्तन, ४२ विश्वामित्रमाहात्म्य, और तथिाँत्पत्ति, ४३ त्रिपुष्करमाहात्म्य, ४४ सरस्वतीतीर्थमाहात्म्य,&#160;<a class="footnote-backref" href="#fnref:p363-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p363-3">
+<p>महाकालमाहात्म्य, ४६ उमामाहेश्वरसम्बाद, ४७ चमत्कारपुरक्षे- त्रमाहात्म्यमें कल्ल्शेश्वराख्यान, कल्शशापदानकथन, ४८-४९ कल्शे- अरमाहात्म्यकीर्त्तन, ५० रुद्रकोपमाहात्म्य, ५१ भ्रूणगर्तमाहात्म्य,&#160;<a class="footnote-backref" href="#fnref:p363-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p369-1">
+<p>एकादश माहात्म्यसमाप्ति,८७चकधर माहात्म्य प्रसंगेंन पौंडूक वासुदे- वाख्यान,८८शाम्बादित्यकथा,८९शाम्बादित्यप्रभावमें शाम्बकी रोगमुक्ति,&#160;<a class="footnote-backref" href="#fnref:p369-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p369-2">
+<p>कण्टकशोधिनी और महिषद्वीमाहात्म्य, ९१ कापालीश्वर, ९२ कोटीश्वर, ९३ बालबसमाहात्म्य, ९४ बासणप्रशंसा, ९५ ब्रह्ममाहात्म्य,&#160;<a class="footnote-backref" href="#fnref:p369-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p369-3">
+<p>प्रत्यूषेश्वर,९७आनिलेश्वर,९८प्रभासेश्वर,९९रामेश्वर,१०० लक्ष्मणे- भर, १०१ जानकीश्वर, १०२ वामनस्वामी, १०३ पुष्करेश्वर १०४ कुण्डेश्वरी गौरी, १०५ गौर्च्यादित्य, १०६ बलातिवल दैत्यन्नी और&#160;<a class="footnote-backref" href="#fnref:p369-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p378-1">
+<p>पुंछस्त्य नारायण सम्वादमें वामन प्रसंग, हर पार्वती सम्वाद, २ दक्षयज्ञशंकरके कपाली नामका कारण, ३ शंकरका तीर्थ भ्रमण, ४&#160;<a class="footnote-backref" href="#fnref:p378-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-20.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 15. वराहपुराण १२">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+15. वराहपुराण १२
+</div>
+</div>
+</a>
+<a href="chapter-22.html" class="md-footer__link md-footer__link--next" aria-label="Next: 17. वामनपुराण १४">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+17. वामनपुराण १४
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

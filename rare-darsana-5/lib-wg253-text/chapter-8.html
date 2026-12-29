@@ -1,0 +1,697 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg253-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>अनुबन्धचतुष्टय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+अनुबन्धचतुष्टय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1921 -Vedant Pushpanjali (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वेदान्तपुष्पांजलि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्रन्थकर्त्तुंवरिचय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+ओम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+संज्ञाप्र०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अविद्यापर्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+मङ्गळाचरण
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+अनुबन्धचतुष्टय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+अनुबन्धचतुष्टय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+अनुबन्धचतुष्टय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. तृतीयप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. आत्मविवेक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. जीवेश्वरविवेक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. प्रतिविम्बवाद खण्डन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भास्तिवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अंशांशिवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आभासवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. प्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. विक्रक्षणत्वाधिकरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. स्वप्नविवेक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. जगद्वैलक्षण्य
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. प्राप्यविवेक
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+अनुबन्धचतुष्टय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">अनुबन्धचतुष्टय<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">अनुबन्धचतुष्टय<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>. निहूपण</p>
+<p>अधिकारी, विषय, सम्बन्ध और प्रयोजन ये चार अनुबन्ध जह- लाते हैं। प्रन्थ के आरम्भ में इन्हें जान लेना उचित है॥</p>
+<p>अधिकारनिरूपण</p>
+<p>वेदान्त के अधिकारी पृथिवी पर के समस्त नर जीर नारियां हैं। किसी वर्ण, किसी सम्प्रदाय और किसी देरा का केई क्यों न हो जो स्त्रो, पुहप आत्मकल्याण, आत्मोद्धार और मानवधर्म और परतविता के। चाहें, जानने, मानने थीर करने की इच्छा करें वे इस के निकट आचें अवश्य कल्याण भागी होंगे। किन्तु जिस हेतु वेदांत के अध्ययन में चारों वेदों, शतपथादि ब्राह्म गों, आरएयकों, उपनि- पदों, गोता, महाभारत ओर स्न्हतियां के प्रमाण अधिक आते अतः यथाशक्ति इन्हें जान जो चेदान्ताध्ययन करते हैं। चे शीझ इस के तत्वें से सुरारिवित होते हैं। तथा शिक्षा,अल्प, व्याकरण, निषक, छन्द ओर ज्यातिप इन पट् अङ्गोंके आशय के भी अभिज्ञ हों । वर्ष- मान काळिकसां ज्यशास्त्र के न्याय-चैशेषिककेतथायाधूनिकनकौंकेतत्वां में निष्णात हों तथा नूतनऽऽविष्कृतविज्ञानीं, भूगील, भूगर्भविद्या, यन्त्रविद्या, भोतिकचिज्ञान, मनाविज्ञान, शारीरिकचिज्ञान, पशुविद्या, पक्षिविद्या इत्यादि २ विद्यायों से घनिष्ठसम्बन्ध रखते हों । वे इसके अध्ययन में प्रविष्ठ हों । इसके जानने के छिये प्राकृतविद्याओं की नितान्त आवश्य कता ही क्योंकि उसी को माया से यह व्यावहारिक महामुडाऽद्रभूत आश्चर्यकोशलयक्त आंकाश से लेकर कंध्य पर्यन्त जगत भासित हो रहा है जिस का विद्वान से लेकर मूखतक 'सस समफ छित हो रहे हैं। इसो काे परमार्थतत्व समफ, नाना क्लेशों में जलफ जीवन खोते हैं। यदि इस की तत्वतः न जानेंगे तब परम ' जिज्ञाल्य ब्रह्म भी कटिरत ही प्रतीत होगा। अतः ये चराचर जगत् क्या हैं, कहां से आए, हम क्या हैं। इस युद्धि का ज्या प्रयोजन, इस जीवन का उद्देश क्या, यह मालित प्रपञ्च किस आरेर जारहा हे इत्यादि तत्व जान लेने से अनन्त ग्रह्म की जिल्लासा में मन लगता है, और तब वे असरापङ्क में कहापि नऽों फांसते । तय द्वही परमदेव की परम कौशल अनन्त लीजाओं की जान २ कर परमानन्द में निमग्न हो सकते। अतः श्रुति फहती हे- यस्तू विज्ञानवान् भवति युक्तेनमनसा सदा। तस्ये। न्द्रियाणि वश्या नि सद्ग्वाइवसारथेः॥६॥ यस्तु विज्ञानवान् भवति समनत्कः सदाशुचिः। सतुतत्पदमाप्नेति यरंमादुभूये। न जायते॥द्य भिज्ञानसारथियंस्तु मनः प्रग्रहवान् नरः । साऽध्वनः पारमाप्नाति तद्धिणोःपरमंपदमारा</p>
+<p>कठोपनिपदु १ । ३</p>
+<p>जो समाहित मन से सदा विद्वानचान् होता है उसो के इदिय वश्य होते हैं जैसे सारथिके सद्य्व(१) ॥६॥ जो समनस्क शुचि हो सदा विज्ञानवान् होता है चह उस पग्मात्मपद की पाता है जिससे महान् अन्य वस्तु काई नहां है। अधवा जिस से पुनः नहीं होता ।८। जिस नर का विज्ञान ही सारथि और मन छगाम है चही [मार्ग का पार पाता है। वही ईरवर के उस 'परमगद को पाता है। इसादि विज्ञान की प्रशंसा स्वयं श्र ति करती है। १।</p>
+<p>और भी नित्य, नैमित्तिक और पायग्रिवत कम्मी ओर डपासना से जिल का अन्तः करण शुद्ध है। वही इसका अधिकारो है। जिस कर्म का विधिपूर्यक न करने से प्रत्यवाय हो ऐसा जो सन्ध्यावन्द- नादि वर निखकर्म कहाता है। पुत्र जन्मादि , निमित्त सी जो कर्म किया जाय वह नैमित्तक। पापक्षयें। के साधन जो चान्द्रायण आदि वत वे पायश्वित परमविता के गुणौं; के अनुझार जो मानसम्या-</p>
+<p>१ अछे घोडे। पाग चह उपासना कहाती है। नित्यादि कर्मी' का मुख्य प्रयोजन बुद्धि शुद्धि है। उपासना का चित्ते काप्रय ही प्रयोजन है क्योंकि थ ति यहती है:--</p>
+<p>तमतं वेदानुवचनेन ब्राह ण विविदिषन्ति यज्ञेन, दानेन, तपसाऽनाशकेन । एनमेत्र वि- दिरशा मुनिमंवति । चुहदारण्ये।पनिषदुदाश २२॥</p>
+<p>उस परमात्मा को झाहाण वेदाध्यन से, यह सि, वान से, तप से, अनशनवत ( चान्द्रायज आदि ) से जानना चाहते हैं। इसी को जानकर मुनि होता है। इत्यादि</p>
+<p>साधनचंत्रय</p>
+<p>और भी जो जन साधनचतुष्टय से युक्त है। वही इस का अभि- फारी है। विवेक, विराग, पट्सम्पत्ति और मुमुझ्त्य ये चार साधन हैं।</p>
+<p>विवेकनिरूपण</p>
+<p>विवेकसम्पन्न पुरुष इस का अधिकारो है । नित्य और अनित्य वस्तुयों के विचार का नाम विवेक हैं इस 'प्रकार विचार की नित्यानित्यवरत्विवेक कहते हैं। इस सम्पन्ध में दोबार जो बातें झातव्य हैं 1 वे ये हैं:-मुएडकोपनिपदु के आरम्भ में ही लिखा है कि अङ्गिरा के निकट विधिवत् प्राप्त हो महाशाल (महो- पाध्याय ) शीनक पूछते हैं कि सगवन् ! किस एक वस्तु के झानसे सब ही चस्तु विज्ञान होती हैं। इनसे अङ्गिरा कहने लगे-"वडाचिन् फडते हैं कि प्रथम परा और अपरा हो विद्याए जाननी चाहिये<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">1</a></sup></p>
+<p>परा विद्या वह है जिस से ;गक्षर ( अविनाशी ) का अधिगम? होता है। जो अक्षर अदृश्य, अप्राह्य, अगीत्र, अवर्ण, अचस, अश्रोत्र हे। अपाणि, अपाद, नित्य, विधु, सर्वगत सुसूक्ष्म और अव्यय है इसी केा भीर जगवाेनि २ सममती हैं। जैसे ऊर्णनामि ( मकग) जाल बनाता और बिगाड़ता जैसे पृथिवी से औषधियां उत्पन्न हाती हीं और जैसे पुरुष के शरीर से केण, ठाम होते हैं । वेसे ही इस अक्षर से यह चराचर चिश्व होता है ३। इत्यादि"</p>
+<p>इस से सिद है कि नित्य।नित्यवस्तु विवेझ के छिये समस्त विद्याओं का पारदशीं हो। तदनन्तर उस परमपिता का पूर्णबोध हो सकता है । यदि वह निरन्तर समाहित हो ।इस की विन्ना में लगा रहा हो । सोते जागते उठते बेउते खाते पांते चलते फिरते एव वात करते हुए भी जैसे रसिक और कानी युवक के . हदय में केवल युवतो ही एक वस्तु रहतो है। आगे, पीछे, जगर, नीचे वहां पक्त देव पड़तो है। तहर् जिस का समाहित मन उसी परमग्रह में लोन रहता है। तब मेश्रान मिटकर ,अनायांस उस के मुख से निकलने लगता है कि “ अहम् ब्रह्मास्मि ” “ में ब्रह्म हूं। मेरो ही ये सागी लोजाएँ हैं। मैंने हो यह स्पर्य,चन्द्र, अग्नि, पृथिदी थादि प्रपक्ष रचा है। मैं हो रच रहा हूं। हे मनुष्यां ! मुझ जान' -इस्पादि । इस्री अवल्या में आस हो कर ऋषि वामदेव, येग्गीराज श्री- कृष्ण, चैतन्य, शङ्कर आदिकों ने कहा है कि “ मैं झहा हूं। अह. मसाहिम ”॥</p>
+<p>पुनः- छान्दोग्योपनिषटु के सप्तम प्रपाठक के आरम्भसे संवाद आता हे कि “ इस निल्यानित्यवस्तुविवेक के लिये जब</p>
+<p>१—प्राप्ति, बोच, ज्ञान। २–जगत्कारण । इययोर्णन।सिःखजनम् ,र्ययामेव यथा पथिव्यामोपघयः स्पन्मववि । यथालतः पुरुषात् केश लेमानि तथाऽभसत् सम्मवतीह विर्वम् । मुएड०।</p>
+<p>अनुबन्धचतुष्टय नारद प्रथम ऋग्वेद, यजुर्वेद, सामवेद, अधर्वषेद, इतिहास पुराण, वेदानांवेद, ( व्याकरण ) पित्र्य ( ऋतुविद्या आदि ) राशिः (ज्योतिप) दैव, तिधि, वाकोवाक्य (तर्क वद्या) एकायन देव. विद्या ब्रह्मविद्या, भूतविद्या, क्षत्रविद्या, नक्षत्रविद्या देवयजनविद्या इत्यादि विद्याओं का अध्ययन कर गए। तद्मन्तर उस की परमः विभूतियां उस नारद को सुफने लगां। नब सनस्कु गर के निकट. जा भात्मवित् हुए ? । अद्यतन पुरुप दे। चार. शब्दों के जान छेने पर ही ब्रह्मवित् होना चाहते हैं यह आश्चाय्य को वात है॥</p>
+<p>इस आत्मविचेक के लिये इन्द्र केा १०१ वर्ष प्रजापति के निकद ब्रह्मचर्यं करनां पड़ा । छान्दोग्ये।पंनिषदु देखिये-</p>
+<p>द्वादश वर्षं निरन्तर श्वेत केतु आचार्यकुठ में वेदादि अध्ययम् करते रहे किन्तु ब्रह्मचोध न हुआ। तत्पश्चात् पुनः कतिपय वर्ष अपने पिता के समीप जय आत्मविद्या का अध्ययन किया तब वे आंत्मद्शों हो परापदेशक हुद । छान्दोग्यापनि० देखिये-</p>
+<p>इसी प्रक र वरुणपुत्र भृगु जी अपने पिता के सन्निधि वारम्वार ब्रह्मजिज्ञासा करते रहे । तप, ब्रह्मचर्य्य और भूयाभूयः मनन के पश्चात् उन्हें ब्रह्मवोध हुआ। श्रुतियों में ऐसे अनेक उदाहरण हैं जिन से विदित होता है कि प्रथम प्राकृत विज्ञान ही अध्येतव्य हैं। तत्पश्चात् विवेक उत्पन्न होता है ॥</p>
+<p>वैराग्यनिरूपण</p>
+<p>वेराग्ययुक्त पुरुष इलका अधिकारी है। इस लोक में और पर छोक में फल मीगने की इच्छा न करने का नाम चेराग्य है। इस की “इहामुत्रफलमोगविराग ” कहते हैं। इसमें देा अधा हें १-ऐहिक फड़ भोगविराग और २-पारलीकिक फड मोग विराग। इसी दिविध भागों की सुग तृष्णा में मानव सन्तरियां अहोरात्र चकर लगा रही हैं। अकिञ्चन तरनारियों का छोड़ मध्यम और उत्तम श्रीणियों में से सैकड़े निनान्नचे पुरुष स्त्रैणभोग (१) में</p>
+<p>- يادي -</p>
+<p>१ (स्त्री सम्बन्धी भोगविळास । नियण्न हैं। इनके लिये परम उपास्य देवी यदि कोई है तो बद फैवल सुन्दरी पोड़शो भुवनेश्वरी नारी ही । यद्यपि दाम्पत्यप्रेम साभाविक है तथापि मनुष्यसन्तान ने इस प्राकृत धर्म का इतना बिगाइ रक्खा है कि कहीं स्त्रियां और कहीं पुरुष नरककुरह बन गए हैं। प्रेक्षावानों ने परीक्षा कर देखा है कि कोई २ अतिसुन्दर बद्मिमान यालक इस व्यसन में असमय से ही फॉसकर ऐसा फ़रूप और रे.गी बन जाता है कि जिस के निकट दुर्गन्ध से स्वकीया पत्नी भी खड़ी नहीं हो सकती । राजवंश प्रायः सब ही इसी देवी की रात्रिन्दिवा उपासना करते रहते हैं। शोक की बात है कि मनुष्यों की यह क्या दुईशा है । भारतवासी झहाण और क्षत्रिय रस में इतने लीन हुए कि २०० । ४०० चिवाह करने और दांसियां रखने लगे। अवतक भी ऐसे उग्मत्त बहुत से राजा धनान्ध पृथिवो के नीचातिनीच कीड़े बने हुए हैं। यह व्यसन यहां रतना घढ़ा कि अपने सर्वव्यापी सर्वान्तर्य्यामी सर्वनियन्ता परम रष्टदेव के। मो रुत्रो रूप में ही समझते लगे और वनिताचित (१) अरुङ्कारोंसे सुभूषित कर पूजने लगे । काली,दुर्गा,तारा,यगला, भुवनेश्वरी, भगवती आदि तन्त्राधि देवताए' इसी 'व्यसन के परि- णाम हैं । जबलोग अथवा समयमानव जगत् इस स्वैणलोला में स्रीम,प्रलीन है तय वेदान्ते।पदेशके प्रचारकी कौनसी आशा हूँ वेदान्त कहता है कि परम वैराग्यवान् पुरुष इस का अधिकारी है । यद्यपि राजाययाति(१) और मुनि सौभरि (२) प्रभृति की आख्यायिका से</p>
+<p>(१) टि०-ययातिकथा महाभारत आदि में उक्त है। वह काम # ऐसा लिप्त था कि अपने पुत्र की भी यौवनावस्थाः लेकर मोग भोगता हुआ सन्तुष्ट न हुआ।</p>
+<p>(२) टि०-यह ऋषि मत्स्यराज की कोड़ा देख विचाहोत्सुक हो एक राजगृह में जा ५० राजपुत्रियों से परिणाय और प्रेम कर बहुत दिन सक थिलासी बने रहे। अन्त में पुन: क्रानेादय हुआ।</p>
+<p>अनुबन्धचत्रष्टय दिखतायागयाहे.कि भोगसे इन्द्रियों की मरणक्षण तक तृति नहीं होती शीर यह केवल आसुरी प्रवृत्ति है। त्रिलाक की सुन्दरियों से राषण दृप्त न हुआ । शीमासुर हिन्द्००० पोडशसहस्र कन्याओं को एक रूथान में एकजित कर विहार करना चाहता था इसका फल उसके। मिला। (३ ) सुन्द और उपगुन्द देानें। भाई इसी से नष्ट हुए । '8) वृकासुर की ऐली ही कथा है। (५) असुरगण मोहिनी की वातों से मोहित हा अग्रन से चल्लित रहे । पौराणिक नारद कपिमुख हुए। दुहित्प्रिययी ब्रह्मा अपूच्य घनें। वृन्दा के प्रति कंपराचारी विष्णु इस्तर हुए इत्यादि काल्गीनक और ऐतिहासिक कथाए शतशः विद्यमान हैं। तथापि मनुप्यों का इस से उद्धार नहीं॥</p>
+<p>प्रत्याहिक तृश्य स्चित करता है कि मनुष्य समाज में सैकड़े ७५ पचहत्तर पुरुपों का जीवन भोगविलास के लिये ही है। इस . प्रकार एक ही चिलास का अनिसंश्चित दिगदरान दिखलाया.है। किन्तु भौमविपयक भोग चहुविध हैं। कोई उन्मत्त राजा पृथिवीपर के निखिल मनुष्येां केा अधीन कर एक रुझाट होना चाहता । कोई अपनी प्रतिमा के अपने जीवन में ही प्रति भवन पूजन का एत्कटामिलापी रहता है। अन्य महोदय चिराट् सभाओंके अधिगति हो जय भ ध्वनि की आकांक्षा करते रहते हैं। इस प्रकार के समय व्यसनों से निवृत्ति पुरुष इस शास्त्र का अधिकारी है ॥</p>
+<p>(३) दि०- इस असुर की कथा भागवत एकादशस्कन्ध में माई है।</p>
+<p>( 8.) टि०-ज़ुन्द और उपखुन्द दोनों आई थे एक रमणीके लिये दोनी आपस में छड़ कर मर गए।</p>
+<p>(५) दि०-इकालुर महादेवसे ही वरदान पा पार्वती का हरण करना चाहता था। इत्यादि अनेकानेक काल्पनिक गाथाए इतस्ततः पणित हैं।</p>
+<p>पारलीकिक भोगविर.ग</p>
+<p>भनुष्य के अन्तःकरण में अहृश्य खुख की कामनाएं भी अधि- कतर हैं। अतः आगे कहा जायगा कि सकाम और निषिद्धकर्म कदापि न करे। इन्द्र की अप्सरेामण्डित नन्दनवन भूषित स्वर्गपुरी, कृष्ण की गोपिकाओं से पूर्ण गेल्लेंक, भगवती की अनुचरो सर्ववि- भूतिसम्पन्ना योगिनो और काम विद्वजा भेरवो प्रभृतिओं से सुस. डिजत कजासासन एवं वहणलेक, प्रजापतिलेक इत्यादि की कथा किस सानव के हृदय के। वठात् नहीं खेवतो । उपासके। ! इस ज्या- रुष्णा से भी जय तुन्हारा चित्त विरागवान् होगा तय ही तुन सुखो बार अन्नतानन्त ब्रह्मातन्द् के येाग्य होंगे। जिस आधन्य की अणु- तम तात्रा से यह सम्पूर्ण प्रपञ्च आनम्हाच्य भर्षित होता है ॥</p>
+<p>पट्सस्पत्तियां</p>
+<p>शन, दम, उपरति, तितिझा, समाधान और अद्या ये पट् सम्रचि नाम से वेवान्त में कही जाती हैं। इन के अभ्यासी इस शास्त्र का अधिकारी हे।ता है सूमि, कनक, पशु और सकादिक सम्पत्तियां क्षणिक अलीख्यकर और कभी २ आत्मघातक भी होती हें और इन से जगत् में जो अशान्ति की नदियां यह रही हैं, इन्हें प्रत्यस नयनों से देखिये। धर्तमानकालिक एक हो जर्मन-फुांस युद्ध उदाहरण के लिये पर्याप्त है। जिस से सनस्त पृथ्विवी के मतुप्यसमाज रोगों और भूखों मर रहे हैं। अति भयङ्घर प्रख्यकाल सा मतीत हारहा है। क्या इसी का नाम जीवनेाह श हे ? यतः अति संक्षे। इनका लक्षणमात्र यदां लिखते हैं क्योंकि ग्रन्थविस्तार से भां भय होरहा है। मनुष्या ! इन का हृदयस्य और व्यवहारस्य</p>
+<p>करें। ॥</p>
+<p>रत्वर विषक घ्रवण, सनन और निद्ध्यासन से भिन्न जो अन्य विषयों से मग को हटा छेना यह शप कराना है। जेले तीव्र ब्युझा जागृत होने पर भोजनारिरिक्त चिषय मन के। इचिकर नहीं होते, भोवन प्रियन्य का नहीं सह सकदा बैसे ही जय तत्वज्ञान साधन अचण मगनादिकों में अत्यन्त अभिरुचि और माला चन्द्रनाहिकों में अखन्त अमचि होनी तब पूर्ववाखनाओं के यल से अवणादिसाधनें ये उड्डीयनान और भोगविहास में धावमान लो मन उस की निवृति जिस अन्तः परण की इति से होती है उसे सम महते हैं। इसी का नाम शान्ति भी है ॥</p>
+<p>इपसतें से क्षोपादि इन्द्रियों की हटा कर ईश्वर ब्रिपयक श्रय- णादिक में खगाना दम जदाता है। यद्यपि इन्द्रियों का दमन करना शति कठिन हे परन्तु अभ्यास से सरल ही जाता है। जितवा ही एक्ला की बहादेगा उनमा ही आगे २ वह दौडती जायगी और जितना पीछे हटाचेगा उतना ही यह पीछे हट भी जाती है। रस के उदाहरण जनक, शुक, व्यास, शङ्खर, रामानुज, दयानन्द् और ईसा शादि एक आर और शविञ्चन कार्य्यासक पुष्प इसरो कोर हैं। पृथिची चिजयी सिकन्दर इन्द्रियों का दास वन थोडी ही आयु में मर गया॥</p>
+<p>च परति</p>
+<p>निग्रहोत और चशीभूत जो धोत्रादिक इन्द्रिय वर्ग वे जिस चित्त- छत्ति विशेष से पुगः विषयों से जा न लिपरें किन्तु धयंण मनगा- हिक में रिथर हो जांय उसे उपरति कहते हैं । अधवा विहित अहत्यकभीं के त्यान और चतुर्थाश्रमोचित कम्मों का प्रहण करना उपरति हैं॥</p>
+<p>तितिक्षा</p>
+<p>शीत, उष्ण, सुख, दुःखादिकों के सहने का माम तितिक्षा है। सहच्णुता एक अमूल्यरत्न हैं।</p>
+<p>समाधान</p>
+<p>शब्दादि विषयों से निग्रीत अन्तःकरण की ईश्वर विषयक श्रवण।दिकों में और तदुपकारक निरमिमानित्वादि साधनों में रुगाने का नाम समाधान है ॥</p>
+<p>স্মন্ত্রা</p>
+<p>निष्कण्ट सत्यपरायण , सत्यान्वेषी सत्यवक्ता आचाव्यां और चेदान्तवाक्मों में विश्वास का नाम श्रदा है॥</p>
+<p>मुमुसुत्व</p>
+<p>मेक्श की इच्छा का नाम मुमुक्षुत्व है। ब्रह्म की प्राप्ति और अनर्थ को निवृत्ति का नाम मेक्श है इनके सम्बन्ध में अति कहती है:- प्रशान्तचित्ताय जितेन्द्रियाय प्रक्षीणदेाषाय यथोक्तकारिणे। गुणान्वितायानुगताय सर्वदा प्रदेयमेतरचकलं मुमुक्ष्वे ।</p>
+<p>जिसका चित्त शान्त हो और जितेन्द्रिय हो और भ्रमलिण्लादि दोषरहित, आधाकारी, गुणवान् सर्वदा अनुगत और माक्ष की इच्छा करने वाला हो पेसे शिष्य की सब विषय का उपदेश करना चाहिये॥</p>
+<p>शङ्का-आपने अभी कहा था कि प्रत्येक नर नारी का अधिकार वेदान्तशास्त्र में है किन्तु अनुवन्धनचतुएय के एक अङ्ग के दिग- दर्शन से प्रतीत होता है कि यह शास्त्र संन्यासियोंके लिये ही है। फ्योंकि विवेक, विराग, पट्सम्पत्तियां और मुमुक्षुत्व का साधन रहाश्रमी कैसे कर सकते हैं ? विवेक का साधन कुछ अंश तक, ग्री कर भी सर्के किन्तु विराग और यह सम्पत्तियों का साधन इन से कैसे हो सकता है ? कहां गया है कि जन्म लेते ही मनुष्य तीन ऋणों से निग्रहीत हो जाता है। ऋषिऋण, पितृऋण और वेअग्रण। वह अध्ययन से ऋषिऋण से, सन्तानीत्पत्ति से पित्रमूण से और विविधयज्ञों से देवझण से छूटता है। यहां वेदान्त में सब से विराग कहा है। इत्यादि।</p>
+<p>समाधान-वेदाम्त के उपदेशों के आशाय से केवल आप ही नहीं किन्तु जगत् वञ्चित है। इस के उच्च आशय को लोग ग्रहण नहीं कग्ते । वेदान्त शिक्षा विना सानव जाति का उद्धार नईों । विवेक- चून्द ! प्रत्येक आश्रम में, प्रत्येक व्यवहार में, प्रत्येक काल में और प्रत्येक जीवन में विवेक, विराग, शप, दम,उपरति, तितिक्षा,समां• धान, श्रदा और मुमुक्त्व प्राह्य हैं। इसके अभाव के कारण ही ते। मनुष्यजाति में वह अशान्ति और दुःख समुद्रसम अपार हो रहे हैं। प्रत्येक कार्य्य यदि आसक्तित्याग पूर्वक और विवेक वैराग्यादियुक्त किया जाय ते। यह भूमि खर्ग हो जाय । क्या गृइस्थों की इन्द्रिय, इमन करना नहीं चाहिये ? एक स्त्रीव्रत अधर्म नहीं किन्तु धर्म और इन्द्रिय दमन ही है। “पुत्रप्रयोजनामाध्यी” का छक्ष्य में रखकर जो दामपत्य मेम के आकांक्षी बनतें, हैं। वे व.स्तव में विरागी ही हैं। परमझानी वामदेव, जनक, याझवबक्म, अगस्त्य, अत्रि, और वसिष्ठ आदिक सपत्नीक थे। प्रस्वेक कार्य्य में आसक्ति पापजनक है। आत्मरञ्चार्थ और जगत्कख्याणार्थ घन संग्रा करना विवें कही है। जब स्वार्थ ही स्वार्थ मनुष्य के। सूफता है तब ही अमङ्गल होता है। जब एक देश के लोग दूसरे देशवासियोंका जीत कर चवा लेना चाहते हैं। तब हो अनिए होता है । यहां विचारना. चाहिये कि इस से क्या लाभ !​!​!! यह जीवन सौ वर्ष से अधिक नहीं। इन्द्रियगण शिथिल होंगे। सृत्यु होगी। तब मनुष्यका मनुष्य क्यों ख.य ? फूांसमें राजवंश्य क्योंकर निम्छ किए गए । क्या पेतिन हासिक चिद्वान् यह नहीं कहते हैं कि भूपतिगण अत्यन्त स्वाथी होगये थे। इसी प्रकार सर्वत्र की दशाही। क्या स्वार्थ के लिये बेहुप्यजाति को दास यनाना .उचित हे ! क्या एक समस्त देशवा- सियों की सहरत सामग्रियों की छोन दूमरे देश की सम्पत्ति पूर्ण करना राक्षसी बृत्ति नहीं ! एवसम्तु। अलमप्र खेंगेन । यिवे. फादि के तिकट जितना महुष्यसमाज आवेना उतना ही सुखी होगा वेदान्त ही जगत् का उद्धारक होगा।</p>
+<p>ज्ञान साथनाष्ट्रक</p>
+<p>पूर्वोक्त विदेश, विराग, पट्सम्पत्ति .शौर मुनुस्तुना ये न्यार झौर अवण, मनन, तिदिध्यासन और तत्पद के अर्थ का और त्यपद के अर्थ का शोधन थे चार जिलकर झाठ ग्रान के माधन हैं। इन ले युक्त वेदात्ताधिकारी हैं। शोधन का आशय यह है कि खेतनमें कार- . णता, अधिष्ठानता, अद्रश्यता और साहित्य और जड़ जगत में कार्च्यता, अध्यस्तता, हृष्यत्व और सास्यत्व आदिका विचार कर चान की प्राप्ति करना है ॥</p>
+<p>ন্ধলভিকাৰ্যলিজ্ঞ দ্বা</p>
+<p>क स्वकर्स</p>
+<p>फम्म्यकर्मकर्ता इस का अधिकारो नहीं। फल्प्राप्ति की आर्काही से जो र कर्म किये ज.ते हैं वे २ वन्यवर्म हैं। चाल्तव में किसा फल की प्राप्ति के लिये ही अस्य देवताओं की पूडा लोग करते हैं। पुत्रकामीजन पुत्रेष्टि, स्वर्गकामा अग्निष्टोमादि यज्ञ करते ॥</p>
+<p>रुड्रा-फल्प्राप्ति की साकांक्षा विना ही यदि अग्निष्टोगादि यत्र</p>
+<p>करें दे। कर सकते हें या नहों ? मान लोजिये फल की आवांशा व</p>
+<p>फरें किन्तु जिनने विहिस फर्म हैं उन सब को करते जांग इस सें</p>
+<p>फ्ना सति ? हूमरी चान संसार में देखते हैं कि "प्रयोजनमनुहिश्य</p>
+<p>मन्दार्राप न व्यान्ते" प्रयोजनका उद्य में न रख कर मन्द्र पुरुष यो भी प्रवृत्ति किसो में नहों होती। दुःख की निवृत्ति और आनन्द की प्राण्ति करना वैदान्त का प्रयोजन कहा जाता है। प्रयोजन हो फल है। तब काम्यकर्मकर्त्ता अधिकारी नहीं यह आप कैसे जहती हैं ? कामना के विना कौन्सा कर्म किया जाता। इसका निरूपण भाग करें।</p>
+<p>सम धान-इस शंका के अनेक अंश हैं।</p>
+<p>क-प्रधन फलाभिछापके विना ही अग्निप्टामादि यज्ञ कर सकते या नहों। ख-२ दितोय कामनारहित काई कर्मही नहीं है। ग-ततीय बेदान्त का भी प्रयोजन बन्छाया जाता है अतः यह भी षक कर्म ही है। घ-४ श्रवण, 'मनन, निद्ध्यासन और समाधि आदि भो ते। सक म कर्म ही हैं वेदान्त इनका विधान करता है । इत्यादि मिन्न २ अंशों का पेर्णन यथामति इस प्रकार है। फल के साग से सथवा फल के उद्देश से कर्म करने में क्षति नहीं। फलस्याग पूर्वक कर्म करें ते। उत्तम और वेदान्ताधिकारी हैं। फुठ के लिये भी यदि सत्कर्म करें तो वह भी उत्तम ही है। वास्तव में मैं इन विवारोंकी यहां उ रस्थित न ीं करती किन्तु यहुत से व्यर्थ कमाँ का कर्म मान लिया है। उनका निषेध करना मेरा उद्देश है। आश्चर्य को घात यह है कि भारतवासी ताकिक विद्वान "जीव क्या हैं ! ईश्वर क्या है ? नास्तिकों के मन्तव्य हे र हैं और मोक्ष के लिये द्रव्य, गु.ग, कर्म, सामान्य, चिशोष आदि अँपार्थ अवश्य ज्ञातव्य हैं । पंथार्यज्ञान से हो मुक्ति होती है। मिय्याज्ञान से कदापि नहों। रसके लिये गोडग पदार्थ जानने चाहिये । अथवा प्रकृति पुरुष का विवेक अत्यन्त अपेक्षित हैं"। इत्यादि २ चिपयों की जहां चर्चा आवेजो वहां २ तकों का पूछ बांधेंगे। हेतयों की श्र'खलाओं से प्रतिपर्शी का निगडित कर देवेंगे किन्तु जहां देवताविषयविवाद उपस्थित होगा वहां मीन साध बैठजायगे। में इस का कारण केवल आस्तरिक दीर्बल्य को हो सममती ह' देशीय, तातीय पक्षपात, धम्मान्धता और परतन्त्रता आदि भी इमके ग ण कारण हैं॥</p>
+<p>परन्त में आग्लोगों से यह कहनी है कि जब तक निविच- पक्षपात श्रान्य होकर सत्यासत्य का निर्णय नहीं करेंगे नवनक</p>
+<p>लावीं तकांभासी ले.</p>
+<p>का उद्धार नहीं । मानवसन्तान सत्य को छिपाक्तर आए शास्त्र विवेचना करते हे अनः इसका फल उत्तम कुछ भा नहीं होता किन्तु उत्तरीत्तर दुःग्व की वृद्धि ही होती जाती है। अतः मैं यहां यथामति कन्याणार्ग तिहाण करती है। इन देखती हैं कि प्रत्येक चेदिक या लौकिक कर्म में इन्द्र, बदण, अग्नि, चिष्णु, 'मविता, दाय,</p>
+<p>विज्य,</p>
+<p>चहा, महादेव, काळी. दुर्गा, भेरव, गङ्गा, गेादावरी, हनुमान, नहडू, मृर्ग्य, चन्द्र, पृथिवी इत्यादि २ देवताओं का आवाहन, आमन, पूजन, पाठ आदि कर्म हेले हैं। और इन के नाम पर मोड्य पदार्थ भी एक की जाते हैं। परन्तु ज्या ये देव यहाँ में आने हैं ? फ्या ये हमारी इतुति प्र. र्थनाओं का सुनते भी हैं ? क्या ये मनुष्य के समान चेनन हें ? यदि चेतन हैं ते। हम मजुप्यों से वार्तालाय क्यों न. कारते.? में सहती है कि इन में बहुत से देवताएँ ज़ला, चिप्णु, मशदेव, सर- स्वती, छस्मी, पार्चती, मद्न, इन्द्र, वहण, अप्सरा, योगिनी आदि ती केवल मानवकहिएत हैं। वास्तव में ये सब कोई वस्तु गढ़ीं हैं। ये।गशास्त्र जी परिभावा के अनुसार ये-विकल्प हैं। ये।ग कडता है है कि “शब्दकानानुगती वस्तुसन्ये। विकटाः” जित्त के लिये शब्द हों किन्तु घस्तु न हों वे विकल्प झहाते हैं। जैसे नरश्टङ्ग ( मनुष्य का सौंग ) चन्ध्यापुत्र, सर्पचरण इत्यादि के लिये शब्द ता वनजाते हैं किन्तु वे वस्तु तहीं हैं। इसी प्रकार ब्रह्मा और विष्णु आदि विकरण हैं। इन की सत्ता का केई प्रत्यक्षा दि प्रमाण नहीं। दितोय सूर्या, चन्द्र, धाग्न, वायु, पृथिवी और गङ्गा प्रभृति वस्तु ते। हैं परन्तु वे हमारी स्तुति पार्धनाकों न सुन सकतो और किसी निवे- दित पदार्थ को न का सकती हैं। क्योंक जे पृथिव, वत् जड़देव है। इन में समझने बोलने आने पाने खयं चलने फिरने आदि की शकि नहों हैं। ये जड़ ही। आप देखते हैं कि जोः २ मनुष्य, पशु, पक्षी, सरीसन, कीट पतज्ञ, मत्स्य और अट्रश्य स्क्म जन्तु आदि हैं चे सय खतन्त्र हैं। जहां चाहें दे जा सकते हैं। अपनी इच्छा के अन- 'सार इन की गति और सवक्रियांए होनी हैं। ये जन्म टेते और मरते हैं। किन्तु सूर्य्यादि चसे नहीं वे अपने नियत स्थान से पद मात्र भी विचलित नहीं होते। ये सब आफर्षण शक्ति के आधार से नियत मार्ग पर स्थित है अथवा धूम रहे हैं। यह पृथिवी, चन्द्र, नक्षत्र, घूम रहे हैं। घायु नियत कारण के घरा में हो बहता ही मेघादि भी वैसे ही हैं। यदि दे चेतन होते तो अवश्य वे बोलते क्वींकि हमारे साथ ये रहते हैं अतः यदि चेतन होते ता अवश्य हम से कुछ कट्ते और सुन्ते । अतः ये जड़ हैं । इन का यहादि शुम कमीं में मुन्याना बालकीड़ां है। इस में सन्देह नहीं कि मानव जगत , इस का विश्वासी है। ईद्रग् विश्वास के कारण. ही यह दुसी हे अतः वेदान्त कहता है कि यह कामना ही आप की इयर्थ है। अतः अकर्तन्य है। अति कहती है:- ञः एधिव्यां तिष्टनं एथिव्या अन्मरा यं एथिवी न वेद यस्य एथिवो गरीर यः एथिवो मन्तरा यमयत्येष त आत्माइन्नधोम्यमतः ।</p>
+<p>21012 013</p>
+<p>जो पृथिवी में स्थित है तयापि-वह प्रथियी से अन्तर भी ( बाह्य बाहर ) है। जिस का पृथिवी महीं जानतो है जिस का शरीर पृथिनी है.जो मीतर गोर. बाहर रहकर पृथियों के। कार्स्य में खगा रहा है। यह मह तेरा आहमा अन्तर्यामी सौर अमृत हे !</p>
+<p>इसी प्रकार्≂ . जोराउग्नीतिष्ठवाग्नेरन्तरः इत्यादि । १ ।- अ सादित्ये तिष्ठनादित्यादुन्तरः ।६। इत्यादि</p>
+<p>जो अग्निमें स्थितहे। तथापि वह अपन में बाहर भो हे इत्यादि पूर्ववत्। जो सूर्य्य में स्थित ही तथापि वह सृत्यं से बाहर भी है। इत्यादि । इस अन्तयांमि ब्राह्मण में दिखलाया गया है कि परमात्मा सब में ब्यापक चेतन हे और पृथिवी, सूर्य्य, वायु, अग्नि आदि अचेतन देव हैं। अतः ये किसी काल में उपास्य देय नहीं। अत्रण्य गोता भी कहनी है कि- कामैर्ते स्तैर्हतज्ञानाः प्रपद्मन्तेऽन्यदेवताः । तं तं नियममास्याय प्रकृत्या नियताः स्वया ॥</p>
+<p>विविध कामनाओं से तिन की मति मारो गई है वे उस उस नियन की धारण कर अपनी मुद्र प्रकृति के चम्प है। उस २ देवता को जाराधना करते हैं। यहां कहने का आशय यही है ये सब जड़ हें। इन को उपासना से कुछ ढाभ नहीं। वतः चेतन परमात्मा की उपासना करे।। सर्वधम्मीन् परित्यज्य मामेकं शरणं झज ।</p>
+<p>सर्व कम्मी की त्याग सुभ ईएवर की शरण में आ। इत्यादि। इसी हेतु खांख्यकारिका कहती है। दृष्टत्रदानुष्त्रविकः सह्य विशुद्धिस गानिशययुक्तः।</p>
+<p>तद्विपरीतः श्रेयान् व्यक्तःव्यक्तंज्ञविज्ञानात् ॥</p>
+<p>जैसे डौकिक उपायों से हुःत्र को निवृत्ति नहीं होती। 'वैसे ही</p>
+<p>परम्पराऽऽगत कहिपतकम्माँ से मी दुःख को निवृत्तिनहः हो सकती</p>
+<p>क्योंकि इस कंट्यना में भी अशुदि, छय और अतिशय दिखलाय</p>
+<p>गए हैं। काली, दुर्गा आदि देवियों के लिये बकरों की हिंसा करना</p>
+<p>मशुदि है। कैलाश, वैकुएठ थादि लोकों में जा वहां पुरायफल</p>
+<p>भोग पुनः नीचे गिरना उस फल का क्षय है। अःर कंछाश से बैकुंठ</p>
+<p>उत्तम, उस से गालेक उत्तम, उस से भगवतो का स्थान उत्तम इस</p>
+<p>183</p>
+<p>अनुबन्धचतुएय अकार अतिशय का वर्णन होने से दुःख का कारण ही है। अतः तदिगीत ही थ्रेय मार्ग है। वह यह है कि व्यक्त जो यह कार्य्यभूत सम्पूर्णजगत् । -.व्यक्त जो इस का फारण प्रधान और 'झ' जो यह आत्मा इन तीनों के विज्ञान से ही मंगल हो सकता है। अन्यथा कहीं । अतः चिद्वानों ! विवेक करेा। देखों क्या ये सूर्य्य, चन्द्रादि कोई चतन देव हैं। ब्रह्मा, विष्णु आदि देव कहां हैं ?। लोक जिस कोर जा रा है। उसी ओर विद्वानों का जाना उचित नहीं क्योंकि चिद्राम् पुरुष मार्ग दिखलाने वाले होते हैं । यदि वे अज्ञानियों के भय के वश्य हो अथवा ले।भके वशीमृत हो किम्या उपेक्षायुद्धि के कारण उसी अन्धप़रम्परा के प्रवाह में यह चलें ते। कल्याण का मार्ग नष्ट हो जायगा, होगया और हो रहा है। अतः जिस से मनुष्ये। दार हो यह करो। ध्रुतिकहती है कि।</p>
+<p>घटुवाचा नस्य्दितं येनवागभ्युखते</p>
+<p>तद्वब्रहत्व विद्धि नेदं यदिरमुपासते यन्मनसा न मनुते येनाहुर्मने मतम् सदेव झहा ...... इत्यादि केनेापनिषद.</p>
+<p>की वाणी से प्रकाशित नहीं होता जिस ने घाणी का प्रकाश किया है। उसी को तू व्रस जान। किन्तु जिस की ये लेक पूज रहे हें वह यह ब्रह्म नहीं है। मन से तिस का मबन नहीं होता जिस ने , मन का मनन किया है। उसी का तू ब्रह्म जान किन्तु जिस की थे लोग पूज रहे हैं नह यह ब्रह्म नहीं इत्यादि । यहां विरूप्य केंप से यह भूति गतानुगतिकता का निषंध करती है अर्थात् अझपुरुषों के अनुसार चलना सर्घथा त्याउयहे । यहको लक्ष्यकर शुति कहतीहै ।</p>
+<p>रलवा होते अदृढा यज्ञरूपा अष्टादशो- क्तमवरं येषु कर्म । एतच्छ्रीया येऽभिनन्दन्ति मूढा जराम्म्यं ते पुनरेवापि यन्ति ।१। आवे- यायां बहुधा वतमाना वर्ष कृतार्था इत्यभि मन्यन्ति बालाः । यरकर्मिणो न प्रवेदयन्ति रागांस तेनातुरा: क्षीणलोकारच्यवन्ति ॥ २ ॥ इष्टापूर्तें मन्यमाना वरिष्ठं नान्यत्रहेंची वेद- थन्ते प्रमूढाः । नाकस्य एष्ठे ते सुक्रतेऽनुभूत्वेमं लेकं हीनतरंचाविशन्नि ॥३॥ मुण्डकेापनिषद्</p>
+<p>अर्थ-यहा रूप नीकाप अहड़ हैं जिस की होता, अध्वयुं, उद्दगाता, यजमान और पुरोहित आदि अष्टादश पुरुष जलाते हैं और तुच्छ हैं जो मूह इसी को श्रेय मान आनन्दित होते हैं। वे सर्वदा जन्म लेकर जरावस्था बौर मृत्यु को पाते रहते हैं। १। अनेक अधिदाओं में चर्तमान रहने पर भी जो अपने को कृतार्थ सनमते हैं वे यालक हैं। जिन्न कारण रागवश कर्मकाएडी उस तत्व की नहाँ सानते वे कर्मफल भोग पुनः आतुर हो नीचे गिरते हैं॥ २॥ जो मृद जन यक्षदि कम्मों की और कूप तड़ागादिकों का ही घ्रेय सममते हैं। वे शुभस्वर्ग की भोग परचात् हीनतर वानिवेग में प्रवेश करते हैं। इत्यादि। गोता भी अनेक रूपलों में द्वव्यमय यह का वहुत तिरस्कार करती है। यथा-</p>
+<p>त्रीवचा मां सेमपाः पूतपावा यज्ञीरिष्टा स्वर्गगतिं प्रार्थयन्ते । ते पुण्यमासाद्य सुरेन्द्र- हीकमरनन्ति दिव्यान् दिवि देव भोगान् । ते तं मुक्त्वा स्वर्गलेक विद्याल क्षोणे पुण्ये मत्य- लेक विद्यन्ति । एवंत्रयी धर्म्ममनुा पन्ना गतागतं कामकासाउमन्ते ॥ २ ॥</p>
+<p>अर्ध-वेदोक्क् मतृत्पर जन, यहाँ से मुक्त का ही पूज सामपान कर निप्ताप हो स्वर्ग को प्रार्थना करने हैं। ये पवित्र इन्द्रलोक पाकर वहां दिव्यभोग भागते हैं। बढ़ां विशाल स्वर्ग लोक का भोग पुख्य क्षीण होने पर पुनः मटर्पलोक में प्रवेश काली हैं। इस प्रकार कामा- सक याझिक पुरुष सर्वदा गमनागमन चक में पड़े रहते हैं। इस मकार यहफर्डा का चिनाशी वतला आगे आकृष्ण कहते हैं॥ येऽध्यन्यदेवता भक्ता यजन्ते ऋदुयान्विताः। तेऽपिमामेव कौन्तेय यजन्त्यविधिषुर्वकम् ॥१॥ अई हि सर्वयज्ञानां भोका च ममुरेवच । नतु मामभिजानन्ति तत्त्वेनात्तरचयवन्तिते ॥२॥ ्र</p>
+<p>अर्थ-जो जन अन्यान्य इन्द्रादि देवेां का श्रद्धापृचक ्यजन करते हैं। हे कोन्तेन वे भो मुफ को हो पूजते हैं। क्याक में ही सब का आत्मा हं तथापि घह अविधिपृयक कर्म है (१) में ही यहों का भोका बार प्रभू हं किन्तु वे यादिक मुफ का नहाँ जानते हैं। इस हेतु वे गिरते रहते हैं। यहां विस्पष्टका से दिखंळाते हैं कि वे यह- परायण पुरुष अह हैं इसकारण अन्य हवां के सेवक या पूजन करते हैं। ईश्वर का वोध; उन्हें नहां है अतः ये दुःब भागी हैं। इत्यादि पुनः--- श्रेयान् द्रव्यमयादु यज्ञाज्ज्ज्ञानयज्ञः परन्तप । सर्व कर्माखिल पार्थ ज्ञाने परिधंमाप्यते ॥ १ ॥</p>
+<p>अथ-म्रुवा, चर, पुराडास, घृत आदि द्रब्प सहित यह से धवण, मनन, निष्देध्यासनयुक्त ज्ञानयज्ञ श्रेष्ठ है। ज्याकि ज्ञान होने पर सबकर्म समाप्त हो जाते हैं॥ पुनः-</p>
+<p>(१) गीता में अधिधिपूचक कर्म करने का निषेध बेपान्य: शास्त्रांचधि मुत्सूज्य वर्तते कामकारतः न स सिद्धि मवाप्नीति न खुखम् न परांगतिम् ॥ इखादि</p>
+<p>अनुबन्धचत्रष्टय</p>
+<p>जैगुण्यविषयावेदो निस्त्रेगुण्ये। भवार्जुन । इत्यादि स्थलों में एक प्रकार से यहाँ को तुच्छता ही दिखलाते ।</p>
+<p>शव शङ्खा के प्रत्येश अश का समाधान इस प्रकार है ।१-अ केन, षायु, संघिती. इन्द्र. विष्णु आदि देव कुछ जड़ कुछ महिपत होनेने कारण इनकी प्रसन्नता के लिये यह करना सर्वथा अनुचिन,निरर्थ क और वालकोड़ावन् हैं। वास्तविक यह वह है जिस में केवल पराग- देव जी ही उरासना हो फ्योंकि वही एक सर्व का आत्मा है-</p>
+<p>षुर्यं आत्मा जगतस्तस्थ्यपरच ॥</p>
+<p>मह बहा हो जङ्गम और स्थावर का आत्मा है ॥</p>
+<p>कामनारहित कर्म</p>
+<p>णिण्याप कर्म केई होता है या नहीं इस पर स्वदंप विचार यह ि । एव प्रसिद्धि उन उझिल्क, अएइज और जरायुज जीवेंकि निष्काम कर्य का धच्छो तरह से देख रही हैं। फरुदाता आझ.लीची करली, हार अोर नारिकेल आदि मडीयइ किस कामना से नाना स्वादु किए दे रहे हैं। वे नालती चम्पा, गुलाव और ज़मेळो अधि मनोहर खन्छम किस अभिमाय से सुगन्ध फ़ौला रहे हैं। के।किली की मंधुर ध्वनि किस उद्देश से मानव हदय का उल्लासन और प्रमुदित करता है। गी,महिपी,आविका आदि किस वाञ्छा से इतना अधिन पयः प्रदान करती हैं। निष्ठणता से परीक्षा करने पर भी कोई उनका फलाभिसनिय मतीत नहीं 'होती। जय इन अहीं की कर्म तिल्काम ही रहे हैं तो मनुण्यों का कामना रहित कर्म क्यों न होना चाडिये। यदि वे नहों करते है तो उनका यह अकान है। हम देखती हैं कि खमाधतः इस हारोर में अनेक कर्म निष्काम हो रहे हैं। कभी र किसी चीन की जोदने देर हिलाने और हाथ फैंकने आदि कुर्म<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">2</a></sup> ऐसे देखे भो जाते हैं किन्तु मेरा केवल निष्काम कर्म से प्रयोजन नहीं। अज्ञानावस्था में भले हो गराम कर्म करें किन्तु सेरा आंभ- माय ध्यर्थ कर्म के निषच के है। जब यह झात्मा सर्वधकार से परिश्रमं है तय किस अहें शे से कंभ करेगा ! अतः गीता कहताहेकि-</p>
+<p>सर्वकम्मोखिलं पार्थ ज्ञाने परिसमाच्यते।</p>
+<p>जब तक चेमा जान नहीं हुआ है नब तक भी फल के उहीश से विद्वान को कर्ष करना उचित नहों। कृष्ण कहते हैं। कर्मण्येवाधिकारम्ते माफलेषु कदंग्चन इत्यादि</p>
+<p>अव इ रने ले विद्वान, समफ सकते हैं कि चेदान्त का प्रयोजन सीर अयण आदि किंस प्रकार के कर्म हैं। इन सब का आगे भी निरूपण रहेगा। अतः यहां ही विराम करती हैं।</p>
+<p>निषिद्धकर्म</p>
+<p>निषिद्ध कर्म-हिसा, चीर्य्य, उम्पटता. अन्य देवेां की उपासना आदि कमें करने वाले इसके अधिकारी नहीं।</p>
+<p>शङ्टा-चिधिनिषेध का परिशान किस प्रकार हो । जब इसी भारतवर्ष में मिन्न २ सम्प्रदायी प्रन्थों में अनेक भिन्नता पाते हैं। जिसको पकसंग्रदाय निषेध सरता । उसीका विधान दूलरा घरता है। चैण्णवसमाज हिंसक के पीछे लाठी लेकर दौड़ता है किन्तु तान्त्रिक महादिय कलकत्ते में काली की विन्ध्याचल में भगवती की ओर अपने प्रत्येक कर्म में देवी देव की छागदान दे २ खूवही उन का शिर काटते और खाते हैं। एव आचारी वैव्एव यदि कही लिङ्गमय शिवका दर्शन भी पाले तो वह प्रायश्चित्त करेगा । इसी प्रकार कोई भी बैंडणव किसीअवस्थामें सस्म झारण न करेगा। एवं हिन्दू मुस- लमान और किस्तान आदिकों में महान् अन्तर पाते हैं। वर्तयानकाल में यदि हिन्दू फिसी यवनादिक का पानी ज्ञान वा अज्ञान से पीछे ते। धर पायश्चित्ती होगा किन्तु ठहिपरीत यवनादिकों में स्पर्श देख का लेग भी नहीं। इत्यादि संदेह जागृत है।ते हैं। इन का क्या उत्तर है।</p>
+<p>समाधान--- यद्यपि ईझ्बर प्रखेक मनुष्य में एक घिषेक ज्याति देता है उस को जो उत्तम रोति से काम में लाता है उसका ख़य विधिनिषध प्रतीत देाने लगता है। किन्तु ऐसे धिक्रांनी तत्वानु- संत्थानी बहुत ही विरछ हैं। अतः निर्णय की अपेक्षा हाती है। यह यह है कि जिस से निज का और दूसरे का हित और हालि हो वह मामशः विधि और निषेध है। इसी की विवेकी पुरुष सर्वदा लिखते आप हैं। उनका ही छेख धर्मशास्त्र, न्यायव्यवस्था और अन्यान्य शास्त्र नाम से जगत्में प्रधितहें । तथापि सन्दिग्धावस्था 'में 'वैद्यानिक तार्क्तिक हेतुक धर्मतत्वस, निरपेक्ष, प्रक्षपातझून्य, साम्यद्शी, सत्यवका, आचार्य्य राजा और सामयिक बुट्टे 3 मिहानों इन सब की परिषदु हो । उस से जो निर्णय हा उसी की छोग विधि और निषेध मानें। इस रीति पर जमत् के विरोध का उपशालन हेकर सुख का बीज सुषिक हे।ता रहेगा वेदान्त के निकट सर्वदीषों से रहित हो जो जन आवेगा वह सकीय और परकीय दीनें। हितें। का साधक होगा ॥ इति संझेपतः ॥</p>
+<p>विषय निक्तपग</p>
+<p>यचपि संक्षेप से मझ जोव की एकता ही इस का मुझ्य विषय है। तथापि विचार हछि चे देखा जाय तो वस्तुमाव ही इस का विषय है। क्योंकि ये परिनः स्थित खुर्य से लेकर पृथिवी तक जितने हुश्यादृश्य पदार्थ हैं और मानवृहदयाविर्मूत जितने गणिन, च्याकरण और काल्यादिक हैं इन में ही दिस आर इनका ही परमार्थ वस्तु समक कव्याण से विमुद्ध हो रहे हैं। इस अवृक्या में इस मायिक खप्नचत् मिथ्यःभून समझ प्रपञ्च का जब तक मिथ्यात्व न वतन्त्रया जाय तब तक परम-परमार्थ महा का कोघ होना धति हुस्तर है। अतः रस्के अन्तर्गत सर्वविषय आजाते हैं । चिवेकिगुरुषां ! जीववसीक्म चिषय फडना भी चेदान्त में शोना नहीं पाना, क्योंकि जीव और ब्रह्म दो वस्तु हों तो उनकी एकता दिखळाईजाय। वास्तव में तो बस्तु ही एक हे जिसको चेदान्त में ब्रह्म फश्ते हैं जैसे ब्रह्म से जीव धैसे यह अड़ जगत् भी उस से प्रथक् भासिन होता है अतः जीव, प्रहा और जब् जगत् की भी एकता वाच्य हागी । प्राः भासमान जो जड़जगत् की नाना शाखाए' पृथ्वी, अप, तेज. चाय,आकाश काल,दिशा आदिफी भी एकतां दिखलानां हागी। इस प्रकार एकता की शाला बढ्ती जायगी । अब यद्यपि उस वस में न अध्यास न आरोप न म्रम न चिपर्यंय और न किसी प्रकारका भेदहें।न संसार न संसारी न काय्य न कारण इत्यादि कुछभी नहींहे तथाफियह डपावहारिक और प्रातोतिक जगत् अवश्य प्रतीत होरहा है। वह यह क्ना है। यह कहां से आया इत्यादि विविध प्रमेय।( पंदार्थ ') उपस्थित होते हैं। प्रथम थोड़ी देर तक मान लिया जाय कि यन् र्जगत् सत्य ही है। तेा क्या एक से ये अनेक हुए हैं या अनेकों से अनेक हुए हैं। अर्थात् इस व्यावहारिक जगत् का सूलकारण एक धी है या नाना चस्तुए हैं। यहुत से तार्किक पृथिवो, अए, तेज, घायु, इनके परमाणुयों का गोर आकाश, काल, दिशा का नित्य मानते हैं। इस सवका मेल यह जगत्हे। इसीमकार काई सांख्यवादी सत्य, रज और तम इन तीन शाखाओं से संयुक्त प्रकृति का सूळ कारण मानते:हैं। इत्यादि २ अनेक विचाद हैं। वहां प्रहा हो एक घस्तु है उसी से यह प्रपद्म भासिन हो रहा है। अथवा ,यों कहिये कि पर्क ही वस्तु ब्रह्म से ये अनेक हुए हैं। इलका प्रतिपादन करना कितना दुष्कर हे और इसके लिये किननी सामप्रियों की अपेक्षा है भाप चिचार मकते हैं। अतः इस के अन्तर्गत वस्तुमात्र ही चिपय प्रमेय है ॥</p>
+<p>सम्बन्धनिरूपण</p>
+<p>जीव और ब्रह्म का ऐक्सका प्रमेयसहिन तत्प्रतिवादक उपनि-, 200</p>
+<p>जनुषन्धचतप्रयं बदादि प्रमाण का बोध्यवाधक साव सम्बन्ध है। यह समझने की षातां है। समझ कर खयम् सम्बन्ध जोड़ सकते हैं। यथा-प्रन्थ जो उपनिपदादि और विषय जो जीव ब्रह्म कता इन दोनों में प्रदि. पाध प्रतिपादक भाव सम्बन्ध है । ग्रन्थ प्रतिपादक होता है और विपय प्रतिवाद्य होता है। इसीकी निरूप्य निरूपक भाव, व्याख्यात् व्यःख्येय भाव आदि सम्बन्ध भी कह सकते हैं। अधिकारी और फल का प्राप्य प्रापक भाव सम्वन्ध होता है । क्योंकि फल प्राप्य अर्थात् पाने येाग्य है और अधिकारी प्रापक (पाने वाला) हैं। अधि- कारी और विचार का कर्तुकर्तन्य भाव सम्बन्ध होता है। क्योंकि विचार कर्तन्य है और अधिकारी कर्ता है। प्रन्थ और ज्ञांनका जन्य जनक भाव सम्बन्ध है। क्योंकि ज्ञान जल्य ( उत्पन्न होने वाला ) है सौर प्रन्थ जनक ( उत्पन्न करने वाळा ) है॥</p>
+<p>प्रयोजननिद्धपुण</p>
+<p>अधान सहित अनर्थ की निवृत्ति और. निरतिशय प्रहानन्द की प्राप्ति ही इस शास्त्र का प्रयोजन हे और अवान्तर प्रये।जन ज्ञान हे। जिस वस्तु का अखन्त अमिलापी पुरुष ही वही अखन्त पुरुपार्थ, परमपुरुपार्थ और परमधयोजन हे वह मेश्व स्वरूप हे । अतः मेश्व ही परमप्रयोजन है वेदान्त परिसाषा में 'धर्मराध्वरीन्द्र''के कथन का . सार यह है कि बोध होने पर जिस वस्तु की कामना हो वह प्रयो जन है। यह दे। प्रकार का है। १-मुख्य और २-गोण।। सुख और हुःखामःच ये दानों मुख्य प्रयाजन हैं। इन से भिन्न साधन गौण प्रयोजन है। सुख भी देा प्रकार का है। १-सातिशय औ। २-निर- तिशय । सांसारिक विषयों से रखित अन्तःकरण की वृत्तियों से तारताम्यजनित जो उच्चावच वानन्दों का छेशघह सातिशय सुख है अर्थात सांसारिक सुख सातिशय है। क्योंकि श्रुति कहती है कि-</p>
+<p>एतस्यैवानन्दस्यान्यानि भूतानि ।</p>
+<p>मात्रामुपजीवन्ति ॥</p>
+<p>इसी आनन्द की मात्रा का लेकर ये पाणी जीते हैं। और निरतिशय सुख ब्रह्म ही है। क्योंकि अुति कहनी है:-</p>
+<p>आनन्दो ब्रह्नेति व्यजानात् ।</p>
+<p>विज्ञानमानन्दं ब्रह्म । इत्यादि ॥</p>
+<p>व्रह्म ही आनन्द् हे ऐसा जाना । विज्ञान और आनन्द ब्रह्म है । शातन्दात्मक ब्रह्म की प्राप्ति ही मेक्ष है किन्तु ब्रह्म छेका चा अन्यंछोक को प्राप्ति मेक्ष नहीं अथवा उस २ लेक के विषयों को भोगनां भं) मेाझ नहीं । फ्योंकि चड कर्म जन्य होने के 'कारण अभिस्य है इस हेत् यदि उस का मुक्ति मानेगो ते मुक्त की पुनरावृत्ति दापं होगा ॥</p>
+<p>शङ्का-आप कहते हैं कि जन्य वस्तु ( जिस की उत्पत्ति हो वह जन्य है ) घटपटाद्वित् अनित्य होगी है। जिस हेतु छे।कान्तर प्राप्ति कर्म-जन्य है। अतः वह अनित्य है इस हेतु वह माक्ष भी नहीं किन्तु आप के मत में भी आनन्द की प्राप्ति और अनर्थ की निवृत्ति मेक्ष कही जाती है। अतः यह भी जन्य ही है क्योंकि अप्राप्त को प्राप्ति और प्राप्त की निवृत्ति होती है इससे सिद हुआ कि प्रथम इस जीव की आनन्द की प्राप्ति नहीं थी किन्तुं दुःख की प्राप्ति थी जव साधनों से सुख की प्राप्ति और दुःख की निवृत्ति होती है तब मेाक्ष प्राप्त करता है। अतः मेाक्ष भी जन्य ही है यदि कहें कि यह माक्ष सदा प्राप्त ही है तब अवणादिकों में प्रवृत्त हो क्यों होना चाहिये।</p>
+<p>समाधान-जहास्वरूप जो मेाक्ष है वह सर्वदा प्राप्त ही है। किन्तु इस जोव के। यह ज्ञात नहीं है । अतः श्रवणादिक साधन में प्रवृत्ति आवश्यक है। अनर्थ की निवृत्ति भी अधिष्ठानभूत द्रहा स्वरूप ही है। अतः यह भो सिद्ध ही है। इस के दूएान्त, से समभ्मे यथा-लेक में मी ''प्राप्तप्राप्ति''और ''परिहतपरिहार'' प्रयोजन देखा जाता है। कभो २ ऐसी अवस्था हा जाती है कि देह पर विद्यमान २०२ भी वस्त्र विस्मृत हा जाता है और व्याकुल हाकर लोगों से छस्त्र पूछता है। अब काई देख कर कहता है कि तू कैसा मूर्खया प्रमादी है। देख तेरे शरीर पर ही यह चस्त्र है। तू फ्यों व्याकुल होरहा है। यहां साच कर देखिये" प्राप्तको ही प्राप्ति है"। पुनः अन्धकारमें किसी पुरुष के चरण में रज्ज़ु (रसरी) लिपट जाती तब वह सर्प के अय से हाहाकार राता और अचेत हो जाता । तत्र दीड़कर कोई आता और देख कर कहता है कि अरे यह ते। (सर्प नहीं) है किन्तु रज्जु है। तू क्यों डर रहा है। देख, यहां परिहत परिहार है । एवं प्राप्त आनन्द की भी प्राप्ति और परिहृत अनर्थ की भी निवृत्ति होती है यही मेरे पक्ष में मेग्श है ॥</p>
+<p>यहां यह भी ज्ञातव्य है कि सम्पूर्ण कल्पित वस्तु की निवृत्ति अधिष्ठान कप होता है। पृथक् नहीं यह भाष्यकार का सिद्धान्त है। जैसे रज्यु में सर्प ग्रम होकर जब वह निवृत्त होता है तब निवृत्ति अघिष्ठान रंज्यु रूप ही रहती हे अन्य नहीं। अतः ,यहां अनर्थ की निवृत्ति ब्रह्मरून है॥</p>
+<p>ज्ञान का अष्टसाचन और फड</p>
+<p>विवेकः विराग, षट्सम्पत्ति, मुमुस्टिव, अवणं, मनन, निदि- ध्यासन और "तत्वमसि" पद के अर्थ का शोधन ये आठ ज्ञान के साधन हैं। इन में प्रत्येक एक से एक उत्तम साधन हैं। किसी एक बस्तु में सब प्रकार से चित्तवृत्ति का लग जाना ही निदिध्या- सन है। इसी का नाम समाधि भी है। कीग, वेदान्त का आशय नहीं सम्भते हैं। इस की प्रवृत्ति आत्मनोध के लिये है। आत्म- बीध लामाचिक है इस का भी अनेक आचाय्यों ने कृत्रिम बना दिया है। लेक में देखते हैं कि अति मूर्ख जन मिथ्या धान करते ? सम्फ छेते हैं कि मेरे देह पर मूत आगया है। भगवती मेरे शिरपर घैठो है। इस के पश्चात् वह ऊटपटांग यफने लगता है उस के चारों तरफ जानगुम्य छोग इकट्टे हो जाते हैं और उस भूतावेशी पुरुष से नाना वर, आशीर्वाट, नेरेाग्य, मारण, मेाहन, धनधान्य पुत्र और कलत्र आदि पटार्थ,मांगते हैं। वह भूनाध्यासी भी मनमाने जो चाहता है चैसा लोगों का उत्तर देता जाना है। मृढातिमूढ्जन इस का सत्य दी समझते हैं। इसी प्रकार काई २ अज्ञानी वास्तव में आत्मप्रकाश न पाकर ''अहंम्ब्रहास्मि' कहने लगते हैं उन का अन्तःकरण रागद्वेप से पूर्ण रहता है। भेदशान इनना रहता हे कि किसी को ब्राह्मण और किसो को शूद्र किसी स्थान के। पग्म पवित्र और किसी केा अपवित्र मानते हैं। तथापि "अहव्रह्मास्मि" ही चिन्तन करते हैं किन्तु ज्ञानी में सेद का छेश भी नहीं रहता है और न उसके कर्त्तव्याकर्तव्यों के कुछ नियम होते हैं। वह परम- हंस आदि नाम से शास्त्र में उक्त है। देसे केाटियों में एक आध ही होता है। सृष्टि की आदि से अच नक वामदेव, जनक, शुक आदि अति स्वल्प ही पुरुष इस पद तक पहुंचे हैं। इतने छेख से मेरा आशय यह है कि मुताध्यासी के समान मिथ्याज्ञानी न वन जाय और उस से निज और पर की हानि न कर घैठें किन्तु वास्तव ज्ञानप्राप्ति का पूर्ण उद्योग करें । इस के छिये प्रथम व्यावंहारिक पदार्थों का विशेष ज्ञान होना चाहिये। वह ज्ञान उक्त अष्टसाधनों में शीघ होता है। जिन २ महापुरुषों का ये स.धन प्राप्त हुए हैं। वे इस जगत् के परमापयागी हुए हैं। उन के चरित्र के अध्ययन से उतर जन पवित्र होते हैं उन के प्रन्थों के पठन से विद्यात् वनते हैं । इन में जय निदिध्यासन की प्रवलता होती हे तेा उनके आत्मा से जान की धारा निकल्ने लगती है। जिस में जितना समाधि होता है उतना ही यह तत्व का प्रकाशकर सकता और जान सकता है यहां वेदांत का पक्ष में ही उदाहरण छोजिये। वह यह है संस्कृत में पट्यास्त्रों .का महा महिमा है। परन्तु वेदान्त के किसी प्रन्थ का पढ़िये उस में उन पांचों के मन्तव्यों का खरडन रहेगा। आप केवल, निश्चलदास जी यृत विचार सागर के सप्तम तरङ्ग की ही पढ जाइये। उसी से इस कथन की सत्यता आप कें। प्रतीत होगी। तब उस से सिन्द</p>
+<p>अन्तरङ्ग और बहिरङ्ग साधन 803 हुआ कि कपिल आदि की अपेक्षा चेदान्त कर्ता व्यास ने अधिक समाहित होने के कारण तत्वां का समभा और तद्युसार उपनिषदों के तत्वों के। प्रकाशित किया। इसी प्रकार यद्यपि वेदान्त सूत्र पर त्राङ्कराचार्य्य कृत भाष्य, रामानुज भाष्य, मध्य भाष्य, मास्कगा- चार्य्य कृत भाष्य नोलक्षरठभाष्य, विष्णुस्वामीकृतभाष्य और वि- जानेन्द्र भिक्षुकृत भाष्य,आदि अनेक हैं। किन्तु प्रसिद्ध शाङ्करमाप्य है और उसी की प्रशंसां भी सब करते हैं। इस का फारण क्या ? निःसन्देह चिवेक वैराग्य आदि ही इसका मुख्य हेतु है।</p>
+<p>शास्त्रं आदि वस्तु का है</p>
+<p>यह निर्विचाद है कि ये सब शास्त्र व्याकरण, न्याय, मनुस्मृति, महाभारत और वाल्मोकीयरामायण आदि संस्कृत प्रत्थों के कर्ता मजुष्य ही थे। धोर वे हमारे सदूश ही थे। तय इन में कौनसी चिरोपता थो कि वे शास्त्रकार हुए । विरोपता गवेपणीय है । अन्वे- षण से यह सिद्ध होगा कि किसी कारणवश उन में ज्ञान साधन विवेकादि प्राप्त हुवे उसी का फल ये शास्त्र हैं। एक २ महापुर्यों ने जो २ कुछ बनुभव किया उसी कें। उपकारार्थ लेखवद्ध भी कर दिया। अंतः उन आचार्य्यों के अन्तःकरणं का विकाश ही घाहर निकल कर, माना, शास्त्ररूप में परिणत हुआ ज्ञानसाधनेां से जिस की जैसी और जितनी वृत्ति वनी वैसा ही और उतना ही उन का ग्रन्थ हुआ। इस कारण प्रत्येक शास्त्र में तारतस्य और भेद भो हीना आवश्यक है। किन्तु उस र भेद के कारण वे निन्द्य नहां हैं। उन्हों ने अपने अनुभव के अनुसार वैसा छिखा। अब आप उनके अन्थों और निज साधनों के बल से उत्तरोत्तर बढ़ाते जांय इस में कोई क्षति नहीं। पूर्वाचार्यों का देव अवतार और खिद्ध मान छेना भी अवनति का कारण है । वे भी मनुष्य थे । इम भी मनुष्य है उन्हों ने जो कांट्य किया उसे हम भी कर सकती हैं। ऐसी ही भारणा रख कर साधनी में प्रवृत्त ही कार्य्य अवश्य सिद्ध होगा</p>
+<p>भन्तरङ्ग और बहिरङ्ग साधन</p>
+<p>204 'यदि ऐसी धारणा न मानी जाय ता शास्त्रोण्देश ही व्यर्थ होजा- यगा। क्योंकि आचार्य्य कहते हैं कि हमारी प्रणाली पर चलने से तुम भी तत्वज्ञ. नी होगे । अतः साधन सम्पन्न हेःने से प्रत्येक मनुष्य ग्रन्थकर्ता वन सकता अपेक्षित केवल साधन है॥</p>
+<p>मनन का फल</p>
+<p>एक यूरीप के विद्वान् ने फल की नीचे गिरते देख मनन कर परमापयोगी आकर्षण शास्त्र का प्रकाश किया। किसीने पाक समय ढाकन की अनल की गरमी से ऊपर उठना देख यह रेलगाड़ो का महाश्चर्यं व्यापार रच दिया । किसी ने आकास्थ नक्षत्र को विचलित देख २ यह पृथिवी भी गतिमती है स्थिर नहीं यह सिद्ध किया। बुद्ध देव जी एक संन्यासी की मुद्ति देख परम वैराग्यंवान् हा इस जगत् के काटियों पुरुषों के उपदेषा हुए और यहां तक कि चे साक्षास् ईश्वर ही माने गए। दयानन्द जी शिवप्रस्तर पर चहे को चढते देख पौराणिक धर्म को मिथ्यात्व प्रकट कर आचार्य वने । इसी प्रकार प्रतशः महापुरुप हुए हैं और उनका जो २ अनुभव यही एक २ शास्त्र है। अतः उस २ शास्त्रकी एक२ विकाश समभ कर अध्ययन करना चाहिये और उस से अपना अनुभव अधिक बद्धाना उचित । तब ही मननादिक सफल होते जायेंगे ।</p>
+<p>उत्तरेात्तर सुनीनां प्रामाण्यम् "</p>
+<p>इस जन श्रुति के अनुसार सर्वदा ध्यान रखना चाहिये कि उत्तरीत्तर झग्न की वृद्धि हो सकती है यदि पूर्ण अभ्यासं किया जाय। केवल प्राचीन आचार्य्यों के ही उपदेश की परम प्रमाण मानना नवीनों का तिरस्कार करना यह भो अन्ध परम्परा ही है। इंड्या मूर्ख और खळ जन संदा प्रयतन में रहते हैं , कि हम किसी की प्रतिष्ठान देवेंगे किन्तु इनका प्रयत्न व्यर्थ हा जाता है। तुल्लीदास का रामायण प्रमाण है। वह किसी के रुकने से न</p>
+<p>अन्तरङ्ग और बहिरङ्गं साधन 208 रुका गृद गृह में उसकी छे।ग पूजते हैं। पाणिनि के पूर्व अनेक व्याकरण थे। किन्तु अष्टाध्यायी के प्रकाश के अनन्तर सब ही व्याकरण छिएगए । यह उत्तरोत्तर मुनीनां प्रामाएयम् का अत्युत्तम "माण है ॥</p>
+<p>यहिरङ्गसाधन</p>
+<p>बहिरङ्ग साधन बहुविध है यथा-अहिंसा, सत्य अम्तेय महानर्थ और अपरिग्रह ये पांच यम । शोव, सन्तेाप, तप, स्वाध्याय, इंश्वर, प्रणिधान ये पांच नियम । ब्रह्मयफ, पिछ्यज देवयक, भीतयन और नुयह ये पांच मरायज्ञ। दशैंछि. पूर्णमाले छि. आप्रायणछि, शग्निष्ठाम, अश्वमेध ज्योतिष्टोम आदि यउ । मातृपितु आचार्य्यादि सेवन तांथं, 🧠 वत, सम्प्रदाय और देवापासना शादि । गर्भाधान, सीमन्तानयन, पंसचन जातकर्म, उानयन, विचाइ इत्यादि २ शतशः वहिरङ्गलाधन हैं। लोग अधितर यहिरङ्गसाधनों में ती लगे रहते हैं' क्यांकि इस से कीचिं. प्रशास:, नाम और प्रतिष्ठा होती हैं और देखने में भी बहुत मनोहंर प्रतीन होता है॥</p>
+<p>घहिरङ्ग साधनं पर विचार</p>
+<p>जिस हेतु यहिरङ्ग साधनीं की इयत्ता नहीं है। इन पर अनेक विचाद उपस्थित हाजाते हैं। अतः इस चिपय का घेदान्त से जितना सम्बन्ध है। संकता उनना भो अति संक्षेत्र छन से यहां निर्णय करना अत्यावश्यक है। क्वोंकि इसी बाह्यसाधन के पापक आपस्तम्म श्रीत स्व कांस्पायन श्रीतस्व, लोटयायन श्रोतस्व इसी प्रकार राह्यस्व शतपथ, ऐतरेय बादि ब्राह्मणप्रन्थ, अष्ठाद्शपुराण,तन्त्र, महाभारत, रामायण, निर्णयसिन्धु आदि सहस्रशः अन्ध यहां विद्यमान हें। द्यु लोकस्थ सूर्य्य से लेकर पातःलस्थ ,नाम तक असंख्य देवगण पूजे जाते हैं । तीर्थ सी अलख्य हैं । गङ्गा, गोदावरी, 'कृष्णा, गङ्गा- सङ्घम, जगन्नाथ, दारका, रामेश्वर, हरदार आदि और इनके अति- रिक प्राम २ में तीर्थ हैं। सम्बदाय भी बहुत हैं। वेप्राव, शाक, ग्रेव, गाणपत्य सौर, रामानुजीयवैष्ण्य, बहलभीयत्रेष्णय !इत्यादि २ मैं महां तक उनके नाम लिख्ं। यदि सब के नाममात्र ही लिखे जांय ते। उन से एक महागोथा बन जायगा । यहां इस विषय में वेदान्त का क्या मत है वह दिखलाना है। क्योंकि इस विपय में अनेक भ्रम उत्पन्न कर दिं प गए हैं जिन से तत्व गुप्त है।गया और ब्रह्मोपासना जगत् से उठ गई है॥</p>
+<p>मनुष्य क्या है</p>
+<p>यद्यपि ‘‘तस्वमसिं’’ वह ब्रह्म तू है ‘’ अहमूबझास्मि ’’ मैं वहा हूं ' अयमात्मात्रज्ञ " यह जीव ब्रह्म हे " तमेव विदित्वातिमृत्यनेति " उस को जानकर ही मेक्ष पाता है॥ "मूर्याःस मृत्रुमाप्नाति य इहनानेवपश्यति"</p>
+<p>मृत्यु से मृत्यु का पाता रहता है जो यहां चिभिन्नता देवता है</p>
+<p>“ यस्मिन्सर्याणि भूतानि आत्मैवःभूदु ः विजानतः । तत्रकेा मेाहः कः शोक एकत्वम- . नुपंश्यतः "</p>
+<p>जिस विज्ञानी और एकत्व इशी, का सर्चेंप्राणी आत्मा होता है। वहां क्या शोक और क्या मेह “तदेव ब्रह्म त्वं बिद्धि नेदं यदिदमुपा सते श्रिस की उपासना ये अज्ञानी जन कर रहे हैं चह व्रह्म नहीं है। तू उसकी ब्रह्म:जान जो सव इन्द्रियों से घर है। इत्यादि बेदान्त के उच्च सिद्धान्ती की ओर न जाकर प्रथम तुन यदि मनुष्य क्या है इली का अल्छो तरह से जान ला तो बहि- रङ्ग साधनों की सत्यना और अलत्यता का पता बहुन शीझ लग सकता है। अतः इस पर कुछ मोमांसा करें। ॥</p>
+<p>र्ध</p>
+<p>मनुष्य जीर देवगण</p>
+<p>प्रथम यह विवेक ज्याति से देखो कि मनुष्य श्रेष्ठ अथवा देव। निःसन्देह मनुष्य ही थ्रेष्ठ हैं ( क ) क्योंकि सूर्य्य, चन्द्र, अझि, वाय, गङ्गा, गेादावरी सीर पृथिवी आदि देय ग्रेयमात्र और अचेतन हे। मनप्य तडिपरीत ज्ञाता और चेतन है। जेय से जाता और अचेतन से चेतन श्रेष्ठ होना है यह ईएवरीय नियम है । यथा होय घट से मनुष्य श्रेष्ठ है। ये सुर्यादे देव न सुने न योले न खांय न गीवे म इच्छा न हरेप न प्रपत्न आदि इन में हैं। हम मनुष्य इन के सब तत्वों का जानते हैं किन्तु वे हमारी एक य'त भी नहीं जानते ॥ अता ये जड़ और जीयपात्र हैं। (ख) ये देव नियोज्य और मनुष्य निये।- जन है । खर्च हा नियेाज्य से नियाजन । श्रेष्ठ होता है । सूर्य के ताप से जितना काम चाइते हैं उतना काम लते हैं। वहे २ अवन धनाकर उसके ताप का राक रखते हैं। चैंग्रानिक रीति से आजकल सूर्य का ताप पाक के काम में आता है अर्थात् सूर्यताप इन्छन का फाम दे रहा है। अग्नि को , शतशा ; फाम छे रहे हैं। गङ्गा नदी से विविध डाल बनाकर क्षेत्र से क्षेत्र में पानी लेजाकर शहर उत्पन्न कर रहे हैं। जहां चाहते वहां ही इन का प्रयोग ज़रते हैं इत्यादि। इस हेतु देव नियोज्य और मनुष्य नियोजक हे (ग)-देवगण भोग्य और मनुष्य भोका है। भोग्य से भोका थे छ होता है। इस को कोई अस्वीकार नहों कर सकता । गङ्गाजल हमारा पेय है । शीत ऋतुमें स्टर्यताप से अपने शरीर कां सेकते हैं। अग्नि से नाना व्यञ्जन भोज्य बनाकर उसका खाद छेते हैं । श्वास प्रश्वास द्वारा जलवत् वायु भोज्य बन रहा है। अतः देव भोज्य और मनुष्य भोक्ता है। ( घ)- देवगण परतन्त्र और मनुष्य स्वतन्त्र है। क्षतः मनुष्य श्रेष्ठ है। स्टर्य, चन्द्र, चायु आदि आने नियतमार्ग से अणुमात्र मो विचलित नहीं है। सकते । गङ्गादि जल वर्षाभाव से स्थने लगते. हैं किन्तु मनुष्य इस पृथिवी पर जहां चाहे चहां गमनागमन कर सकता है आंकाश में भी विमान द्वारां उड़ा केरता है। इत्यादि कारणवश देवाप्रेक्षया मनुष्य श्रेष्ठ है। ये देव जड़ हैं इस हेतु इन के नाम पर जो २ कम किए जाते हैं वे सर्चया व्यर्थ और शिशु कीड़ा है। जो ये ब्रह्मा, विष्णु, महादेव, संरखती, लक्ष्मी, पार्वती, काली. दुर्गा इन्द्र, महण और मन्मथ आदि पौराणिक देव हैं वे कल्पित हैं अर्थात मनुष्यों ने इन्हें अपने मन से बनाया है। सूर्य के स्थान में विष्णु की, वाय के स्थान में प्रदाा की और अग्नि के स्थान में महादेव बनाए गए हैं। चास्तव में ये देव ब्रह्माएड में कहीं विद्यमान नहीं हैं शशश्टक समान इन का अखन्ताभाव है। इन के काल्पतिकृत्व की सिद्धि में "त्रिदेवनिर्णय" नाम का बृहत् प्रन्थ बनाया गया है जिस के अध्ययन से निर्विवाद उन का कहिपतत्व सिद्ध होता है। जो ये साग, कूर्र, नीलकएठ, तु उसी, अश्वत्थ आदि देव माने जाते हैं वे मजुष्यों के दासवत् नियाज्य हैं। यह प्रत्यक्ष है में कहां तकछिखूं। मजुष्य निजमहत्व नहीं जानता । मजुष्यो । स्वकीय आतमा का उद्धार करे। । आकाशस्थ सूर्य्य से लेकर नाग तक की जो तुम पूजा कर रहे हो वह केवल तुम्हारा अझान ही अतः जितने कर्मकाएड के प्रन्थ हैं । उनका वही भाग मन्तव्य है जितना परमात्मा से सम्बन्ध रखता है। इस कारण सपने का जान निष्फल कर्म साग ईश्वर की ही उंपासना करे। ॥</p>
+<p>सर्वडीकमंय मनुष्य</p>
+<p>भूलोंक, सुवर्लीक, खलोंक, महल्लोक, जनलेक, तपोलेक, और सराढीक ये सात अपर के लोक और अतल, चितल, सुतल, तलातल, रसातल, महातल मीर पातालयें सात नीचेके ळाक, दोनों मिलकर चौदरलोक, कहीं बाहरके लोक नहींहें। यह चिश्व ब्रह्माएडका चर्णन नहीं किन्तु मनुष्य शरीर का ही वर्णन है। इसी मनुष्य शरीर में ही थे चौदह भुवन हैं। यथा-दो नयन । दी कर्ण, दी नासिकाए, एक मुख । यही सात जपर, के मूलेकि आ दे लोक हैं और दा इस्त,</p>
+<p>अन्तरङ और महिरङ्ग साधन 270 दे! चरण, एक मलेन्द्रिय, एक मुत्रेन्द्रिय और एक मध्य शरीर ये सात अतल आहि भीचे के लेका हैं क्योंकि इस असीम जगत का चीवह भागों में बांदेना न यीकिक और न प्रामाणिक है। जब पुराण भी कहता है कि वहा को माने। एक एक रोम में कोटि २ व्रह्माएड हैं। तय इसकी सीमा कहां ? पुराणों का भी चतुर्दश अवनी से यह शरीर हो अपेक्षित है क्योंकि इस देह में चीदह भाग प्रत्यक्ष हैं। शिर में नेव आदि सात ऊपर के और पवित्र लेक इस लिये , महाते हैं कि यहां से ही सर्वग्रान का स्रोत निफटता हे गीर हस्त; चरण आदि नीचे के और अधम लोक इस लिये कहाते हैं कि इन से ही पाप कर्म भी करते हैं। जिस हेतु यह शरीर चतुर्दश भागों में चिभक्त हे यह निःसन्देह हे। धतः यह देह ही चतुर्दश भुवनमय हे, अन्य नहीं । अ तियों में भी इस की बहुत प्रकार से इंदिखराया हे। यहां उसका सहस्रांश भी नहीं लिख सकता वर्मोकि प्रन्धबहुतं बढजायगा। तथापि दे। एक वातें ये हैं:---</p>
+<p>सप्त ऋषि</p>
+<p>अर्वाग्विछन्रमस जर्ध्ववुधन-</p>
+<p>स्तरिमन् यशो निहिसं विश्वरूपम्॥</p>
+<p>तस्यासत ऋषयः सप्नतीरे।</p>
+<p>वागष्टमी व्रह्मणा संविदाना। बहु०उप०</p>
+<p>इस अ ति की ब्याख्या में स्वयं अ ति कहती है कि ये नयन आदि शिरस्थ सात इन्द्रिय ही सप्त ऋषि हैं। दानों कर्ण गीतम और भरहाज । दोनों नयन विश्वावित्र और जमदग्नि । दोनों नासिकाए वसिष्ठ और कश्यप और मुख अत्रि ऋषि है। नयनादि इल्ट्रिय इस लिये ऋषि कहाते हैं कि इन से सदसदिवेक उत्पन्न होता है। पुनः इस के पोपक अनेक अ तियां है। यथा-</p>
+<p>रुप्तज्ञरणयः प्रतिहिताः शरीरे ।</p>
+<p>इत्यादि इस शरीर में साव ऋषि प्रतिष्ठित हैं।</p>
+<p>सप्तशीर्षण्या वै प्राणाः।</p>
+<p>रुप्त वे शीर्षन् प्राणाः । इत्यादि</p>
+<p>शिरस्थ सात प्राण हैं। यहां प्राण शब्द से नयन आदि सत इन्द्रियों का बहुण है॥</p>
+<p>रम होता</p>
+<p>ये ही सात होता कहाते हे यथा-</p>
+<p>मनुः समिद्धाग्निमंनसा सप्त हेाद्यभिः।</p>
+<p>(मनु) मन्ता, वोद्धा यह जीवात्मा मन और नयन आदि सप्त होताओं के साथ प्रतिदिन इस शरोर में होम कररहा है।</p>
+<p>येन यज्ञस्तायते सप्तहासा</p>
+<p>इत्यादि अनेकशः इत्त के प्रमाण हैं॥</p>
+<p>संप्रविप्र</p>
+<p>सप्त विप्र भी ये ही नयनादिक कहाते हैं यथा- स सुष्ट्रमा स स्तुमा सप्त विग्रीः । इत्यादि</p>
+<p>सप्त सिन्ध े ये ही सप्त समुद्र सप्त सिन्धु सप्त सागर सप्त द्वीप आदि नामों से पुकारे जाते हैं यथा-</p>
+<p>ये। हत्वाऽहि मरिणात सप्रसिन्धन्</p>
+<p>अवासूजः सर्तवे सप्त सिन्धून्। इत्यादिः 612</p>
+<p>ं सप्न नादियां इन्हीं नयनादिकों की सप्त मदियां कहते हैं।</p>
+<p>अस्य श्रवेानदाः सप्त विभ्रति "।</p>
+<p>इत्यादि इसके यशके। ये सात, नदियां दिखढाती हैं। इनके ही नाम गङ्गा, यमुना, सरस्वती, शुनुद्री, पहण्णी, असिक्नो और वितस्ता है। मैं ग्रन्थ विस्तार भयसे यहां अधिक लिखना नहीं चाहती, आपदेखें कि सूर्य्य भी सप्तरविम;संप्तकिरण, सप्तमंयूख, सप्ताश्च आदि नामों से कहाजाता है जिस हेतु सूर्य्य के किरणों में सात प्रकार के लाल आदिवर्ण है। अतः वह सप्ताश्व आदिनामीं से उक्त है। सूर्य्य में सात प्रकार के वर्णों और इप्र मानवशरीर में सात प्रकार के नयन आदि इन्द्रियों की देख वेद और, छोक नाना नाम रखतेहैं। सप्तलोक, सप्तसागर, सप्तपर्वत, सप्त नदियां, सप्त झावि, सप्त माण, सप्त अख़र इत्यादि । पश्चात् इसके अनुसार अनेक सप्तक मानलिएगए। हसी के नाम से सातनरक भी प्रसिद्ध किये गए। वेद के सप्तछन्द, ज्याकरण की संप्तविभक्तियां । न्याय के सप्त पदार्थ, ज्योतिष के सप्तदिन, गान के सप्तस्वर कर्मकाएड के सप्त यह, सप्तपाक यह. चैद्यक के सप्तधातु सप्त उपधातु, तन्त्र, की सप्त माताप' इत्यादि २ अनेक सप्तकों से संस्कृत साहित्य अरपूर है। गया। जिस हेतु नयन आदि एक संसक चरणादिक द्वितीय संसक इस कार्य में वास्तव रीति से विद्यमान हैं। और इस से शुभाशुम दोनों कार्य्य सिद्ध होते हैं। अन्ततः इसी चतुर्दश भुवनमय देहव्यूह से मुक्ति भी प्राप्त होती हैं। अतः इस के नाना वर्णन, वितिधमाहा- त्म्य अनेक आख्यान, भूरि २ पुराण बनने छनी । पश्चात् इस तत्व को न समझकर अज्ञानवश इस ब्रह्माएड का ही चतुर्दश अवनमय मानछिया। यह स्रममात्र है। विद्वाने। ! ऐसा पवित्र शरीर जब तुमको दिया गया है तब भी इवर उवर तुम भटकते फिरते है। यह कैसा आश्चर्य और कैसी प्रबंख साया है॥</p>
+<p>सर्वदेवमय नरशरीर</p>
+<p>यह मनुष्य शरीर केवल सर्वलाकमय ही नहीं किन्तु सर्वदेवमय भी है। श्रुति कहती है यथाः--</p>
+<p>अग्निवांगू भूत्वा मुखं माविशद्द वायुः प्राणो भूत्वा नासिके प्राविशदादित्यश्रञ्ज- भूत्वा । इत्यादि । ऐ० उ०</p>
+<p>अग्निदेच वाणी हे।कर मनुष्य शरीर के मुख में प्रविष्ट हुए। दाय प्राण होकर नासिकाओं में, आदित्य नयन होकर नेत्रों में. दिशाएं थोत्र होकर कणों में, औषधि और चनस्पति लेाम हाकर त्वचा में, चन्द्रमा मन होकर हदय में, मृत्यु अगानवायु हाकर नाभि में, थीर जलदेव नेत्र होकर इन्द्रिय में प्रविष्ट हुए।</p>
+<p>एप ब्रह्मर्प इन्द्र एप प्रजापतिरेते सर्वदेवाः। इत्यादि॰ ऐ॰ उ॰</p>
+<p>यह हदय ही वहा ( श्रेष्ठ ) है यही इन्द्र यहीं प्रजापतिं यही सर्वदेव है। इत्यादि अति द्वारा सिद्ध है कि यह नरशरोर सर्वदेव- र य हैं। और इस में ज्ञानमय आत्मा है। तव इसे छोड़ जड़देवेां के छद्देश से कर्म करना केवल अज्ञान नहीं ते। क्या, ? अतः अज्ञान से झान की ओर कर्म से अवणत्रय की ओर अनात्मा से आत्मा की ओर भेइ से अभेद की ओर आना इसादि चेदान्त की शिक्षा है। संस्कृत साहित्य के तत्वानुसन्घान से भी यह शरीर सर्वदेवमय ही सिद्ध होता है। यहां केवल इन्द्र शब्द के ऊपर विचार से सर्वार्थ चिदित हो जाता है॥</p>
+<p>इन्द्र शब्द</p>
+<p>उगनिदत्तत्ववित् जान सकते हैं कि इन्द्र नाम इसो जीवात्मा का है। र-नयनादिकों का इस लिये इन्द्रिय कहते हैं कि इन्द्र</p>
+<p>अन्तरङ्गं और चहिरंङ्ग साधन 818 ( जीवात्मा ) इनका पोपक ही। अथवा नयनादि (द्वारा जीवात्मा का अस्तित्व प्रतीत होता है। अतः यह इन्द्र कहाता है। इसी शब्द से ब्या हरणानुसार इन्द्रिय बनता है।</p>
+<p>२-द्वितीय नाम इस का महत्वान् हे यह भी इसी अर्थ का सूचक हैं स्पांकि मरुत् इसके लाथी है। यह महाभारत धीर पुराणादिसों में गति विस्तृत और विख्यात कथा है। सार इसका यह है कि दिति ने कश्यप से चर पाया था फि तेरा ए क सन्तात इन्द्रघातक होगा । इन्द्र ने यइ सुन दिति के उदर में पैठ गर्भल्थ वालक का सात टुकरे कर पुनः एक २ का सात २ किए । इस प्रकार वे ४६ उन्नवास हेागये । कई प्रन्थों में सात खएंडों का चर्णन है। इस किया से दिति प्रत्युत प्रसन्न हुई और इन्द्र से 'महा कि मेरे इन पुत्रों की बाग जपने साथ ही रक्खें । जिस हेतु काटने के साथ समय उस बाढक से इन्द्रने कहाथां कि "मारोदा" मंत रे।। इस कारण इस का नाम महत हुआ और इन्द्र मचत्वान हुआ। यह वर्णन जीवात्मा का ही है क्योंकि अखएड और समष्टि . जगत् का नाम " अदिति " और खरड और व्यष्टि शरीर का नाम "दिति" हे " दाअवस एडने " फएडनार्थक देा धातुसे हिति बनता हैं। जिस</p>
+<p>हेतु से प्रत्येक शरीर समष्टि जगत् . का पक २ खरड है अतः या शरीर हो दिति हे जिसका सर्चदा नाश होता रहता है और सम्पूर्ण जगत् अदिति अर्थात् अलएड और अविनश्वर है। अब इस आख्यायिका का भाव समझ सकते हैं। दिति जो यह खरडात्मक शरीर, उस में जय यह जीव प्रवेश करता है तय एक गर्भ वो नयन दा कान दो नाकें और एक मुख इसप्रकार सात मागी में विभक्त है। पुः एक इन्द्रिय के सात २ व्यापार होते हें अतः ये ७ अथवा 9+9=१६ होते हें ॥</p>
+<p>.शतकत</p>
+<p>- रन्द्र का शतकन यह नाम-भी-इसी वर्थ का चोतक है क्योंकि रात = अनेक अथवा १०० एक सी। कतू = कर्म यह हों जिसके घह शनकतु ‘‘शतायुर्वेपुरुषः’’ ‘‘पश्येम शरदः शतम्’’ “ जिजीविषेच्छतं समाः " इत्यादि अुतिप्रमाणों से ।मनुष्य की ंथायु १०० वर्षों की मानी गई है। ये ही १०० वर्ष १०० कर्म (यज्ञ) हैं उत्तम पुरायवान् मनुष्य के आयुका एक २ वर्ष माने। एक यह है जिस के ये १०० चर्य यज्ञवन् पवित्रकम्मी में चीतते हैं चही जीव चास्तव में इन्द्र है। मनुष्य का एक २ वर्ष एक २ यह है। इस की यहां ही आगे देखिये। अतः पुराणों में कहागया है कि जो जो १०० यज्ञ करता है वही इन्द्र होता। विधिपूर्वक न कोई १०० यज्ञ करता और न कोई इन्द्र वनता है। ठीक है। क्योंकि सी वर्षी में अनेक विच्न होते रहते हैं। सम्पूर्ण आयु का निष्पाप बीतना अत्यन्त कठिन है। यदि शतकतु शब्द का केवल अर्थ अनेककर्मा रहता ते। इन्द्र में ही यह विशेषता क्यों होती क्योंकि सब ही देव अनेककर्मा हैं। अतः यह मानव शरीरधारी जीवात्मा का नाम हैं॥</p>
+<p>शचो आदि नाम</p>
+<p>इसो प्रकार शची नाम किया और यह का है जीवात्मा का लक्षण हा किया और युद्धि है। अतः यह शची इन्द्र को स्त्री मानी गई। यह हृदय ही " नन्दनवन " है। जहां से समग्र आनन्द का स्रोत निकल्ता है। शरीरस्थ नाड़ियां अप्सराएं हैं। उन में रहकर यह जोवात्मा कोड़ा करता है । इन्द्र का घाड़ा “उच्चे श्रवा ” है यह शरीर ही उच्च अवा है क्वोंकि इस मानव शरीर का ही यश उच्च है। अन = यश:, उचे: = उचा। यह शरीर ही ऐरावत हाथी है क्योंकि यह अन्नमय वा अन्नों से पुष्ट होता है। इरा=अन्न। इस प्रकार ज़ितना चिचार करते हैं उतना ही प्रतीत होता है कि इन्द्र नाम जीवात्मा का है। यती देवेां का स्वामी है। इस कारण मी यह नर शरीर सर्वदेवमय है। जब यह शरीर हो सर्वदेवमय है तब किस आशय से यह जीव अन्य जड़ की उपासना करे अतः मनुष्यी ! तुम प्रथम</p>
+<p>सन्तरङ्ग और बहिरङ्ग साधन. 275 अपने शरीर सहित अपनी उच्चता का परिवय करे।। सर्ववाखदेवां की ओर से निज आत्मादेव की ओर आओ यह वेदान्त की शिक्षाहै।</p>
+<p>स्वयत्तमय पुरुषो वावयज्ञः । तस्ययानिचतुर्विंशतिवर्पाणि</p>
+<p>इत्यादि। छ'० उ०</p>
+<p>छान्देग्योपनिषदु में वर्णन आता है कि पुरुप ही यह है। प्रत्येक यह के प्रातः सवन माध्यन्द्रिनसवन और तृतीयसवन ये तोनसवन होते हैं। प्रातः सवन में मुख्य २४ अक्षरेंा की गायचीछन्द और वसु देवता । माध्यन्दिन सवन में ४४ अक्षरों की त्रिप्टुप्छन्द और उद्र देवता । और तुनीयसवन में ४८ अक्षरों की जगती छन्द और आ- दित्यं देवता होते हैं । अब यहां उपनिषत् कहनी है कि पुरुष २४ सर्प तक आयू गातः सचन है। यहो चतुर्विंशत्यसरा गायत्री ही और इस के प्राण ही वसु है। इसके पर्वात् ४४ वर्ष तक आयू माध्य- न्दिन सबन है और ये हो त्रिप्टप्छन्द है। और प्राण ही रुद्रदेव हैं। इस के ऊपर ४८ वर्ष तक आयु सायम्सचन और जगता छन्द है े और प्राण ही आदित्य हैं । ये संब मिलके ११६ वर्ष होते, हैं । इसका आशय भी चिस्पष्ट है। जैसे यह में सत्यवत, इन्द्रियसाधन, मित- भाषण, मितभोजन, अकाध आदि नियम पालने होते हैं। तद्वत आयु के प्रत्येक क्षण का यह समफ कर प्रधित्रता से वितावे । केवल. कलिग्त यज्ञा में हा ' सत्य भाषणादि नियम न पाले किन्तु प्रतिक्षण उन नियमां का घारण करे। इस से ही आत्मकव्याण और जगन्म-</p>
+<p>इल की सम्मावना है।</p>
+<p>शङ्का-तब क्या कर्म करना उचित नहीं।</p>
+<p>भमाधान-कर्म अवश्य करना उचित्तहे किन्तु जड़देवों के उद्देश</p>
+<p>से शिशुक्रोड्रा न करे। ईश्वर की स्तुति, प्रार्थना, उपासना, गुण-</p>
+<p>कोर्चन और उपनिपदों का श्रवण, मनन और निद्ध्यासन आदि</p>
+<p>कर्म और निख, नैमित्तिक आदि कर्म भी उसी परमात्मा चेतन देव को उद्देश से सर्य गुम कर्म करे। शङ्का∽लेक कहते हैं कि सूर्य्य, अग्नि और बायु वादि जड़ हैं इस में सन्देश नहीं किन्तु इन के अधिष्ठातृ देव कोई चेतन हैं। उन से ही उपासकों का फल मिलता है।</p>
+<p>समाधान-यदि इन का कोई अधिष्ठातृहेव चेतन है। तेा वे भी · चेतन ही समभा जायंगे। तय वे चेतनवत् व्यवहार क्यों न करते। जब गङ्गा के ऊपर जहाज चलते हैं ते। वे देव क्यों न बोल उठते हैं। जब यवन, मुसलमान और किस्तान आदि इनके उदरसे मत्स्यधात फरते हैं तब वे मना क्यों न करते और जैसे चेतन मत्स्यादि का भोजन अनुचित और हत्या मानी जाती है वैसे ही जलदेव के धीने से हत्या क्यों न समभी जाय । जब मुसलमान पीपल काटते हैं तब चे चेतनदेव कहां भाग जाते हैं। और भी-म्ना अधिष्ठात्रदेव छछ थोड़े ही पदार्थ के माने गए हैं या सब के । प्रथम पक्ष के संकाच करने में कोई प्रमाण नहीं। द्वितीय पक्ष में यय, गेहूं, आमू आदिकों को क्यों खाते हैं। विद्वानी ! जैसे पृथिची, अग्नि, जल और वायु आदिकों के प्रत्यक्ष ही जड़ देखते हैं इन को मनुष्यादिवत् जेनन मानना अज्ञान है। तद्वत् सूर्य्यादि देव भो हैं। इन कुसंस्कारों का. त्याग एक ईश्वर की शरण में आना वेदान्त सिखलाता है (१) घही एक परमदेव सवका अधिष्ठातृदेव है दूसरा नहीं। “सूर्य्य आत्मा जगतस्तस्थूषरच” येन द्यीरुग्रा एथिवी च दुढ़ा येन स्व: स्तमितं येन नातः। ये। अन्तरिक्षे रजसे। विमान: कस्मै देवाय हविषा विधेम ॥</p>
+<p>इति बेदान्तपुष्पांजला बनुबन्धचतुष्टयनिरूपणम्</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0132.jpg" alt="Page 132 of the scan: a picture, a plate or a page with little text." loading="lazy" width="485" height="643">
+<figcaption><strong>Scan page 132.</strong> Page 132 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 91–132 of the <a href="https://archive.org/details/wg253">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p93-1">
+<p>अपरा विद्याए ये हैं-झाग्वेद, यजुर्वेय, सामग्रेय, अधर्ययेद, शिक्षा, कल्प, ब्याकरण, निरुक्त, छन्द् सोर ज्यीतिष ।&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>निष्ययाजन ही करने छग अले हैं। उब अम्राज पूर्वक निष्कान कर्म होते हें तब भानपूर्वक निष्काम कर्म क्वों न करें। बहुन से महाल्या&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: मङ्गळाचरण">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+मङ्गळाचरण
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. तृतीयप्रकरणम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. तृतीयप्रकरणम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

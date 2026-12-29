@@ -1,0 +1,539 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg484-text/chapter-12.html">
+<link rel="prev" href="chapter-11.html">
+<link rel="next" href="chapter-13.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. अधि०५ सू० ९ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. अधि०५ सू० ९
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1934 -Brahmasutra - Shankarbhashya Ratnaprabha Vol 1 Of 2 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+महर्षिश्रीवेद्व्यासप्रणीतं
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्राङ्करभाष्यरत्नमभाभाषानुवादसहित
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीपरमात्मने नमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अ० १ पा० १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अधि० १ सू० १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ब्रह्मस्रत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अधि० २ सू० २
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. अधि० ३ सू० ३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अधि० ४ सू० ४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अधि० ५ सू० ५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अधि० ५ सू० ७
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. अधि०५ सू० ९
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-12.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. अधि०५ सू० ९
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 अधि०५ सू० ९
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. अधि० ६ सू० १२
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अधि० ६ सू० १३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. अधि० ६ सू० १५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. अधि०६ सू०१६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अधि०६ सू०१७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. अधि० ६ सू० १८
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अधि० ६ सू०१९
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 अधि०५ सू० ९
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9">Chapter 9: अधि०५ सू० ९<a class="headerlink" href="#chapter-9" title="Permanent link">&para;</a></h1>
+<h2 id="91">9.1 अधि०५ सू० ९<a class="headerlink" href="#91" title="Permanent link">&para;</a></h2>
+<p>त्येतत्पुरुषस्य लोकप्रसिद्धं नाम निर्वक्ति । स्वराब्देनेहाऽऽत्मोच्यते,</p>
+<p>र्यः प्रकृतः सच्छब्दवाच्यस्तमपीतो भवत्यपिगतो भवतीत्यर्थः ।</p>
+<p>अपिपूर्व- स्यैतेर्लयार्थत्वं प्रसिद्धम्, प्रभवाप्ययावित्युत्पत्तिप्रलययोः प्रयोगदर्शनात् मनः- अचारोपाधिविशेषसंबन्धादिन्द्रियार्थाच् ग्रह्तंस्तद्विशेषापन्नो जीवी जागति । तद्वासनाविशिष्टः स्वप्नान् पत्रयन् मनःशब्दवाच्यौ भवति । स उपाधि-</p>
+<p>भाष्यका अनुवाद यह अति पुरुषके 'स्वपिति' इस लोकप्रसिद्ध नामका निर्वचन करती है। 'स्व' शब्दसे यहाँ आत्मा कहा गया है। जो प्रकृत और सत् शब्दका अर्थ है, उसमें जीव अपीत होता है अर्थात लीन होता है। 'अपि' पूर्वक 'इण्' धातुका अर्थ- लय प्रसिद्ध है, क्योंकि 'प्रभवाप्ययौ' ( उत्पत्ति और प्रलय ) ऐसे प्रयोग देखनेमें आते हैं। मनके प्रचार-इन्द्रियों द्वारा बुद्धिका परिणामरूप उपाधिविशेषके संवन्धसे विषयोंको ग्रहण करता हुआ तद्विरोष ( स्थूल देहके साथ ऐक्यकी आन्ति ) को प्राप्त हुआ जीव जागता है ( ऐसा व्यवहार होता है )। उसकी वासनाओंसे युक्त होकर-जायदवस्थाओंमें अनुभूत विषयोंकी वासनासे युक्त सनसहित होकर-स्वप्न देखता हुआ ‘सनः’ शब्दसे वाच्य होता है । दोनों उपा-</p>
+<p>रत्नप्रभा इत्यत आह---- स्वज्ञब्देनेति । एतेर्धातोः गत्यर्थस्य अपिपूर्वस्य लयार्थत्वेऽपि कथं नित्यस्य जीवस्य लय इति आशङ्क्य उपाधिलयात् इति वक्तुं जायस्वप्नयोः उपाधि- माह----मन इति । ऐन्द्रियकमनोवृत्तय उपाधयः, तैः घटादिस्थूलार्थविशेषाणाम् आत्मना संबन्धात् आत्मा तानिन्द्रियार्थान् पश्यन् स्थूलविशेषेण देहेन ऐक्यआन्तिम् आपन्नो विश्वसंज्ञो जागर्ति, जायद्वासनाश्रयमनोविशिष्टः सन् तैजससंज्ञः स्वप्ने</p>
+<p>रत्नप्रभाका अनुवाद लय होता है, उसी कारण । श्रुतिका तात्पर्य कहते हैं --- ‘‘एषा’’ इलादिसे । इतनेसे ही प्रधानका निराकरण किस प्रकार होता है, इसपर कहते हैं---''स्वराब्देन'' इत्यादिसे । यद्यपि 'अपि' पूर्वक गत्यर्थ 'इण्' धातु लयार्थक है, तो भी नित्य जीवका लय किस प्रकार हो सकता है, ऐसी आशङ्का करके, उपाधिके लयसे जीवका लय होता है यह कहनेके लिए जायत और स्वप्नकी उपाधियाँ कहते हैं---''मनः'' इत्यादिसे । इन्द्रियोंसे होनेवाली मनकी वृत्तियां बुद्धिपरिणाम उपाधियाँ है, उन उपाधियोंके द्वारा जीवका घटादि स्थूल पदार्थोंके साथ संवन्ध होता है और नेत्रादि इन्द्रियोंसे इन्द्रियोंके अर्थों-रूप, रस आदिका अनुभव करता हुआ जीव स्थूल देहके साथ एकताकी म्रान्ति होनेसे विश्वसंज्ञक होकर जागता है ऐसा व्यवहार होता है। जाग्रदवस्थाकी वासनाओंके आश्रय मनसे संयुक्त होकर जीव तैजस</p>
+<p>भाष्य द्वयोपरसे सुषुप्तावस्थायामुपाधिकृतविशेषाभावात् स्वात्मनि प्रलीन इवेति ‘स्वं ह्यपीतो भवति’ इत्युच्यते । यथा हृदयग्ञब्दनिर्वचनं श्रुत्या दर्शितम्- ‘स वा एष आत्मा हदि तस्यैतदेव निरुक्तं हृद्ययसिति, तसाद्धदयस्’ ( छा० ८।३।३ ) इति, यथा वाऽज्ञनायोदन्याज्ञब्दप्रवृत्तिमूलं दर्घयति श्रुंतिः--'आप एव तद्दीतं नयन्ते तेज एव तत्पीतं नयते' (छा० ६।८।२,५)</p>
+<p>भाष्यका अनुवाद धियोंका जब विराम हो जाता है, तब सुषुप्ति अवस्थामें उपाधिजन्य विशेषेके अभावसे खात्मामें निलीन-सा होता है, अतः आत्मामें लीन होता है, ऐसा व्यवहार होता है। जैसे 'हृदय' शब्दका निर्वचन श्रुति दिखलाती है--- 'स वा एष आत्मा०' ( वह यह आत्मा हृदयमें है, यही उस हृदयशब्दका निर्वचन है, ‘हृदि़’ हृद्यमें ‘अयम्’ यह आत्मा वर्तमान है, इससे हृदय कहलाता है ) और जैसे 'अज्ञनाया' और 'उदन्या' बब्दोंका निर्वचन श्रुति दिखलाती है—‘आप एव०’ ‘तेज एव०’ ( जल पुरुषसे भुक्त अन्नको द्रवीभूत करके रसादिरूपमें परिणत करता है, तेज ही उस जलको शोषण करके रक्त और प्राण रूपमें लाता है ) उसी प्रकार अपनेमें अर्थात् सतुराव्दवाच्य आत्मामें</p>
+<p>रलप्रभा विचित्रवासनासहकृतमायांपरिणामान् पश्यन् ‘‘सोम्य तन्मनः’’ इति श्रुतिस्थ- मनःशब्दवाच्यो भवति, स आत्मा स्थूल्रसूक्ष्मोपाधिद्वयोपरमे ‘‘अहं नरः कर्ता’’ इति विशेषाभिमानाभावात् लीन इति उपचर्यते इत्यर्थः। ननु खपिति इति नामनिरुक्तेः अर्थवादत्वात् न यथार्थता इत्यत आह—यथेति । तस्य हृदयज्ञब्दस्य एतत् निर्वचनम् । तदशितम् अन्नं द्रवीकृत्य नयन्ते जरयन्तीति आप एव अशनायापदार्थः,</p>
+<p>रलप्रभाका अनुवाद संज्ञक होता है और स्वप्नमें विचित्र वासनाओंके साथ मायाके परिणामोंको देखता हुआ वह ‘सोम्य तन्मनः’ ( सोम्य ! वह मन है ) इस श्रुतिमें कहे गये मनः शब्दसे वाच्य होता है । स्थूल और सूक्ष्म दोनों उपाधियोंके न रहनेसे ‘मैं नर हूँ कर्ता हूँ’ ऐसे विशेष अभिमानके अभावसे वही जीव गौणीवृत्तिसे लीन कहा जाता है। यहाँ पर शङ्का होती है कि 'स्वपिति' इस नामका निर्वचन अर्थवादरूप होनेसे, यथार्थ नहीं हैं, इसके उत्तरमें कहते हैं---‘‘यथा’’ इत्यादिसे । जैसे हृदयशब्दका ‘हृदि अयम्’ यह निर्वचन यथार्थ है और जैसे ‘तदशित- मन्नं०' ( यह जल पुरुषसे भुक्त अननो गीला कर पाक करता है, इससे अशनाया कहलाता है, ( १ ) उपाधिसे उत्पन्न किया हुआ विशेष---गन्तृत्व, दृष्टृत्व आदि अभिमान ।</p>
+<p>भाष्य र्इति च, एवं स्वमात्मानं सच्छब्दवाच्यमपीतो भवति इतीममर्थं स्वपिति- नामनिर्वचनेन दुईायति । न च चेतन आत्मा ऽचेतनं प्रधानं स्वरूप- त्वेन प्रतिषद्येत । यदि पुनः प्रधानसेवाऽऽत्सीयत्वात् स्वज्ञब्देनैवोच्येत, एवमपि चेतनोऽचेतनमप्येतीति विरुद्धमापद्येत । श्रुत्यन्तरं</p>
+<p>ন্দ্র- ‘प्राज्ञेनात्मना संपरिष्वक्तो न बाह्यं किश्वन वेद नान्तरम्’ (वृ० ४।३।२१.) इति सुषुप्तावस्थायां चेतनेऽप्ययं दर्शयति । अतो यसिन्नप्ययः सर्वेषां चेतनानां तचेतनं सच्छब्दवाच्यं जगतः कारणं न प्रधानम् ।।९।।</p>
+<p>कुतश्च न प्रधानं जगतः कारणम्-</p>
+<p>भाष्यका अनुवाद लीन होता है इस अर्थको श्रुति 'खपिति' शब्दके निर्वचनसे दिखलाती है। और चेतन आत्मा अचेतन प्रधानको अभेद्से प्राप्त नहीं हो सकता। यदि आत्मसंबन्धी होनेके कारण प्रधान ही आत्मशब्द्से कहा जाय, तो भी चेतन अचेतनमें लीन होता है यह कथन विरुद्ध ही होगा। 'प्राज्ञेनात्मना०' ( प्राज्ञ आत्माके साथ ऐक्यको प्राप्त हुआ जीव न किसी बाहरी वस्तुको जानता और بۇر न किसी भीतरी वस्तुको जानता है ) यह दूसरी श्रुति सुषुप्ति अवस्थामें चेतनमें जीवका लय दिखलाती है। इस कारण जिसमें सब चेतनोंका लय होता है, वही चेतन सत् शब्दवाच्य एवं जगतुका कारण है, प्रधान नहीं है ॥ ९ ॥</p>
+<p>और किस कारणसे प्रधान जगत्का कारण नहीं है---</p>
+<p>रत्नप्रभा तस्पीतम् उदकं नयते शोषयति इति तेज एव उदन्यम् । अत्र दीर्घश्छान्दसः, एवम् इदम् अपि निर्वचनं यथार्थम् इत्याह-एवमिति । इदं च प्रधानपक्षे न युक्तम् इत्याह----न चेति । खशब्दस्य आत्मनीव आत्मीयेऽपि शक्तिरस्ति इति आशङ्क्य आह--यदीति । प्राज्ञेन बिम्बचैतन्येन ईश्वरेण सम्परिष्वङ्गो मेद- अमाभावेन अभेद इत्यर्थः ॥ ९ ॥</p>
+<p>रत्नप्रभाका अनुवाद उस पिये हुए जलको तेज सुखा डालता है, इससे तेज उदन्य कहलाता है ), श्रुतिमें ‘उदन्या’ पदमें आकार छान्दस है, इत्यादि निर्वचन यथार्थ हैं, उसी प्रकार इस ‘स्वपिति’का निर्वचन भी यथार्थ है, ऐसा कहते हैं --- ‘‘एवं’’ इत्यादिसे । यह प्रधान पक्षमें युक्त नहीं है ऐसा कहते हैं---''न च'' इत्यादिसे । 'स्व' शब्दकी शक्ति जैसे आत्मा ( अपने ) में है, वैसे ही आत्मीय ( अपना संबन्धी ) में भी है ऐसी आशङ्का करके कहते हैं---‘‘यदि’’ इत्यादिसे । ‘प्राज्ञेन’--विम्वचैतन्य ईश्वरके साथ । ‘संपरिष्वज्ञः’ भेद भ्रमके अभावसे अभेदको प्राप्त यह श्रुत्यर्थ है ॥९॥</p>
+<p>गतिसामान्यात् ॥ १० ॥</p>
+<p>पदार्थोक्ति-गतिसामान्यात्-[ तत्तद्वेदान्तजन्यानामवगतीनाम् ] चेतन- कारणविषयकत्वेन साम्यात् [ न अचेतनं प्रधानं जगतः कारणम् ] । चेतनही जगत्का कारण है ऐसा समान ज्ञान उत्पन्न होता है, अतः अचेतन प्रधान जगतका कारण नहीं है।</p>
+<p>भाष्य</p>
+<p>यदि तार्किकसमय इव वेदान्तेष्वपि भिन्ना कारणावगतिरभविष्यत् कचिचेतनं ब्रह्म जगतः कारणं कचिदचेतनं प्रधानं कचिदन्यदेवेति, ततः कदाचित् प्रधानकारणवादानुरोधेनाऽपीक्षत्यादिश्रवणमकल्पचिष्यत् , नत्वे- तदस्ति, समानैव हि सर्वेषु वेदान्तेषु चेतनकारणावगतिः । 'यथाग्ने-</p>
+<p>भाष्यका अनुवाद</p>
+<p>तार्किक-सिद्धान्तोंके समान यदि वैदान्तमें भी भिन्न भिन्न कारणोंका ज्ञान होता अर्थात् कहीं चेतन ब्रह्म, कहीं अचेतन प्रधान और कहीं दूसरा ही जगत्का कारण होता, तो कदाचित् प्रधानकारणवादके</p>
+<p>अनुरोधसे प्रधानके विषयमें ‘ईक्षति’ आदि श्रुतियोंकी गौणताकी कल्पना की जा सकती, परन्तु ऐसा है नहीं; क्योंकि सब वेदान्तोंमें चेतन ही कारण है यह ज्ञान समान ही है। ‘यथाग्नेर्ज्वलतः०’ ( जैसे जलती हुई आगमेंसे चिनगारियां</p>
+<p>रत्नप्रभा तत्तद्वेदान्तजन्यानाम् अवगतीनां चेतनकारणविषयकत्वेन</p>
+<p>सामान्यात् न अचेतनं जगतः कारणमिति सूत्रार्थं व्यतिरेकमुखेन आह-यदि तार्किके- त्यादिना । अन्यत् परमाण्वादिकम् । न त्वेतदिति । अवगतिवैषम्यम् इत्यर्थः । विमतिष्ठेरन्---विविधं नानादिशः मति गच्छेयुः । माणाः--चक्षुरादयो</p>
+<p>रलप्रभाका अनुवाद</p>
+<p>सभी वेदान्तोंसे जन्य ज्ञानमें समानता है, क्योंकि सब वेदान्तोंसे चेतन ही जगत्का कारण है ऐसा समान ज्ञान उत्पन्न होता है, इसलिए अचेतन प्रधान जगत्का कारण नहीं है इस प्रकार व्यतिरेकसे सूत्रार्थ कहते हैं---‘‘यदि तार्किक’’ इत्यादिसे ।</p>
+<p>‘दूसरा ही’---- परमाणु आदि । ‘‘न त्वेतन्’'--अवगतिकी विषमता । ‘विप्रतिष्ठेरन्’--अनेक प्रकारसे भिन्न-भिन्न दिशाओंमें जाते हैं। 'प्राणः'--चक्कु आदि। सुषुप्तिमें जिस जिस गोलकमेंसे</p>
+<p>भाष्य ज्वलतः सर्वा दिशो विस्फुलिङ्गा विप्रतिष्ठेरसेवमेवैतस्माढात्मनः सर्वे प्राणा यथायतनं चित्रतिष्ठन्ते प्राणेभ्यो देवा देवेभ्यो लोकाः' ( को०२।२ ) इति, 'तस्माद्वा एतस्मादात्मन आकाश्चः संभूतः' (तै० २)१) इति 'आत्मत एवेदं सर्वम्' ( छा० ७।२६।१ ) इति 'आत्मन एष प्राणो जायते' ( प्र० २।२ ) इति चाऽऽत्मनः कारणत्वं दर्श्वयन्ति सर्वे वेदान्ताः । आत्मशब्दश्च चेतनवचन इत्यवोचाम । महच प्रामाण्यकारणमेतद्यद्वेदान्त- वाक्यानां चेतनकारणत्वे समानगतित्वं चक्षुरादीनामिव रूपादिषु। अतो गतिसामान्यात् सर्वज्ञं ब्रह्म जगतः कारणम् ॥ १० ॥</p>
+<p>कुतश्च सर्वज्ञं ब्रह्म जगतः कारणम्-</p>
+<p>भाष्यका अनुवाद सव दिशाओंमें फैलती हैं, उसी प्रकार उस आत्मामेंसे सब प्राण यथास्थान फैलते हैं, प्राणोंसे देव और देवोंसे लोक ), तस्माद्या०' ( उस इस आत्मासे आकाश उत्पन्न हुआ), 'आत्मत०' ( आत्मासे यह सब प्रपन्च होता है ) इस प्रकार सब वेदान्त 'आत्मा कारण है' यह दिखलाते हैं। आत्मशब्द चेतनवाचक है यह हम कह चुके हैं। जैसे नेत्र आदिसे रूप आदिकी अवगति समान है, वैसे ही चेतन कारण है ऐसी वेदान्तवाक्योंसे अवगति समान है, यह महान प्रासाण्यका कारण है। इस कारण-वेदान्तवाक्योंसे अवगति समान होनेके कारणं---सर्वज्ञ ब्रह्म जगतका कारण है।। १० ।।</p>
+<p>और किस कारणसे सर्वज्ञ ब्रह्म जगतुका कारण है----</p>
+<p>रत्नप्रभा यथागोलकं प्रादुर्भवन्ति, प्राणेभ्योऽनन्तरम् देवाः सूर्यादयः तदनुप्राहकाः, तदनन्तरं लोक्यन्ते इति लोकाः विषया इत्यर्थः । ननु वेदान्तानां स्वतः प्रामाण्येन प्रत्येकं स्वार्थनिश्चायकत्वसम्भवात् किं गतिसामान्येन इत्याह- महच्चेति । एकरूपावगतिहेतुत्वं वेदान्तानां प्रामाण्यसंशयनिवृत्तिहेतुः इत्यत्र</p>
+<p>रत्नप्रभाका अनुवाद निकलकर जो जो इन्द्रियाँ हृदयमें स्थित आत्मामें लीन होती हैं, वे इन्द्रियाँ जायदवस्थाके आरम्भमें आत्मासे निकलकर उस-उस गोलकमें प्रकट होती हैं। प्राणोंसे अर्थात् इन्द्रियोंसे पछि उनके उपकारक आदित्य आदि देवता अभिव्यक्त--प्रकट होते हैं और इसके वाद विषय अभिव्यक्त होते हैं। ‘लोक’---विषय। वेदान्त स्वरूपसे ही प्रमाणभूत हैं, इससे उनमें प्रत्येक वाक्य स्वार्थनिश्वायक है, ऐसा संभव है, तो उनके प्रामाण्यको 'गति सामान्यात्’ इस सूत्रसे दिखानेका क्या प्रयोजन है ? इस राङ्कापर कहते हैं--- ‘‘महच’’</p>
+<p>श्रुतत्वाच्च ॥ ११ ॥</p>
+<p>पदच्छेद--श्रतत्वात्, च। त्कारणस्य सर्वज्ञत्वश्रवणात् [ ब्रह्मेव जगत्कारणम् , न अचेतनम् ]।</p>
+<p>भाषार्थ---- 'स कारणम्' इत्यादि श्रुतिमें जगत्का कारण सर्वज्ञ कहा गया है, अतः ब्रह्म ही जगत्का कारण है, अचेतन प्रधान जगत्कारण नहीं है । the second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second s</p>
+<p>भाष्य</p>
+<p>खग्रब्देनैव च सर्वज्ञ ईश्वरो जगतः कारणमिति श्रूयते श्वेताश्वत- राणां मन्त्रोपनिषदि सर्वज्ञमीश्वरं प्रकृत्य ‘स कारणं करणाधिपाधिपो न</p>
+<p>भाष्यका अनुवाद</p>
+<p>ईश्वर सब जगत्का कारण है ऐसा खर्शब्दसे ही श्रुति प्रतिपादन करती है । इवेताश्वतरोंके मंत्रोपनिषद्में सर्वज्ञ ईश्वरको प्रस्तुत करके ‘स कारण०’ ( वह</p>
+<p>रत्नंत्रभा दृष्टान्तमाह-चक्कुरिति । यथा सर्वेषां चक्षुषामेकरूपावगतिहेतुत्वं श्रवणानां ज्ञाब्दावगतिहेतुत्वं घ्राणादीनां गन्धादिषु, एवं ब्रह्मणि वेदान्तानां गतिसामान्यं प्रामाण्यदार्ख्ये हेतुः इत्यर्थः ॥ १० ॥</p>
+<p>एवम् ईक्षत्यादिलिङ्गैः अचेतने वेदान्तानां समन्वयं निरस्य चेतनवाचक- शब्देनाऽपि निरस्यति---अतत्वाच्चेति । सूत्रं व्याचष्टे-स्वशब्देनेति । सस्य</p>
+<p>रत्नप्रभाका अनुवाद इत्यादि । वेदान्तोंसे समान ज्ञान उत्पन्न होनेके कारण प्रामाण्य संजयकी निवृत्ति होती है इस विषयमें दृष्टान्त कहते हैं---‘‘चक्षुः’’ इत्यादिसे । जैसे प्राणिमात्रका नेत्र रूपका ही ग्रहण कराता है, किसीका भी नेत्र रस आदिका ग्रहण नहीं कराता, श्रोत्र शब्दका ग्रहण कराता है, घ्राण आदि गन्ध आदिकी अवगतिके हेतु हैं, इसी प्रकार वेदान्तोंसे ब्रह्मकी समान अवगति प्रामाण्यकी दढ़तामें हेतु है ॥१०॥</p>
+<p>इस प्रकार 'ईक्षति' आदि लिङ्गोंसे अचेतन प्रधानमें वेदान्तोंके समन्वयका निरसन करके चेतनवाचक ‘‘स्वशब्देन’’ इत्यादिसे । अपना-चेतनका वाचक ‘सर्ववित्’ शब्द है । ‘ज्ञः कालकाले०’</p>
+<p>(१) स्ववाचक झब्द---ईश्वरवाचक झब्द । चास्य कश्चिजनिता न चाधिपः' ( श्वे० ६।९ ) इति । तस्मात सर्वज्ञं ब्रह्म जगतः कारणम, नाऽचेतनं प्रधानमन्यद्वेति सिद्धम् ॥ ११ ॥</p>
+<p>भाष्यका अनुवाद सर्वज्ञ परमेश्वर कारण है, वह जीवोंका अधिष्ठाता है, उसका कोई उत्पादक अथवा अधिष्ठाता नहीं है ) ऐसा श्रुति कहती है। इस कारण सर्वज्ञ नहा जगत्का कारण है, अचेतन प्रधान अथवा दूसरा कोई (कारण) नहीं है, यह सिद्ध हुआ ॥ ११ ॥ '</p>
+<p>रत्नप्रभा चेतनस्य वाचकः सर्वविच्छव्दः । “ज्ञः कालकालो गुणी सर्वविद् यः” ( इवे० ६।२।१६ ) इति सर्वज्ञं परमेश्वरं प्रकृत्य स सर्ववित कारणमिति श्रुतत्वान्नाऽचेतनं कारणमिति सूत्रार्थः । करणाधिपा जीवाः तेषामधिपः । अधिकरणार्थम् उपसंहरति-तस्मादिति । ईक्षणात्मज्ञब्दादिकं परमाण्वादौ अपि अयुक्तमिति मत्वा आह-अन्यद्वेति ॥ ११ ॥</p>
+<p>रत्नप्रभाका अनुवाद ( जो कालका भी काल, गुणी और सर्वज्ञ है ) ऐसे सर्वज्ञ परमेश्वरको प्रस्तुत करके ‘स सर्व- वित कारणम्' ( वह सर्वविंद् ईश्वर कारण है ) इस प्रकार श्रुति प्रतिपादन करती है, अतः अचेतन कारण नहीं है, ऐसा सूत्रार्थ है। 'करणाधिपाः'--इन्द्रियोंके अधिपति जीव, उनका अधिपति । अधिकरणके अर्थका उपसंहार करते हैं--''तस्मात्' इत्यादिसे । परमाणुओंमें भी ईक्षण आत्मराब्द आदि अयुक्त हैं, ऐसा मानकर कहते हैं-- ‘‘अन्यद्वा’’ इत्यादिसे ॥११॥</p>
+<p>ईक्षत्यधिकरण समाप्त ॥ ५ ॥</p>
+<p>[ ६ आनन्दमयाधिकरण सू० १२-१९ ]</p>
+<p>( प्रथम वर्णक )</p>
+<p>संसारी ब्रह्म वाऽऽनन्दमयः संसायीयं भवेत् ।</p>
+<p>विकारार्थमयट्शब्दात्प्रियाद्यवयवोक्तितः ॥</p>
+<p>अभ्यासोपक्रमादिभ्यो ब्रह्माऽऽनन्दमयो भवेत् ।</p>
+<p>प्राचुर्याथों मयट्शब्दः त्रियाद्याःस्युरुपाधिगाः ॥</p>
+<p>[ अधिकरणसार ]</p>
+<p>सन्देह---आनन्दमय जीव है अथवा ब्रह्म है।</p>
+<p>पूर्वपक्ष-विकारार्थक 'मयट्' प्रत्ययके योगसे तथा प्रिय आदि अवयवोंके कथनसे आनन्दमय जीव ही है।</p>
+<p>सिद्धान्त-अभ्यास, उपक्रम आदि हेतुओंसे आनन्दमय ब्रह्म ही है । यहाँ पर 'मयट्' प्रत्ययका प्रयोग प्राचुर्य्यरूप अर्थमें है, और प्रिय आदि अवयव आनन्दमयके उपाधिरूप विज्ञानमयके हैं।</p>
+<p>(दितीय वर्णक)</p>
+<p>अन्याङ्गं स्व१धानं वा ब्रह्मपुच्छामिति श्रुतम् ।</p>
+<p>स्यादानन्दमयस्याङ्गं पुच्छेऽङ्गत्वप्रसिद्धितः॥</p>
+<p>लाङ्गूलासंभवादत्र</p>
+<p>पुच्छेनाऽऽधारलक्षणा ।</p>
+<p>आनन्दमयजीवोऽस्मिन्नाश्रितोऽतः प्रधानता ॥</p>
+<p>[ अधिकरणसार ]</p>
+<p>सन्देह--- 'ब्रह्म पुच्छं प्रतिष्ठा' (तै० २।५) इस वाक्यमें उक्त ब्रह्मका अन्यके अङ्गरूपसे प्रतिपादन है या प्रधानतासे । लोकमें प्रसिद्ध है कि पूँछ किसी देही की होती है। लक्षणासे आधार अर्थ है। आनन्दमय जीव ब्रह्ममें आाश्रेत है, अतः ब्रह्म प्रधानरूपसे कहा गया है।</p>
+<p><em>Scan pages 287–294 of the <a href="https://archive.org/details/wg484">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-11.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. अधि० ५ सू० ७">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. अधि० ५ सू० ७
+</div>
+</div>
+</a>
+<a href="chapter-13.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. अधि० ६ सू० १२">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. अधि० ६ सू० १२
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

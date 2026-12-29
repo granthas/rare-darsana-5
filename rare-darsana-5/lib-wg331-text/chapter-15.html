@@ -1,0 +1,749 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-5/rare-darsana-5/lib-wg331-text/chapter-15.html">
+<link rel="prev" href="chapter-14.html">
+<link rel="next" href="chapter-16.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=fd12d382e7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. कर्त्तब्य-कोमुदी । - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. कर्त्तब्य-कोमुदी ।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1922 -Kartvaya Kaumudi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्घात
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+हिन्दी कर्त्तव्य कौमुदी के प्रथम खराड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. कत्तव्य / ंत्रन्धारम्स
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. कर्त्तव्य-कोसदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. द्वितीय परिच्छेद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. कर्त्तव्य कौम्रदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. [ चतुर्ध परिच्छेद / कर्त्ताव्य-कौम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. कर्त्तव्य-कौछटी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. < प्रथम छएड कत्तेव्य कौछरी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. कर्त्तब्य कोमुदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. क्सिय-कोम्रदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. फत्तेच्य-कौम्रदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दिशम परिच्छेद
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. कर्त्तब्य-कोमुदी ।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-15.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. कर्त्तब्य-कोमुदी ।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 कर्त्तब्य-कोमुदी ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. विय-कोस्त्री के हितीय खराड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. कर्तव्य-कोमुदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. गभे के संस्कार से शिला से प्रारंभ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. कर्त्तव्य-कोम्रदी। पंचम परिच्छेद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारोग्य की आवइयकता।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. [सप्तम परिच्छेट / ७६ द्वितीय खरह ]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. निवम परिच्छेट
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. कर्त्तस्य-कोम्रही ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. । दशम परिच्छेर / .१०२ द्वितीय अगड ]... कत्तेव्य-कोंधदी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. [दयम परिष्ठेर / कत्तव्य-कौमुशी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. णकारग परिच्छेर / फर्त्तव्य-कौम्रदी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. कत्तव्य-कौमुदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. िट्टादरा परिच्छेर / कत्तंब्य-कीमुशी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. १३० द्वितीय खराड] / कर्त्तन्य-कोम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. [चनुद्रंश परिच्छेद। / कर्त्तब्य-कोम्रटी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. कर्त्तब्य-कोम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. पिंचदश परिच्छेद ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. कर्त्तब्य-कोमुद्दा ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. [ पोड़श परिच्छेद / कर्त्तव्य-कौस्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. पोडगं परिच्छेर / कर्त्तब्य-कौमुदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. १४२ हितीय खगह ] कर्नभ्य-क्रोम्री।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. [पोड़ग परिच्छेर। / कत्तव्य-कोम्रदी ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+कर्तव्य-कौमुदी के तृतीय खंड की
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. कतंच्य-कोंमुदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. ्रिथम परिच्छेट / कर्त्तंय-कौछदी।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. कर्तव्य-कोमुद्री।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. [ तृतीय परिच्छेद / कर्त्तव्य-कीमुटी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. कुट्रम्याहिकों का विधवाओं के साथ कैंसा व्ययहार फरना चाहिये ? ४१
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. [ चतुर्थ परिच्छेंद / कत्तीव्य-कौमुदी।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 कर्त्तब्य-कोमुदी ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12-">Chapter 12: कर्त्तब्य-कोमुदी ।<a class="headerlink" href="#chapter-12-" title="Permanent link">&para;</a></h1>
+<h2 id="121-">12.1 कर्त्तब्य-कोमुदी ।<a class="headerlink" href="#121-" title="Permanent link">&para;</a></h2>
+<p>स्ती-नहीं, नहीं, मैं अकेली ही नहीं, मेरा भाई सुझर भी मेरे</p>
+<p>साथ है। मनुष्थ-ग्रंकर तेरा भाई किस प्रकार हो सकता है ? स्त्री-- जो काम ग्रूकर का है वहीं काम मेरा है इसलिये वह</p>
+<p>मेरां माई है। मनुष्य-तुम दोतों का क्या काम है ? स्त्री---जाने पीने के सिवाय और दूसरा क्या काम है ? मजुष्य-तो तुम क्या खाते हो ? स्री-मनुपंधों के जठरे का मल अर्थात् विष्ठा, यह मेरे माई</p>
+<p>का खाना है," श्रीर मनुष्यां के मन का मल मेरा</p>
+<p>काना है। अर्थात् ग्राम की विष्टा हु ढ़ने को मेरा</p>
+<p>भाई निर्माण हुआ है, और मनुष्यों के मन की</p>
+<p>विष्टा हू ढ़ने को में उत्पन्न हुई हूँ और दोनों का</p>
+<p>काम एकसां है इसलिये ग्रूकर मेरा भाई और मैं</p>
+<p>उसकी वदिन. हूँ ॥४८॥</p>
+<p>निन्दा की गुदा के मांस से उपमा। पुरुष-अरे निन्दा ! तुक्ते कोई मनुष्य तो पिशाचिनी कहकर</p>
+<p>श्रीर कोई चाएडालिनी कहकर, कोई डाकिन कह</p>
+<p>कर पुकारते हैं। यह क्या सत्य है ? और मैं मानता</p>
+<p>हूँ कि उसका कारण भी यह तेरा नीच घत्धा और</p>
+<p>निन्द्य खानपान ही होगा, कारण कि तेरा खाना.</p>
+<p>उपरोक्त उपमाओं के योग्य ही हैं। स्री-जी हां, यह बात तो सत्य है परन्तु इसके अतिरिक्त पक</p>
+<p>और कारण हैं। पुरुष-दूसरा क्या कारण है ? कह न ? स्त्री---दूसरा कारण यह हे कि जैनियों के चरम तीर्थंड्वर</p>
+<p>महावीर स्वामी ने सेरे जानपान को और मुके</p>
+<p>बहुत ही नीच. चतलाया हैं। पुरुप़-किस प्रकार नीच वतलाई है ? स्त्री-- झरे ! किस रीति से क्या ? मेरे खानपान को और मुके</p>
+<p>गुदा के मांस की उपमा देकर अत्यन्त नीच श्रीर</p>
+<p>हलको दिखाई है। पुरुप-तव तो तेरी जैन समाज में अत्यन्त ही अवदेलना</p>
+<p>होती होगी, और तुक्ते यहुत इलके नाम से पुकारते</p>
+<p>होंगे। स्री-जी हां। महाचीर स्वामी ने मेरा यल तोड़ डाला है।</p>
+<p>इसलिये वे चाहे जैसे हलके नाम से पुकार</p>
+<p>या नीच कहें, मुझे दुर्वलता के कारण सब सहन</p>
+<p>करना ही पड़ता है।</p>
+<p>निवेचन-उपरोक्त दोनें श्ठोकों में से एक श्ठोक में निन्दा को शुकर की चहिनकप कल्पित किया है और दानें के सम्वन्ध की श्टहता जोड़ने के लिये उनका लगभग एकसा भोजन वताया है, जिस प्रकार निन्दा मनुष्य के मानसिक मल को-दुए वासना और दुगु थों से-पोषित हो वलवान्वनती है। ग्रुकर जिस प्रकार शारीरिक मल का आहार करता है उसी प्रकार निन्दक पुरुष मनुष्यों के दुगुं थों को हू दता फिरता है और उसका वह मानसिक मल हो है, जिसे अपने मुख द्वारा चूलकर आतृत्व मानृता है। मल चूसना यह कार्य एक चाएडाल-मंगी का है और रससे श्कर और निन्दा दोनों ही को चाएडाल गिने हैं।</p>
+<p>चायहालः पत्तियां काकः पद्यनां चैव श्रुकरः ।</p>
+<p>कोपो छनीनां चागडालः सर्व चागडाल निःदकः ॥</p>
+<p>-अर्थात्-पत्तियों में कौआ चाएंडाल है, पशुओं में श्रकर चाएडाल है मुनियेां में कोध चाएडाल हे और सब किसी में- मनुष्यों में निन्दक चाएडाल है। कौ या और गुत्रर विष्टा के सोगी हैं। इसी प्रकार एक नुनि में जो कोंध हो तो वह कोध भी विष्टा का सोगी-अप्रशस्त गिना है और मनुष्यों में निन्द्क मनुष्य को विष्टाका भोगी चाएँडाल गिना है। इसलिये निन्दा को ग्रुअर की बहिन गिनने की नीचोपमा यथार्थ घटित होती है। जिस प्रकार चाएडाल, मनुष्य की विष्टा उठा कर लेता है जिससे मनुष्य को स्वच्छता प्राप्त करने की लाभ प्राप्ति होती है, उसी प्रकार निन्द्क मनुष्थद्वयी चाएडाल निन्दा करने से मनुष्यों के मानसिक मल का मल्ला कर जाता है, जिससे जिसकी निन्दा की जाती है, उसके दोप और पाप रूपी मल धुला जाने से परिणाम में स्वच्छता का लाभ होता हैं। सामान्य लोकोक्ति सुनने में आती है, कि ‘‘अमुक निन्दक मनुष्य तो दूसरे मनुष्य के पाप धोता है इसी प्रकार जिन्दक विष्टा साफ करने वाली चाएडाल का काम करता है। दूसरे रछोक में निन्दा को गुदा के मांस की उपमा दी है इस हीनो- पमालङ्कार का उपयेग चरम तीर्थङ्कार श्री महावीर स्वामी के शब्दों से सूत्र में इस प्रकार लिखा हुआ है- - अपुछि आ न भासेल्जा, भासमाग्रस्य अंतरा । पिठिमंसं न खाएजता ी.....</p>
+<p>अर्थात्--हितेषी पुरुष विना पूछे न बोले, दूसरे वात चीत करते हो तो उनके मध्य में न वोले, और गुदा का मांसन खावें अर्थात् किसी की निन्दा न करें।</p>
+<p>In the star of the</p>
+<p>इस उपमा की घटना यथार्थ ही है। मांसाहारी, पश्च और पत्तियों के मांस का भन्नरा करते हैं। मांसाहार सर्वदा</p>
+<p>'तामेंसी राजसी और सार्तिकी पद्धति का परियांग'।' गुण दूसरे गुणी से अधिकता से रहता है इसीलिये वह शिला अधिक गुणवाली समसी जाती है। इस नियमानुसार तमागुणी, रजोगुणी, और सत्वगुणी शिला मनुष्य को किस तरह लाम हानि पैदा करती है और चेत्स-मन को कैसा असर दिखाती है वह उपरोक्त बतावे हुए लक्षणों पर से सहज ही समझ में आ सकता है। इस पर से सब से श्रेष्ठ शित्ता सत्व गुण विशिष्ट गिननी चाहिये और अन्य गुगा विशिष्ट शिज्ञा मध्यम तथा कनिष्ट. प्रकार की है. रस मार्थ त्यापा करे रोग्य समझनी चाहिये 1.9६.1</p>
+<p>शिक्षक और</p>
+<p>कींद्रशः शिंतकः ॥ ७७-७८ ॥ काले।ऽयं सफलस्तदा यदि भवेत्मामाणिक: शित्तक: । सत्याचारः विचार कार्यं निपुणः सौजन्य शाली वुधः ॥ शिष्याणां हित चिन्तकेश्रं चतुरश्चिते भूसन्नः सदा । निःस्वार्थः करुणापरः सहृद्यः पूर्ड्यः पवित्रः परः ॥ हुद्वाल्स्य-निरीक्ष्य यं मसुदित मेम्णा सुपुष्टं भने । च्छोतुं यद्वचनं प्रसन्नमनसो वाञ्छन्ति वालाः सदा ॥ यं शिष्या गुरु भविते। इदि मुदा मन्यन्त एव स्वती । याग्या वालक शिलाण स मनुजा विद्यार्थिवर्गाचितः ॥ कार के सा शितक कीसा होना(चाहिये।</p>
+<p>भावार्थ:-विद्यार्थी अवस्था की सफलता का आधार कितने ही श्रंश से शिक्क की येाग्यता पर निर्मर है। वालकको शिला देनेवाला शिल्क अलत्यवादी अप्रामाखिक न हो, आचार विचार में गुद्ध और फर्तव्य निपुण हो, जिसके यचने। में और कृति में जुजनता स्फुरित हो रही हो विद्यार्थियां का हित जिसके हृद्य में रम रदा हो देश, काल को समझने वाला चालाफ और विद्वान हो, चिच में इमेशा प्रसमता भरी हो, एवार्थ डुद्धि विलकुल न रखता हो, हदय इमेशा छपा से आई रहता हो, जो विद्यार्थियेां का सचा मित्र हो और जिसकी पविवता से विद्यार्थियों के मन में अपनी इच्छा से ही उसके प्रति पूज्य साब प्रकटित होते हाँ पेसी येाग्यता जिसमें हो वही मनुष्य शिलक पद् के येाग्य हो सकता है। ७९।</p>
+<p>जिनके देखने से वालकों का मन यमराज की देख रहा है। पेसा भयभीत न हे। किन्तु अपने पूल्य पालक की देख रहा है पेले प्रेम ले प्रफुहित और प्रसन्न हे। उसी तरह जिलके हित वचन श्रौर शिजा वचन पेसी शैली से निकलते हां कि वालक श्रत्यन्त प्रसन्नता पूर्वक उन्हें मान्य करें धौर उन्हें सुनने के लिये छति उत्सुक रहें। जिनके निर्देष चाल चलन से आक- र्षित हुये विद्यार्थी उन्हें स्वतः ही हर्ष पूर्वक गुरु भाव से मानते रहें ऐसे विषार्थी समुद्राय को माननीय और उपरोक्त येान्यता- वाले मनुष्य वालकों का शिला देने येग्य शिलक हो लकते 212013</p>
+<p>विवेचनः गुरु की झोर शिष्य का पूच्य साब झौर शिष्य की श्रोर गुरु का वत्सल भाव इन दोनों गुणों से एक विद्यार्थी अपने अभ्यास में जितना सफल हो सकता है उतना सफल श्रपने में चाहे जैसीं तीव वुद्धि हे। श्रीर गुरु में चाहे जितना ज्ञान भरा हे। ते। भी सफलीभूत नहीं हो सकता। इस कारण से गुरु की याग्यता ऐसी होनी चाहियें कि जिससे शिष्य उनकी ओर पूज्य भाव रक्खें। शिष्य का पूज्य भाव प्राप्त करने के लिये प्रथम गुरु में शिष्य की ओर पुत्रवत् चत्सल भाव होने की आवश्यकता है। जे। गुरु शिष्यों का आकर्पण अपनी अतुल विद्रता से अधवा चमचमाती हुई, सारी से करते हैं वे गुरु वत्सल भावों की न्युनता से झएने कार्थ में सफलता प्राप्त नहीं कर सकते । इस संवय से गुरु में अनेक शांत और सरल गुणों के होने की ज़करत है। जिस तरह वालक की भविष्य की जिन्द्गी को गढ़ने वाले माता पिता हें उसी तरह शिलक भी है और शिलक के वोध तथा चाल चलन की छाप वालक पर पड़ती है क्योंकि प्रत्येक विद्यार्थी के लिये नी िमान शिलक होना आखश्यक है। जो शिलक असत्यवादी, आप्रामाणिक और जराब व्यवहार वाला होता हे. ते। शिष्य भी उसके वर्तावानुसार वर्ताव करने में दोष नहीं समझता, इसलिये शिलक सद्गुण युक्त ही हाना चाहिये ! मान्तेन ने कहा कि “वालकों के लगे जम्बन्धियों को मैं. विकापन देता हूँ कि वे ज्ञान सम्पन्न ग्रिज्ञक दूड़ने के वद्ते छुरुत्त शिलक हूँ ढ़ने के लिये अधिक फिक करें। हाँ जे। दोनों गुणों युक्त शिलक मिल जाँय ते। दू द निकाल परन्तु इन दोनों वर्ग के शिलकों में से केवल जान सम्पन्न शिलक की अपेता सब से श्रेष्ठ व्यवहार चाले और विनय शील शिलक को पसन्द करना श्रेष्ठ होगा।" इस कथन का सारांश यह है कि एक शिलक में जिन प्रधान गुणों के होने की आवश्यकता है वे आंतरिक सद्गुय हैं उनमें कम या ज़्यादा विद्वता हा उस पर ध्यान देना प्रधानता नहीं परन्तु गौएतां है। आज कल उच्च परीक्षाएं पास कर बिद्वान बने हुये शिलकों को पाठशालाएँ सौंपना पसन्द किया जाता है परन्तु उनके गुरोां की स्रोर कुद्र भी ध्यान नहीं दिया जाता यह कायदा शिलक को चुनने के लिये ठीक नहीं हैं। गुरु वनने का धंधा स्रति पवित्र और पुएय कारक है, यह घंघा करने से कुछ अतुल धन सम्पत्ति की प्राप्ति नहीं हो सकती परन्तु यह धंधा भविष्य की प्रजा का हित करने वाला होने से ही सब धंधों के सिरपर छाठड़ होता है। गुरु के निर्वाह के लिये उन्हें न्यूनाधिक ड़ब्य मिलना मावश्यक है परन्तु वह धत उनके श्रम के प्रमाग में पूर्ण नहीं मिलता। एक वालक की नीतिमान, सदाचारी, उच्च भावना- युक्त श्रीर विद्वान वनाने वाले गुरु को ते। अतुल राज्य सम्पत्ति दी जाय तभी उसका उन्हें पूर्ण वद्ला दिया गया समभा जाता है। परन्तु इतना धन उन्हें न मिले ते। भी वे असंतुष्ट न हे।कर संसार के हितार्थ यह धंधा कर रहे हैं ऐसा समझना चाहिये। जो इस दित दृष्टि से ही गुरु का धंधा करते. हैं वेही सच्चे गुरु श्रीर महात्मा गिने जाने येग्य हैं । नहीं ते। धन प्राप्ति ते। अनेक टुए धंधों से भी हो सक्ती है और धन कुछ भी महत्व की चीज़ नहीं, गुरु में एक गुए की विशेषतयाः ज़रूरत है कि वह शांत प्रकृति और मधुर वचन की है। शांति पूर्वक और मीठी वत्सल वाणी द्वारा गुरु अपने शिष्य को जेा कुछ ज्ञान या विद्या दे सक्ता है वह उसे भय से या दएड से. नहीं दे सक्ता । जिस गुरु को देखकर शिष्य डरते हैं.उस गुरु को शिष्य अपना शत्रु समभते हैं और वद्द शत्रु चाहे जैसी हितकारक विद्या देता हो तो भी शिष्यों की संकुचित हुई- चृत्ति, उस विद्या को ग्रहण करने में कभी तत्पर नहीं हो सको और वे गुरु की और पूज्य भाव भी नहीं रख सकते । मनुस्मृति में कहा है किः-</p>
+<p>·Ę 19</p>
+<p>खहिंस-यैव-शिष्यार्थां कार्यं छियोतुशासनमं ।वाक्चैव मधुरा श्वत्रणां प्रयोज्या धर्म मिन्छतां ॥</p>
+<p>अधोत:-धर्मकी चाइ करनेवाले विद्यां गुरु शिष्यों की बिना जोटे अच्छा उपदेश देकर पढ़ावें और बचन भी धीमें और मीठे चोलें । गुरु-की उत्तम पदवी दुखदाई होने पर भी कितनी कल्याख-कारी है उसका एक द्रष्टांत महाभारत के आदि पर्व में द्रोणा- चार्य का दिया हुआ है। द्रोगांचार्य का पुत्र अहंवत्थामा एक समय दूसरे धनवानों के पुत्रों को दूध पीते देखकर श्रंपने को द्ध न मिलने से रेनि लगा । प्रोणाचार्य ने गाय प्राप्त'करने को लिये वहुत प्रयत्न किया परंतु कहीं गाय मिली नहीं फिरदूसरे वालकों ने अश्वत्थामा की हॅंसी को और दूध जैसा जावल का पानी उसे पिलाया परंतु अश्वत्थामा मन में दूध पिया समझ कर आनंदित हो नाचने लगा। इससे लोग अश्वत्थामा के पिता गरीव द्रोग को धिकारने लगे तब द्रोगा- चार्य ने मन में साचा कि "मैं ब्राह्मणी से त्याज्य हुआ और निंदित हुआ, अस्तु, इनसे दूर रहुंगा परंतु धन के कारण पापिष्ठ पर सेवा ते। कभी न करूंगा। " वालकों को विद्याभ्यास करानेका उद्योग द्रोणाचार्य ने फिर प्रारंभ किया परंतु दूध के लिये रोते हुए बालक की द्या से घवराकर धन के लिये नौकरी चाकरी स्वीकृत करना येाग्य नहीं लम्भा । कारण कि शिद्धा-गुरु का धंधा धनवानों के धन की अपेत्ता विशेष मान- प्रद और पवित्र है ऐसा वे समझते थे। इसलिये इस उत्तम पद को सार्थक कर सके वेसाही शिलकों को व्यवहार रखना चाहिये यही उनका परम धर्म है। ७१। ७=।<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">1</a></sup> योग्य शित्तकंविना शित्तुरा निष्फलता । ७६ । ाशिक्षा सा सफळा भवेत्सुनिंपुणैःमाझैर्जनैर्निर्मिता । शिष्टो नो यदि शिलको भवति सा शिला पुनर्निष्फला॥ वालाः सन्त्यनुकारिणः मकतितः पश्चमन्ति यद्यत्स्वयं । भान्ये मुख्य जने तयाऽनुकरणे पायो यतन्ते स्वयम् ॥</p>
+<p>योग्य शिलक के विना शिला फी निष्ठलता।</p>
+<p>भावार्थः-शित्ता में प्रारंभिक पुस्तकें चाहे जैसी उच दर्ज की हो और चाहे जैसे शाखवेत्ता देशकाल रूप माझ पुरुपों की रची हुई हो तथापि वे स्वतः निर्जीव होने से शिलक के मार्फत ही शिज्ञा पूर्ण होती है अर्थात् उस शिज्ञा की सफलता शिज्ञक की शिष्टता-याग्यता पर निर्भर है। जो शिज्ञक शिष्टता संस्पन्न येग्य न हो ते। उच दर्जें की पुस्तकों के अंदर सरी हुई धुभ शिचा पद्धति भी प्रायः निष्फल हो जाती है कारण कि वालकों की प्रकृति प्रायः श्रनुकरण शील रहती है। वे माननीय मुख्य मनुष्य का चरित्र श्रच्छा हो या खराव हो उसे अच्छा ही समझ उसकी नकल करने की कोशिश जल्द ही करने लगते हैं अर्धात् उंच शिला का वालकों के मगज पर जो असर होना चाहिये नह असर नालायक पाठकों के विरुद्ध वर्ताव देखने से और उसकी नकता करने से नहीं होता इस लिये शिल्क पूर्ण याग्यता वाला होना चाहिये । ७= ।</p>
+<p>विवेचनः--पूर्व कहा है कि एक शिला जो गुरु के समान सब योग्यता रखती है वह शिष्य के मगज पर शुभ छाप विठा सकी है। इसके विरुद्ध शिलक चाहे जैसा बिद्वान हो परंतु जो शिष्टता येाग्यता वाला न हो तो उनके द्वारा शिष्य को प्राप्त हुआ शिज्ञ जिप्फज्ञ ही जाता है। कारण कि पुस्तक पढ़ने से मगज जितनी त्वरा से योध प्रहण कर सका है उससे अधिक त्वरा से शिष्य की आँखें शिज्ञक के सदास दूव न, श्रौर उसके कान मीठी या कटुवाणी का खुवोध कुवोध प्रहण करते हैं:-इससे पुस्तकों में भरे हुए ज्ञान की मपेता शिलक के चरित्र द्वारा दिया हुआ ज्ञान विग्रेप असर कारक होता है। और इससे वालक को शिला देने का कम आरंभ करने के पूर्व येग्ग्य शिलक खुनना न भूलना चाहिये। पुत्रों को चिद्रान, चिनयी, और आज्ञांकित बनाना हो ते। उन्हें येाग्य शिलकों के हाथ में सौंपना चाहिये ( ७६ )</p>
+<p>[ विद्याभ्यास में येग्ग धिजक मिलने पर शिष्य में कितने दोप होने से चित्रण क्रम में विष्न उपस्थित होते हैं उन दोपों फा निम्न श्लोक में निदर्शन किया है ]</p>
+<p>शिन्तगान्तरायाः । ५० निद्रायां कुळहे तथा प्रलपने हास्ये प्रमादे पुनः । कीडायां अमणे हथा विवदेन नाचादि सम्पेत्तणे ॥ चापरुषे विषयेषु यः सु समयं वाल्ये ज्ञिपेत्सन्ततं । 🖤 विद्यां साधयितुं त्रमो न स भवेन्द्रोगी च योगं यथा॥</p>
+<p>भावार्थ:-जे विद्यार्थी वातूनी होकर हर किसी से वातें करने में या गप्पे सप्पे सुनने में अमूल्य समय नष्ट करते हैं श्रानन्द मेाद की लहरों में ही रात दिन मन को टकराते हैं जहाँ तहाँ चारों ओर परिम्रमण करते फिरते हैं झालसी प्रमादो और ऊंघतें रहते हैं खानपान और विषय विलाख में लुग्ध रहते हैं श्रीर चित्त की चंचलता रखते हैं वे 'विद्यार्थी सचमुच में मूर्ख ही रहते हैं जिस तरह वातूनी, खिलाड़ी, ४० द्वितीय खरह ] प्रमादी, चपलं और विषयासक भागी योग किया नहीं साध सका उसी तरह उपरोक्त देव वाले विद्यार्थी विद्या का सम्पा- दन नहीं कर सक्ते इस लिये विद्यार्थियों को वात, कोड़ा, परि- म्रमण, श्रालस्य, विषया सक्तता और चंपलता इत्यादि जो २ शिकां में अंतराय देने वाले देाष हैं उनसे अलग रहना चाहिये। म०।</p>
+<p>विवेचन:-शिला के योग्य सब सामग्री उपतान्ध होने पर भी उसमें कितने हो विध्नों का उपसित होना संमव है। ये विझ शिष्य के ही देाप ऊप गिने जाते हैं। विद्यार्थी के धर्म को नहीं समसने वाले शिष्य विद्याभ्यास के लिये गुरु के पास रहने पर भी अनेक प्रकार के दोप कुलंगति आदि हुर्गुचा के मसर से धारण कर लेते हैं और वे दे।प अभ्याल में अंतराय दे देते हैं। इस श्लोक में एक विद्यार्थी की और योगी की सिती की समानता दिखाई है। 'विद्याभ्यास' भी एक प्रकार का याग है और इस यागकी साधना में भी विद्यार्थी की योगी के गुण ही धारण करने पड़ते हैं। वार्ताप्रलापी, रमनेवाले, प्रमादी, चपल और विषयासक मजुष्य अर्थात् भोगी मजुष्य येगग की कियाओं में सिर नहीं रह सका और येगा की पंक्तियों में बहुत परिश्रम से जो थाड़ी सी सीढ़ियां चढ़ता भी है तो पुनः अग्ट होकर पतित हो जाता है। उसो तरह विद्यार्थी भी उक्त देापों के कारण विद्याभ्यास में खिरता प्राप्त नहीं कर सक्ता। श्रति परिश्रम से वह थोड़ा अस्यास करता है परन्तु पुनः प्रमाद, विषया-सक्ति इत्यादि दोषों में लिप्त होने से वह सब सीखा हुआ भूल जाता है और विद्याभ्यास में अधः पतितं हो जातां है 'चा एक्य नीति में भी ऐसे ही आठ देाप प्रत्येक विद्यार्थी को छोड़ने के लिये कहा है:--</p>
+<p>येग्य थिज्ञक के विना थिला की निष्फलता ।</p>
+<p>काम कोधं तथा लेभं स्वाद श्र'गार कौतकम्।</p>
+<p>. आलस्य अतिनिद्वां च विद्यार्थी खाष्ट वर्जयेत ॥</p>
+<p>अर्थातः-विद्यार्थियों को कामवासना, कोघ, लोग, स्वाद, श्टंगार, नाचरंग, आलस्य और अति निद्रा इन आठें। का त्याग करना चाहिये। इन देाषों के त्यागने की आजा इस लिये दी है कि इनसे अभ्यास में एकाव्रता नहीं रह सक्ती। उद्यम और पकायता ये दोनों अभ्यास के मुख्य लक्षण हैं और रन देानों लच्छों को हानि पहुंचाने वाले जो २ देाप हैं उन्हें अगर दूर न करें ते। विद्याभ्यास में अंतराय पड़ती है। विद्या- 'धियों के धर्म को भूल कर खराब रस्ते पर जाने वाले विद्यार्थी चाहे जैसे बुद्धिमान हैं। तेा भी उद्यम और एकाग्रता के अभाव से वे अपने अभ्यास में कमी सफलता नहीं पा सक्ते। २०।</p>
+<p>[ शिना में विझ रूप पड़ने वालें दापों का वयौन देगिया। आप .इसे मदद रूप होने वाले साधन कहां २ हैं वे दिखाते हैं ]</p>
+<p>शित्तग् साधनानि ॥ ८१ ॥ एकान्तस्थल सेवनं व्यवहृतौ नैश्विन्त्य सम्पाद्नम् । व्यर्थापाधि विवर्जनं स्वविपयादन्यस्य नो प्रेज्ञणम् ॥ चित्तैकाय्यसमार्जनं त्रि करणैर्वीयस्यसंरक्षणं । योगस्येव सुशिलणस्य कथयन्त्यङ्गानिःचैवं चुधाः ॥</p>
+<p>शिला के साधन रूप श्रंग</p>
+<p>भावार्थ:-यागियों को येगग के मार्ग में जिन साधनों ·की ज़रूरत है उन्हीं साधनें की विद्यार्थियों को विद्या दाप्त करने में प्रायः आवश्यकता पड़ती है। जिस तरह कि ये।गियों को योग साधने के लिये मनुष्यों की जहां आवांज न हो ऐसे पकान्त खल की ज़करत होती है, उसी तरह विद्यार्थियों को भी पात करने के लिये वैसे ही शांति दायक एकान्त खल की आवश्यकता रहती है, यागियों को मन की सिग्ता के लिये निश्चिन्तता की ज़रूरत है, विद्यार्थियों को सी वैसा ही निश्चितता प्राप्त करनी चाहिये नहीं ते। सीखे हुए पाठ भूल जाते हैं।</p>
+<p>योगियों को, धन, स्त्री इत्यादि उपाधिएं योग मुष्ट कर देती हें इस लिये इन उपाधियों को ट्र करना चाहिये उसी तरह विद्यार्थियों को भी इस अवस्था में इन उपाधियों की सटपट से ट्र रहना चाहिये येागियों को येागके साधनके सिवाय ट्रसरे विपय की ओर चित्त न दौड़ाना चाहिये उसी तरह विद्या- र्थियों को भी अभ्यास में प्रचलित विवयके सिवाव टूसरे विषय में चित्तवृत्ति न दौड़ानी चाहिये। योगियां का चित्तकी एका- ग्रता प्राप्त करना चाहिये, उसी तरह चिद्यार्थियों के। पाठ याद करने के लिये एकाग्रता रखना चाहिये। येागियों के। येाग यल प्राप्त करने के लिये मन, घचन, काया से ब्रह्मच का रच्चण करना चाहिये, उसी तरह विद्यार्थियों को भी विद्यार्थी श्रवस्था में विशुद्ध ब्रह्मचर्य पालना चाहिये। ये साधन लिस तरह येगग के अंग हैं उसी तरह विद्या लाधन के भी अंग हैं। इस लिये विद्यार्थियां को इन साधनें का त्यान न करना चाहिये (=१)</p>
+<p>विवेचनः-- पूर्च श्लोक की तरह रस श्लोक में भी विद्यार्थी की अवस्था एक योगी की अवस्था के साथ मिलाई गई है। विद्यार्थी का विद्याभ्यास करने में जे। विदन आते हैं वे ही. विध्न योगी को योग किया में अंतराय भून होते हैं। इस पर से यह ते। स्पष्ट ही है कि जो साधन येागी को येाग साधन में सद्दायरूप दिखते हैं वे ही साधन विद्याभ्यास करने में भी सहायक होने चाहिये सारांश यह कि एक योगी की तरह विद्यार्थी को भी इन साधनें। की प्राप्त करना चाहिये अभ्यास के लिये एकान्त में बैठना, निश्चितता प्राप्त करना, स्त्री प्रमुति संसार की उपाधियों से दूर रहना, अन्य विषय की ओर जाती हुई चित्त वृत्ति को रोक कर ऐकाग्रता सम्पादन करना, और अखएड ब्रह्मचय पालना ; इन मुख्य साधनें का विद्यार्थियें को सेवन करना यही उपदेश इस श्लोक में दिया है। विद्या- र्थियों के। कितनी ही आदतें डालने की आवश्यकता है जैसे हमेशा जल्द उठना, व्यर्ध समय न ्खाना, निरन्तर उद्यमी रहना, इत्यादि, परन्तु ये सव धर्म पूर्व श्लोक से तथा इस इलोक में दिलाये हुए विषयों में लमा जाते हैं अभ्यास के लिये पकान्त स्थल प्राप्त करते समय यह अवश्य ध्यान में रखना चाहिये कि "एफान्त विकारका उत्पाद्फ है"। और विशेष कर चंचल वृत्ति के विद्यार्थियों का अक्षेले रहने की अधिक आदत के कारण विकार के मेट हाना पड़ता है। परन्तु जा विद्यार्थी सिर्फ अभ्यास के लिये हो एकांत हू उते हैं और दूसरा समय भी पंकान्त में आलस्य के बश बैठ कर नहीं विताते परंतु मित्रों के सहवास में विताते हैं वे ही विकारी विचारों से भिन्न रह सकवे हैं। इस श्लोक में 'पंकान्त' को शिलां के साधन उप समभा है अर्थात उसका उपयोग जे। अभ्यास करने में हीकरना हो ते। एकान्त में रहना चाहिये। परंतु विचार तरंगें को दौड़ाते एकान्त में प्रमादी यन कर पड़े न रहना चाहिये नहीं ते। 'एकान्त विकार का जन्मद्राता' अन कर दर्शन देता है। पकान्त, निश्चितता, निषपाधिक स्थिति, अन्य विषय तरफ से चिद्रृति की राक और अखंड ब्रह्मच्य, ये सब साधन 'चित्त की एकाग्रता, और उद्यम रूपी मुख्य साधनें। के ही उपसाधन हैं श्रौर ये मुख्य साधनःसम्पादन करने में ही इन उपसाधनेां २४ हितीय चरह ] का उपयोग चिद्यार्थियां का करना चाहिये, झन्य रीतिंसे नहीं (=१)</p>
+<p>पंचम परिच्छेद ।</p>
+<p>व्रह्मचर्य ।</p>
+<p>विद्यार्थी खबस्या के कतंत्र्यों की सफलता के लिये जा धर्म षिदाधी का पालना चाहिये उन में छाव्य धर्म 'त्रहाचर्य रता है' इस परि- च्छेट में यह विषय विस्तार पूर्वक समकाया है और विद्याधियां का वॉल्य वत्था में लग्न न करने का आग्रह किया है ]</p>
+<p>व्रह्मचर्य रज़रणम् । =२ ।</p>
+<p>काछो वत्सर पञ्चविंशतिमितो विद्यार्थमाजन्मतो। मतिष्कादिविकाशगांत रचना काळोपि तावान् पुनः</p>
+<p>तस्मिंस्तेन सुरज्ञणीयमनघं सद्वसंचर्य वर्त ।</p>
+<p>तझङ्गे किछ सम्भवन्ति वहवो दोषा महा दुःखदाः ॥ ं व्रह्मचर्य भंगे पोषणा पेत्त्रया घर्षणाधिक्यम् ॥ म्२ ॥</p>
+<p>अन्नाइक्त मतोपि वीर्च मुचितं तस्मात्तनोः पोपणं ।</p>
+<p>तस्माच्चैव मनोवळं दृढ़तरं सझायते देहिनाम् ॥</p>
+<p>तद्वीर्थं यदि रक्ष्यते न मनुजैवल्यि विवाहात्तदा ।</p>
+<p>दोर्बल्यन शरीर बुद्धि मनसा शीध भवेत्सङझयः ॥</p>
+<p>ब्रह्मचर्य की रता।</p>
+<p>भावार्थ-बालक की पचीस वर्ष की उम्र हो वहां तक का काल साधारण, रीति से विद्यार्थी अवस्या का गिनते हें और मनुष्य के मस्तिष्क का विकास और शरीर के अंग भी अधिकता से इस समय तक ही मफुल्ल होते हैं। अर्थात् इस, समय में' खिलते हुए अंगों का पोपण करने के लिये और अभ्यांस सें धकित हुए मगज की'पुष्टि के' लिये' लोही का सत्व जो चीर्य है उसकी रत्ना की विशेष आवश्यकता है; रसलिये विद्यार्थियें का विद्यार्थी अवस्था तक निर्मल भाव से श्रखंड त्रह्मचर्यं का पालन करना चाहियें। जिन्हें दुर्भाग्य से अपनी रच्छानुसार या माता पिना की छपा से विद्यार्थी अवस्था में व्रह्मचर्य भंग करने का समय आ जाता है अर्थात जिनका विवाह वाल्यावस्था.में ही जाता है उन्हें शारीरिक और मानसिक महा दुःखदायक अनथों के साथ अधिक हानि पहुंचना संभव है। मर॥</p>
+<p>वसचर्य के भंग से पोषरा होने की अपेजा</p>
+<p>निर्वलता की अधिकता।</p>
+<p>पेसे कठिन अभ्यास के भार से कि जिस में मगज पत्री करना पड़े मगज को अधिक धका लगता है और जैसे २ अभ्यास का परिश्रम बढ़ता जाता है वैसे २ मस्तिष्क का धजा भी। बढ़ता जाता है। जितने . प्रमाण में। मस्तिष्क को धका पहुंचेः उतने से श्रधिक उसे पोपण मिलना चाहिये। धक्कें कीं त्रुटि पूर्ण कर मगजाकों पोप्रण देनेवाला जा कुछ तत्त्व है तो वह वीर्य है। इसलिये इसकी सर्वथा रत्ता होनी चाहिये। जो पेसा हों ता जीवन? की आवादी और मगज की परिषित कोःप्रायः धकाः नहींः पहुंचताः परन्तुः मगज श्रीरः शरीर काः पोपण करनेवाले वीर्य तत्त्व को जो अपरिपक द्या में किसी भी तरह हानि पहुंचना संभव हुआ ते। फिर मगज का पोपण होना ते। दूर रहा परन्तु रत्ता होना भी कठिन हो जाता हैं।न्श</p>
+<p>विवेचनः- चीर्य का जितना सम्बन्ध मनुप्य की स्थूल देह के साथ रहता है उसी तरह मानलिक शक्ति के साथ भी रहता है। जो वद्यवीर्य अर्थात् विगुद्ध ब्रह्मचारी होते हैं उनकी शारीरिक सम्पत्ति अच्छी रहतीं है। इतना ही नहीं परन्तु उनका मस्तिष्क. (मगज) भी ताजा रहता है। उनके विरुद्ध जो झखंड व्रह्मचर्य का सेवन नहीं कर सकते उनकी शारीरिक तथा मानसिक. शक्ति दिन २ जीग होती जाती है। इस खवव से ही वीर्य को शरीर का तथा मस्तिष्क का राजा कहा है। वीर्य सम्पूर्णता से परि- पक्व होने का समय आरोग्य शास्त्र के विद्वानें ने २५ वर्ष तक का गिना है और उन्हीं का अनुकरण कर विद्वानों ने उपदेश दिया टै कि चिद्यार्थियों को प्रथमावस्था में विद्युद्ध ब्रह्मचर्य पालनां चाहिये इस अवस्थां में जो विद्यार्थी वहाचर्य नहीं पाल सकते तेा वे शारीरिक स्वास्थ्य का अनुमव भी नहीं ले सकते। उसा तरह उनकी मानसिक शक्ति ज्ञीय होने के साथ साथ समरण शक्ति कम होते २ नष्ट होजाती है और विद्या- भ्यासंभी बरावर नहीं हो सक्ता। सतेज स्मरण शक्ति विना विद्याभ्यास में, यथेष्ठ प्रगति नहीं हो- सकी। इस लिये जिस वीर्यं का शारीरिक तथा मानसिक शक्ति के साथ निकट का सम्वन्ध है उसका ज्ञय- अपरिपक्व द्शा में-(प्रथमावस्था में बाल्यवय में) तनिक भी न होने देना चाहिये। विद्याभ्यास से समरणशकि पर भार गिरता है यह ते। ठीक ही है परन्तु इस भार से मस्तिष्क की-मगंज को जो कुछ धर्का पहुंचता है वह धका ब्रह्मच पालन से वीर्य के दुर्व्यय न होने से पूर्ण होजाता है और पुनः मस्तिष्फ और स्मरग्रशक्ति ताजी हो जाती है और ताजी ही रहती है।</p>
+<p>पेले विपार्थी हमेशा विधाभ्यास करने के लिये सर्वधा येाग्य ही रएते हैं। परन्तु एफ तरफ विद्याभ्यास से मगज की श्रोर स्मरण शक्ति को घड़ा लगाती है और दूसरी तरक बीर्य के दुव्यय से इस धक्के की मुटि के पूर्ग होने के बदले यह ग्रामी घढ़ती जाती है ते। उनका मगज विद्याभ्यास के लिये पुनः तोजा बना रहना फमी संभव नहीं। इस फारण से धियाभ्यास का और ब्रह्मचर्य का तथा गृदस्यालम का एक साथ निभना फठिन है। छुक्तनीति में फता है कि 'विद्यार्थ व्रसचारी स्यात' शर्धात् विद्याभ्याल के लिये ता व्रसचारी ही रहना चाहिये। उपरोक्त दे। इलेंग्जी में के मधम इलेग्क में झंधकार ने 'झलचर्य वतम्' इस शब्द के प्रयोग के पूर्व अनवम् अर्थात् 'निर्मल' 'तिष्पाप' और 'सद्' अर्घात् 'अच्छा' पेसे सा विशेषगा रक्षे हैं ये देनों विशेषरा कितने ही विशिष्ट अर्थ के वाचक हैं 'ब्रह्म- चर्यका धर्य 'वीर्य.व्यय नहीं फरना' इतना ही नहीं होता, मन यचन, खीर काया से प्रखचर्य पालना यही, प्रखचर्य है और इसी अर्थ में अब अज 'अनम' और 'सद' व्याचर्य को समझ लेना चाहिये फाया से बहाचारी न रह नके ता मगज श्रीर शरीर का स्वाक्ष्य्य ठीक नहीं गढता इसी तरह मन और घचन से जो ब्रह्मच न पाला जाय तो चित्त की पंथायता नहीं रहती श्रीर व्यप्र चित्त घाला विद्यार्थी विद्याभ्यास के लिये अयोग्य रहता है इस फारगु से ब्रह्मचर्य के घ्रिराधी विचारों फो मस्तिष्क में स्वान भी नहीं देना चाहिये और जो घैसी यात करते हैं उनके पास भी न रहना चाहिये तथा ऐसी भाषा का उपयोग भी नहीं करना चाहिये। मानसिक और वाचिक प्रसचयें नहीं पाल सकने पाले जयान विद्यार्थी शरीर से ब्रह्मचर्य पात्तते हैं तो भी उनके मगज को तथा शरीर को शारीरिक ग्रंब्रहाचर्य के बरावर घका पहुंचता है शारीरिक अब्रह्मचर्य्य पालने पर भी यह हानि कीन करता है ? पहिले के अत्रहाचर्य सम्यन्धी विचार ही । मनुस्मृति में विद्यार्थियों को त्यागने येग्य प्रसंगों में 'स्त्रीणां च प्रेच खालंभ' अर्थात् स्त्रियों के सामने देखना तथा उनका आलिंगन करना ये प्रसंग भी लिये हैं। विकार जनक नाटक देखना, ऐसी ही पुस्तके पढ़ना, इत्यादि । सव प्रसंग अत्रह्मचर्य के प्रावेशिक मागे हैं और इल लिये ऐसे प्रसंगों से हमेशा विद्यार्थियों को सर्वयां दूर रहना चाहिये एक अंग्रेज कवि ने विद्यार्थी को सम्वोधन कर कहा है कि-</p>
+<p>“सव से पहिले तुभे संसार मार्ग में विचरता हुआ आनन्द का' सुन्दर और मधुर मुंड लुभावेगा कि जिसमें 'वातकी विकार' की भयंकर और वत्तवान सेना खड़ी रहती है।" इस घातकी विकार के लक्ष्कर से जिन विद्यार्थियों का मंगज नहीं हारता चेही विद्यार्थी विद्युद्ध यहाचर्य का पालन कर सक्ते हैं और वेही विद्यार्थी विद्याभ्यास में सम्पूर्ण रीति से लाभ प्राप्त कर सक्ते हैं। ( =२-==३) "[विद्यार्थी अवस्था में विद्यार्थी पर अवस्त्रचर्य का प्रसंग कन आता हे ? नाजलग्र होने पर। इस वाल लग्न से होतीं हुई भयंकर हानि का ग्रंथकार बाचक वृंदों केा दिग्दर्शन कराते हैं ]</p>
+<p>बाललग्न परिगामः।</p>
+<p>विद्याभ्यास परिश्रमेण मनसः सङ्घर्षणञ्चैकतो ।</p>
+<p>हानिर्वाछ विवाहतो हापरतो वीर्थस्य चेज्जायते ॥</p>
+<p>मृत्युर्यक्ष्ममहागदः प्रति पछं संप्रेत्तते तत्पर्थं ।</p>
+<p>विद्याशा जु वृथैव येन वपुषो नाशः पुरो हस्यते ॥</p>
+<p>विय-कोस्त्री के हितीय खराड</p>
+<p>को विषयानुकमासाका</p>
+<p>प्रथम परिच्छेद ।</p>
+<p>विषय नस्वर केंद्र हैं है है है</p>
+<p>गर्भ के संस्कार से शिज्ञा का प्रारंभ २. यालक के मगज़ का आता के साथ लम्बन्ध</p>
+<p>द्वितीय परिच्छेंद् ब 12:00 अर् रह्नक के सहवास का प्रसाव ... 🐖 📖</p>
+<p>Eray अ योग्य रेल्क साता ही है</p>
+<p><em>Scan pages 163–181 of the <a href="https://archive.org/details/wg331">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p170-1">
+<p>[उक्त गुगाँ युक्त अर्थात् योग्य शित्तक न हो ते। शिष्य के। केंसी अनिष्ट णिता मिलती हे वह दिखाते हे ]&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-14.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. दिशम परिच्छेद">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. दिशम परिच्छेद
+</div>
+</div>
+</a>
+<a href="chapter-16.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. विय-कोस्त्री के हितीय खराड">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. विय-कोस्त्री के हितीय खराड
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
